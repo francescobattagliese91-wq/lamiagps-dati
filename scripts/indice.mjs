@@ -71,6 +71,7 @@ async function provincia(id, cfg) {
   return { documenti: [...documenti].map(([url, d]) => ({ url, ...d })), log };
 }
 
+fs.mkdirSync(path.join(RADICE, 'indice'), { recursive: true });
 const oggi = new Date().toISOString();
 for (const [id, cfg] of Object.entries(fonti.province)) {
   const file = path.join(RADICE, 'indice', `${id}.json`);
