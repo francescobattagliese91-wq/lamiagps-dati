@@ -58,10 +58,14 @@ async function provincia(id, cfg) {
     const titolo = titoloPagina(p.testo);
     for (const l of links(p.testo, p.url)) {
       const host = new URL(l.url).hostname;
-      const descr = `${l.testo} ${decodeURIComponent(l.url.split('/').pop() || '')}`;
-      if (FILE.test(l.url) && PAROLE.test(`${descr} ${titolo}`)) {
-        const tipo = classifica(`${descr} ${titolo}`);
-        if (tipo && !documenti.has(l.url)) documenti.set(l.url, { tipo, titolo: l.testo || decodeURIComponent(l.url.split('/').pop()), pagina: p.url, titoloPagina: titolo, data: dataInTesto(`${titolo} ${descr}`) });
+      let nomeFile = l.url.split('?')[0];
+      try { nomeFile = decodeURIComponent(nomeFile); } catch { /* resta com'è */ }
+      nomeFile = nomeFile.replace(/^https?:\/\/[^/]+/, '').replace(/[+_\/]/g, ' ');
+      const descr = `${l.testo} ${nomeFile}`;
+      if (FILE.test(l.url)) {
+        if (!PAROLE.test(`${descr} ${titolo}`)) continue;
+        const tipo = classifica(descr) || classifica(`${descr} ${titolo}`);
+        if (tipo && !documenti.has(l.url)) documenti.set(l.url, { tipo, titolo: l.testo || nomeFile.trim().split(/ +/).slice(-6).join(' '), pagina: p.url, titoloPagina: titolo, data: dataInTesto(`${titolo} ${descr}`) });
       } else if (prof < PROFONDITA && cfg.domini.includes(host) && PAROLE.test(`${l.testo} ${l.url}`) && !visti.has(l.url)) {
         coda.push({ url: l.url, prof: prof + 1 });
       }
