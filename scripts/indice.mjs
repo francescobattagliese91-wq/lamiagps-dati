@@ -37,7 +37,7 @@ const dataInTesto = (s) => { const m = /(\d{1,2})[./-](\d{1,2})[./-](20\d{2})/.e
 
 function classifica(testo) {
   const t = testo.toLowerCase();
-  if (/bollettin/.test(t) && /nomin|totale|supplen/.test(t) && !/decreto|dispositivo/.test(t)) return 'bollettino';
+  if (/bollettin/.test(t) && /nomin|totale|supplen|privacy/.test(t) && !/decreto|dispositivo/.test(t)) return 'bollettino';
   if (/decreto|dispositivo/.test(t) && /bollettin/.test(t)) return 'decreto-bollettino';
   if (/graduatori/.test(t) && /provincial|gps/.test(t) && !/decreto|esclusion/.test(t)) return 'graduatoria';
   if (/rettific/.test(t) && /gps|graduatori/.test(t)) return 'rettifica';
@@ -69,11 +69,11 @@ async function provincia(id, cfg) {
         const tms = /[?&]t=(\d{12,13})/.exec(l.url);
         const extra = {};
         if (tms) extra.caricatoIl = new Date(Number(tms[1])).toISOString().slice(0, 10);
-        const num = /(?:pubblicazione|decreto|rettifiche)[- ]+(?:al[- ]+)?(\d{1,2})\D{0,3}[- ]*bollettin/i.exec(`${p.url} ${titolo} ${descr}`) || /(\d{1,2})\s*\W?\s*bollettin/i.exec(descr);
+        const num = /(?:pubblicazione|decreto|rettifiche)[- ]+(?:al[- ]+)?(\d{1,2})\D{0,3}[- ]*bollettin/i.exec(`${p.url} ${titolo} ${descr}`) || /(\d{1,2})\s*\W?\s*bollettin/i.exec(descr) || (/(settimo|sesto|ottavo|nono|decimo)\s+bollettin/i.exec(descr) && { 1: {settimo:7,sesto:6,ottavo:8,nono:9,decimo:10}[/(settimo|sesto|ottavo|nono|decimo)/i.exec(descr)[1].toLowerCase()] });
         if (num) extra.numero = Number(num[1]);
         const gr = /graduatoria provinciale\s+(AA|EE|MM|SS)[ -]+(\d)/i.exec(descr);
         if (gr) { extra.grado = gr[1].toUpperCase(); extra.fascia = Number(gr[2]); }
-        if (/\.(7z|zip)(\?|$)/i.test(l.url) && /archivio|bollettini/i.test(descr) && !/graduator/i.test(descr)) extra.archivio = true;
+        if (/\.(7z|zip)(\/|\?|$)/i.test(l.url) && /archivio|bollettini/i.test(descr) && !/graduator/i.test(descr)) extra.archivio = true;
         const conferme = /conferme|sostegno/i.test(`${descr} ${p.url}`);
         if (conferme) { delete extra.numero; extra.sottotipo = 'conferme-sostegno'; }
         else if (extra.archivio) delete extra.numero;
