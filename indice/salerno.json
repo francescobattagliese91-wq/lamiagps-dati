@@ -1,11 +1,77 @@
 {
  "provincia": "Salerno",
- "aggiornato": "2026-12-01T12:21:50.852Z",
+ "aggiornato": "2026-12-01T12:23:35.922Z",
  "documenti": [
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/10.BOLLETTINO+PRIVACY.pdf/a05d4a0f-efdb-a1ae-3a55-94ad96acaab5?version=1.0&t=1795084505673",
+   "caricatoIl": "2026-11-19",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "documents 7673905 11011788 10.BOLLETTINO PRIVACY.pdf a05d4a0f-efdb-a1ae-3a55-94ad96acaab5",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-10-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-01T12:23:35.922Z"
+  },
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/9.BOLLETTINO+PRIVACY.pdf/60e68ebe-5cff-9304-f91b-363e3be49756?version=1.0&t=1794495423289",
+   "caricatoIl": "2026-11-12",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "documents 7673905 10936887 9.BOLLETTINO PRIVACY.pdf 60e68ebe-5cff-9304-f91b-363e3be49756",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-9-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-01T12:23:35.922Z"
+  },
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/8.BOLLETTINO+PRIVACY.pdf/7a60c02f-62fe-24c4-ba80-8557ce706ae6?version=1.0&t=1793613444233",
+   "caricatoIl": "2026-11-02",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "documents 7673905 10323025 8.BOLLETTINO PRIVACY.pdf 7a60c02f-62fe-24c4-ba80-8557ce706ae6",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-8-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-01T12:23:35.922Z"
+  },
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/settimo+bollettino+privacy.pdf/1f125be7-82d9-2813-786c-77a6476eb4e9?version=1.0&t=1792751016110",
+   "caricatoIl": "2026-10-23",
+   "numero": 7,
+   "tipo": "bollettino",
+   "titolo": "7673905 10323025 settimo bollettino privacy.pdf 1f125be7-82d9-2813-786c-77a6476eb4e9",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-7-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-01T12:23:35.922Z"
+  },
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/sesto+bollettino+privacy.pdf/4ecc29f6-dd33-1a72-661c-0f5f960714be?version=1.0&t=1792147760755",
+   "caricatoIl": "2026-10-16",
+   "numero": 6,
+   "tipo": "bollettino",
+   "titolo": "7673905 10323025 sesto bollettino privacy.pdf 4ecc29f6-dd33-1a72-661c-0f5f960714be",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-6-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-01T12:23:35.922Z"
+  },
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/BOLLETTINO+RETTIFICHE+PRIVACY.pdf/1d65333f-829b-fc55-bcdc-cc60f27b9453?version=1.0&t=1788518050587",
+   "caricatoIl": "2026-09-04",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "7673905 10323025 BOLLETTINO RETTIFICHE PRIVACY.pdf 1d65333f-829b-fc55-bcdc-cc60f27b9453",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-rettifiche-al-1-bollettino-delle-supplenze-del-31-agosto-2026",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-01T12:23:35.922Z"
+  },
   {
    "url": "https://www.mim.gov.it/documents/7673905/0/BOLLETTINI.7z/8e9fe96d-efeb-6103-5fde-98d1dc189c26?t=1787142974150",
    "caricatoIl": "2026-08-19",
-   "numero": 0,
+   "archivio": true,
    "tipo": "bollettino",
    "titolo": "Archivio bollettini supplenze a.s. 2025/2026",
    "pagina": "https://www.mim.gov.it/web/miur-usr-campania/uat-salerno",
@@ -16,7 +82,7 @@
   {
    "url": "https://www.mim.gov.it/documents/7673905/10936887/Bollettini+a.s.2023_24_privacy.zip/1314196a-3abc-91d8-b18c-d72c53159fbe?t=1792585523229",
    "caricatoIl": "2026-10-21",
-   "numero": 87,
+   "archivio": true,
    "tipo": "bollettino",
    "titolo": "Archivio bollettini supplenze a.s. 2023/2024",
    "pagina": "https://www.mim.gov.it/web/miur-usr-campania/uat-salerno",
