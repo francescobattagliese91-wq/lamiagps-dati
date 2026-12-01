@@ -73,6 +73,10 @@ async function provincia(id, cfg) {
         if (num) extra.numero = Number(num[1]);
         const gr = /graduatoria provinciale\s+(AA|EE|MM|SS)[ -]+(\d)/i.exec(descr);
         if (gr) { extra.grado = gr[1].toUpperCase(); extra.fascia = Number(gr[2]); }
+        if (/\.(7z|zip)(\?|$)/i.test(l.url) && /archivio|bollettini/i.test(descr) && !/graduator/i.test(descr)) extra.archivio = true;
+        const conferme = /conferme|sostegno/i.test(`${descr} ${p.url}`);
+        if (conferme) { delete extra.numero; extra.sottotipo = 'conferme-sostegno'; }
+        else if (extra.archivio) delete extra.numero;
         if (tipo && !documenti.has(l.url)) documenti.set(l.url, { ...extra, tipo, titolo: l.testo || nomeFile.trim().split(/ +/).slice(-6).join(' '), pagina: p.url, titoloPagina: titolo, data: dataInTesto(`${titolo} ${descr}`) });
       } else if (prof < PROFONDITA && cfg.domini.includes(host) && PAROLE.test(`${l.testo} ${l.url}`) && !visti.has(l.url)) {
         coda.push({ url: l.url, prof: prof + 1 });
@@ -87,7 +91,7 @@ fs.mkdirSync(path.join(RADICE, 'indice'), { recursive: true });
 const oggi = new Date().toISOString();
 for (const [id, cfg] of Object.entries(fonti.province)) {
   const file = path.join(RADICE, 'indice', `${id}.json`);
-  const prima = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { documenti: [] };
+  const prima = process.env.RESET !== '1' && fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { documenti: [] };
   const vecchi = new Map(prima.documenti.map((d) => [d.url, d]));
   const { documenti, log } = await provincia(id, cfg);
   const tutti = documenti.map((d) => ({ ...d, trovatoIl: vecchi.get(d.url)?.trovatoIl || oggi }));
