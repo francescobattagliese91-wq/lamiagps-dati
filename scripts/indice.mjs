@@ -65,7 +65,15 @@ async function provincia(id, cfg) {
       if (FILE.test(l.url)) {
         if (!PAROLE.test(`${descr} ${titolo}`)) continue;
         const tipo = classifica(descr) || classifica(`${descr} ${titolo}`);
-        if (tipo && !documenti.has(l.url)) documenti.set(l.url, { tipo, titolo: l.testo || nomeFile.trim().split(/ +/).slice(-6).join(' '), pagina: p.url, titoloPagina: titolo, data: dataInTesto(`${titolo} ${descr}`) });
+        if (/interprovincial|\bata\b|dsga|assegnazion|utilizzazion/i.test(`${descr} ${p.url}`)) continue;
+        const tms = /[?&]t=(\d{12,13})/.exec(l.url);
+        const extra = {};
+        if (tms) extra.caricatoIl = new Date(Number(tms[1])).toISOString().slice(0, 10);
+        const num = /(?:pubblicazione|decreto|rettifiche)[- ]+(?:al[- ]+)?(\d{1,2})\D{0,3}[- ]*bollettin/i.exec(`${p.url} ${titolo} ${descr}`) || /(\d{1,2})\s*\W?\s*bollettin/i.exec(descr);
+        if (num) extra.numero = Number(num[1]);
+        const gr = /graduatoria provinciale\s+(AA|EE|MM|SS)[ -]+(\d)/i.exec(descr);
+        if (gr) { extra.grado = gr[1].toUpperCase(); extra.fascia = Number(gr[2]); }
+        if (tipo && !documenti.has(l.url)) documenti.set(l.url, { ...extra, tipo, titolo: l.testo || nomeFile.trim().split(/ +/).slice(-6).join(' '), pagina: p.url, titoloPagina: titolo, data: dataInTesto(`${titolo} ${descr}`) });
       } else if (prof < PROFONDITA && cfg.domini.includes(host) && PAROLE.test(`${l.testo} ${l.url}`) && !visti.has(l.url)) {
         coda.push({ url: l.url, prof: prof + 1 });
       }
