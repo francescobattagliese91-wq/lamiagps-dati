@@ -1,0 +1,13 @@
+{
+  "nota": "Pagine da cui partire per ogni provincia. Il programma segue i link interni che parlano di graduatorie, GPS, supplenze, nomine e bollettini, fino a 2 passaggi.",
+  "province": {
+    "salerno": {
+      "nome": "Salerno",
+      "partenze": [
+        "https://www.uat-salerno.it/",
+        "https://www.mim.gov.it/web/miur-usr-campania/uat-salerno"
+      ],
+      "domini": ["uat-salerno.it", "www.uat-salerno.it", "www.mim.gov.it"]
+    }
+  }
+}

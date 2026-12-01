@@ -1,0 +1,87 @@
+// Costruisce l'indice dei documenti pubblicati dagli Uffici Scolastici (graduatorie GPS e bollettini nomine).
+// Salva SOLO link, titoli e date: non scarica né conserva il contenuto dei documenti (che contiene dati personali).
+import fs from 'node:fs';
+import path from 'node:path';
+
+const RADICE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const fonti = JSON.parse(fs.readFileSync(path.join(RADICE, 'config/fonti.json'), 'utf8'));
+const PAROLE = /graduator|gps|bollettin|supplenz|nomin|incarich|tempo determinato|scorriment|rettific/i;
+const FILE = /\.(pdf|xlsx?|zip|ods)(\?|#|$)|ocmultibinary\/download|\/documents\/|download/i;
+const MAX_PAGINE = 120, ATTESA_MS = 700, PROFONDITA = 2;
+const UA = 'LaMiaGPS-indice/0.1 (app non ufficiale; contatto: vedi repository)';
+
+const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
+const pulisci = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
+
+async function scarica(url) {
+  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept': 'text/html,*/*' }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
+  const tipo = r.headers.get('content-type') || '';
+  return { stato: r.status, tipo, url: r.url, testo: tipo.includes('html') ? await r.text() : '' };
+}
+
+function links(html, base) {
+  const out = [];
+  const re = /<a\b[^>]*href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(html))) {
+    try { out.push({ url: new URL(m[1].replace(/&amp;/g, '&'), base).href, testo: pulisci(m[2]).slice(0, 300) }); } catch { /* link non valido */ }
+  }
+  return out;
+}
+
+function titoloPagina(html) {
+  const h1 = /<h1[^>]*>([\s\S]*?)<\/h1>/i.exec(html), t = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html);
+  return pulisci((h1 && h1[1]) || (t && t[1]) || '').slice(0, 300);
+}
+const dataInTesto = (s) => { const m = /(\d{1,2})[./-](\d{1,2})[./-](20\d{2})/.exec(s); return m ? `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}` : null; };
+
+function classifica(testo) {
+  const t = testo.toLowerCase();
+  if (/bollettin/.test(t) && /nomin|totale|supplen/.test(t) && !/decreto|dispositivo/.test(t)) return 'bollettino';
+  if (/decreto|dispositivo/.test(t) && /bollettin/.test(t)) return 'decreto-bollettino';
+  if (/graduatori/.test(t) && /provincial|gps/.test(t) && !/decreto|esclusion/.test(t)) return 'graduatoria';
+  if (/rettific/.test(t) && /gps|graduatori/.test(t)) return 'rettifica';
+  if (/gps|graduatori/.test(t)) return 'altro-gps';
+  return null;
+}
+
+async function provincia(id, cfg) {
+  const visti = new Set(), coda = cfg.partenze.map((u) => ({ url: u, prof: 0 })), documenti = new Map(), log = [];
+  while (coda.length && visti.size < MAX_PAGINE) {
+    const { url, prof } = coda.shift();
+    if (visti.has(url)) continue;
+    visti.add(url);
+    let p;
+    try { p = await scarica(url); } catch (e) { log.push({ url, errore: String(e.message || e) }); continue; }
+    log.push({ url, stato: p.stato, tipo: p.tipo.split(';')[0] });
+    if (!p.testo) continue;
+    const titolo = titoloPagina(p.testo);
+    for (const l of links(p.testo, p.url)) {
+      const host = new URL(l.url).hostname;
+      const descr = `${l.testo} ${decodeURIComponent(l.url.split('/').pop() || '')}`;
+      if (FILE.test(l.url) && PAROLE.test(`${descr} ${titolo}`)) {
+        const tipo = classifica(`${descr} ${titolo}`);
+        if (tipo && !documenti.has(l.url)) documenti.set(l.url, { tipo, titolo: l.testo || decodeURIComponent(l.url.split('/').pop()), pagina: p.url, titoloPagina: titolo, data: dataInTesto(`${titolo} ${descr}`) });
+      } else if (prof < PROFONDITA && cfg.domini.includes(host) && PAROLE.test(`${l.testo} ${l.url}`) && !visti.has(l.url)) {
+        coda.push({ url: l.url, prof: prof + 1 });
+      }
+    }
+    await pausa(ATTESA_MS);
+  }
+  return { documenti: [...documenti].map(([url, d]) => ({ url, ...d })), log };
+}
+
+const oggi = new Date().toISOString();
+for (const [id, cfg] of Object.entries(fonti.province)) {
+  const file = path.join(RADICE, 'indice', `${id}.json`);
+  const prima = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { documenti: [] };
+  const vecchi = new Map(prima.documenti.map((d) => [d.url, d]));
+  const { documenti, log } = await provincia(id, cfg);
+  const tutti = documenti.map((d) => ({ ...d, trovatoIl: vecchi.get(d.url)?.trovatoIl || oggi }));
+  for (const [url, d] of vecchi) if (!tutti.some((x) => x.url === url)) tutti.push({ ...d, nonPiuVisto: true });
+  tutti.sort((a, b) => (b.data || b.trovatoIl).localeCompare(a.data || a.trovatoIl));
+  fs.writeFileSync(file, JSON.stringify({ provincia: cfg.nome, aggiornato: oggi, documenti: tutti }, null, 1));
+  fs.writeFileSync(path.join(RADICE, 'indice', `${id}.log.json`), JSON.stringify({ aggiornato: oggi, pagine: log }, null, 1));
+  const conta = tutti.reduce((m, d) => ((m[d.tipo] = (m[d.tipo] || 0) + 1), m), {});
+  console.log(`${id}: ${log.length} pagine visitate, documenti`, conta);
+}
