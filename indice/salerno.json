@@ -1,7 +1,29 @@
 {
  "provincia": "Salerno",
- "aggiornato": "2026-12-03T07:36:52.337Z",
+ "aggiornato": "2026-12-03T15:45:32.016Z",
  "documenti": [
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/12%C2%B0+bollettino+privacy.pdf/7b05d76a-4e7e-d44d-9e50-b607488aaa15?version=1.0&t=1796304298351",
+   "caricatoIl": "2026-12-03",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "7673905 11011788 12° bollettino privacy.pdf 7b05d76a-4e7e-d44d-9e50-b607488aaa15",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-12-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-03T15:45:32.016Z"
+  },
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/decreto+12%C2%B0+bollettino+supplenze.pdf/a8873fc7-49c8-aee8-cdeb-001fb5549e2f?version=1.0&t=1796304274470",
+   "caricatoIl": "2026-12-03",
+   "numero": 12,
+   "tipo": "decreto-bollettino",
+   "titolo": "11011788 decreto 12° bollettino supplenze.pdf a8873fc7-49c8-aee8-cdeb-001fb5549e2f",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-12-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-03T15:45:32.016Z"
+  },
   {
    "url": "https://www.mim.gov.it/documents/7673905/11011788/10.BOLLETTINO+PRIVACY.pdf/a05d4a0f-efdb-a1ae-3a55-94ad96acaab5?version=1.0&t=1795084505673",
    "caricatoIl": "2026-11-19",
