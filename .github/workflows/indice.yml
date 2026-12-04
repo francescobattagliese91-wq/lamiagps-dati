@@ -7,6 +7,9 @@ on:
     paths: ['scripts/**', 'config/**', '.github/workflows/**']
 permissions:
   contents: write
+concurrency:
+  group: indice
+  cancel-in-progress: false
 jobs:
   indice:
     runs-on: ubuntu-latest
@@ -23,6 +26,8 @@ jobs:
         run: |
           git config user.name "indice-bot"
           git config user.email "indice-bot@users.noreply.github.com"
+          git fetch origin main
+          git reset --soft origin/main
           git add indice
           git diff --cached --quiet || git commit -m "Indice aggiornato $(date -u +%F-%H%M)"
-          git pull --rebase && git push
+          git push origin HEAD:main
