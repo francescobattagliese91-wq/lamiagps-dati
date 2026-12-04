@@ -66,8 +66,20 @@
   var COL_GRAD = { classe: /CODICE GRADUATORIA|CLASSE DI CONCORSO|INSEGNAMENTO/, fascia: /^FASCIA/, ordine: /ORDINE SCUOLA/, cognome: /^COGNOME/,
     nome: /^NOME/, posizione: /^POSIZIONE/, punteggio: /PUNTEGGIO TOTALE|^PUNTEGGIO$/, riserva: /RISERVA/, provincia: /UFFICIO PROVINCIALE|PROVINCIA/ };
 
-  function leggiGraduatoria(JSZip, buffer, persona) {
-    return righeXlsx(JSZip, buffer).then(function (righe) {
+  // file .xls vecchio formato (BIFF): lo legge SheetJS, se disponibile
+  function righeXls(XLSX, buffer) {
+    return Promise.resolve().then(function () {
+      if (!XLSX) throw new Error('lettore .xls non disponibile');
+      var wb = XLSX.read(new Uint8Array(buffer), { type: 'array', dense: true, cellDates: false });
+      return XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { header: 1, raw: true, defval: null });
+    });
+  }
+
+  function leggiGraduatoria(JSZip, buffer, persona, XLSX) {
+    var b0 = new Uint8Array(buffer.slice(0, 2));
+    var xls = b0[0] === 0xD0 && b0[1] === 0xCF;
+    XLSX = XLSX || (typeof root !== 'undefined' && root.XLSX);
+    return (xls ? righeXls(XLSX, buffer) : righeXlsx(JSZip, buffer)).then(function (righe) {
       var iH = righe.findIndex(function (r) { return r && r.some(function (c) { return /COGNOME/.test(norm(c)); }) && r.some(function (c) { return /POSIZIONE/.test(norm(c)); }); });
       if (iH < 0) throw new Error('Non trovo l’intestazione della graduatoria (Cognome, Posizione)');
       var H = righe[iH].map(norm), idx = {};

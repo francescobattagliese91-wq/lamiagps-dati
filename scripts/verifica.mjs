@@ -8,6 +8,7 @@ import JSZip from 'jszip';
 
 const require = createRequire(import.meta.url);
 const L = require('./lettori.cjs');
+const XLSX = require('../vendor/sheetjs/xlsx.full.min.js');
 const RADICE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const UA = 'LaMiaGPS-verifica/0.1 (app non ufficiale)';
 const nessuno = { cognome: '-', nome: '-' };
@@ -40,10 +41,10 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
       const buf = await scarica(d.url), b0 = new Uint8Array(buf.slice(0, 4));
       e.byte = buf.byteLength;
       e.formato = b0[0] === 0x50 && b0[1] === 0x4b ? 'xlsx' : b0[0] === 0xd0 && b0[1] === 0xcf ? 'xls-biff' : 'altro';
-      if (e.formato === 'xlsx') { const g = await L.leggiGraduatoria(JSZip, buf, nessuno); e.righe = g.righeLette; }
+      if (e.formato !== 'altro') { const g = await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX); e.righe = g.righeLette; e.classi = Object.keys(g.iscrittiPerClasse).length; }
     } catch (err) { e.errore = String(err.message || err); }
     esito.graduatorie.push(e);
-    console.log(id, 'graduatoria', d.grado, d.fascia, e.errore || `${e.formato} ${e.byte} byte ${e.righe ?? ''} righe`);
+    console.log(id, 'graduatoria', d.grado, d.fascia, e.errore || `${e.formato} ${e.byte} byte, ${e.righe ?? '?'} righe, ${e.classi ?? '?'} classi`);
   }
   fs.writeFileSync(path.join(RADICE, 'indice', `${id}.verifica.json`), JSON.stringify(esito, null, 1));
 }
