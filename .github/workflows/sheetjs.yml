@@ -1,0 +1,21 @@
+name: Prendi SheetJS
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/sheetjs.yml']
+permissions:
+  contents: write
+jobs:
+  prendi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p vendor/sheetjs
+          curl -sSfL https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz -o /tmp/x.tgz
+          tar -xzf /tmp/x.tgz -C /tmp
+          cp /tmp/package/dist/xlsx.full.min.js /tmp/package/LICENSE vendor/sheetjs/
+          cp /tmp/package/xlsx.js vendor/sheetjs/xlsx.cjs || true
+          ls -la vendor/sheetjs
+          git config user.name "indice-bot"; git config user.email "indice-bot@users.noreply.github.com"
+          git add vendor && git commit -m "SheetJS 0.20.3 (Apache-2.0) per leggere i file .xls" && git pull --rebase && git push
