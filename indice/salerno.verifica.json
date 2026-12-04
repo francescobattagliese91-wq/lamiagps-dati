@@ -1,6 +1,6 @@
 {
  "provincia": "Salerno",
- "verificato": "2026-12-04T11:48:03.633Z",
+ "verificato": "2026-12-04T11:51:50.524Z",
  "bollettini": [
   {
    "numero": 1,
@@ -2174,56 +2174,72 @@
    "fascia": 2,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_SS-2__25082026.xls/2eaa9514-6475-68d6-f519-70397f8b8238?version=1.0&t=1787656615065",
    "byte": 4425728,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 18198,
+   "classi": 127
   },
   {
    "grado": "SS",
    "fascia": 1,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_SS-1__25082026.xls/71105c93-b773-2ce0-06a9-2a62cf032b9e?version=1.0&t=1787656614559",
    "byte": 1488896,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 6136,
+   "classi": 96
   },
   {
    "grado": "MM",
    "fascia": 2,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_MM-2__25082026.xls/e10ee41f-f64a-5f4b-f841-22f06a154bd9?version=1.0&t=1787656614174",
    "byte": 1170944,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 4684,
+   "classi": 31
   },
   {
    "grado": "MM",
    "fascia": 1,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_MM-1__25082026.xls/aa98982d-3e65-8d20-cfd7-857eb36e91a7?version=1.0&t=1787656613796",
    "byte": 909312,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 3727,
+   "classi": 26
   },
   {
    "grado": "EE",
    "fascia": 2,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_EE-2__25082026.xls/a1a8ed57-6fc9-5833-504e-c9e0f6007202?version=1.0&t=1787656613622",
    "byte": 213504,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 797,
+   "classi": 3
   },
   {
    "grado": "EE",
    "fascia": 1,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_EE-1__25082026.xls/443e82a7-cc6e-a7d8-56bf-d1ef49428215?version=1.0&t=1787656613152",
    "byte": 1088000,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 4428,
+   "classi": 3
   },
   {
    "grado": "AA",
    "fascia": 2,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_AA-2__25082026.xls/44792fec-a8ed-acaa-6f5d-88ae23b4752c?version=1.0&t=1787656612984",
    "byte": 76288,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 245,
+   "classi": 2
   },
   {
    "grado": "AA",
    "fascia": 1,
    "url": "https://www.mim.gov.it/documents/7673905/10323025/GRADUATORIA_PROVINCIALE_AA-1__25082026.xls/dec1c6f8-dd9a-5524-9aa5-60602ce011bc?version=1.0&t=1787656612611",
    "byte": 977920,
-   "formato": "xls-biff"
+   "formato": "xls-biff",
+   "righe": 3958,
+   "classi": 2
   }
  ]
 }
