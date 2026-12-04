@@ -1,0 +1,216 @@
+/* Lettori di graduatorie (xlsx) e bollettini (pdf) degli Uffici Scolastici.
+   Lavorano sul telefono: restituiscono solo le righe dell'utente e numeri aggregati, mai i dati degli altri. */
+(function (root) {
+  'use strict';
+
+  function norm(s) {
+    return String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase()
+      .replace(/[^A-Z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function stessaPersona(cognome, nome, persona) {
+    return norm(cognome) === norm(persona.cognome) && norm(nome) === norm(persona.nome);
+  }
+  function numero(v) {
+    if (v == null || v === '') return null;
+    var n = typeof v === 'number' ? v : parseFloat(String(v).replace(',', '.'));
+    return isNaN(n) ? null : n;
+  }
+
+  /* ---------------- GRADUATORIA (.xlsx) ---------------- */
+  function soloCifre(v) { var c = String(v || '').replace(/\D/g, ''); return c.length === 6 ? c.slice(0, 4) + (parseInt(c.slice(4), 10) > 30 ? '19' : '20') + c.slice(4) : c; }
+
+  // lettura minima di un xlsx con JSZip: primo foglio, stringhe condivise, celle per riga
+  function righeXlsx(JSZip, buffer) {
+    return JSZip.loadAsync(buffer).then(function (zip) {
+      var ss = zip.file('xl/sharedStrings.xml');
+      var wbRels = zip.file('xl/_rels/workbook.xml.rels');
+      return Promise.all([ss ? ss.async('string') : '', zip.file('xl/workbook.xml').async('string'), wbRels ? wbRels.async('string') : ''])
+        .then(function (r) {
+          var stringhe = [];
+          r[0].replace(/<si>([\s\S]*?)<\/si>/g, function (m, si) {
+            var t = ''; si.replace(/<t[^>]*>([\s\S]*?)<\/t>/g, function (mm, x) { t += x; return mm; });
+            stringhe.push(decodifica(t)); return m;
+          });
+          var primo = /<sheet [^>]*r:id="([^"]+)"/.exec(r[1]);
+          var path = 'xl/worksheets/sheet1.xml';
+          if (primo && r[2]) {
+            var rel = new RegExp('Id="' + primo[1] + '"[^>]*Target="([^"]+)"').exec(r[2]) || new RegExp('Target="([^"]+)"[^>]*Id="' + primo[1] + '"').exec(r[2]);
+            if (rel) path = 'xl/' + rel[1].replace(/^\/?xl\//, '');
+          }
+          return zip.file(path).async('string').then(function (xml) {
+            var righe = [];
+            xml.replace(/<row[^>]*>([\s\S]*?)<\/row>/g, function (m, riga) {
+              var celle = [];
+              riga.replace(/<c ([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g, function (mc, attr, dentro) {
+                var ref = /r="([A-Z]+)\d+"/.exec(attr), tipo = /t="([^"]+)"/.exec(attr);
+                var col = ref ? colonna(ref[1]) : celle.length;
+                var v = null;
+                if (dentro) {
+                  var vv = /<v>([\s\S]*?)<\/v>/.exec(dentro), is = /<t[^>]*>([\s\S]*?)<\/t>/.exec(dentro);
+                  if (tipo && tipo[1] === 's' && vv) v = stringhe[+vv[1]];
+                  else if (tipo && tipo[1] === 'inlineStr' && is) v = decodifica(is[1]);
+                  else if (vv) v = tipo && tipo[1] === 'str' ? decodifica(vv[1]) : numero(vv[1]);
+                }
+                celle[col] = v; return mc;
+              });
+              righe.push(celle); return m;
+            });
+            return righe;
+          });
+        });
+    });
+  }
+  function colonna(l) { var n = 0; for (var i = 0; i < l.length; i++) n = n * 26 + l.charCodeAt(i) - 64; return n - 1; }
+  function decodifica(s) { return s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&'); }
+
+  var COL_GRAD = { classe: /CODICE GRADUATORIA|CLASSE DI CONCORSO|INSEGNAMENTO/, fascia: /^FASCIA/, ordine: /ORDINE SCUOLA/, cognome: /^COGNOME/,
+    nome: /^NOME/, posizione: /^POSIZIONE/, punteggio: /PUNTEGGIO TOTALE|^PUNTEGGIO$/, riserva: /RISERVA/, provincia: /UFFICIO PROVINCIALE|PROVINCIA/ };
+
+  function leggiGraduatoria(JSZip, buffer, persona) {
+    return righeXlsx(JSZip, buffer).then(function (righe) {
+      var iH = righe.findIndex(function (r) { return r && r.some(function (c) { return /COGNOME/.test(norm(c)); }) && r.some(function (c) { return /POSIZIONE/.test(norm(c)); }); });
+      if (iH < 0) throw new Error('Non trovo l’intestazione della graduatoria (Cognome, Posizione)');
+      var H = righe[iH].map(norm), idx = {};
+      Object.keys(COL_GRAD).forEach(function (k) { idx[k] = H.findIndex(function (h) { return COL_GRAD[k].test(h); }); });
+      var dati = righe.slice(iH + 1).filter(function (r) { return r && r[idx.cognome]; });
+      var perClasse = {};
+      var mie = [];
+      dati.forEach(function (r) {
+        var cl = String(r[idx.classe] || '').trim().slice(0, 4), f = String(r[idx.fascia] || '').replace(/^F/, '');
+        var k = cl + '|' + f; perClasse[k] = (perClasse[k] || 0) + 1;
+        if (stessaPersona(r[idx.cognome], r[idx.nome], persona)) {
+          mie.push({ classe: cl, fascia: f, ordine: idx.ordine >= 0 ? r[idx.ordine] : '', posizione: numero(r[idx.posizione]),
+            punteggio: numero(r[idx.punteggio]), riserva: idx.riserva >= 0 ? (r[idx.riserva] || '') : '' });
+        }
+      });
+      return { righeLette: dati.length, iscrittiPerClasse: perClasse, mie: mie };
+    });
+  }
+
+  /* ---------------- BOLLETTINO (.pdf) ---------------- */
+  var COL_BOLL = [['classe', /^Classe di concorso$/], ['graduatoria', /^Tipo graduatoria/], ['fascia', /^Fascia$/], ['gradOrigine', /^Graduatoria di/],
+    ['fasciaOrigine', /^Codice fascia/], ['classeOrigine', /^Classe di concorso di/], ['posizione', /^Posizione/], ['punteggio', /^Punteggio/], ['riserva', /^Inclusione/],
+    ['scuola', /^Codice scuola/], ['denominazione', /^Denominazione/], ['contratto', /^Tipo contratto/], ['ore', /^Ore/], ['cattedra', /^Tipo cattedra/],
+    ['posto', /^Tipo posto/], ['cognome', /^Cognome/], ['nome', /^Nome/], ['nascita', /^Data di nascita/], ['provNascita', /^Provincia/],
+    ['nomina', /^Nomina$/], ['preferenza', /^Numero/], ['dataNomina', /^Data di nomina/], ['dataBollettino', /^Data produzione/]];
+
+  function leggiBollettino(pdfjs, buffer, persona) {
+    return pdfjs.getDocument({ data: new Uint8Array(buffer) }).promise.then(function (doc) {
+      var pagine = [];
+      for (var i = 1; i <= doc.numPages; i++) pagine.push(i);
+      var tutte = [], stato = {};
+      return pagine.reduce(function (p, n) {
+        return p.then(function () {
+          return doc.getPage(n).then(function (pg) {
+            var h = pg.getViewport({ scale: 1 }).height;
+            return pg.getTextContent().then(function (tc) {
+              var items = tc.items.filter(function (t) { return t.str && t.str.trim(); })
+                .map(function (t) { return { s: t.str.trim(), x: t.transform[4], y: h - t.transform[5] }; });
+              tutte.push(items);
+              pg.cleanup();
+            });
+          });
+        });
+      }, Promise.resolve()).then(function () {
+        // un bollettino ha celle allineate in alto oppure centrate in verticale
+        // si provano entrambe le letture e si tiene quella con i tipi di contratto più "puliti" (meno varianti spezzate)
+        var prova = function (centrato) {
+          var r = []; tutte.forEach(function (items) { r = r.concat(righePagina(items, centrato)); });
+          var tipi = {}; r.forEach(function (x) { tipi[x.contratto] = 1; });
+          return { righe: r, varianti: Object.keys(tipi).length };
+        };
+        var a = prova(false), b = prova(true);
+        var migliore = b.varianti < a.varianti || (b.varianti === a.varianti && b.righe.length > a.righe.length) ? b : a;
+        return riassumi(migliore.righe, persona);
+      });
+    });
+  }
+
+  var RE_DATA = /^\d{2}\/\d{2}\/\d{4}$/, RE_NUM = /^\d+(\.\d+)?$/;
+
+  // Lettura senza intestazione: ogni riga si riconosce dal contenuto delle celle (classe, tipo graduatoria, scuola, date),
+  // così funziona anche se il bollettino cambia colonne o allineamento da un turno all'altro.
+  function ancorePagina(items) {
+    var ancore = [];
+    var cand = items.filter(function (t) { return /^[A-Z0-9]{4} -( |$)/.test(t.s); });
+    var xMin = cand.reduce(function (m, t) { return Math.min(m, t.x); }, 1e9);
+    // solo la prima colonna: la "classe di concorso di origine" (es. AAAA - per il sostegno) sta più a destra
+    cand.filter(function (t) { return t.x <= xMin + 6; }).forEach(function (c) {
+      var g = items.filter(function (t) { return /^[A-Z]{2,4}$/.test(t.s) && t.x > c.x + 20 && Math.abs(t.y - c.y) <= 9; })
+        .sort(function (u, v) { return u.x - v.x || Math.abs(u.y - c.y) - Math.abs(v.y - c.y); })[0];
+      if (g) ancore.push({ y: g.y, yClasse: c.y, grad: g, classeX: c.x, items: [] });
+    });
+    return ancore.sort(function (a, b) { return a.y - b.y; });
+  }
+
+  function righePagina(items, centrato) {
+    var ancore = ancorePagina(items);
+    if (!ancore.length) return [];
+    var inizio = ancore[0].y - (centrato ? 10 : 1.5);
+    items.forEach(function (t) {
+      if (t.y < inizio) return; // intestazione e titoli sopra la prima riga
+      var a = null;
+      if (!centrato) { ancore.forEach(function (x) { if (x.y <= t.y + 1.5) a = x; }); }
+      else a = ancore.reduce(function (m, x) { return Math.abs(x.y - t.y) < Math.abs(m.y - t.y) ? x : m; });
+      if (a) a.items.push(t);
+    });
+    return ancore.map(function (a) { return rigaDaCelle(a); }).filter(Boolean);
+  }
+
+  function rigaDaCelle(a) {
+    // celle = oggetti incolonnati (stessa x) uniti dall'alto in basso
+    var celle = [];
+    a.items.sort(function (u, v) { return u.x - v.x || u.y - v.y; }).forEach(function (t) {
+      var c = celle.filter(function (z) { return Math.abs(z.x - t.x) <= 3; })[0];
+      if (!c) { c = { x: t.x, v: [] }; celle.push(c); }
+      c.v.push(t);
+    });
+    celle.sort(function (u, v) { return u.x - v.x; });
+    celle.forEach(function (c) { c.v.sort(function (u, v) { return u.y - v.y || u.x - v.x; }); c.t = c.v.map(function (t) { return t.s; }).join(' '); });
+    var iG = -1; celle.forEach(function (c, i) { if (iG < 0 && c.v.indexOf(a.grad) >= 0) iG = i; });
+    if (iG < 0) return null;
+    var r = { classe: '', graduatoria: celle[iG].t };
+    var iC = celle.filter(function (c, i) { return i < iG && /^[A-Z0-9]{4} -( |$)/.test(c.t); })[0];
+    r.classe = iC ? iC.t : '';
+    var iR = -1; celle.forEach(function (c, i) { if (iR < 0 && i > iG && /^[A-Z] - /.test(c.t)) iR = i; });
+    var iS = -1; celle.forEach(function (c, i) { if (iS < 0 && i > Math.max(iR, iG) && /^[A-Z]{2}[A-Z0-9]{8}$/.test(c.t)) iS = i; });
+    if (iS < 0) return null;
+    var f = celle[iG + 1]; r.fascia = f && f.t.length <= 3 ? f.t : '';
+    var nums = celle.slice(iG + 1, iR < 0 ? iS : iR).filter(function (c) { return RE_NUM.test(c.t); });
+    r.posizione = nums[0] ? nums[0].t : ''; r.punteggio = nums[1] ? nums[1].t : '';
+    r.scuola = celle[iS].t;
+    r.denominazione = celle[iS + 1] ? celle[iS + 1].t : '';
+    var k = iS + 2;
+    r.contratto = celle[k] ? celle[k].t : ''; k++;
+    r.ore = ''; if (celle[k] && RE_NUM.test(celle[k].t)) { r.ore = celle[k].t; k++; }
+    r.cattedra = celle[k] ? celle[k].t : ''; k++;
+    r.posto = celle[k] ? celle[k].t : ''; k++;
+    r.cognome = celle[k] ? celle[k].t : ''; k++;
+    r.nome = celle[k] ? celle[k].t : ''; k++;
+    var date = celle.slice(k).filter(function (c) { return RE_DATA.test(c.t); });
+    r.nascita = date[0] ? date[0].t : '';
+    r.dataBollettino = date.length ? date[date.length - 1].t : '';
+    return r;
+  }
+
+  function riassumi(righe, persona) {
+    var gruppi = {}, mie = [], date = {};
+    righe.forEach(function (r) {
+      var cl = /^([A-Z0-9]{4})\b/.exec(r.classe || ''); if (!cl) return;
+      var k = cl[1] + '|' + (r.graduatoria || '') + '|' + (r.fascia || '');
+      var g = gruppi[k] = gruppi[k] || { classe: cl[1], graduatoria: r.graduatoria || '', fascia: r.fascia || '', nomine: 0, ultimaPosizione: null, punteggioMinimo: null };
+      var pos = numero(r.posizione), pt = numero(r.punteggio);
+      g.nomine++;
+      if (pos != null && (g.ultimaPosizione == null || pos > g.ultimaPosizione)) g.ultimaPosizione = pos;
+      if (pt != null && (g.punteggioMinimo == null || pt < g.punteggioMinimo)) g.punteggioMinimo = pt;
+      if (r.dataBollettino) date[r.dataBollettino] = true;
+      if (persona && stessaPersona(r.cognome, r.nome, persona) && (!persona.nascita || soloCifre(r.nascita) === soloCifre(persona.nascita))) {
+        mie.push({ classe: cl[1], fascia: r.fascia, posizione: pos, scuola: r.scuola, denominazione: r.denominazione, contratto: r.contratto, ore: numero(r.ore), cattedra: r.cattedra });
+      }
+    });
+    return { nomineLette: righe.length, gruppi: Object.keys(gruppi).sort().map(function (k) { return gruppi[k]; }), mie: mie, dataBollettino: Object.keys(date)[0] || null };
+  }
+
+  var api = { norm: norm, leggiGraduatoria: leggiGraduatoria, leggiBollettino: leggiBollettino, _righePagina: righePagina, _ancorePagina: ancorePagina };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Lettori = api;
+})(typeof globalThis !== "undefined" ? globalThis : this);

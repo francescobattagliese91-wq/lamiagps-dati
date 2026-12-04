@@ -1,0 +1,49 @@
+// Prova i lettori dell'app sui documenti ufficiali elencati nell'indice.
+// Salva SOLO numeri aggregati (righe lette, gruppi, ultima posizione per classe/fascia): nessun nome, nessun dato personale.
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import * as pdfjs from 'pdfjs-dist/legacy/build/pdf.mjs';
+import JSZip from 'jszip';
+
+const require = createRequire(import.meta.url);
+const L = require('./lettori.cjs');
+const RADICE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const UA = 'LaMiaGPS-verifica/0.1 (app non ufficiale)';
+const nessuno = { cognome: '-', nome: '-' };
+
+async function scarica(url) {
+  const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(120000) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return await r.arrayBuffer();
+}
+
+for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z-]+\.json$/.test(x))) {
+  const id = f.replace('.json', '');
+  const idx = JSON.parse(fs.readFileSync(path.join(RADICE, 'indice', f), 'utf8'));
+  const esito = { provincia: idx.provincia, verificato: new Date().toISOString(), bollettini: [], graduatorie: [] };
+  const boll = idx.documenti.filter((d) => d.tipo === 'bollettino' && !d.sottotipo && !d.archivio && !d.nonPiuVisto && /\.pdf/i.test(d.url))
+    .sort((a, b) => (a.caricatoIl || '').localeCompare(b.caricatoIl || ''));
+  for (const d of boll) {
+    const e = { numero: d.numero ?? null, caricatoIl: d.caricatoIl ?? null, url: d.url };
+    try {
+      const b = await L.leggiBollettino(pdfjs, await scarica(d.url), nessuno);
+      Object.assign(e, { data: b.dataBollettino, nomine: b.nomineLette, gruppi: b.gruppi.length,
+        gps: b.gruppi.filter((g) => g.graduatoria === 'GPS').map((g) => [g.classe, g.fascia, g.nomine, g.ultimaPosizione, g.punteggioMinimo]) });
+    } catch (err) { e.errore = String(err.message || err); }
+    esito.bollettini.push(e);
+    console.log(id, 'bollettino', e.numero, e.caricatoIl, e.errore || `${e.nomine} nomine, ${e.gruppi} gruppi`);
+  }
+  for (const d of idx.documenti.filter((x) => x.tipo === 'graduatoria' && x.grado && !x.nonPiuVisto)) {
+    const e = { grado: d.grado, fascia: d.fascia, url: d.url };
+    try {
+      const buf = await scarica(d.url), b0 = new Uint8Array(buf.slice(0, 4));
+      e.byte = buf.byteLength;
+      e.formato = b0[0] === 0x50 && b0[1] === 0x4b ? 'xlsx' : b0[0] === 0xd0 && b0[1] === 0xcf ? 'xls-biff' : 'altro';
+      if (e.formato === 'xlsx') { const g = await L.leggiGraduatoria(JSZip, buf, nessuno); e.righe = g.righeLette; }
+    } catch (err) { e.errore = String(err.message || err); }
+    esito.graduatorie.push(e);
+    console.log(id, 'graduatoria', d.grado, d.fascia, e.errore || `${e.formato} ${e.byte} byte ${e.righe ?? ''} righe`);
+  }
+  fs.writeFileSync(path.join(RADICE, 'indice', `${id}.verifica.json`), JSON.stringify(esito, null, 1));
+}
