@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T06:33:11.752Z",
+ "aggiornato": "2026-12-07T14:34:38.449Z",
  "pagine": [
   {
    "url": "https://www.uat-salerno.it/",
@@ -7,6 +7,16 @@
   },
   {
    "url": "https://www.mim.gov.it/web/miur-usr-campania/uat-salerno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-provvedimento-esclusione-gps-gi-aspirante-russo-g",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-provvedimento-esclusione-gps-gi-aspirante-verderese-d",
    "stato": 200,
    "tipo": "text/html"
   },
