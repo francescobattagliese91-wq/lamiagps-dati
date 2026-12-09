@@ -127,7 +127,7 @@
         // un bollettino ha celle allineate in alto oppure centrate in verticale
         // si provano entrambe le letture e si tiene quella con i tipi di contratto più "puliti" (meno varianti spezzate)
         var prova = function (centrato) {
-          var r = []; tutte.forEach(function (items) { r = r.concat(righePagina(items, centrato)); });
+          var r = [], st = {}; tutte.forEach(function (items) { r = r.concat(righePagina(items, centrato, st)); });
           var tipi = {}; r.forEach(function (x) { tipi[x.contratto] = 1; });
           return { righe: r, varianti: Object.keys(tipi).length };
         };
@@ -155,9 +155,15 @@
     return ancore.sort(function (a, b) { return a.y - b.y; });
   }
 
-  function righePagina(items, centrato) {
+  function righePagina(items, centrato, stato) {
     var ancore = ancorePagina(items);
     if (!ancore.length) return [];
+    stato = stato || {};
+    var sopra = items.filter(function (t) { return t.y < ancore[0].y - 4; });
+    var hP = sopra.filter(function (t) { return /^Punt/i.test(t.s); })[0];
+    var hPos = sopra.filter(function (t) { return /^Pos/i.test(t.s); })[0];
+    if (hP) stato.xPunt = hP.x;
+    if (hPos) stato.xPos = hPos.x;
     var inizio = ancore[0].y - (centrato ? 10 : 1.5);
     items.forEach(function (t) {
       if (t.y < inizio) return; // intestazione e titoli sopra la prima riga
@@ -166,10 +172,10 @@
       else a = ancore.reduce(function (m, x) { return Math.abs(x.y - t.y) < Math.abs(m.y - t.y) ? x : m; });
       if (a) a.items.push(t);
     });
-    return ancore.map(function (a) { return rigaDaCelle(a); }).filter(Boolean);
+    return ancore.map(function (a) { return rigaDaCelle(a, stato); }).filter(Boolean);
   }
 
-  function rigaDaCelle(a) {
+  function rigaDaCelle(a, stato) {
     // celle = oggetti incolonnati (stessa x) uniti dall'alto in basso
     var celle = [];
     a.items.sort(function (u, v) { return u.x - v.x || u.y - v.y; }).forEach(function (t) {
@@ -189,7 +195,12 @@
     if (iS < 0) return null;
     var f = celle[iG + 1]; r.fascia = f && f.t.length <= 3 ? f.t : '';
     var nums = celle.slice(iG + 1, iR < 0 ? iS : iR).filter(function (c) { return RE_NUM.test(c.t); });
-    r.posizione = nums[0] ? nums[0].t : ''; r.punteggio = nums[1] ? nums[1].t : '';
+    var vicino = function (x) { var m = null; nums.forEach(function (c) { if (Math.abs(c.x - x) <= 30 && (!m || Math.abs(c.x - x) < Math.abs(m.x - x))) m = c; }); return m; };
+    var cPos = stato && stato.xPos != null ? vicino(stato.xPos) : null;
+    var cPunt = stato && stato.xPunt != null ? vicino(stato.xPunt) : null;
+    if (cPunt === cPos) cPunt = null;
+    cPos = cPos || nums[0]; cPunt = cPunt || nums.filter(function (c) { return c !== cPos; })[0];
+    r.posizione = cPos ? cPos.t : ''; r.punteggio = cPunt ? cPunt.t : '';
     r.scuola = celle[iS].t;
     r.denominazione = celle[iS + 1] ? celle[iS + 1].t : '';
     var k = iS + 2;
