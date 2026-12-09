@@ -147,13 +147,40 @@
     var ancore = [];
     var cand = items.filter(function (t) { return /^[A-Z0-9]{4} -( |$)/.test(t.s); });
     var xMin = cand.reduce(function (m, t) { return Math.min(m, t.x); }, 1e9);
-    // solo la prima colonna: la "classe di concorso di origine" (es. AAAA - per il sostegno) sta più a destra
-    cand.filter(function (t) { return t.x <= xMin + 6; }).forEach(function (c) {
-      var g = items.filter(function (t) { return /^[A-Z]{2,4}$/.test(t.s) && t.x > c.x + 20 && Math.abs(t.y - c.y) <= 9; })
-        .sort(function (u, v) { return u.x - v.x || Math.abs(u.y - c.y) - Math.abs(v.y - c.y); })[0];
-      if (g) ancore.push({ y: g.y, yClasse: c.y, grad: g, classeX: c.x, items: [] });
+    // inizi delle celle "classe di concorso" nella prima colonna (la classe di origine del sostegno sta più a destra)
+    var classi = cand.filter(function (t) { return t.x <= xMin + 6; }).sort(function (u, v) { return u.y - v.y; });
+    if (!classi.length) return ancore;
+    // colonna "Tipo graduatoria": dove compare GPS (o, in mancanza, il primo codice a destra della classe)
+    var gps = items.filter(function (t) { return t.s === 'GPS' && t.x > xMin + 20; }).map(function (t) { return t.x; }).sort(function (u, v) { return u - v; });
+    var colX = gps.length ? gps[Math.floor(gps.length / 2)] : null;
+    if (colX == null) {
+      classi.forEach(function (c) {
+        var g = items.filter(function (t) { return /^[A-Z]{2,4}$/.test(t.s) && t.x > c.x + 20 && Math.abs(t.y - c.y) <= 9; })
+          .sort(function (u, v) { return u.x - v.x || Math.abs(u.y - c.y) - Math.abs(v.y - c.y); })[0];
+        if (g) ancore.push({ y: g.y, yClasse: c.y, grad: g, classeX: c.x, classeTesto: c.s, items: [] });
+      });
+      return ancore.sort(function (u, v) { return u.y - v.y; });
+    }
+    var grad = items.filter(function (t) { return Math.abs(t.x - colX) <= 12 && /^[A-Z]{2,4}$/.test(t.s); }).sort(function (u, v) { return u.y - v.y; });
+    var usate = {};
+    grad.forEach(function (g, i) {
+      var prev = i ? grad[i - 1].y : -1e9;
+      // la classe della riga: l'ultimo inizio di classe sopra (o quasi alla stessa altezza) e dopo la riga precedente
+      var c = classi.filter(function (x, j) { return !usate[j] && x.y <= g.y + 3 && x.y > prev + 0.5; }).pop();
+      if (!c) c = classi.filter(function (x, j) { return !usate[j]; }).sort(function (u, v) { return Math.abs(u.y - g.y) - Math.abs(v.y - g.y); })[0];
+      if (!c) return;
+      usate[classi.indexOf(c)] = true;
+      ancore.push({ y: g.y, yClasse: c.y, grad: g, classeX: c.x, classeTesto: c.s, items: [] });
     });
-    return ancore.sort(function (a, b) { return a.y - b.y; });
+    // classi rimaste senza riga (es. sostegno con colonne spostate): si cerca il tipo graduatoria accanto, come prima
+    var presi = ancore.map(function (a) { return a.grad; });
+    classi.forEach(function (c, j) {
+      if (usate[j]) return;
+      var g = items.filter(function (t) { return /^[A-Z]{2,4}$/.test(t.s) && t.x > c.x + 20 && Math.abs(t.y - c.y) <= 9 && presi.indexOf(t) < 0; })
+        .sort(function (u, v) { return u.x - v.x || Math.abs(u.y - c.y) - Math.abs(v.y - c.y); })[0];
+      if (g) { presi.push(g); ancore.push({ y: g.y, yClasse: c.y, grad: g, classeX: c.x, classeTesto: c.s, items: [] }); }
+    });
+    return ancore.sort(function (u, v) { return u.y - v.y; });
   }
 
   // a volte il PDF unisce due celle in un solo testo, es. "118 N - Inclusione a pieno titolo" (punteggio + riserva)
@@ -179,7 +206,7 @@
     if (hPos) stato.xPos = hPos.x;
     var hOrd = sopra.filter(function (t) { return /^Ordine/i.test(t.s); })[0];
     if (hP) stato.xOrd = hOrd ? hOrd.x : null;
-    var inizio = ancore[0].y - (centrato ? 10 : 1.5);
+    var inizio = ancore[0].y - (centrato ? 14 : 1.5);
     items.forEach(function (t) {
       if (t.y < inizio) return; // intestazione e titoli sopra la prima riga
       var a = null;
@@ -204,7 +231,7 @@
     if (iG < 0) return null;
     var r = { classe: '', graduatoria: celle[iG].t };
     var iC = celle.filter(function (c, i) { return i < iG && /^[A-Z0-9]{4} -( |$)/.test(c.t); })[0];
-    r.classe = iC ? iC.t : '';
+    r.classe = a.classeTesto || (iC ? iC.t : '');
     var iR = -1; celle.forEach(function (c, i) { if (iR < 0 && i > iG && /^[A-Z] - /.test(c.t)) iR = i; });
     var iS = -1; celle.forEach(function (c, i) { if (iS < 0 && i > Math.max(iR, iG) && /^[A-Z]{2}[A-Z0-9]{8}$/.test(c.t)) iS = i; });
     if (iS < 0) return null;
