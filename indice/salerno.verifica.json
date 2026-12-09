@@ -1,6 +1,6 @@
 {
  "provincia": "Salerno",
- "verificato": "2026-12-09T09:39:48.642Z",
+ "verificato": "2026-12-09T09:43:27.215Z",
  "bollettini": [
   {
    "numero": 1,
@@ -1821,7 +1821,7 @@
    "numero": 6,
    "caricatoIl": "2026-10-16",
    "url": "https://www.mim.gov.it/documents/7673905/10323025/sesto+bollettino+privacy.pdf/4ecc29f6-dd33-1a72-661c-0f5f960714be?version=1.0&t=1792147760755",
-   "dubbie": 4,
+   "dubbie": 0,
    "data": null,
    "nomine": 19,
    "gruppi": 7,
@@ -1865,15 +1865,15 @@
      "EEEE",
      "F1",
      5,
-     1707,
-     62
+     1935,
+     48.5
     ],
     [
      "EEIL",
      "F1",
      1,
-     null,
-     null
+     2084,
+     40.5
     ]
    ]
   },
