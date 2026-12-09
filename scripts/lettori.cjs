@@ -155,7 +155,19 @@
     return ancore.sort(function (a, b) { return a.y - b.y; });
   }
 
+  // a volte il PDF unisce due celle in un solo testo, es. "118 N - Inclusione a pieno titolo" (punteggio + riserva)
+  function separaCelle(items) {
+    var out = [];
+    items.forEach(function (t) {
+      var m = /^(\d+(?:[.,]\d+)?)\s+([A-Z] - .*)$/.exec(t.s);
+      if (m) { out.push({ s: m[1], x: t.x, y: t.y }); out.push({ s: m[2], x: t.x + 12, y: t.y }); }
+      else out.push(t);
+    });
+    return out;
+  }
+
   function righePagina(items, centrato, stato) {
+    items = separaCelle(items);
     var ancore = ancorePagina(items);
     if (!ancore.length) return [];
     stato = stato || {};
