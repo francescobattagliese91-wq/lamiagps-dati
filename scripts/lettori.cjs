@@ -209,6 +209,7 @@
     var inizio = ancore[0].y - (centrato ? 14 : 1.5);
     items.forEach(function (t) {
       if (t.y < inizio) return; // intestazione e titoli sopra la prima riga
+      if (t.y < ancore[0].y - 1.5 && /[a-z]/.test(t.s)) return; // testo dell'intestazione (minuscolo) appena sopra la prima riga
       var a = null;
       if (!centrato) { ancore.forEach(function (x) { if (x.y <= t.y + 1.5) a = x; }); }
       else a = ancore.reduce(function (m, x) { return Math.abs(x.y - t.y) < Math.abs(m.y - t.y) ? x : m; });

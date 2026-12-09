@@ -34,11 +34,13 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
       const perClasse = {};
       for (const r of b.anonime) { const k = `${r[0]}|${r[1]}|${r[2]}`; (perClasse[k] = perClasse[k] || []).push(r.slice(3)); }
       dati.bollettini.push({ numero: d.numero ?? null, data: b.dataBollettino, caricatoIl: d.caricatoIl ?? null, url: d.url, nomine: perClasse });
+      // controllo qualità: righe senza posizione, punteggio o scuola
+      e.dubbie = b.anonime.filter((r) => r[3] == null || r[4] == null || !/^[A-Z]{2}[A-Z0-9]{8}$/.test(r[5])).length;
       Object.assign(e, { data: b.dataBollettino, nomine: b.nomineLette, gruppi: b.gruppi.length,
         gps: b.gruppi.filter((g) => g.graduatoria === 'GPS').map((g) => [g.classe, g.fascia, g.nomine, g.ultimaPosizione, g.punteggioMinimo]) });
     } catch (err) { e.errore = String(err.message || err); }
     esito.bollettini.push(e);
-    console.log(id, 'bollettino', e.numero, e.caricatoIl, e.errore || `${e.nomine} nomine, ${e.gruppi} gruppi`);
+    console.log(id, 'bollettino', e.numero, e.caricatoIl, e.errore || `${e.nomine} nomine, ${e.gruppi} gruppi, ${e.dubbie} righe dubbie`);
   }
   for (const d of idx.documenti.filter((x) => x.tipo === 'graduatoria' && x.grado && !x.nonPiuVisto)) {
     const e = { grado: d.grado, fascia: d.fascia, url: d.url };
