@@ -94,11 +94,16 @@ for (const [id, cfg] of Object.entries(fonti.province)) {
   const prima = process.env.RESET !== '1' && fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { documenti: [] };
   const vecchi = new Map(prima.documenti.map((d) => [d.url, d]));
   const { documenti, log } = await provincia(id, cfg);
+  fs.writeFileSync(path.join(RADICE, 'indice', `${id}.log.json`), JSON.stringify({ aggiornato: oggi, pagine: log }, null, 1));
+  // sito irraggiungibile o quasi vuoto: si tiene l'indice di prima, senza segnare i documenti come spariti
+  if (prima.documenti.length && documenti.length < prima.documenti.filter((d) => !d.nonPiuVisto).length / 2) {
+    console.log(`${id}: lettura incompleta (${log.length} pagine, ${documenti.length} documenti): indice lasciato com'era`);
+    continue;
+  }
   const tutti = documenti.map((d) => ({ ...d, trovatoIl: vecchi.get(d.url)?.trovatoIl || oggi }));
   for (const [url, d] of vecchi) if (!tutti.some((x) => x.url === url)) tutti.push({ ...d, nonPiuVisto: true });
   tutti.sort((a, b) => (b.data || b.trovatoIl).localeCompare(a.data || a.trovatoIl));
   fs.writeFileSync(file, JSON.stringify({ provincia: cfg.nome, aggiornato: oggi, documenti: tutti }, null, 1));
-  fs.writeFileSync(path.join(RADICE, 'indice', `${id}.log.json`), JSON.stringify({ aggiornato: oggi, pagine: log }, null, 1));
   const conta = tutti.reduce((m, d) => ((m[d.tipo] = (m[d.tipo] || 0) + 1), m), {});
   console.log(`${id}: ${log.length} pagine visitate, documenti`, conta);
 }
