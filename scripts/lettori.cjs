@@ -164,6 +164,8 @@
     var hPos = sopra.filter(function (t) { return /^Pos/i.test(t.s); })[0];
     if (hP) stato.xPunt = hP.x;
     if (hPos) stato.xPos = hPos.x;
+    var hOrd = sopra.filter(function (t) { return /^Ordine/i.test(t.s); })[0];
+    if (hP) stato.xOrd = hOrd ? hOrd.x : null;
     var inizio = ancore[0].y - (centrato ? 10 : 1.5);
     items.forEach(function (t) {
       if (t.y < inizio) return; // intestazione e titoli sopra la prima riga
@@ -195,13 +197,14 @@
     if (iS < 0) return null;
     var f = celle[iG + 1]; r.fascia = f && f.t.length <= 3 ? f.t : '';
     var nums = celle.slice(iG + 1, iR < 0 ? iS : iR).filter(function (c) { return RE_NUM.test(c.t); });
-    var vicino = function (x) { var m = null; nums.forEach(function (c) { if (Math.abs(c.x - x) <= 20 && (!m || Math.abs(c.x - x) < Math.abs(m.x - x))) m = c; }); return m; };
-    var cPos = stato && stato.xPos != null ? vicino(stato.xPos) : null;
-    var cPunt = stato && stato.xPunt != null ? vicino(stato.xPunt) : null;
-    if (cPunt === cPos) cPunt = null;
-    cPos = cPos || nums[0];
-    // se l'intestazione "Punteggio" c'è ma la cella è vuota, il punteggio non è pubblicato: non si prende un'altra colonna (es. "Ordine nomina")
-    if (!(stato && stato.xPunt != null)) cPunt = cPunt || nums.filter(function (c) { return c !== cPos; })[0];
+    var vicino = function (x, escl) { var m = null; nums.forEach(function (c) { if (c !== escl && (!m || Math.abs(c.x - x) < Math.abs(m.x - x))) m = c; }); return m; };
+    var cPos = stato && stato.xPos != null ? vicino(stato.xPos) : nums[0];
+    var cPunt = null;
+    if (stato && stato.xPunt != null) {
+      cPunt = vicino(stato.xPunt, cPos);
+      // se la cella è più vicina a "Ordine nomina" che a "Punteggio", il punteggio non è pubblicato
+      if (cPunt && stato.xOrd != null && Math.abs(cPunt.x - stato.xOrd) < Math.abs(cPunt.x - stato.xPunt)) cPunt = null;
+    } else cPunt = nums.filter(function (c) { return c !== cPos; })[0];
     r.posizione = cPos ? cPos.t : ''; r.punteggio = cPunt ? cPunt.t : '';
     r.scuola = celle[iS].t;
     r.denominazione = celle[iS + 1] ? celle[iS + 1].t : '';
