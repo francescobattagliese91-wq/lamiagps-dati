@@ -189,6 +189,7 @@
     items.forEach(function (t) {
       var m = /^(\d+(?:[.,]\d+)?)\s+([A-Z] - .*)$/.exec(t.s);
       if (m) { out.push({ s: m[1], x: t.x, y: t.y }); out.push({ s: m[2], x: t.x + 12, y: t.y }); }
+      else if ((m = /^(\d+)\s+(\d+(?:[.,]\d+)?)$/.exec(t.s))) { out.push({ s: m[1], x: t.x, y: t.y }); out.push({ s: m[2], x: t.x + 20, y: t.y }); } // posizione + punteggio
       else out.push(t);
     });
     return out;
