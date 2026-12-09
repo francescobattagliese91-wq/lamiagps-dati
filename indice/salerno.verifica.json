@@ -1,6 +1,6 @@
 {
  "provincia": "Salerno",
- "verificato": "2026-12-09T09:34:42.942Z",
+ "verificato": "2026-12-09T09:37:22.190Z",
  "bollettini": [
   {
    "numero": 1,
@@ -342,7 +342,7 @@
     [
      "ADEE",
      "F1",
-     317,
+     430,
      1075,
      30
     ],
@@ -831,16 +831,9 @@
    "caricatoIl": "2026-09-15",
    "url": "https://www.mim.gov.it/documents/7673905/11011788/SECONDO+BOLLETTINO+NOMINE+-+15.09.2026.pdf/1a3dab44-ebe1-9faf-87b2-6cd3f5b8267e?version=1.0&t=1789479562666",
    "data": "15/09/2026",
-   "nomine": 364,
-   "gruppi": 66,
+   "nomine": 363,
+   "gruppi": 67,
    "gps": [
-    [
-     "A008",
-     "F1",
-     1,
-     2,
-     145
-    ],
     [
      "A013",
      "F1",
@@ -1004,6 +997,13 @@
     ],
     [
      "ADAA",
+     "",
+     15,
+     731,
+     94
+    ],
+    [
+     "ADAA",
      "F1",
      7,
      522,
@@ -1015,6 +1015,13 @@
      4,
      30,
      74
+    ],
+    [
+     "ADEE",
+     "",
+     93,
+     914,
+     53
     ],
     [
      "ADEE",
@@ -1269,7 +1276,7 @@
    "url": "https://www.mim.gov.it/documents/7673905/10936887/Bollettino_TotaleNomine_PRIVACY.pdf/9f711355-87c4-e4cd-cd4f-2d0e78c6656e?version=1.0&t=1790603291924",
    "data": "28/09/2026",
    "nomine": 175,
-   "gruppi": 41,
+   "gruppi": 42,
    "gps": [
     [
      "A018",
@@ -1364,6 +1371,13 @@
     ],
     [
      "ADAA",
+     "F1",
+     18,
+     1350,
+     59
+    ],
+    [
+     "ADAA",
      "F2",
      1,
      19,
@@ -1372,9 +1386,9 @@
     [
      "ADEE",
      "F1",
-     2,
-     788,
-     99
+     46,
+     932,
+     51
     ],
     [
      "ADMM",
@@ -1611,11 +1625,18 @@
      69
     ],
     [
+     "ADAA",
+     "F1",
+     15,
+     1113,
+     72
+    ],
+    [
      "ADEE",
      "F1",
-     1,
-     588,
-     122
+     34,
+     1032,
+     42
     ],
     [
      "ADMM",
@@ -1688,7 +1709,7 @@
    "url": "https://www.mim.gov.it/documents/7673905/11011788/BOLLETTINO+TOTALE+NOMINA+PRIVACY.pdf/f9aa60d4-4770-a69f-4144-b1bc97bd31d1?version=1.0&t=1791896233486",
    "data": "13/10/2026",
    "nomine": 59,
-   "gruppi": 13,
+   "gruppi": 14,
    "gps": [
     [
      "A018",
@@ -1710,6 +1731,20 @@
      1,
      37,
      61
+    ],
+    [
+     "ADAA",
+     "F1",
+     13,
+     1331,
+     60
+    ],
+    [
+     "ADEE",
+     "F1",
+     15,
+     1011,
+     44
     ],
     [
      "ADMM",
@@ -1778,6 +1813,20 @@
    "gruppi": 7,
    "gps": [
     [
+     "ADAA",
+     "F1",
+     3,
+     1462,
+     54
+    ],
+    [
+     "ADEE",
+     "F1",
+     5,
+     1086,
+     39
+    ],
+    [
      "ADSS",
      "F1",
      3,
@@ -1820,8 +1869,22 @@
    "url": "https://www.mim.gov.it/documents/7673905/10323025/settimo+bollettino+privacy.pdf/1f125be7-82d9-2813-786c-77a6476eb4e9?version=1.0&t=1792751016110",
    "data": "27/02/1968",
    "nomine": 31,
-   "gruppi": 5,
+   "gruppi": 6,
    "gps": [
+    [
+     "ADAA",
+     "F1",
+     8,
+     1564,
+     48
+    ],
+    [
+     "ADEE",
+     "F1",
+     8,
+     1077,
+     39
+    ],
     [
      "ADMM",
      "F1",
@@ -1851,7 +1914,7 @@
    "url": "https://www.mim.gov.it/documents/7673905/10323025/8.BOLLETTINO+PRIVACY.pdf/7a60c02f-62fe-24c4-ba80-8557ce706ae6?version=1.0&t=1793613444233",
    "data": "02/11/2026",
    "nomine": 62,
-   "gruppi": 15,
+   "gruppi": 17,
    "gps": [
     [
      "A011",
@@ -1887,6 +1950,20 @@
      1,
      10,
      112.5
+    ],
+    [
+     "ADAA",
+     "F1",
+     17,
+     1586,
+     47
+    ],
+    [
+     "ADEE",
+     "F1",
+     12,
+     1126,
+     36
     ],
     [
      "ADMM",
@@ -1988,6 +2065,20 @@
      1,
      2,
      188
+    ],
+    [
+     "ADAA",
+     "F1",
+     6,
+     1633,
+     44
+    ],
+    [
+     "ADEE",
+     "F1",
+     2,
+     1146,
+     35
     ],
     [
      "ADMM",
@@ -2162,10 +2253,46 @@
    "numero": 12,
    "caricatoIl": "2026-12-03",
    "url": "https://www.mim.gov.it/documents/7673905/11011788/12%C2%B0+bollettino+privacy.pdf/7b05d76a-4e7e-d44d-9e50-b607488aaa15?version=1.0&t=1796304298351",
-   "data": null,
-   "nomine": 3,
-   "gruppi": 0,
-   "gps": []
+   "data": "03/12/2026",
+   "nomine": 6,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A038",
+     "F2",
+     1,
+     21,
+     54
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     759,
+     101
+    ],
+    [
+     "AJ56",
+     "F1",
+     1,
+     9,
+     168.5
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     20,
+     178
+    ],
+    [
+     "AS12",
+     "F1",
+     2,
+     549,
+     62
+    ]
+   ]
   }
  ],
  "graduatorie": [
