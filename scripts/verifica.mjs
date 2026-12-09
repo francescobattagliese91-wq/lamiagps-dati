@@ -23,12 +23,17 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
   const id = f.replace('.json', '');
   const idx = JSON.parse(fs.readFileSync(path.join(RADICE, 'indice', f), 'utf8'));
   const esito = { provincia: idx.provincia, verificato: new Date().toISOString(), bollettini: [], graduatorie: [] };
+  // dati per la ricerca su qualsiasi graduatoria: SENZA nomi, cognomi o date di nascita
+  const dati = { provincia: idx.provincia, aggiornato: new Date().toISOString(), campiNomina: ['posizione', 'punteggio', 'scuola', 'denominazione', 'contratto', 'ore', 'cattedra', 'posto'], bollettini: [], graduatorie: {} };
   const boll = idx.documenti.filter((d) => d.tipo === 'bollettino' && !d.sottotipo && !d.archivio && !d.nonPiuVisto && /\.pdf/i.test(d.url))
     .sort((a, b) => (a.caricatoIl || '').localeCompare(b.caricatoIl || ''));
   for (const d of boll) {
     const e = { numero: d.numero ?? null, caricatoIl: d.caricatoIl ?? null, url: d.url };
     try {
       const b = await L.leggiBollettino(pdfjs, await scarica(d.url), nessuno);
+      const perClasse = {};
+      for (const r of b.anonime) { const k = `${r[0]}|${r[1]}|${r[2]}`; (perClasse[k] = perClasse[k] || []).push(r.slice(3)); }
+      dati.bollettini.push({ numero: d.numero ?? null, data: b.dataBollettino, caricatoIl: d.caricatoIl ?? null, url: d.url, nomine: perClasse });
       Object.assign(e, { data: b.dataBollettino, nomine: b.nomineLette, gruppi: b.gruppi.length,
         gps: b.gruppi.filter((g) => g.graduatoria === 'GPS').map((g) => [g.classe, g.fascia, g.nomine, g.ultimaPosizione, g.punteggioMinimo]) });
     } catch (err) { e.errore = String(err.message || err); }
@@ -41,10 +46,13 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
       const buf = await scarica(d.url), b0 = new Uint8Array(buf.slice(0, 4));
       e.byte = buf.byteLength;
       e.formato = b0[0] === 0x50 && b0[1] === 0x4b ? 'xlsx' : b0[0] === 0xd0 && b0[1] === 0xcf ? 'xls-biff' : 'altro';
-      if (e.formato !== 'altro') { const g = await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX); e.righe = g.righeLette; e.classi = Object.keys(g.iscrittiPerClasse).length; }
+      if (e.formato !== 'altro') { const g = await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX); e.righe = g.righeLette; e.classi = Object.keys(g.iscrittiPerClasse).length;
+        for (const [k, v] of Object.entries(g.punteggi)) dati.graduatorie[k] = { grado: d.grado, iscritti: v.length, punteggi: v.map((x) => x[1]) };
+      }
     } catch (err) { e.errore = String(err.message || err); }
     esito.graduatorie.push(e);
     console.log(id, 'graduatoria', d.grado, d.fascia, e.errore || `${e.formato} ${e.byte} byte, ${e.righe ?? '?'} righe, ${e.classi ?? '?'} classi`);
   }
   fs.writeFileSync(path.join(RADICE, 'indice', `${id}.verifica.json`), JSON.stringify(esito, null, 1));
+  if (dati.bollettini.length) fs.writeFileSync(path.join(RADICE, 'indice', `${id}.nomine.json`), JSON.stringify(dati));
 }
