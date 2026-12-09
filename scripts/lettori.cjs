@@ -195,11 +195,13 @@
     if (iS < 0) return null;
     var f = celle[iG + 1]; r.fascia = f && f.t.length <= 3 ? f.t : '';
     var nums = celle.slice(iG + 1, iR < 0 ? iS : iR).filter(function (c) { return RE_NUM.test(c.t); });
-    var vicino = function (x) { var m = null; nums.forEach(function (c) { if (Math.abs(c.x - x) <= 30 && (!m || Math.abs(c.x - x) < Math.abs(m.x - x))) m = c; }); return m; };
+    var vicino = function (x) { var m = null; nums.forEach(function (c) { if (Math.abs(c.x - x) <= 20 && (!m || Math.abs(c.x - x) < Math.abs(m.x - x))) m = c; }); return m; };
     var cPos = stato && stato.xPos != null ? vicino(stato.xPos) : null;
     var cPunt = stato && stato.xPunt != null ? vicino(stato.xPunt) : null;
     if (cPunt === cPos) cPunt = null;
-    cPos = cPos || nums[0]; cPunt = cPunt || nums.filter(function (c) { return c !== cPos; })[0];
+    cPos = cPos || nums[0];
+    // se l'intestazione "Punteggio" c'è ma la cella è vuota, il punteggio non è pubblicato: non si prende un'altra colonna (es. "Ordine nomina")
+    if (!(stato && stato.xPunt != null)) cPunt = cPunt || nums.filter(function (c) { return c !== cPos; })[0];
     r.posizione = cPos ? cPos.t : ''; r.punteggio = cPunt ? cPunt.t : '';
     r.scuola = celle[iS].t;
     r.denominazione = celle[iS + 1] ? celle[iS + 1].t : '';
