@@ -104,7 +104,16 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
   }
   for (const [k, m] of Object.entries(migliori)) {
     if (m.punteggi.length < 3) continue;
-    const gr = dati.graduatorie[k] = { iscritti: m.punteggi.length, punteggi: m.punteggi.map((x) => x[1]) };
+    // punteggi messi al posto della loro posizione (se una riga non è stata letta resta un buco, senza spostare le altre)
+    const maxPos = m.punteggi.reduce((t, x) => Math.max(t, x[0] || 0), 0);
+    if (!maxPos || maxPos > m.punteggi.length * 1.5 + 5) continue;
+    const arr = new Array(maxPos).fill(null);
+    for (const [pos, pt] of m.punteggi) if (pos && arr[pos - 1] == null) arr[pos - 1] = pt;
+    // controllo: in una graduatoria i punteggi scendono; se non succede, la colonna letta è sbagliata e la si scarta
+    const v = arr.filter((x) => x != null); let giu = 0;
+    for (let i = 1; i < v.length; i++) if (v[i] <= v[i - 1] + 0.001) giu++;
+    if (v.length > 5 && giu / (v.length - 1) < 0.9) { esito.scartate = (esito.scartate || 0) + 1; continue; }
+    const gr = dati.graduatorie[k] = { iscritti: maxPos, punteggi: arr };
     // occupati: chi in questa graduatoria ha già avuto una nomina (in qualsiasi classe). Si salvano solo posizione e classe della nomina.
     const [cl, f] = k.split('|');
     const omonimi = {};
