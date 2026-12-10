@@ -13,6 +13,20 @@ const RADICE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..
 const UA = 'LaMiaGPS-verifica/0.1 (app non ufficiale)';
 const nessuno = { cognome: '-', nome: '-', incroci: true }; // incroci: nomi usati solo in memoria per abbinare, mai salvati
 
+import crypto from 'node:crypto';
+// cache dei documenti già letti (resta nella cache privata di GitHub Actions, non nel repository: contiene le chiavi dei nomi)
+const CACHE = path.join(RADICE, '.cache', 'letture');
+fs.mkdirSync(CACHE, { recursive: true });
+const FINE = Date.now() + Number(process.env.MINUTI || 150) * 60000;
+async function inCache(url, leggi) {
+  const f = path.join(CACHE, crypto.createHash('sha1').update(url).digest('hex') + '.json');
+  if (fs.existsSync(f)) return JSON.parse(fs.readFileSync(f, 'utf8'));
+  if (Date.now() > FINE) throw new Error('tempo esaurito, al prossimo giro');
+  const v = await leggi();
+  fs.writeFileSync(f, JSON.stringify(v));
+  return v;
+}
+
 async function scarica(url) {
   const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(120000) });
   if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -26,12 +40,15 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
   // dati per la ricerca su qualsiasi graduatoria: SENZA nomi, cognomi o date di nascita
   const dati = { provincia: idx.provincia, aggiornato: new Date().toISOString(), campiNomina: ['posizione', 'punteggio', 'scuola', 'denominazione', 'contratto', 'ore', 'cattedra', 'posto'], bollettini: [], graduatorie: {} };
   const nominati = new Map(); // chiave nome -> prima nomina; resta in memoria e non viene scritta
-  const boll = idx.documenti.filter((d) => d.tipo === 'bollettino' && !d.sottotipo && !d.archivio && !d.nonPiuVisto && /\.pdf/i.test(d.url))
+  // bollettini: quelli riconosciuti dal nome e, fuori Salerno, anche gli altri PDF delle pagine di nomine (si tengono se contengono righe di nomina)
+  const boll = idx.documenti.filter((d) => !d.sottotipo && !d.archivio && !d.nonPiuVisto && /\.pdf|download/i.test(d.url) &&
+      (d.tipo === 'bollettino' || (/nomin|turno|esit|individua|bollettin|incaric/i.test(`${d.titolo} ${d.titoloPagina}`) && !/graduatori/i.test(d.titolo || '') && d.tipo !== 'graduatoria')))
     .sort((a, b) => (a.caricatoIl || '').localeCompare(b.caricatoIl || ''));
   for (const d of boll) {
     const e = { numero: d.numero ?? null, caricatoIl: d.caricatoIl ?? null, url: d.url };
     try {
-      const b = await L.leggiBollettino(pdfjs, await scarica(d.url), nessuno);
+      const b = await inCache(d.url, async () => { const x = await L.leggiBollettino(pdfjs, await scarica(d.url), nessuno); return { anonime: x.anonime, chiavi: x.chiavi, dataBollettino: x.dataBollettino, nomineLette: x.nomineLette, gruppi: x.gruppi }; });
+      if (!b.anonime.length) { e.vuoto = true; esito.bollettini.push(e); continue; }
       const perClasse = {};
       b.anonime.forEach((r, i) => {
         const k = `${r[0]}|${r[1]}|${r[2]}`; (perClasse[k] = perClasse[k] || []).push(r.slice(3));
@@ -45,15 +62,20 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
         gps: b.gruppi.filter((g) => g.graduatoria === 'GPS').map((g) => [g.classe, g.fascia, g.nomine, g.ultimaPosizione, g.punteggioMinimo]) });
     } catch (err) { e.errore = String(err.message || err); }
     esito.bollettini.push(e);
-    console.log(id, 'bollettino', e.numero, e.caricatoIl, e.errore || `${e.nomine} nomine, ${e.gruppi} gruppi, ${e.dubbie} righe dubbie`);
+    if (!e.vuoto) console.log(id, 'bollettino', e.numero, e.caricatoIl, e.errore || `${e.nomine} nomine, ${e.gruppi} gruppi, ${e.dubbie} righe dubbie`);
   }
   for (const d of idx.documenti.filter((x) => x.tipo === 'graduatoria' && x.grado && !x.nonPiuVisto)) {
     const e = { grado: d.grado, fascia: d.fascia, url: d.url };
     try {
-      const buf = await scarica(d.url), b0 = new Uint8Array(buf.slice(0, 4));
-      e.byte = buf.byteLength;
-      e.formato = b0[0] === 0x50 && b0[1] === 0x4b ? 'xlsx' : b0[0] === 0xd0 && b0[1] === 0xcf ? 'xls-biff' : 'altro';
-      if (e.formato !== 'altro') { const g = await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX); e.righe = g.righeLette; e.classi = Object.keys(g.iscrittiPerClasse).length;
+      const g0 = await inCache(d.url, async () => {
+        const buf = await scarica(d.url), b0 = new Uint8Array(buf.slice(0, 4));
+        const formato = b0[0] === 0x50 && b0[1] === 0x4b ? 'xlsx' : b0[0] === 0xd0 && b0[1] === 0xcf ? 'xls-biff' : 'altro';
+        if (formato === 'altro') return { formato, byte: buf.byteLength };
+        const g = await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX);
+        return { formato, byte: buf.byteLength, righeLette: g.righeLette, iscrittiPerClasse: g.iscrittiPerClasse, punteggi: g.punteggi, tutte: g.tutte };
+      });
+      e.byte = g0.byte; e.formato = g0.formato;
+      if (e.formato !== 'altro') { const g = g0; e.righe = g.righeLette; e.classi = Object.keys(g.iscrittiPerClasse).length;
         for (const [k, v] of Object.entries(g.punteggi)) dati.graduatorie[k] = { grado: d.grado, iscritti: v.length, punteggi: v.map((x) => x[1]) };
         // occupati: chi in questa graduatoria ha già avuto una nomina (in qualsiasi classe). Si salvano solo posizione e classe della nomina.
         const omonimi = {};
@@ -69,6 +91,8 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
     esito.graduatorie.push(e);
     console.log(id, 'graduatoria', d.grado, d.fascia, e.errore || `${e.formato} ${e.byte} byte, ${e.righe ?? '?'} righe, ${e.classi ?? '?'} classi`);
   }
+  const dataOrd = (b) => b.caricatoIl || (b.data ? b.data.split('/').reverse().join('-') : '');
+  dati.bollettini.sort((a, b) => dataOrd(a).localeCompare(dataOrd(b)));
   fs.writeFileSync(path.join(RADICE, 'indice', `${id}.verifica.json`), JSON.stringify(esito, null, 1));
   if (dati.bollettini.length) fs.writeFileSync(path.join(RADICE, 'indice', `${id}.nomine.json`), JSON.stringify(dati));
 }

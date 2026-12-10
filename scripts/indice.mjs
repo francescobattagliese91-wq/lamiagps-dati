@@ -7,7 +7,7 @@ const RADICE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..
 const fonti = JSON.parse(fs.readFileSync(path.join(RADICE, 'config/fonti.json'), 'utf8'));
 const PAROLE = /graduator|gps|bollettin|supplenz|nomin|incarich|tempo determinato|scorriment|rettific/i;
 const FILE = /\.(pdf|xlsx?|zip|ods)(\?|#|$)|ocmultibinary\/download|\/documents\/|download/i;
-const MAX_PAGINE = 120, ATTESA_MS = 700, PROFONDITA = 2;
+const MAX_PAGINE = Number(process.env.MAX_PAGINE || 90), ATTESA_MS = 700, PROFONDITA = 2;
 const UA = 'LaMiaGPS-indice/0.1 (app non ufficiale; contatto: vedi repository)';
 
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -77,6 +77,8 @@ async function provincia(id, cfg) {
         const conferme = /conferme|sostegno/i.test(`${descr} ${p.url}`);
         if (conferme) { delete extra.numero; extra.sottotipo = 'conferme-sostegno'; }
         else if (extra.archivio) delete extra.numero;
+        // siti condivisi tra più province (es. Chieti-Pescara): si tiene solo ciò che nomina la provincia, o che non ne nomina nessuna
+        if (cfg.filtro && cfg.altri && !new RegExp(cfg.filtro, 'i').test(`${descr} ${titolo} ${p.url}`) && cfg.altri.some((a) => new RegExp(a, 'i').test(`${descr} ${titolo} ${p.url}`))) continue;
         if (tipo && !documenti.has(l.url)) documenti.set(l.url, { ...extra, tipo, titolo: l.testo || nomeFile.trim().split(/ +/).slice(-6).join(' '), pagina: p.url, titoloPagina: titolo, data: dataInTesto(`${titolo} ${descr}`) });
       } else if (prof < PROFONDITA && cfg.domini.includes(host) && PAROLE.test(`${l.testo} ${l.url}`) && !visti.has(l.url)) {
         coda.push({ url: l.url, prof: prof + 1 });
@@ -89,7 +91,7 @@ async function provincia(id, cfg) {
 
 fs.mkdirSync(path.join(RADICE, 'indice'), { recursive: true });
 const oggi = new Date().toISOString();
-for (const [id, cfg] of Object.entries(fonti.province)) {
+async function aggiorna(id, cfg) {
   const file = path.join(RADICE, 'indice', `${id}.json`);
   const prima = process.env.RESET !== '1' && fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { documenti: [] };
   const vecchi = new Map(prima.documenti.map((d) => [d.url, d]));
@@ -98,7 +100,7 @@ for (const [id, cfg] of Object.entries(fonti.province)) {
   // sito irraggiungibile o quasi vuoto: si tiene l'indice di prima, senza segnare i documenti come spariti
   if (prima.documenti.length && documenti.length < prima.documenti.filter((d) => !d.nonPiuVisto).length / 2) {
     console.log(`${id}: lettura incompleta (${log.length} pagine, ${documenti.length} documenti): indice lasciato com'era`);
-    continue;
+    return;
   }
   const tutti = documenti.map((d) => ({ ...d, trovatoIl: vecchi.get(d.url)?.trovatoIl || oggi }));
   for (const [url, d] of vecchi) if (!tutti.some((x) => x.url === url)) tutti.push({ ...d, nonPiuVisto: true });
@@ -107,3 +109,13 @@ for (const [id, cfg] of Object.entries(fonti.province)) {
   const conta = tutti.reduce((m, d) => ((m[d.tipo] = (m[d.tipo] || 0) + 1), m), {});
   console.log(`${id}: ${log.length} pagine visitate, documenti`, conta);
 }
+
+// siti condivisi: ognuna conosce i nomi delle altre province dello stesso sito
+const voci = Object.entries(fonti.province).filter(([id]) => !process.env.SOLO || process.env.SOLO.split(',').includes(id));
+for (const [, c] of voci) if (c.filtro) c.altri = voci.filter(([, x]) => x.filtro && x.filtro !== c.filtro && x.domini.join() === c.domini.join()).map(([, x]) => x.filtro);
+// più province insieme (siti diversi), al massimo 8 alla volta
+let i = 0;
+await Promise.all(Array.from({ length: 8 }, async () => {
+  while (i < voci.length) { const [id, cfg] = voci[i++]; try { await aggiorna(id, cfg); } catch (e) { console.log(`${id}: errore`, e.message); } }
+}));
+

@@ -13,13 +13,18 @@ concurrency:
 jobs:
   indice:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/indice.mjs
       - run: npm install --no-save pdfjs-dist@6.2.108 jszip@3
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: letture-${{ github.run_id }}
+          restore-keys: letture-
       - run: node scripts/verifica.mjs
         continue-on-error: true
       - name: Salva l'indice
