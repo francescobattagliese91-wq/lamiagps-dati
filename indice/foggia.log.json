@@ -1,0 +1,455 @@
+{
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "pagine": [
+  {
+   "url": "https://www.ustfoggia.it/2026/09/15/esiti-conferimento-incarichi-a-tempo-determinato-personale-docente-ed-educativo-secondo-turno-a-s-2026-2027/",
+   "stato": 403,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/10/05/conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-iv-turno/",
+   "stato": 403,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/category/a-t-a/assegnazione-supplenze-annuali/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/category/a-t-a/proroga-supplenze-annuali/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/category/personale-docente-educativo-irc/assunzioni-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/category/personale-docente-educativo-irc/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/category/ufficio-contenzioso-e-disciplinare/decreto-di-nomina-upd/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/09/interpello-2-supplenze-posto-sostegno-primaria-al-30-06-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/09/conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-viii-turno-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/04/interpello-nazionale-per-supplenza-classe-di-concorso-al56/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/04/interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/04/interpello-per-supplenza-assistente-tecnico-area-professionale-ar26-odontotecnica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/03/verifica-dei-titoli-di-accesso-graduatoria-provinciali-di-supplenza-ed-istituto-delle-scuole-dellinfanzia-e-primaria-indicazioni-operative/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/01/interpello-per-supplenza-classe-di-concorso-am2d-ic-manicone-fiorentino-di-vico-del-gargano/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/01/interpelli-per-supplenze-classi-di-concorso-a020-a026-a034-a041-a045-as2b-as2c-istituto-paritario-normanno-di-aversa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/30/interpello-per-supplenza-classe-di-concorso-a042-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/27/interpello-nazionale-supplenza-per-n-24-24-ore-adee-sostegno-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/27/conferimento-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-vii-turno-rettifiche/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/26/interpello-nazionale-eeee-posto-comune-supplenza-breve-e-saltuaria-dal-30-11-2026-al-04-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/26/interpello-per-supplenza-su-classe-di-concorso-a040-iis-archimede-di-taranto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/24/interpello-per-supplenza-scuola-dellinfanzia-aaaa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/24/interpello-per-supplenza-su-classe-di-concorso-a040-ioc-l-da-vinci-di-acquapendente-vt/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/24/interpello-per-supplenza-breve-nella-scuola-primaria-posto-comune-ic-di-valsinni-mt/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/24/interpello-per-supplenza-su-cdc-am2b-corsi-per-adulti-distretto-11-cpia-n-1-cagliari/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/23/interpello-per-supplenza-su-posto-di-sostegno-scuola-primaria-adee/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/23/conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-vii-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/23/interpello-per-n-1-posto-di-supplenza-su-classe-di-concorso-a042/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/23/rettifica-quarto-decreto-deroghe-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/23/interpello-per-supplenza-classe-di-concorso-ab56-chitarra-per-n-ore-18-fino-al-09-06-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/23/2-interpello-per-supplenza-n-15-ore-classe-di-concorso-a041-fino-al-22-12-2026-iis-beccaria-e-loi-di-carbonia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/20/interpello-nazionale-per-supplenza-n-1-posto-al-31-03-2027-profilo-operatore-addetto-ai-servizi-agrarie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/18/interpello-per-supplenza-dal-23-11-2026-al-12-02-2027-n-18-ore-settimanali-classe-di-concorso-as2a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/17/interpello-nazionale-per-supplenza-classe-di-concorso-a042-disc-mecc-e-tecn-scuola-secondaria-di-secondo-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/17/oggetto-interpello-per-n-02-supplenze-su-posto-sostegno-scuola-infanzia-adaa-plessi-di-capranica-e-vejano/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/16/interpello-nazionale-per-supplenza-al-31-08-2027-cdc-a042-iiss-l-da-vinci-agherbino-di-noci-ba/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/16/interpello-nazionale-per-supplenza-fino-al-30-06-2027-cdc-a044-iiss-l-da-vinci-agherbino-di-noci-ba/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/16/interpello-nazionale-per-supplenza-fino-al-termine-delle-attivita-didattiche-classe-di-concorso-bb02-1h/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/16/interpello-per-supplenza-su-posto-di-sostegno-adaa-presso-li-c-carapelle-dal-17-11-2026-al-24-11-2026-25-ore/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/16/interpello-supplenza-breve-adee-presso-i-c-foscolo-gabelli-foggia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/13/interpello-per-supplenza-su-classe-di-concorso-as12/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/13/interpello-nazionale-per-supplenza-breve-dal-16-11-2026-al-19-11-2026-25-ore-settimanali-adaa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/12/nterpello-per-supplenza-scuola-primaria-posto-lingua-inglese-eeil/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/12/interpello-per-supplenza-su-classe-di-concorso-a042-per-n-6-ore-sett-presso-itt-meccanica-corso-serale-girifalco-cz/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/12/interpello-per-supplenza-su-classe-di-concorso-adee-24-ore/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/11/avviso-nazionale-supplenza-fino-al-30-06-2027-classe-di-concorso-a042/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/11/interpello-per-una-nomina-su-posto-di-sostegno-nella-scuola-primaria-delli-c-polo-2-casarano-le-dal-16-11-2026-al-30-11-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/11/interpello-per-il-conferimento-di-una-supplenza-scuola-primaria-eeil-posto-lingua-inglese/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/10/interpello-cdc-a041-18-ore-supplenza-breve-dal-17-11-2026-al-10-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/10/2-interpello-per-supplenza-su-classe-di-concorso-a042-iis-buonarroti-volta-di-guspini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/10/interpello-nazionale-per-supplenza-breve-su-classe-di-concorso-b022/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/10/interpello-supplenza-breve-posto-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/10/interpello-per-supplenza-su-classe-di-concorso-a040/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/10/interpello-nazionale-per-supplenza-di-n-1-posto-fino-al-30-06-2027-e-n-1-posto-al-31-03-2027-profilo-operatore-addetto-ai-servizi-agrarie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/09/interpello-nazionale-preventivo-scuola-dellinfanzia-posto-comune-e-di-sostegno-supplenze-brevi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/09/interpello-per-supplenza-scuola-primaria-eeil-posto-lingua-inglese/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/06/anief-assemblea-sindacale-per-tutto-il-personale-ata-a-tempo-determinato-e-indeterminato-delle-istituzioni-scolastiche-delle-regioni-puglia-e-basilicata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/06/interpello-per-lindividuazione-di-docenti-di-lingua-inglese-da-nominare-come-membri-di-commissione-desame-per-il-conseguimento-dei-titoli-professionali-marittimi-e-delle-certificazioni-di-addestra/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/06/interpello-per-supplenza-classe-di-concorso-a042-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/06/interpello-per-supplenza-su-classe-di-concorso-as2a-i-p-i-a-g-ferraris-di-iglesias/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/05/conferimento-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-vi-turno-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/05/interpello-nazionale-per-una-supplenza-su-profilo-di-assistente-tecnico-meccanica-ar01-i32-con-mansione-di-autista-in-possesso-di-patente-d-e-certificazione-cqc/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/05/interpello-per-supplenza-su-classe-di-concorso-adee-sostegno-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/28/riepilogo-degli-esiti-delle-proposte-di-conferimento-di-incarichi-di-lavoro-a-tempo-determinato-c-d-supplenze-per-il-personale-ata-per-lanno-scolastico-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/21/personale-ata-calendario-delle-convocazioni-per-proposte-di-nomina-a-tempo-determinato-per-lanno-scolastico-2026-2027-aggiornamento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/11/03/conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-vi-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/10/23/conferimento-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-v-turno-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/10/20/conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-v-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/09/28/restituzione-alle-istituzioni-scolastiche-delle-disponibilita-residue-allesito-del-terzo-turno-di-conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/09/28/conferimento-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-iii-turno-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/09/23/conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-iii-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/09/21/conferimento-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-ii-turno-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/09/18/riscontro-cumulativo-alle-segnalazioni-e-alle-richieste-di-informazioni-circa-le-procedure-di-conferimento-degli-incarichi-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/09/10/conferme-su-posto-di-sostegno-e-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-i-turno-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/07/31/1-procedura-informatizzata-nomine-supplenze-a-s-2026-2027-ritiro-dellistanza-finalizzata-al-conseguimento-di-incarichi-di-supplenza-2-rinuncia-alleventuale-domanda-di-utilizzazio/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/01/16/d-m-n-111-2024-assunzioni-ai-sensi-dellart-14-del-d-l-n-19-2024-per-la-s-2025-2026-annullamento-nomina-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/01/05/indicazioni-sulle-supplenze-temporanee-conferite-da-graduatorie-distituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/03/esclusione-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/12/03/esclusione-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/09/04/esclusione-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/19/decreto-esclusione-docenti-titolo-estero-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/07/o-m-n-27-del-16-02-2026-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/06/rettifica-decreto-esclusione-graduatorie-provinciali-per-le-supplenze-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/05/rettifica-punteggio-dinserimento-nelle-g-p-s-in-esecuzione-di-provvedimento-giurisdizionale-8/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/05/esclusioni-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/05/rettifica-decreto-esclusione-mancato-inserimento-traduzione-titolo-estero-di-sostegno-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/04/rettifica-punteggio-dinserimento-nelle-g-p-s-in-esecuzione-di-provvedimento-giurisdizionale-7/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/03/riscontro-massivo-ai-reclami-e-alle-diffide-graduatorie-provinciali-per-le-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/07/27/rettifica-punteggio-dinserimento-nelle-g-p-s-in-esecuzione-di-provvedimento-giurisdizionale-6/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/07/24/rettifica-punteggio-dinserimento-nelle-g-p-s-in-esecuzione-di-provvedimento-giurisdizionale-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  }
+ ]
+}

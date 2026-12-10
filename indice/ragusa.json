@@ -1,0 +1,114 @@
+{
+ "provincia": "Ragusa",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/notifica-per-pubblici-proclami-relativa-al-procedimento-proposto-da-selvagio-emanuela-cministero-istruzione-e-merito-gps-c-d-c-a001-oggi-am01-a002-a003-a005-a006-a007-a009/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/notifica-per-pubblici-proclami-relativa-al-procedimento-proposto-da-selvagio-emanuela-cministero-istruzione-e-merito-gps-c-d-c-a001-oggi-am01-a002-a003-a005-a006-a007-a009/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreti-di-rettifica/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreti-di-rettifica/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreti-di-esclusione-3/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreti-di-esclusione-3/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreti-di-esclusione-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreti-di-esclusione-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/decreto-depennamento-da-gps/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/decreto-depennamento-da-gps/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/procedura-informatizzata-immissioni-in-ruolo-personale-docente-a-s-2025-26-surroga-immissioni-in-ruolo-scuola-primaria-docenti-delle-graduatorie-ad-esaurimento-gae-della-provincia-di-ragu/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/procedura-informatizzata-immissioni-in-ruolo-personale-docente-a-s-2025-26-surroga-immissioni-in-ruolo-scuola-primaria-docenti-delle-graduatorie-ad-esaurimento-gae-della-provincia-di-ragu/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-rettifica-punteggio-biennio-2024-2026-4/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-rettifica-punteggio-biennio-2024-2026-4/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/conferimento-supplenza-fuori-graduatoria-classe-di-concorso-aa55-arpa-a-s-2026-2027-scadenza-09-12-2026-ore-1200/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/conferimento-supplenza-fuori-graduatoria-classe-di-concorso-aa55-arpa-a-s-2026-2027-scadenza-09-12-2026-ore-1200/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-12-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/download/1605/10843/10845/disponibilita-gps-di-i-e-ii-grado-del-31-08-2026.xlsx",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; GPS DI I E II GRADO DEL 31.08.2026",
+   "pagina": "https://rg.usr.sicilia.it/posti-disponibili-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-scuola-secondaria-di-i-e-ii-grado-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-08-31",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "provincia": "Rovigo",
+ "verificato": "2026-12-10T08:48:47.259Z",
+ "bollettini": [
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-11-del-18.11.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     2,
+     377,
+     81.5
+    ],
+    [
+     "ADSS",
+     "F2",
+     1,
+     575,
+     72
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XI.prot_.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Esito-individuazioni-Fase-1-TURNO-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Circolare_numero-0011814-del-06-maggio-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-X-prot.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-10-del-10.11.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 5,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     2,
+     364,
+     86
+    ],
+    [
+     "ADSS",
+     "F2",
+     1,
+     565,
+     76
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     18,
+     34
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     43,
+     12
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     32,
+     27
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-9-del-03.11.26.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-IX-prot.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/DISPONIBILITA-DA-RESTITUIRE-DOPO-IX-TURNO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino-Totale-nomine-06-11-24.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     1,
+     632,
+     42
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     151,
+     47
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino-Totale-nomine-04-11-24.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 7,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     4,
+     621,
+     43.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     149,
+     47
+    ],
+    [
+     "AM56",
+     "F2",
+     1,
+     4,
+     84.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Disponibilita-restituite-04-12.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/PostiOrario_AA.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/PostiOrario_EE.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XIV-Turno-supplenze-04-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-14-del-04.12.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     1,
+     282,
+     13
+    ],
+    [
+     "ADMM",
+     "F2",
+     2,
+     451,
+     54
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     383,
+     33
+    ],
+    [
+     "ADSS",
+     "F2",
+     1,
+     5,
+     115.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XIV-prot.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XIII-prot.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XIII-Turno-supplenze-30-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-13-del-30.11.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A019",
+     "F1",
+     1,
+     10,
+     86
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     431,
+     63
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XII.prot_.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XII-Turno-supplenze-23-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-12-del-23.11.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "A019",
+     "F1",
+     1,
+     3,
+     139
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     207,
+     74.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XI-Turno-supplenze-18-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-X-Turno-supplenze-10-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-IX-Turno-supplenze-03-11-2026-Copia-Copia.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Avviso_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0017710.08-07-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/PROT_m_pi.AOODGPER.REGISTRO-UFFICIALEU.0007766.26-03-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-23.12.24.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A030",
+     "F2",
+     1,
+     99,
+     34.5
+    ],
+    [
+     "A045",
+     "F2",
+     1,
+     69,
+     33
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     173,
+     33
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     184,
+     42
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-16.12.24.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A045",
+     "F2",
+     1,
+     66,
+     33.5
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     167,
+     33
+    ],
+    [
+     "ADSS",
+     "F1",
+     3,
+     182,
+     42.5
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-12.12.24.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 9,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A045",
+     "F2",
+     1,
+     64,
+     33.5
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     164,
+     33.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     6,
+     179,
+     44
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-10.12.24.prot_.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 21,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A045",
+     "F2",
+     1,
+     51,
+     41.5
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     139,
+     44
+    ],
+    [
+     "ADSS",
+     "F1",
+     14,
+     171,
+     44
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino-Totale-nomine-28-11-24.prot_.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A030",
+     "F2",
+     1,
+     98,
+     35
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     638,
+     42
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino_TotaleNomine-15.11.24.prot_.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     1,
+     636,
+     42
+    ]
+   ]
+  }
+ ],
+ "graduatorie": []
+}

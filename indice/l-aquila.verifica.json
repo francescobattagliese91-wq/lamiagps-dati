@@ -1,0 +1,37 @@
+{
+ "provincia": "L'Aquila",
+ "verificato": "2026-12-10T08:45:24.275Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/08/GPS-2026_provvedimento_bollettino-n.1_prot.-n.-12971-del-28-agosto-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/12/provvedimento-bollettinon.-11-gps-18546.01-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/11/provvedimento-bollettino-n.-9-GPS-17765.19-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/11/provvedimento-bollettino-n.-8-GPS-17628.17-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/11/provvedimento-bollettino-n.-7-GPS_17242.10-11-2026.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

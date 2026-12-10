@@ -1,0 +1,1340 @@
+{
+ "provincia": "Vicenza",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/GRADUATORIA-PROVINCIALE-DEFINITIVA-SCUOLA-INFANZIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-DEFINITIVO-GRADUATO-DOCENTI-IN-POSSESSO-DI-TITOLO-DI-SPECIALIZZAZIONE-SCUOLA-INFANZIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/GRADUATORIA-PROVINCIALE-DEFINITIVA-PER-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-INFANZIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-DEFINITIVO-GRADUATO-DOCENTI-IN-POSSESSO-DI-TITOLO-DI-SPECIALIZZAZIONE-PER-NOMINE-A-TEMPO-DETERMINATO.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-ALFABETICO-DEGLI-ESCLUSI-SCUOLA-INFANZIA-DEFINITIVO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/GRADUATORIA-PROVINCIALE-DEFINITIVA-SCUOLA-PRIMARIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-DEFINITIVO-GRADUATO-DOCENTI-IN-POSSESSO-DI-TITOLO-DI-SPECIALIZZAZIONE-SCUOLA-PRIMARIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-IDONEI-ALLINSEGNAMENTO-DELLA-LINGUA-INGLESE-GRADUATORIA-PROVINCIALE-DEFINITIVA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Elenco lingua straniera",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/GRADUATORIA-PROVINCIALE-DEFINITIVA-PER-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-PRIMARIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-DEFINITIVO-GRADUATO-DOCENTI-IN-POSSESSO-DI-TITOLO-DI-SPECIALIZZAZIONE-PER-NOMINE-A-TEMPO-DETERMINATO-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-IDONEI-ALLINSEGNAMENTO-DELLA-LINGUA-INGLESE-GRADUATORIA-PROVINCIALE-DEFINITIVA-PER-NOMINE-A-TEMPO-DETERMINATO.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Elenco lingua straniera a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/ELENCO-ALFABETICO-DEGLI-ESCLUSI-SCUOLA-PRIMARIA-DEFINITIVO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/infanzia-graduatoria-prov.le_.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/infanzia-graduatoria-sostegno.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/infanzia-graduatoria-per-nomine-a-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/infanzia-elenco-sostegno-per-nomine-a-tempo-determinato.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/primaria-graduatoria-provinciale.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/primaria-graduatoria-sostegno.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/10/Elencolinguaprimariaprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/primaria-graduatoria-per-nomine-a-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/09/primaria-elenco-sostegno-supplenti.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/10/Elenco-lingua-T.D.primaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/10/esclusiprimaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/Graduatoria-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/sostegno-privacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/graduatoriaTD-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/sostegnoTD-privacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/graduatoriaSSprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/sostegnoSSprivacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/graduatoriaTDprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/sostegnoTDprivacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/08/esclusiSSprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/05/graduatoria-provinciale-infanzia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/05/elenco-sostegno-per-nomine-in-ruolo-infanzia.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/06/Graduatoria-per-nomine-a-tempo-determinato-infanzia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/06/graduatoria-sostegno-per-nomine-a-tempo-determianto-infanzia.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/06/elenco-esclusi-infanzia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/05/graduatoria-provinciale.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/05/elenco-sostegno-per-nomine-in-ruolo.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/05/elenco-idonei-lingua-straniera.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/06/graduatoria-per-nomine-a-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/06/elenco-sostegno-per-nomine-a-tempo-determinato.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/06/elenco-idonei-lingua-straniera-per-nomine-a-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2016/06/graduatoria-provincdiale-elenco-esclusi.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/graduatoriaprivacy2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/sostegnoprivacy1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/graduatoriaTDprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/sostegnoTDprivacy1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/esclusiprivacy1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/Grad_esaur_def_primaria_privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/Grad_esaur_elenco_def_sostegno_primaria_privacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/Grad_esaur_def_elenco_idonei_lingua_inglese_privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/Grad_esaur_def_t_det_primaria_privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/Grad_esaur_def_t_det_elenco_sostegno_primaria_privacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/Grad_esaur_def_t_det_idonei_lignua_inglese_primaria_privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/Grad_esaur_def_elenco_esclusi_primaria_privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/graduatoriaprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/annasostegnoprivacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/graduatoriatdprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/annasostegnoTDprivacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/esclusiprivacymm.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/graduatoriaprivacy1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/sostegnoprivacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/graaduatoriaTDprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/sostegnoTDprivacy.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2015/07/esclusiprivacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/gradutoriainfanzia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoinfanzia.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/graduatoriaTDinfanzia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoTDinfanzia.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/esclusiinfanzia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/graduatoriaprimaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoprimaria.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/linguaprimaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/gradTDprimaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoTDprimaria.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/linguaTDprimaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenco lingua straniera a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sclusiprimaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/graduatoriaMM.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoMM.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/graduatoriaTDMM.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoTDMM.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/esclusiMM.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/GraduatoriaSS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoSS.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/graduatoriaTDSS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/sostegnoTDSS.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenco sostegno nomine a tempo determinato",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2014/08/esclusiSS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esclusi",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/07/Guida_01-feed-reader-outlook.pdf",
+   "tipo": "altro-gps",
+   "titolo": "wp-content uploads 2021 07 Guida 01-feed-reader-outlook.pdf",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/EL.-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "EL. ESCLUSI DEF.NOMINE TEMPO DETERMINATO-SCUOLA PRIMARIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/EL.LINGUA-STRANIERA-NOMINE-TEMPO-DET.DEF_.-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "EL.LINGUA STRANIERA NOMINE TEMPO DET.DEF.-SCUOLA PRIMARIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.-NOMINE-TEMPO-DETERMINATO-SCUOLA-INFANZIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF. NOMINE TEMPO DETERMINATO-SCUOLA INFANZIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.-PERS.EDUCATIVO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF. PERS.EDUCATIVO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.-SCUOLA-INFANZIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF. SCUOLA INFANZIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF. SCUOLA PRIMARIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF. SCUOLA SEC. I GRADO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF. SCUOLA SEC. II GRADO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF.NOMINE TEMPO DETERMINATO SCUOLA SEC. II GRADO &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-PERS.-EDUCATIVO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF.NOMINE TEMPO DETERMINATO-PERS. EDUCATIVO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI DEF.NOMINE TEMPO DETERMINATO-SCUOLA SEC. I GRADO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-LINGUA-STRANIERA-DEF.-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO LINGUA STRANIERA DEF. SCUOLA PRIMARIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-NOMINE-TEMPO-DETERMINATO-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. NOMINE TEMPO DETERMINATO SCUOLA SEC. II GRADO &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-NOMINE-TEMPO-DETERMINATO-SC.-PRIMARIA-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. NOMINE TEMPO DETERMINATO-SC. PRIMARIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-NOMINE-TEMPO-DETERMINATO-SC.-SEC.-I-GRADO-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. NOMINE TEMPO DETERMINATO-SC. SEC. I GRADO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-NOMINE-TEMPO-DETERMINATO-SCUOLA-INFANZIA-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. NOMINE TEMPO DETERMINATO-SCUOLA INFANZIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-SCUOLA-INFANZIA-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. SCUOLA INFANZIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. SCUOLA PRIMARIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. SCUOLA SEC. I GRADO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-SOSTEGNO-DEF.-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO SOSTEGNO DEF. SCUOLA SEC. II GRADO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRAD.-DEF.-PERSONALE-EDUCATIVO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRAD. DEF. PERSONALE EDUCATIVO &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRAD.-DEF.-SCUOLA-INFANZIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRAD. DEF. SCUOLA INFANZIA &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRAD.-DEF.-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRAD. DEF. SCUOLA PRIMARIA &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRAD.-DEF.-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRAD. DEF. SCUOLA SEC. I GRADO &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRAD.-DEF.-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRAD. DEF. SCUOLA SEC. II GRADO &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA DEF. NOMINE A TEMPO DETERMINATO SCUOLA SEC. II GRADO &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-PERS.-EDUCATIVO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA DEF. NOMINE A TEMPO DETERMINATO-PERS. EDUCATIVO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA DEF. NOMINE A TEMPO DETERMINATO-SCUOLA PRIMARIA-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA DEF. NOMINE A TEMPO DETERMINATO-SCUOLA SEC. I GRADO-PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/GRADUATORIA-DEFITIVA-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-INFANZIA-PRIVACY-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA DEFITIVA NOMINE A TEMPO DETERMINATO &#8211; SCUOLA INFANZIA &#8211; PRIVACY",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_AAAA_TAB1__31082021-5.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AAAA_TAB1__31082021 (5)",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatoria-infanzia-e-primaria/",
+   "titoloPagina": "Graduatoria Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__31082021-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AAAA_TAB2__31082021 (1)",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatoria-infanzia-e-primaria/",
+   "titoloPagina": "Graduatoria Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_EEEE_TAB1__31082021-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEE_TAB1__31082021 (1)",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatoria-infanzia-e-primaria/",
+   "titoloPagina": "Graduatoria Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_EEEE_TAB2__31082021-1-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEE_TAB2__31082021 (1)",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatoria-infanzia-e-primaria/",
+   "titoloPagina": "Graduatoria Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_MM-1__27082021-1.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__27082021-1",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-classi-di-concorso-e-sostegno-I-e-II-grado/",
+   "titoloPagina": "Graduatorie classi di concorso e sostegno I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_MM-2__31082021.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__31082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-classi-di-concorso-e-sostegno-I-e-II-grado/",
+   "titoloPagina": "Graduatorie classi di concorso e sostegno I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_SS-1__27082021.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__27082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-classi-di-concorso-e-sostegno-I-e-II-grado/",
+   "titoloPagina": "Graduatorie classi di concorso e sostegno I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_SS-2__31082021.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__31082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-classi-di-concorso-e-sostegno-I-e-II-grado/",
+   "titoloPagina": "Graduatorie classi di concorso e sostegno I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__27082021.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__27082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-incrociate-i-e-ii-grado/",
+   "titoloPagina": "Graduatorie incrociate I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__31082021-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__31082021-1",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-incrociate-i-e-ii-grado/",
+   "titoloPagina": "Graduatorie incrociate I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__27082021-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__27082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-incrociate-i-e-ii-grado/",
+   "titoloPagina": "Graduatorie incrociate I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__31082021.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__31082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-incrociate-i-e-ii-grado/",
+   "titoloPagina": "Graduatorie incrociate I e II grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__31082021.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADAA_TAB7__31082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-sostegno-infanzia-e-primaria/",
+   "titoloPagina": "Graduatorie Sostegno Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_ADAA_TAB8__31082021.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADAA_TAB8__31082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-sostegno-infanzia-e-primaria/",
+   "titoloPagina": "Graduatorie Sostegno Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__31082021.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADEE_TAB7__31082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-sostegno-infanzia-e-primaria/",
+   "titoloPagina": "Graduatorie Sostegno Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_ADEE_TAB8__31082021.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADEE_TAB8__31082021",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-sostegno-infanzia-e-primaria/",
+   "titoloPagina": "Graduatorie Sostegno Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/08/Restituzione-posti-AA-as-2022_23.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Restituzione posti AA as 2022_23",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
+   "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/08/Restituzione-posti-AT-as-2022_23.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Restituzione posti AT as 2022_23",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
+   "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/08/Restituzione-posti-CS-as-2022_23.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Restituzione posti CS as 2022_23",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
+   "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/06/m_pi.AOOUSPVI.REGISTRO-UFFICIALEI.0006803.01-06-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOUSPVI.REGISTRO UFFICIALE(I).0006803.01-06-2026",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2026/06/01/costituzione-della-commissione-esaminatrice-ai-fini-della-valutazione-delle-domande-per-linserimento-e-laggiornamento-nelle-graduatorie-provinciali-permanenti-relative-ai-profili-pro/",
+   "titoloPagina": "Costituzione della commissione esaminatrice ai fini della valutazione delle domande per l’inserimento e l’aggiornamento nelle graduatorie provinciali permanenti relative ai profili professionali delle ex aree A e B del personale ATA",
+   "data": "2026-06-01",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/08/Personale-A.T.A.-Restituzione-posti-disponibili-Conferimento-delle-supplenze-da-graduatoria-distituto-a.s.2022_23.-m_pi.AOOUSPVI.REGISTRO-UFFICIALEU.0010324.30-08-2022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022_23. m_pi.AOOUSPVI.REGISTRO UFFICIALE(U).0010324.30-08-2022",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
+   "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
+   "data": "2022-08-30",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002015.07-06-2022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRVE.REGISTRO DECRETI(R).0002015.07-06-2022",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/06/08/graduatorie-ad-esaurimento-definitive-triennio-2022-25-scuola-infanzia-primaria-secondaria-di-i-e-ii-grado-personale-educativo/",
+   "titoloPagina": "Graduatorie ad Esaurimento definitive triennio 2022-25 scuola infanzia, primaria, secondaria di I e II grado, personale educativo",
+   "data": "2022-06-07",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2018/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000679.03-08-2018-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AOODRVE.REGISTRO-DECRETIR.0000679.03-08-2018",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
+   "titoloPagina": "Graduatorie ad esaurimento",
+   "data": "2018-08-03",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

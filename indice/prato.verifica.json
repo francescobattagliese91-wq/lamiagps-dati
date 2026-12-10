@@ -1,0 +1,98 @@
+{
+ "provincia": "Prato",
+ "verificato": "2026-12-10T08:46:33.401Z",
+ "bollettini": [
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 16,
+   "gruppi": 10,
+   "gps": [
+    [
+     "A010",
+     "F2",
+     1,
+     3,
+     99
+    ],
+    [
+     "A026",
+     "F2",
+     1,
+     39,
+     23
+    ],
+    [
+     "A037",
+     "F2",
+     1,
+     67,
+     86.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     5,
+     378,
+     42
+    ],
+    [
+     "AM30",
+     "F2",
+     1,
+     29,
+     77
+    ],
+    [
+     "AS2B",
+     "F1",
+     1,
+     81,
+     51
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     161,
+     108
+    ],
+    [
+     "PPPP",
+     "F2",
+     3,
+     72,
+     59.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/09/DISPONIBILITA-TOTALI-PER-SECONDO-TURNO-DI-NOMINA-DA-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-TOTALI-XIX-TURNO-DI-NOMINA-A-TEMPO-DETERMINATO-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-18-TURNO-DI-NOMINA-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-XVIII-TURNO-DI-NOMINA-GPS.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

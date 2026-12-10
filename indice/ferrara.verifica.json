@@ -1,0 +1,81 @@
+{
+ "provincia": "Ferrara",
+ "verificato": "2026-12-10T08:45:16.016Z",
+ "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino_TotaleNomine-TURNO-17-GPS_AS-2026-27.pdf",
+   "dubbie": 0,
+   "data": "03/12/2026",
+   "nomine": 3,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     2,
+     319,
+     61
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     767,
+     69
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-TURNO-17-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-16-TURNO-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino-16-TURNO-GPS.pdf",
+   "dubbie": 0,
+   "data": "01/12/2026",
+   "nomine": 3,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     2,
+     305,
+     64
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     662,
+     94.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-da-GPS-TURNO-17_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0011550.03-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-GPS-16-TURNO_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0011437.01-12-2026.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

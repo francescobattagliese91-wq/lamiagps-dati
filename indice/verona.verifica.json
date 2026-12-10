@@ -1,0 +1,71 @@
+{
+ "provincia": "Verona",
+ "verificato": "2026-12-10T08:49:44.779Z",
+ "bollettini": [
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-del-25.11.2026.pdf",
+   "dubbie": 0,
+   "data": "25/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     27,
+     342
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-del-20.11.2026.pdf",
+   "dubbie": 0,
+   "data": "20/11/2026",
+   "nomine": 8,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A028",
+     "F2",
+     1,
+     218,
+     34.5
+    ],
+    [
+     "ADMM",
+     "F2",
+     4,
+     1766,
+     64
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     707,
+     45
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     54,
+     31
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     183,
+     58.5
+    ]
+   ]
+  }
+ ],
+ "graduatorie": []
+}

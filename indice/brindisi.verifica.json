@@ -1,0 +1,19 @@
+{
+ "provincia": "Brindisi",
+ "verificato": "2026-12-10T08:44:58.400Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebrindisi.it/t-d-a-s-26-27-rettifiche-nomine-i-bollettino-docenti-di-ogni-ordine-e-grado/?download=53554",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebrindisi.it/t-d-a-s-26-27-rettifiche-nomine-i-bollettino-docenti-di-ogni-ordine-e-grado/?download=53553",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

@@ -1,0 +1,716 @@
+{
+ "provincia": "Bari",
+ "verificato": "2026-12-10T08:44:12.552Z",
+ "bollettini": [
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Bollettino-Nomine-Turno-II_Firmato-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 212,
+   "gruppi": 51,
+   "gps": [
+    [
+     "A010",
+     "F1",
+     2,
+     9,
+     89.5
+    ],
+    [
+     "A011",
+     "F1",
+     3,
+     13,
+     161
+    ],
+    [
+     "A013",
+     "F1",
+     1,
+     25,
+     87
+    ],
+    [
+     "A018",
+     "F1",
+     2,
+     61,
+     140
+    ],
+    [
+     "A021",
+     "F1",
+     2,
+     17,
+     102.5
+    ],
+    [
+     "A026",
+     "F1",
+     2,
+     88,
+     63
+    ],
+    [
+     "A027",
+     "F1",
+     3,
+     28,
+     115
+    ],
+    [
+     "A031",
+     "F1",
+     2,
+     18,
+     78.5
+    ],
+    [
+     "A036",
+     "F2",
+     1,
+     20,
+     55.5
+    ],
+    [
+     "A037",
+     "F1",
+     1,
+     3,
+     145.5
+    ],
+    [
+     "A040",
+     "F2",
+     2,
+     44,
+     52
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     12,
+     73
+    ],
+    [
+     "A044",
+     "F2",
+     2,
+     9,
+     26
+    ],
+    [
+     "A045",
+     "F1",
+     4,
+     72,
+     110
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     67,
+     129
+    ],
+    [
+     "A047",
+     "F1",
+     2,
+     44,
+     95
+    ],
+    [
+     "A050",
+     "F1",
+     1,
+     9,
+     180
+    ],
+    [
+     "A060",
+     "F1",
+     4,
+     121,
+     81
+    ],
+    [
+     "AAAA",
+     "F1",
+     15,
+     1222,
+     86.5
+    ],
+    [
+     "AC56",
+     "F1",
+     1,
+     14,
+     67
+    ],
+    [
+     "AD55",
+     "F1",
+     1,
+     1,
+     269.5
+    ],
+    [
+     "ADAA",
+     "F1",
+     1,
+     444,
+     51
+    ],
+    [
+     "ADAA",
+     "F2",
+     2,
+     49,
+     74
+    ],
+    [
+     "ADEE",
+     "F1",
+     5,
+     1094,
+     61
+    ],
+    [
+     "ADEE",
+     "F2",
+     1,
+     113,
+     79.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     18,
+     1208,
+     76
+    ],
+    [
+     "ADSS",
+     "F1",
+     27,
+     1523,
+     87
+    ],
+    [
+     "AJ55",
+     "F1",
+     1,
+     13,
+     113
+    ],
+    [
+     "AM01",
+     "F1",
+     4,
+     64,
+     109
+    ],
+    [
+     "AM12",
+     "F1",
+     3,
+     209,
+     114
+    ],
+    [
+     "AM2A",
+     "F1",
+     1,
+     79,
+     75
+    ],
+    [
+     "AM2B",
+     "F1",
+     2,
+     122,
+     110
+    ],
+    [
+     "AM2C",
+     "F1",
+     1,
+     52,
+     78
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     78,
+     119.5
+    ],
+    [
+     "AM48",
+     "F1",
+     2,
+     114,
+     84.5
+    ],
+    [
+     "AP55",
+     "F2",
+     1,
+     5,
+     55.5
+    ],
+    [
+     "AS12",
+     "F1",
+     2,
+     28,
+     178.5
+    ],
+    [
+     "AS2B",
+     "F1",
+     2,
+     48,
+     143
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     5,
+     190.5
+    ],
+    [
+     "B015",
+     "F1",
+     2,
+     22,
+     44
+    ],
+    [
+     "B016",
+     "F1",
+     1,
+     19,
+     97.5
+    ],
+    [
+     "B017",
+     "F1",
+     1,
+     8,
+     117
+    ],
+    [
+     "B021",
+     "F1",
+     1,
+     3,
+     116
+    ],
+    [
+     "EEEE",
+     "F1",
+     40,
+     2152,
+     66
+    ],
+    [
+     "EEEM",
+     "F2",
+     5,
+     135,
+     38
+    ],
+    [
+     "EEIL",
+     "F1",
+     1,
+     1655,
+     87
+    ],
+    [
+     "PPPP",
+     "F1",
+     1,
+     30,
+     7.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/DISPONIBILITA-DI-OGNI-ORDINE-E-GRADO_Firmato-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Posti-orario-di-ogni-ordine-e-grado_Firmato-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Bollettino-Truno-IV_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 42,
+   "gruppi": 21,
+   "gps": [
+    [
+     "A018",
+     "F1",
+     1,
+     8,
+     224
+    ],
+    [
+     "A027",
+     "F1",
+     1,
+     75,
+     67
+    ],
+    [
+     "A031",
+     "F1",
+     1,
+     1,
+     163
+    ],
+    [
+     "A036",
+     "F2",
+     1,
+     24,
+     44.5
+    ],
+    [
+     "A040",
+     "F2",
+     2,
+     52,
+     43.5
+    ],
+    [
+     "A041",
+     "F1",
+     1,
+     31,
+     46
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     32,
+     33
+    ],
+    [
+     "A044",
+     "F2",
+     2,
+     11,
+     12
+    ],
+    [
+     "A051",
+     "F1",
+     1,
+     13,
+     39
+    ],
+    [
+     "AAAA",
+     "F1",
+     5,
+     731,
+     101.5
+    ],
+    [
+     "ADAA",
+     "F2",
+     2,
+     59,
+     67
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     404,
+     139.5
+    ],
+    [
+     "ADEE",
+     "F2",
+     1,
+     10,
+     141
+    ],
+    [
+     "ADMM",
+     "F1",
+     2,
+     1121,
+     85
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     1156,
+     106
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     20,
+     144
+    ],
+    [
+     "B016",
+     "F1",
+     2,
+     45,
+     77.5
+    ],
+    [
+     "B018",
+     "F1",
+     1,
+     7,
+     80.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     7,
+     2663,
+     39
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/DISPONIBILITA-TUTTI-I-GRADI_Firmato3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/PROSPETTO-POSTI-ORARIO_Firmato2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XX_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A008",
+     "F2",
+     1,
+     4,
+     122
+    ],
+    [
+     "AAAA",
+     "F1",
+     1,
+     447,
+     118
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     1266,
+     66
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     1807,
+     83
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XIX_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A019",
+     "F1",
+     1,
+     22,
+     158
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     31,
+     154
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     1250,
+     69
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     1575,
+     89
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XVIII_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 9,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A008",
+     "F1",
+     1,
+     3,
+     135.5
+    ],
+    [
+     "ADEE",
+     "F1",
+     6,
+     1658,
+     25
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     1315,
+     56
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     1518,
+     90
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-Turno-XX_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-turno-XIX_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-turno-XVIII_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/DISPONIBILITA-TUTTI-I-GRADI-TURNO-VI_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-37882-del-09-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-37492-del-02-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-37258-del-01-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0030765.06-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-29452-del-24-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-27836-del-10-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0052610.10-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-27679-del-09-09-2026-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2020/11/G1-25-11-20.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2012/11/1-22-11-2018.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

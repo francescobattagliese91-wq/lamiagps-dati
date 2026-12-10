@@ -1,0 +1,455 @@
+{
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "pagine": [
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-i-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-ad-esaurimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-provinciali-di-supplenza/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2025-2026-rettifiche-bollettino-del-31-08-26-posti-orario-ed-assegnazione-ore/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-gps-2026-27-riscontro-multiplo-a-reclami-diffide-istanze-di-accesso-agli-atti-a-seguito-dei-bollettini-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-continuita-e-nomine-a-tempo-determinato-da-gae-e-gps-2026-27-riscontro-massivo-a-reclami-diffide-istanze-di-accesso-agli-atti-report-ultimi-nominat/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-6-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-gps-2026-27-ulteriore-riscontro-multiplo-a-reclami-diffide-istanze-di-accesso-agli-atti-a-seguito-dei-bollettini-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/interpello-per-individuazione-di-n-2-docenti-per-supplenza-breve-su-classe-di-concorso-adee-docenti-specializzati-sostegno-scuola-primaria-ic-darmon-siani-marano-di-napoli-na/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/interpello-per-il-conferimento-di-una-supplenza-per-la-classe-di-concorso-ah55-strumento-musicale-nella-scuola-secondaria-di-secondo-grado-oboe-is-francesco-severi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/avviso-pubblico-di-interpello-per-il-conferimento-di-una-supplenza-per-la-classe-di-concorso-bb02-conversazione-in-lingua-straniera-inglese-is-francesco-severi-castellammare-di/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-nomine-a-tempo-determinato-a-s-2026-2027-decreto-di-rettifica-5bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-nomine-a-t-d-infanzia-e-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/interpello-nazionale-per-supplenza-su-classe-di-concorso-bb02-conversazione-inglese-is-rosmini-palma-campania-na/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-distituto-terza-fascia-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-di-merito/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-permanenti-a-t-a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettiche-nomine-a-t-d-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-mobilita-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-mobilita-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-mobilita-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-mobilita-primo-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-mobilita-secondo-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-nomine-a-t-d-primo-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-nomine-a-t-d-secondo-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-quinto-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifica-ai-bollettini-di-nomina-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-nomine-a-tempo-determinato-a-s-2026-2027-2-rettifica-iv-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-iv-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-ai-bollettini-di-nomina-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-quarto-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-nomine-a-tempo-determinato-a-s-2026-2027-decreto-di-rettifica-terzo-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-ad-esaurimento/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-ad-esaurimento/page/34/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-provinciali-di-supplenza/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-provinciali-di-supplenza/page/33/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-avviso-liberatoria-per-gli-incarichi-a-tempo-determinato-personale-ata-a-s-2026-2027-profilo-professionale-cs/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/incarichi-a-tempo-determinato/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/incarichi-a-tempo-determinato/page/44/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-utilizzazioni-e-assegnazioni-provvisorie-del-personale-docente-a-s-2026-2027-ulteriori-rettifiche-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-iv-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-nomine-a-tempo-determinato-a-s-2026-27-decreto-di-rettifica-cumulativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-scuola-dellinfanzia-e-primaria-rettifica-1-bollettino-nomine-a-tempo-determinato-a-s-2026-2027-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-scuola-dellinfanzia-e-primaria-rettifica-1-bollettino-nomine-a-tempo-determinato-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-scuola-dellinfanzia-e-primaria-decreto-di-rettifica-1-bollettino-nomine-a-tempo-determinato-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-graduatorie-provinciali-di-supplenza-nomine-a-tempo-determinato-a-t-napoli-2025-26-rettifiche-v-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-graduatorie-provinciali-di-supplenza-nomine-a-tempo-determinato-a-t-napoli-2025-26-rettifiche-iv-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-graduatorie-provinciali-di-supplenza-nomine-a-tempo-determinato-a-t-napoli-2025-26-iii-bollettino-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-e-primaria-graduatorie-provinciali-di-supplenza-nomine-a-tempo-determinato-a-t-napoli-2025-26-iii-bollettino-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-nomine-a-t-d-infanzia-e-primaria/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/rettifiche-nomine-a-t-d-infanzia-e-primaria/page/5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/decreto-ministeriale-21-maggio-2024-n-89-scioglimento-della-riserva-relativa-al-possesso-della-certificazione-internazionale-di-alfabetizzazione-digitale-allegato-a-ccnl-istruzio/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scioglimento-della-riserva-relativa-al-possesso-della-certificazione-internazionale-di-alfabetizzazione-digitale-allegato-a-ccnl-istruzione-e-ricerca-2019-2021-graduatorie-di-circo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/avviso-di-pubblicazione-graduatorie-provvisorie-di-circolo-e-di-istituto-di-iii-fascia-del-personale-ata-valide-per-il-triennio-scolastico-2024-2025-2025-2026-e-2026-2027-dm-89-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/avviso-di-pubblicazione-graduatorie-provvisorie-di-circolo-e-di-istituto-di-iii-fascia-del-personale-ata-valide-per-il-triennio-scolastico-2024-2025-2025-2026-e-2026-2027-dm-89-2024-art/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/costituzione-e-aggiornamento-delle-graduatorie-di-circolo-e-di-istituto-di-terza-fascia-personale-ata-triennio-2024-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-supplenze-a-s-26-27-pubblicazione-esito-operazioni-di-conferimento-incarico-a-tempo-determinato-profilo-cs-ii-fascia-d-m-75-2001/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/avviso-convocazione-cs-ii-fascia-supplenze-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-supplenze-a-s-26-27-pubblicazione-esito-operazioni-di-conferimento-incarico-a-tempo-determinato-profilo-cs-ii-convocazione-i-fascia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-liberatoria-per-gli-incarichi-a-tempo-determinato-personale-ata-profili-professionali-c-r-co-ga-aa-at-avviso-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-calendario-di-convocazione-per-le-operazioni-di-conferimento-di-incarico-a-tempo-determinato-per-il-personale-ata-a-s-2026-2027-profilo-cs/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-avviso-i-rettifica-incarichi-a-tempo-determinato-profilo-cs/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-avviso-calendario-di-convocazione-per-le-operazioni-di-conferimento-di-incarico-a-tempo-determinato-per-il-personale-ata-a-s-2026-2027-profili-a-a-a-t-graduatoria-ii/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-rettifiche-conferimento-incarichi-a-tempo-determinato-profilo-aa-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-rettifiche-conferimento-incarichi-profili-aa-at-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-supplenze-a-s-26-27-pubblicazione-esito-operazioni-di-conferimento-incarico-a-tempo-determinato-profilo-cs/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-supplenze-a-s-26-27-pubblicazione-esito-operazioni-di-conferimento-incarico-a-tempo-determinato-per-i-profili-aa-at-oa-co/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-permanenti-a-t-a/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/tag/graduatorie-permanenti-a-t-a/page/9/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-a-t-a-esito-operazioni-di-conferimento-incarico-a-tempo-determinato-a-s-2024-202-profilo-c-s-ulteriore-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/personale-ata-profilo-cs-ii-elenco-rettifiche-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-mobilita-personale-docente-a-s-2026-2027-rettifiche-ai-movimenti-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-dellinfanzia-mobilita-personale-docente-a-s-2026-2027-rettifiche-ai-movimenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/mobilita-personale-a-t-a-2026-2027-rettifiche-revoche-e-integrazioni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-primaria-mobilita-personale-docente-a-s-2026-2027-rettifiche-ai-movimenti-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-primaria-mobilita-personale-docente-a-s-2026-2027-rettifiche-ai-movimenti-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-primaria-mobilita-personale-docente-a-s-2026-2027-rettifiche-ai-movimenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-utilizzazioni-e-assegnazioni-provvisorie-del-personale-docente-a-s-2026-2027-ulteriori-rettifiche/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-mobilita-personale-docente-a-s-2026-2027-rettifiche-ai-movimenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-rettifica-alla-mobilita-personale-docente-as-2026_27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifica-ai-bollettini-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifica-al-terzo-bollettino-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-ai-bollettini-di-nomina-e-posti-orario-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-ai-bollettini-di-nomina-e-posti-orario/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-ai-bollettini-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-bollettini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-ulteriori-rettifiche-assegnazioni-e-posti-orario/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-ulteriori-rettifiche/",
+   "stato": 200,
+   "tipo": "text/html"
+  }
+ ]
+}

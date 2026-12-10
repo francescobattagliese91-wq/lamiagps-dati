@@ -1,0 +1,72 @@
+{
+ "provincia": "Vicenza",
+ "verificato": "2026-12-10T08:49:46.244Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/EL.-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/EL.LINGUA-STRANIERA-NOMINE-TEMPO-DET.DEF_.-SCUOLA-PRIMARIA-PRIVACY.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.-NOMINE-TEMPO-DETERMINATO-SCUOLA-INFANZIA-PRIVACY.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-PERS.-EDUCATIVO-PRIVACY.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/ELENCO-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": [
+  {
+   "grado": "MM",
+   "fascia": 1,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_MM-1__27082021-1.pdf",
+   "byte": 529952,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 2,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_MM-2__31082021.pdf",
+   "byte": 5853676,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 1,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_SS-1__27082021.pdf",
+   "byte": 816891,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 2,
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_SS-2__31082021.pdf",
+   "byte": 16714446,
+   "formato": "altro"
+  }
+ ]
+}

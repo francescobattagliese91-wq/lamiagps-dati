@@ -1,0 +1,1011 @@
+{
+ "provincia": "Belluno",
+ "verificato": "2026-12-10T08:44:20.653Z",
+ "bollettini": [
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine-TURNO-1-3.pdf",
+   "dubbie": 0,
+   "data": "28/08/2026",
+   "nomine": 474,
+   "gruppi": 103,
+   "gps": [
+    [
+     "A007",
+     "F1",
+     1,
+     1,
+     99
+    ],
+    [
+     "A008",
+     "F1",
+     2,
+     3,
+     48
+    ],
+    [
+     "A009",
+     "F1",
+     1,
+     5,
+     79
+    ],
+    [
+     "A009",
+     "F2",
+     1,
+     2,
+     146
+    ],
+    [
+     "A010",
+     "F1",
+     2,
+     2,
+     49
+    ],
+    [
+     "A011",
+     "F1",
+     4,
+     14,
+     72
+    ],
+    [
+     "A015",
+     "F2",
+     1,
+     30,
+     35
+    ],
+    [
+     "A018",
+     "F1",
+     1,
+     5,
+     137
+    ],
+    [
+     "A019",
+     "F1",
+     2,
+     5,
+     129.5
+    ],
+    [
+     "A020",
+     "F2",
+     3,
+     18,
+     51
+    ],
+    [
+     "A021",
+     "F2",
+     1,
+     14,
+     38.5
+    ],
+    [
+     "A023",
+     "F1",
+     1,
+     3,
+     58
+    ],
+    [
+     "A023",
+     "F2",
+     1,
+     1,
+     139
+    ],
+    [
+     "A026",
+     "F1",
+     5,
+     8,
+     61
+    ],
+    [
+     "A026",
+     "F2",
+     6,
+     30,
+     25.5
+    ],
+    [
+     "A027",
+     "F2",
+     4,
+     15,
+     31
+    ],
+    [
+     "A028",
+     "F1",
+     3,
+     25,
+     75.5
+    ],
+    [
+     "A028",
+     "F2",
+     3,
+     35,
+     75.5
+    ],
+    [
+     "A032",
+     "F2",
+     1,
+     21,
+     65.5
+    ],
+    [
+     "A034",
+     "F2",
+     1,
+     49,
+     31.5
+    ],
+    [
+     "A037",
+     "F1",
+     2,
+     8,
+     85
+    ],
+    [
+     "A037",
+     "F2",
+     4,
+     31,
+     74
+    ],
+    [
+     "A040",
+     "F2",
+     4,
+     11,
+     18
+    ],
+    [
+     "A041",
+     "F2",
+     6,
+     24,
+     16
+    ],
+    [
+     "A042",
+     "F2",
+     2,
+     4,
+     33
+    ],
+    [
+     "A044",
+     "F2",
+     1,
+     1,
+     56
+    ],
+    [
+     "A045",
+     "F1",
+     3,
+     26,
+     55
+    ],
+    [
+     "A046",
+     "F1",
+     5,
+     17,
+     107.5
+    ],
+    [
+     "A050",
+     "F1",
+     4,
+     22,
+     48
+    ],
+    [
+     "A050",
+     "F2",
+     2,
+     30,
+     80.5
+    ],
+    [
+     "A051",
+     "F1",
+     4,
+     8,
+     57
+    ],
+    [
+     "A051",
+     "F2",
+     5,
+     11,
+     60.5
+    ],
+    [
+     "A053",
+     "F2",
+     1,
+     1,
+     137
+    ],
+    [
+     "A054",
+     "F1",
+     1,
+     1,
+     112
+    ],
+    [
+     "A060",
+     "F1",
+     1,
+     9,
+     67
+    ],
+    [
+     "A060",
+     "F2",
+     2,
+     115,
+     29
+    ],
+    [
+     "A063",
+     "F2",
+     1,
+     2,
+     28
+    ],
+    [
+     "A064",
+     "F2",
+     1,
+     3,
+     71
+    ],
+    [
+     "AAAA",
+     "F1",
+     8,
+     171,
+     34
+    ],
+    [
+     "AB55",
+     "F2",
+     1,
+     1,
+     105
+    ],
+    [
+     "AB56",
+     "F1",
+     1,
+     1,
+     102
+    ],
+    [
+     "ADAA",
+     "F1",
+     3,
+     6,
+     122
+    ],
+    [
+     "ADAA",
+     "F2",
+     2,
+     10,
+     58.5
+    ],
+    [
+     "ADEE",
+     "F2",
+     10,
+     29,
+     57.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     25,
+     65,
+     40
+    ],
+    [
+     "ADMM",
+     "F2",
+     9,
+     26,
+     69
+    ],
+    [
+     "ADSS",
+     "F1",
+     72,
+     194,
+     40
+    ],
+    [
+     "AG56",
+     "F1",
+     1,
+     1,
+     59
+    ],
+    [
+     "AI55",
+     "F2",
+     1,
+     1,
+     83
+    ],
+    [
+     "AJ55",
+     "F2",
+     1,
+     6,
+     45
+    ],
+    [
+     "AJ56",
+     "F1",
+     3,
+     4,
+     63
+    ],
+    [
+     "AJ56",
+     "F2",
+     1,
+     3,
+     117
+    ],
+    [
+     "AK56",
+     "F2",
+     1,
+     2,
+     42
+    ],
+    [
+     "AL55",
+     "F2",
+     1,
+     1,
+     103
+    ],
+    [
+     "AM01",
+     "F1",
+     5,
+     22,
+     37
+    ],
+    [
+     "AM01",
+     "F2",
+     1,
+     6,
+     158
+    ],
+    [
+     "AM12",
+     "F1",
+     8,
+     86,
+     66
+    ],
+    [
+     "AM2A",
+     "F1",
+     1,
+     2,
+     203
+    ],
+    [
+     "AM2A",
+     "F2",
+     1,
+     11,
+     79
+    ],
+    [
+     "AM2B",
+     "F1",
+     4,
+     42,
+     46
+    ],
+    [
+     "AM2D",
+     "F1",
+     1,
+     3,
+     102
+    ],
+    [
+     "AM2D",
+     "F2",
+     1,
+     9,
+     124
+    ],
+    [
+     "AM30",
+     "F2",
+     3,
+     35,
+     45
+    ],
+    [
+     "AM48",
+     "F1",
+     4,
+     34,
+     44
+    ],
+    [
+     "AM56",
+     "F1",
+     1,
+     1,
+     118
+    ],
+    [
+     "AM56",
+     "F2",
+     1,
+     1,
+     83
+    ],
+    [
+     "AN56",
+     "F1",
+     1,
+     1,
+     89
+    ],
+    [
+     "AO55",
+     "F2",
+     1,
+     1,
+     233
+    ],
+    [
+     "AS12",
+     "F1",
+     8,
+     40,
+     90.5
+    ],
+    [
+     "AS2A",
+     "F1",
+     1,
+     4,
+     149
+    ],
+    [
+     "AS2A",
+     "F2",
+     1,
+     10,
+     75
+    ],
+    [
+     "AS2B",
+     "F1",
+     9,
+     39,
+     53
+    ],
+    [
+     "AS2C",
+     "F1",
+     3,
+     4,
+     50
+    ],
+    [
+     "AS2D",
+     "F1",
+     1,
+     3,
+     89
+    ],
+    [
+     "AS2D",
+     "F2",
+     1,
+     20,
+     57
+    ],
+    [
+     "AS48",
+     "F2",
+     1,
+     31,
+     44
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     17,
+     54.5
+    ],
+    [
+     "B007",
+     "F2",
+     2,
+     3,
+     30.5
+    ],
+    [
+     "B011",
+     "F2",
+     4,
+     21,
+     30
+    ],
+    [
+     "B012",
+     "F1",
+     1,
+     2,
+     33.5
+    ],
+    [
+     "B012",
+     "F2",
+     4,
+     10,
+     38.5
+    ],
+    [
+     "B014",
+     "F1",
+     1,
+     5,
+     64.5
+    ],
+    [
+     "B014",
+     "F2",
+     5,
+     42,
+     27
+    ],
+    [
+     "B015",
+     "F2",
+     3,
+     13,
+     51.5
+    ],
+    [
+     "B016",
+     "F1",
+     1,
+     6,
+     47.5
+    ],
+    [
+     "B016",
+     "F2",
+     2,
+     48,
+     21
+    ],
+    [
+     "B017",
+     "F1",
+     5,
+     7,
+     40
+    ],
+    [
+     "B019",
+     "F2",
+     1,
+     3,
+     111
+    ],
+    [
+     "B020",
+     "F1",
+     3,
+     9,
+     54
+    ],
+    [
+     "B021",
+     "F2",
+     1,
+     2,
+     116.5
+    ],
+    [
+     "B023",
+     "F2",
+     2,
+     18,
+     20
+    ],
+    [
+     "B026",
+     "F2",
+     1,
+     2,
+     64.5
+    ],
+    [
+     "BD02",
+     "F1",
+     1,
+     1,
+     262
+    ],
+    [
+     "BI02",
+     "F1",
+     1,
+     1,
+     113
+    ],
+    [
+     "EEEE",
+     "F1",
+     33,
+     210,
+     10
+    ],
+    [
+     "EEEE",
+     "F2",
+     16,
+     49,
+     8
+    ],
+    [
+     "EEEM",
+     "F1",
+     1,
+     1,
+     52
+    ],
+    [
+     "EEEM",
+     "F2",
+     17,
+     54,
+     17
+    ],
+    [
+     "PPPP",
+     "F1",
+     1,
+     1,
+     14
+    ],
+    [
+     "PPPP",
+     "F2",
+     24,
+     104,
+     27
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     1,
+     220,
+     45
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     193,
+     44
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XIV-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": "01/12/2026",
+   "nomine": 4,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     3,
+     156,
+     75.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     182,
+     49
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XIII-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": "12/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     1,
+     523,
+     39.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XII-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": "09/11/2026",
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     1,
+     503,
+     43
+    ],
+    [
+     "AS2A",
+     "F2",
+     1,
+     13,
+     63
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XI-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-10.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     1,
+     213,
+     48
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     492,
+     45
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     190,
+     45
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-X-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-3.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     1,
+     165,
+     72
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     393,
+     69
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     189,
+     45
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-IX-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 21,
+   "caricatoIl": null,
+   "url": "http://belluno.istruzioneveneto.gov.it/images/Documenti_2021/Bollettino_TotaleNominedefinitivo28.09.pdf",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 8,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADEE",
+     "",
+     1,
+     196,
+     35
+    ],
+    [
+     "ADMM",
+     "",
+     4,
+     297,
+     34
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     15,
+     112
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     187,
+     46
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-VII-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     4,
+     205,
+     11
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     64,
+     46.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-VI-TURNO_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2023/09/Bollettino_TotaleNomine-Rettifica-A012.pdf",
+   "dubbie": 2,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A012",
+     "F2",
+     2,
+     173,
+     null
+    ]
+   ]
+  }
+ ],
+ "graduatorie": []
+}

@@ -1,0 +1,45 @@
+{
+ "provincia": "Latina",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://www.usplatina.it/wp/wp-content/uploads/2026/11/GPS_TURNO-10_bollettino-nomine.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "GPS_TURNO 10_bollettino nomine",
+   "pagina": "https://www.usplatina.it/wp/2026/11/25/decreto-di-pubblicazione-nomine-a-tempo-determinato-turno-9-a-s-2026-2027/",
+   "titoloPagina": "UFFICIO VIII &#8211; Ambito territoriale di Latina",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/wp-content/uploads/2026/11/GPS_TURNO-9_bollettino-nomine.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "GPS_TURNO 9_bollettino nomine",
+   "pagina": "https://www.usplatina.it/wp/2026/11/16/gps-decreto-di-nomine-a-tempo-determinato-turno-9-del-16-11-2026/",
+   "titoloPagina": "UFFICIO VIII &#8211; Ambito territoriale di Latina",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/wp-content/uploads/2026/11/GPS_TURNO-8_bollettino-nomine.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "GPS_TURNO 8_bollettino nomine",
+   "pagina": "https://www.usplatina.it/wp/2026/11/06/gps-decreto-di-nomine-a-tempo-determinato-da-gps-tunro-8-del-06-11-2026/",
+   "titoloPagina": "UFFICIO VIII &#8211; Ambito territoriale di Latina",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/wp-content/uploads/2026/08/GPS_TURNO-1_29.08.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GPS_TURNO 1_29.08.2026",
+   "pagina": "https://www.usplatina.it/wp/2026/08/29/gps-decreto-di-pubblicazione-turno-1-nomine-a-tempo-determinato-a-s-2026-2027/",
+   "titoloPagina": "UFFICIO VIII &#8211; Ambito territoriale di Latina",
+   "data": "2026-08-29",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

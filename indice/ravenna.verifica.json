@@ -1,0 +1,529 @@
+{
+ "provincia": "Ravenna",
+ "verificato": "2026-12-10T08:46:35.076Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/ALLEGATO-A.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/ALLEGATO-B.pdf",
+   "dubbie": 0,
+   "data": "15/09/2026",
+   "nomine": 18,
+   "gruppi": 13,
+   "gps": [
+    [
+     "A020",
+     "F2",
+     1,
+     47,
+     33
+    ],
+    [
+     "A054",
+     "F2",
+     1,
+     63,
+     78
+    ],
+    [
+     "AAAA",
+     "F1",
+     3,
+     181,
+     108
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     362,
+     52.5
+    ],
+    [
+     "AM2C",
+     "F2",
+     1,
+     43,
+     37
+    ],
+    [
+     "AS2B",
+     "F1",
+     1,
+     57,
+     83
+    ],
+    [
+     "AS2B",
+     "F2",
+     1,
+     36,
+     74
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     55,
+     26
+    ],
+    [
+     "B015",
+     "F2",
+     2,
+     46,
+     23.5
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     43,
+     26
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     562,
+     14
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     64,
+     23
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/PostiOrario_MM_451891.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/PostiOrario_SS_451891.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/ALLEGATO-A-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/ALLEGATO-B-2.pdf",
+   "dubbie": 0,
+   "data": "28/09/2026",
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     576,
+     10
+    ],
+    [
+     "B015",
+     "F2",
+     1,
+     58,
+     20.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/REPORT-DISP-SCUOLA-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/ALLEGATO-B-1.pdf",
+   "dubbie": 0,
+   "data": "21/09/2026",
+   "nomine": 6,
+   "gruppi": 6,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     319,
+     78.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     159,
+     117
+    ],
+    [
+     "B015",
+     "F2",
+     1,
+     48,
+     23
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     46,
+     25
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     571,
+     10.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/disp_7170-26.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7170-26_all_a.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7170-26_all_b.pdf",
+   "dubbie": 3,
+   "data": "06/10/2026",
+   "nomine": 4,
+   "gruppi": 4,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     31,
+     250
+    ],
+    [
+     "AAAA",
+     "F2",
+     1,
+     66,
+     null
+    ],
+    [
+     "EEEE",
+     "F2",
+     1,
+     40,
+     null
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7170-26_posti_orario.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/disp_8534-2026_T20.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/8534-26-all_A.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/8534-26-all_B.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/disp_8212-2026_T19.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/8212-26_all_A.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/8212-26_all_B.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/disp_8107-26_18t.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/8107-26_18t-all-a.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/8107-26_18t-all-b.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/disp_8030-26_17t.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/disp_8030-26_17t_all_a.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/disp_8030-26_17t_all_b.pdf",
+   "dubbie": 1,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": []
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/ALLEGATO-A.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/ALLEGATO-B.pdf",
+   "dubbie": 1,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": []
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/disp_7879-26_15t.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/7879-26_15t_all_a.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/7879-26_15t_all_b.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A037",
+     "F1",
+     1,
+     6,
+     76
+    ],
+    [
+     "A060",
+     "F2",
+     1,
+     221,
+     25
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     390,
+     48
+    ],
+    [
+     "AK56",
+     "F1",
+     1,
+     2,
+     114
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/disp_7232-26_viii.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7232-26_all_a.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7232-26_all_b.pdf",
+   "dubbie": 0,
+   "data": "29/11/1973",
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     380,
+     63
+    ],
+    [
+     "AAAA",
+     "F2",
+     1,
+     85,
+     8
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/ReportDettDispScuola.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": "30/10/2026",
+   "nomine": 17,
+   "gruppi": 7,
+   "gps": [
+    [
+     "A041",
+     "F2",
+     1,
+     39,
+     24
+    ],
+    [
+     "A060",
+     "F2",
+     1,
+     211,
+     27
+    ],
+    [
+     "ADAA",
+     "F1",
+     1,
+     463,
+     23
+    ],
+    [
+     "ADMM",
+     "F1",
+     4,
+     406,
+     52
+    ],
+    [
+     "ADMM",
+     "F2",
+     3,
+     613,
+     114
+    ],
+    [
+     "ADSS",
+     "F1",
+     6,
+     386,
+     48
+    ],
+    [
+     "B005",
+     "F2",
+     1,
+     6,
+     12
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007931.06-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007787.30-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007012.29-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0006803.21-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0006658.15-09-2026.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

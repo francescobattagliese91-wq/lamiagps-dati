@@ -1,0 +1,457 @@
+{
+ "provincia": "Rovigo",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-11-del-18.11.26.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 11 del 18.11.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/18/bollettino-nomine-supplenze-n-11-del-18-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.11 del 18/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XI.prot_.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XI.prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/18/bollettino-nomine-supplenze-n-11-del-18-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.11 del 18/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Graduatorie_DM111_2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie_DM111_2024",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/20/procedura-straordinaria-ex-art-18-bis-comma-5-d-lgs-n-59-2017-a-s-2026-2027-graduatoria/",
+   "titoloPagina": "Procedura straordinaria ex art. 18bis, comma 5, D.Lgs. n. 59/2017 A.S. 26/27: graduatoria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Esito-individuazioni-Fase-1-TURNO-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esito individuazioni Fase 1 - TURNO GPS",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/20/procedura-straordinaria-ex-art-18-bis-comma-5-d-lgs-n-59-2017-a-s-2026-2027-graduatoria/",
+   "titoloPagina": "Procedura straordinaria ex art. 18bis, comma 5, D.Lgs. n. 59/2017 A.S. 26/27: graduatoria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/INCROCIATE-SOSTEGNO-GPS2026-28.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "INCROCIATE SOSTEGNO GPS2026-28",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/19/ripubblicazione-graduatorie-gps-2026-2028/",
+   "titoloPagina": "Ripubblicazione graduatorie GPS 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/INFANZIA-GPS2026-28.zip",
+   "tipo": "altro-gps",
+   "titolo": "INFANZIA GPS2026-28",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/19/ripubblicazione-graduatorie-gps-2026-2028/",
+   "titoloPagina": "Ripubblicazione graduatorie GPS 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/PRIMARIA-GPS2026-28.zip",
+   "tipo": "altro-gps",
+   "titolo": "PRIMARIA GPS2026-28",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/19/ripubblicazione-graduatorie-gps-2026-2028/",
+   "titoloPagina": "Ripubblicazione graduatorie GPS 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/SS-1GRADO-GPS2026-28.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS 1GRADO GPS2026-28",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/19/ripubblicazione-graduatorie-gps-2026-2028/",
+   "titoloPagina": "Ripubblicazione graduatorie GPS 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/SS-2GRADO-GPS2026-28.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS 2GRADO GPS2026-28",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/19/ripubblicazione-graduatorie-gps-2026-2028/",
+   "titoloPagina": "Ripubblicazione graduatorie GPS 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIE_PROVINCIALI-2026_ADAA-ADEE-ADMM-ADSS_TAB7__.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIE_PROVINCIALI 2026_ADAA ADEE ADMM ADSS_TAB7__",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/14/graduatorie-gps-definitive-i-fascia-sostegno-2026-2027/",
+   "titoloPagina": "Graduatorie GPS 2026/2028- I fascia sostegno",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Circolare_numero-0011814-del-06-maggio-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Circolare_numero 0011814 del 06 maggio 2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/09/docenti-inseriti-gps-scelta-sedi-per-nomine-a-s-2026-2027/",
+   "titoloPagina": "Docenti inseriti GPS: scelta sedi per nomine a.s. 2026/2027",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-X-prot.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno X-prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/10/bollettino-nomine-supplenze-n-10-del-10-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.10 del 10/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-10-del-10.11.26.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 10 del 10.11.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/10/bollettino-nomine-supplenze-n-10-del-10-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.10 del 10/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-9-del-03.11.26.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 9 del 03.11.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/03/bollettino-nomine-supplenze-n-9-del-03-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.9 del 03/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-IX-prot.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno IX-prot.",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/03/bollettino-nomine-supplenze-n-9-del-03-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.9 del 03/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/DISPONIBILITA-DA-RESTITUIRE-DOPO-IX-TURNO.pdf",
+   "tipo": "bollettino",
+   "titolo": "DISPONIBILITA&#039; DA RESTITUIRE DOPO IX TURNO",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/03/bollettino-nomine-supplenze-n-9-del-03-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.9 del 03/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/08/Bollettino_TotaleNomine-pubblicazione_prot.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine pubblicazione_prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/08/28/personale-docente-avviso-bollettino-conferme-sostegno/",
+   "titoloPagina": "Personale docente: Avviso bollettino conferme sostegno",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino-Totale-nomine-06-11-24.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale nomine 06-11-24",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/11/06/bollettino-nomine-supplenze-06-11/",
+   "titoloPagina": "Bollettino nomine supplenze 06-11",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino-Totale-nomine-04-11-24.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale nomine 04-11-24.",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/11/04/bollettino-nomine-supplenze-04-11/",
+   "titoloPagina": "Bollettino nomine supplenze 04-11",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Disponibilita-restituite-04-12.pdf",
+   "tipo": "bollettino",
+   "titolo": "Disponibilità restituite 04-12",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/04/bollettino-nomine-supplenze-n-14-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.14 del 04/12/2026",
+   "data": "2026-12-04",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/PostiOrario_AA.pdf",
+   "tipo": "bollettino",
+   "titolo": "PostiOrario_AA",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/04/bollettino-nomine-supplenze-n-14-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.14 del 04/12/2026",
+   "data": "2026-12-04",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/PostiOrario_EE.pdf",
+   "tipo": "bollettino",
+   "titolo": "PostiOrario_EE",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/04/bollettino-nomine-supplenze-n-14-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.14 del 04/12/2026",
+   "data": "2026-12-04",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XIV-Turno-supplenze-04-12-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita XIV Turno supplenze - 04-12-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/04/bollettino-nomine-supplenze-n-14-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.14 del 04/12/2026",
+   "data": "2026-12-04",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-14-del-04.12.26.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 14 del 04.12.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/04/bollettino-nomine-supplenze-n-14-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.14 del 04/12/2026",
+   "data": "2026-12-04",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XIV-prot.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XIV-prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/04/bollettino-nomine-supplenze-n-14-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.14 del 04/12/2026",
+   "data": "2026-12-04",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XIII-prot.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XIII-prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/30/bollettino-nomine-supplenze-n-12-del-30-11-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.13 del 30/11/2026",
+   "data": "2026-11-30",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XIII-Turno-supplenze-30-11-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita XIII Turno supplenze - 30-11-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/30/bollettino-nomine-supplenze-n-12-del-30-11-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.13 del 30/11/2026",
+   "data": "2026-11-30",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-13-del-30.11.26.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 13 del 30.11.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/30/bollettino-nomine-supplenze-n-12-del-30-11-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.13 del 30/11/2026",
+   "data": "2026-11-30",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XII.prot_.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XII.prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/23/bollettino-nomine-supplenze-n-12-del-23-11-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.12 del 23/11/2026",
+   "data": "2026-11-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XII-Turno-supplenze-23-11-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita XII Turno supplenze - 23-11-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/23/bollettino-nomine-supplenze-n-12-del-23-11-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.12 del 23/11/2026",
+   "data": "2026-11-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-12-del-23.11.26.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 12 del 23.11.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/23/bollettino-nomine-supplenze-n-12-del-23-11-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.12 del 23/11/2026",
+   "data": "2026-11-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XI-Turno-supplenze-18-11-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita XI Turno supplenze - 18-11-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/18/bollettino-nomine-supplenze-n-11-del-18-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.11 del 18/11/26",
+   "data": "2026-11-18",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-X-Turno-supplenze-10-11-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita X Turno supplenze - 10-11-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/10/bollettino-nomine-supplenze-n-10-del-10-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.10 del 10/11/26",
+   "data": "2026-11-10",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-IX-Turno-supplenze-03-11-2026-Copia-Copia.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita IX Turno supplenze - 03-11-2026 - Copia - Copia",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/03/bollettino-nomine-supplenze-n-9-del-03-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.9 del 03/11/26",
+   "data": "2026-11-03",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOODRVE.REGISTRO-UFFICIALEU.0025698.19-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRVE.REGISTRO UFFICIALE(U).0025698.19-08-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/20/procedura-straordinaria-ex-art-18-bis-comma-5-d-lgs-n-59-2017-a-s-2026-2027-graduatoria/",
+   "titoloPagina": "Procedura straordinaria ex art. 18bis, comma 5, D.Lgs. n. 59/2017 A.S. 26/27: graduatoria",
+   "data": "2026-08-19",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-di-pubblicazione-GPS-di-ogni-ordine-e-grado-m_pi.AOOUSPRO.REGISTRO-UFFICIALEU.0003625.31-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "decreto di pubblicazione GPS di ogni ordine e grado m_pi.AOOUSPRO.REGISTRO UFFICIALE(U).0003625.31-07-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/31/pubblicazione-gps-personale-docente-ed-educativo-di-ogni-ordine-e-grado/",
+   "titoloPagina": "Pubblicazione GPS personale docente ed educativo di ogni ordine e grado",
+   "data": "2026-07-31",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Decreto-Pubblicazione-sostegno-prima-fascia-m_pi.AOOUSPRO.REGISTRO-UFFICIALEU.0003274.14-07-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Decreto Pubblicazione sostegno prima fascia---m_pi.AOOUSPRO.REGISTRO UFFICIALE(U).0003274.14-07-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/14/graduatorie-gps-definitive-i-fascia-sostegno-2026-2027/",
+   "titoloPagina": "Graduatorie GPS 2026/2028- I fascia sostegno",
+   "data": "2026-07-14",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/2%C2%B0-decreto-di-esclusione-sostegno-m_pi.AOOUSPRO.REGISTRO-UFFICIALEU.0003240.13-07-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "2° decreto di esclusione sostegno m_pi.AOOUSPRO.REGISTRO UFFICIALE(U).0003240.13-07-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/31/pubblicazione-gps-personale-docente-ed-educativo-di-ogni-ordine-e-grado/",
+   "titoloPagina": "Pubblicazione GPS personale docente ed educativo di ogni ordine e grado",
+   "data": "2026-07-13",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Avviso_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0017710.08-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso_m_pi.AOODGPER.REGISTRO UFFICIALE(I).0017710.08-07-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/09/docenti-inseriti-gps-scelta-sedi-per-nomine-a-s-2026-2027/",
+   "titoloPagina": "Docenti inseriti GPS: scelta sedi per nomine a.s. 2026/2027",
+   "data": "2026-07-08",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/1%C2%B0-decreto-di-esclusione-cdc-m_pi.AOOUSPRO.REGISTRO-UFFICIALEU.0002503.11-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "1° decreto di esclusione cdc m_pi.AOOUSPRO.REGISTRO UFFICIALE(U).0002503.11-06-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/31/pubblicazione-gps-personale-docente-ed-educativo-di-ogni-ordine-e-grado/",
+   "titoloPagina": "Pubblicazione GPS personale docente ed educativo di ogni ordine e grado",
+   "data": "2026-06-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/06/Avviso-prot_15215.-del-11-06-2026_GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso prot_15215. del 11-06-2026_GPS",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/06/12/gps-i-fascia-apertura-istanze-scioglimento-riserva-e-conferma-servizio/",
+   "titoloPagina": "GPS I fascia: apertura istanze scioglimento riserva e conferma servizio",
+   "data": "2026-06-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/PROT_m_pi.AOODGPER.REGISTRO-UFFICIALEU.0007766.26-03-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PROT_m_pi.AOODGPER.REGISTRO UFFICIALE(U).0007766.26-03-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/09/docenti-inseriti-gps-scelta-sedi-per-nomine-a-s-2026-2027/",
+   "titoloPagina": "Docenti inseriti GPS: scelta sedi per nomine a.s. 2026/2027",
+   "data": "2026-03-26",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-23.12.24.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine 23.12.24",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/12/23/bollettino-nomine-23-12-2024/",
+   "titoloPagina": "Bollettino nomine 23-12-2024",
+   "data": "2024-12-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-16.12.24.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine 16.12.24",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/12/16/bollettino-nomine-16-12-2024/",
+   "titoloPagina": "Bollettino nomine 16-12-2024",
+   "data": "2024-12-16",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-12.12.24.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine 12.12.24",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/12/12/bollettino-nomine-11-12-2024/",
+   "titoloPagina": "Bollettino nomine 12-12-2024",
+   "data": "2024-12-12",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/12/Bollettino-Totale-Nomine-10.12.24.prot_.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine 10.12.24.prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/12/10/bollettino-nomine-10-12-2024/",
+   "titoloPagina": "Bollettino nomine 10-12-2024",
+   "data": "2024-12-10",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino-Totale-nomine-28-11-24.prot_.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale nomine 28-11-24.prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/11/28/bollettino-nomine-28-11-2024/",
+   "titoloPagina": "Bollettino nomine 28-11-2024",
+   "data": "2024-11-28",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2024/11/Bollettino_TotaleNomine-15.11.24.prot_.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine 15.11.24.prot.",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2024/11/15/bollettino-nomine-15-11-2024/",
+   "titoloPagina": "Bollettino nomine 15-11-2024",
+   "data": "2024-11-15",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

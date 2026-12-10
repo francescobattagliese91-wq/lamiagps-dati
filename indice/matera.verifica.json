@@ -1,0 +1,798 @@
+{
+ "provincia": "Matera",
+ "verificato": "2026-12-10T08:45:32.352Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/09/1%C2%B0-Bollettino-nomine-a-t.d.-a.s.-26_27.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 354,
+   "gruppi": 85,
+   "gps": [
+    [
+     "A008",
+     "F2",
+     1,
+     16,
+     61
+    ],
+    [
+     "A009",
+     "F1",
+     1,
+     6,
+     46
+    ],
+    [
+     "A015",
+     "F1",
+     3,
+     8,
+     41.5
+    ],
+    [
+     "A016",
+     "F2",
+     1,
+     38,
+     79
+    ],
+    [
+     "A018",
+     "F1",
+     2,
+     18,
+     125
+    ],
+    [
+     "A020",
+     "F1",
+     1,
+     5,
+     78
+    ],
+    [
+     "A020",
+     "F2",
+     3,
+     6,
+     117
+    ],
+    [
+     "A021",
+     "F1",
+     1,
+     2,
+     96.5
+    ],
+    [
+     "A023",
+     "F1",
+     2,
+     8,
+     55
+    ],
+    [
+     "A023",
+     "F2",
+     2,
+     10,
+     81
+    ],
+    [
+     "A026",
+     "F1",
+     1,
+     7,
+     121.5
+    ],
+    [
+     "A027",
+     "F1",
+     6,
+     26,
+     59
+    ],
+    [
+     "A028",
+     "F1",
+     5,
+     10,
+     127
+    ],
+    [
+     "A031",
+     "F1",
+     2,
+     2,
+     116
+    ],
+    [
+     "A034",
+     "F1",
+     1,
+     4,
+     124
+    ],
+    [
+     "A037",
+     "F1",
+     1,
+     4,
+     110
+    ],
+    [
+     "A040",
+     "F2",
+     1,
+     8,
+     89
+    ],
+    [
+     "A041",
+     "F1",
+     1,
+     4,
+     73
+    ],
+    [
+     "A042",
+     "F1",
+     2,
+     5,
+     61
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     7,
+     38.5
+    ],
+    [
+     "A044",
+     "F2",
+     1,
+     1,
+     132
+    ],
+    [
+     "A045",
+     "F1",
+     3,
+     5,
+     146
+    ],
+    [
+     "A047",
+     "F1",
+     1,
+     5,
+     126.5
+    ],
+    [
+     "A050",
+     "F1",
+     2,
+     6,
+     125
+    ],
+    [
+     "A051",
+     "F2",
+     3,
+     19,
+     82
+    ],
+    [
+     "A052",
+     "F2",
+     1,
+     21,
+     82
+    ],
+    [
+     "A060",
+     "F1",
+     4,
+     15,
+     72.5
+    ],
+    [
+     "A064",
+     "F1",
+     1,
+     1,
+     50
+    ],
+    [
+     "AAAA",
+     "F1",
+     9,
+     140,
+     98
+    ],
+    [
+     "AAHN",
+     "F1",
+     2,
+     159,
+     2
+    ],
+    [
+     "AB55",
+     "F1",
+     2,
+     87,
+     2
+    ],
+    [
+     "AB56",
+     "F1",
+     1,
+     94,
+     3
+    ],
+    [
+     "AC56",
+     "F1",
+     3,
+     147,
+     1
+    ],
+    [
+     "ADAA",
+     "F1",
+     15,
+     168,
+     8
+    ],
+    [
+     "ADEE",
+     "F1",
+     76,
+     183,
+     14
+    ],
+    [
+     "ADMM",
+     "F1",
+     25,
+     195,
+     3
+    ],
+    [
+     "ADSS",
+     "F1",
+     41,
+     189,
+     3
+    ],
+    [
+     "AG56",
+     "F1",
+     1,
+     69,
+     3
+    ],
+    [
+     "AG56",
+     "F2",
+     1,
+     126,
+     1
+    ],
+    [
+     "AI55",
+     "F2",
+     1,
+     199.5,
+     1
+    ],
+    [
+     "AJ55",
+     "F2",
+     1,
+     58.5,
+     11
+    ],
+    [
+     "AJ56",
+     "F1",
+     2,
+     137.5,
+     2
+    ],
+    [
+     "AJ56",
+     "F2",
+     1,
+     122.5,
+     4
+    ],
+    [
+     "AK55",
+     "F1",
+     1,
+     101.5,
+     3
+    ],
+    [
+     "AM01",
+     "F1",
+     4,
+     165,
+     2
+    ],
+    [
+     "AM12",
+     "F1",
+     6,
+     160,
+     6
+    ],
+    [
+     "AM2A",
+     "F1",
+     2,
+     131,
+     6
+    ],
+    [
+     "AM2B",
+     "F1",
+     4,
+     209,
+     3
+    ],
+    [
+     "AM2C",
+     "F1",
+     1,
+     84,
+     6
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     117,
+     14
+    ],
+    [
+     "AM48",
+     "F1",
+     1,
+     111,
+     9
+    ],
+    [
+     "AM56",
+     "F1",
+     1,
+     192,
+     3
+    ],
+    [
+     "AN55",
+     "F2",
+     1,
+     95,
+     2
+    ],
+    [
+     "AN56",
+     "F1",
+     1,
+     165,
+     1
+    ],
+    [
+     "AO55",
+     "F1",
+     1,
+     157,
+     1
+    ],
+    [
+     "AP55",
+     "F1",
+     1,
+     213,
+     1
+    ],
+    [
+     "AS01",
+     "F1",
+     3,
+     115,
+     7
+    ],
+    [
+     "AS12",
+     "F1",
+     7,
+     184.5,
+     3
+    ],
+    [
+     "AS2A",
+     "F1",
+     2,
+     172,
+     5
+    ],
+    [
+     "AS2B",
+     "F1",
+     4,
+     117,
+     17
+    ],
+    [
+     "AS2B",
+     "F2",
+     1,
+     103,
+     13
+    ],
+    [
+     "AS2D",
+     "F1",
+     1,
+     80.5,
+     1
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     75,
+     27
+    ],
+    [
+     "B003",
+     "F1",
+     1,
+     35,
+     3
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     76.5,
+     19
+    ],
+    [
+     "B006",
+     "F1",
+     1,
+     98,
+     3
+    ],
+    [
+     "B006",
+     "F2",
+     2,
+     116,
+     1
+    ],
+    [
+     "B011",
+     "F1",
+     1,
+     93.5,
+     3
+    ],
+    [
+     "B012",
+     "F1",
+     1,
+     111,
+     4
+    ],
+    [
+     "B014",
+     "F1",
+     1,
+     112.5,
+     3
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     44,
+     23
+    ],
+    [
+     "B015",
+     "F1",
+     2,
+     104,
+     1
+    ],
+    [
+     "B015",
+     "F2",
+     1,
+     173,
+     1
+    ],
+    [
+     "B016",
+     "F1",
+     2,
+     124.5,
+     1
+    ],
+    [
+     "B017",
+     "F1",
+     2,
+     87.5,
+     7
+    ],
+    [
+     "B018",
+     "F1",
+     1,
+     156,
+     1
+    ],
+    [
+     "B020",
+     "F2",
+     1,
+     109.5,
+     1
+    ],
+    [
+     "B023",
+     "F1",
+     1,
+     65.5,
+     1
+    ],
+    [
+     "BD02",
+     "F2",
+     1,
+     87,
+     1
+    ],
+    [
+     "EEEE",
+     "F1",
+     31,
+     208,
+     4
+    ],
+    [
+     "EEEM",
+     "F2",
+     14,
+     114,
+     1
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/11%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
+   "dubbie": 0,
+   "data": "22/08/1980",
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     1,
+     30,
+     142
+    ],
+    [
+     "ADEE",
+     "F1",
+     2,
+     279,
+     16
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     92,
+     67
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     393,
+     17
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/10%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 19,
+   "gruppi": 7,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     3,
+     87,
+     43
+    ],
+    [
+     "ADAA",
+     "F2",
+     1,
+     2,
+     81.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     3,
+     84,
+     77
+    ],
+    [
+     "ADSS",
+     "F1",
+     5,
+     105,
+     92
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     391,
+     17.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2025/12/XVI-Bollettino-nomine-a-t.d..pdf",
+   "dubbie": 0,
+   "data": "22/12/2025",
+   "nomine": 7,
+   "gruppi": 6,
+   "gps": [
+    [
+     "A034",
+     "F2",
+     1,
+     45,
+     57
+    ],
+    [
+     "A041",
+     "F2",
+     1,
+     53,
+     29.5
+    ],
+    [
+     "AAHN",
+     "F1",
+     1,
+     5,
+     19
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     61,
+     70
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2025/10/VI-Bollettino-nomine-a-td.pdf",
+   "dubbie": 0,
+   "data": "10/10/2025",
+   "nomine": 5,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A034",
+     "F2",
+     1,
+     13,
+     93
+    ],
+    [
+     "A060",
+     "F2",
+     1,
+     121,
+     63.5
+    ],
+    [
+     "AM12",
+     "F2",
+     1,
+     64,
+     68
+    ]
+   ]
+  }
+ ],
+ "graduatorie": [
+  {
+   "grado": "AA",
+   "fascia": 1,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__11082026.pdf",
+   "byte": 388005,
+   "formato": "altro"
+  },
+  {
+   "grado": "AA",
+   "fascia": 2,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__11082026.pdf",
+   "byte": 184188,
+   "formato": "altro"
+  },
+  {
+   "grado": "EE",
+   "fascia": 1,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__11082026.pdf",
+   "byte": 365541,
+   "formato": "altro"
+  },
+  {
+   "grado": "EE",
+   "fascia": 2,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__11082026.pdf",
+   "byte": 206184,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 1,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__11082026.pdf",
+   "byte": 336506,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 2,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__11082026.pdf",
+   "byte": 493882,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 1,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__11082026.pdf",
+   "byte": 486723,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 2,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__11082026.pdf",
+   "byte": 1603712,
+   "formato": "altro"
+  }
+ ]
+}

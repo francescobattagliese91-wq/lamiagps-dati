@@ -1,0 +1,365 @@
+{
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "pagine": [
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/i-turno-di-nomine-a-tempo-determinato-personale-docente-e-educativo-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/personale-docente-ed-educativo/nomine-personale-docente-ed-educativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/graduatorie-ad-esaurimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/graduatorie-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/graduatorie-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/nomine-gps-continuita-didattica-su-posto-di-sostegno-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/precisazioni-per-le-scuole-e-per-gli-aspiranti-presenti-in-gae-e-in-gps-avvio-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/06/calendario-di-convocazione-dei-docenti-con-contratto-a-t-d-finalizzato-al-ruolo-nella-s-2025-26-e-rimasti-privi-di-sede-per-la-s-2026-27-procedura-di-assegnazione-sede-per-i-docenti-non-abili/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/09/contratti-c-d-di-supplenza-breve-personale-docente-e-ata-a-s-2025-2026-chiarimenti-nota-prot-39281-del-09-09-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/supplenze-brevi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/09/contratti-c-d-di-supplenza-breve-personale-docente-e-ata-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/graduatorie-di-istituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/nomine-personale-docenti-ed-educative/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/09/assegnazione-nuova-sede-nomina-ruolo-docenti-perdenti-posto-per-contrazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/nomine-personale-docenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/06/calendario-delle-convocazioni-dei-docenti-con-contratto-a-tempo-determinato-finalizzato-al-ruolo-a-s-2024-2025-scelta-nuova-sede-per-la-conferma-in-ruolo-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2024/11/risultato-turno-di-nomina-del-15-11-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/personale-docente-ed-educativo/graduatorie-provinciali-per-le-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2024/11/risultato-turno-di-nomina-del-05-11-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2024/11/rettifica-dello-specchietto-riassuntivo-relativo-al-iv-turno-di-nomina-da-gps-del-23-10-2024-classe-di-concorso-ab24/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2024/10/risultato-turno-di-nomina-del-23-10-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/personale-docente-ed-educativo/nomine-personale-docente-ed-educativo/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/12/specchietto-riassuntivo-xiii-turno-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/12/disponibilita-provvisorie-xiii-turno-di-conferimento-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/specchietto-riassuntivo-xii-turno-di-nomina-t-d-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/disponibilita-provvisorie-xii-turno-di-conferimento-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/specchietto-riassuntivo-xi-turno-di-nomina-t-d-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/disponibilita-provvisorie-xi-turno-di-conferimento-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/specchietto-riassuntivo-ix-turno-di-nomina-t-d-a-s-2026-2027-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/pubblicazione-disponibilita-definitive-x-turno-di-conferimento-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/disponibilita-provvisorie-x-turno-di-conferimento-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/11/specchietto-riassuntivo-ix-turno-di-nomina-t-d-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2023/06/d-m-n-33-del-28-febbraio-2023-recante-procedure-di-scioglimento-delle-riserve-e-di-inserimento-dei-titoli-di-specializzazione-sul-sostegno-e-di-didattica-differenziata-degli-aspiranti-pres/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/graduatorie-ad-esaurimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2022/07/pubblicazione-graduatorie-ad-esaurimento-provvisorie-2022-2023-2023-2024-2024-2025-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/09/graduatorie-ad-esaurimento-scuola-dellinfanzia-e-primaria-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/08/graduatorie-ad-esaurimento-personale-docente-scuola-infanzia-e-primaria-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/07/graduatorie-ad-esaurimento-personale-docente-scuola-infanzia-e-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/05/graduatorie-ad-esaurimento-scuola-dellinfanzia-e-primaria-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/05/graduatorie-ad-esaurimento-scuola-dellinfanzia-e-primaria-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/04/graduatorie-ad-esaurimento-scuola-dellinfanzia-e-primaria-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/03/graduatorie-ad-esaurimento-scuola-dellinfanzia-e-primaria-rettifica-12/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2021/03/graduatorie-ad-esaurimento-scuola-dellinfanzia-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/graduatorie-ad-esaurimento/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/10/decreto-rettifica-gps-secondaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/10/ripubblicazione-specchietto-riassuntivo-del-iii-turno-di-nomina-a-t-d-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/09/specchietto-riassuntivo-iii-turno-di-nomina-a-t-d-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/09/decreto-di-rettifica-gps-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/09/specchietto-riassuntivo-del-secondo-turno-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/09/decreto-di-rettifica-gps-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/09/pubblicazione-delle-disponibilita-ii-turno-di-nomina-personale-docente-ed-educativo-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/09/specchietto-riassuntivo-i-turno-di-nomina-a-t-d-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/avviso-ritiro-istanza-ins-per-i-docenti-impossibilitati-allaccettazione-di-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/graduatorie-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/tag/supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/avviso-reclutamento-del-personale-docente-su-posto-di-sostegno-conferimento-di-contratti-a-tempo-determinato-finalizzati-al-reclutamento-a-tempo-indeterminato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/graduatorie-gps/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/09/quarto-decreto-di-rettifica-alla-graduatoria-permanente-definitiva-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/decreto-di-rettifica-alla-graduatoria-permanente-ata-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/secondo-decreto-di-rettifica-graduatoria-permanente-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/graduatoria-provinciale-permanente-personale-ata-decreto-di-rettifica-alla-graduatoria-definitiva/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/08/graduatorie-provinciali-permanenti-definitive-ata-24-mesi-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2026/07/graduatorie-permanenti-provinciali-ata-24-mesi-pubblicazione-graduatorie-provvisorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/11/decreto-di-rettifica-della-graduatoria-permanente-provinciale-ata-24-mesi-a-s-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/08/graduatorie-permanenti-provinciali-personale-ata-2025-26-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/07/graduatorie-provinciali-permanenti-definitive-ata-24-mesi-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/2025/07/graduatorie-provinciali-permanenti-provvisorie-ata-24-mesi-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.atpromaistruzione.it/atp/category/reclutamento/graduatorie/graduatorie-ata/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  }
+ ]
+}

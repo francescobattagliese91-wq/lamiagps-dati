@@ -1,0 +1,33 @@
+{
+ "provincia": "Catania",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-provvisorie-per-gli-anni-scolastici-2026-2027-e-2027-2028/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-provvisorie-per-gli-anni-scolastici-2026-2027-e-2027-2028/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

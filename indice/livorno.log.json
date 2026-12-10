@@ -1,0 +1,455 @@
+{
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "pagine": [
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3001-nomine-da-gps-primo-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/",
+   "stato": 403,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/di-istituto",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/contratti/a-tempo-determinato",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3001-nomine-da-gps-primo-turno?tmpl=component&print=1",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/3152-immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-assegnazione-provincia-ak56",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/3118-immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-surroghe-assegnazione-provincia",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/3095-immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-surroghe-nomine-su-provincia",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/2987-immissioni-in-ruolo-personale-docente-a-s-2026-2027-turno-5-scorrimenti-assegnazione-sede",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/2984-immissioni-in-ruolo-personale-docente-a-s-2026-2027-turno-5-scorrimenti-assegnazione-provincia-ed-apertura-turno-scelta-sede",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/2980-immissioni-in-ruolo-personale-docente-a-s-2026-2027-turno-5-scorrimenti-apertura-turno-scelta-provincia",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/2977-immissioni-in-ruolo-personale-docente-a-s-2026-2027-call-veloce-gps",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/2976-immissioni-in-ruolo-personale-docente-a-s-2026-2027-assegnazione-sede-scorrimento-a054",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/2974-immissioni-in-ruolo-personale-docente-a-s-2026-2027-turno-4-scorrimenti-assegnazione-sede",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo/2972-immissioni-in-ruolo-personale-docente-a-s-2026-2027-turno-4-scorrimenti-assegnazione-provincia-e-scelta-sede",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=10&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=20&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=30&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=40&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=50&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=60&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=70&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=80&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=90&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/nomine/in-ruolo?start=220&Itemid=498",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/2968-immissioni-in-ruolo-da-gae-esiti-nomine",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/2963-operazioni-di-reclutamento-a-s-2026-2027-convocazione-turno-graduatorie-ad-esaurimento-gae-a-partire-dal-giorno-4-agosto-p-v",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/2956-operazioni-di-reclutamento-a-s-2026-2027-convocazione-turno-graduatorie-ad-esaurimento-gae-a-partire-dal-giorno-31-luglio-p-v",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/2918-gae-avviso-apertura-funzioni-telematiche-per-la-presentazione-delle-istanze-di-cui-all-articolo-4-comma-10-e-all-articolo-10-del-decreto-ministeriale-n-247-del-10-dicembre-2025",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/2831-decreto-di-pubblicazione-gae-definitive-biennio-2026-28",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/2794-pubblicazione-gae-provvisorie-biennio-2026-2028",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/2790-graduatorie-ad-esaurimento-avviso-apertura-funzioni-istanze-inserimento-i-fascia-gdi",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/1985-decreto-aggiornamento-graduatorie-ad-esaurimento-gae-provincia-di-livorno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/1896-valle-d-aosta-modalita-di-presentazione-delle-domande-di-scioglimento-riserve-inserimento-titolo-di-specializzazione-sul-sostegno-graduatorie-regionali-ad-esaurimento",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti/433-avviso-procedure-di-nomina-da-gae-e-gps-segnalazioni-pervenute",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/graduatorie/ad-esaurimento-ex-permanenti?start=10&Itemid=501",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3156-nomine-da-gps-xxii-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3154-decreto-nomine-da-gps-xxi-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3149-decreto-nomine-da-gps-xx-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3148-decreto-nomine-da-gps-xix-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3145-decreto-nomine-da-gps-xviii-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3144-decreto-nomine-da-gps-xvii-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3143-decreto-nomine-da-gps-xvi-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3142-decreto-nomine-da-gps-xv-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3137-decreto-nomine-da-gps-xiv-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3133-decreto-nomine-da-gps-xiii-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=10&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=20&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=30&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=40&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=50&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=60&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=70&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=80&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=90&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=130&Itemid=546",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2973-provvedimento-4050-del-11-08-2026-di-inserimento-con-riserva-nella-graduatoria-24-mesi-profilo-collaboratore-scolastico-dell-aspirante-privitera-giuseppe-17-12-1978-me",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2945-nota-n-3630-del-17-07-2026-di-pubblicazione-graduatoria-definitiva-d-m-75-del-19-04-2001",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2931-decreto-di-pubblicazione-delle-graduatorie-definitive-permanenti-graduatoria-24-mesi-personale-ata-a-s-2025-2026-graduatorie-2026-2027",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2928-graduatoria-24-mesi-personale-ata-a-s-25-26-graduatorie-26-27-nota-n-3020-del-25-06-2026-avviso-di-pubblicazione-graduatorie-provvisorie",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2833-bando-ata-24-mesi-chiarimento-dichiarazione-riserva-s-servizio-civile",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2830-decreto-di-nomina-commissione-esaminatrice-concorso-per-titoli-di-cui-all-art-554-d-l-vo-16-04-1994-n-297-per-l-aggiornamento-e-l-integrazione-della-graduatoria-permanente-24-mesi-graduatorie-ata-24-mesi-a-s-2026-2027",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2809-procedura-per-l-accesso-ai-ruoli-provinciali-dei-profili-professionali-dell-ex-area-a-e-b-del-personale-a-t-a-indizione-dei-concorsi-nell-anno-scolastico-2025-2026-graduatorie-a-s-2026-2027",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/2022-graduatoria-24-mesi-personale-ata-a-s-24-25-graduatorie-25-26-nota-n-3496-del-24-07-2025-avviso-di-pubblicazione-graduatorie-definitive",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/1988-graduatoria-24-mesi-personale-ata-a-s-24-25-graduatorie-25-26-nota-n-del-9-07-2025-avviso-pubblicazione-graduatorie-provvisorie",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti/1987-nota-n-3182-del-9-07-2025-di-pubblicazione-graduatoria-definitiva-d-m-75-del-19-04-2001",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/graduatorie/permanenti?start=10&Itemid=516",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2929-supplenze-temporanee-del-personale-ata-a-s-2025-26-decreto-n-3023-del-25-06-2026-ulteriori-proroghe-contratti",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2920-supplenze-temporanee-del-personale-ata-a-s-2025-26-decreto-n-2886-del-17-06-2026-proroghe-contratti",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2133-nota-iti-galilei-del-13-09-2025-personale-ata-avviso-restituzione-posti-disponibili-a-seguito-della-conclusione-delle-operazioni-di-conferimento-delle-supplenze-errata-corrige-elenco-nominati-ed-elenchi-posti-residui-distinti-per-profilo",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2124-nota-iti-galilei-del-11-09-2025-personale-ata-avviso-restituzione-posti-disponibili-a-seguito-della-conclusione-delle-operazioni-di-conferimento-delle-supplenze-elenco-nominati-ed-elenchi-posti-residui-distinti-per-profilo",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2121-avviso-prot-17477-del-9-09-2025-dell-iti-galilei-urgente-convocazioni-supplenze-personale-ata-del-10-9-2025-proroga-termine-presentazione-delega",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2120-personale-a-t-a-anno-scolastico-2025-26-convocazione-tramite-scuola-di-riferimento-scuola-polo-per-assegnazione-posti-rimasti-vacanti-di-assistente-amministrativo-assistente-tecnico-e-collaboratore-scolastico-contratti-a-tempo-determinato",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2117-disponibilita-personale-ata-ai-fini-del-conferimento-di-contratti-a-tempo-determinato-a-s-2025-26",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/2108-nota-n-17057-del-4-09-2025-dell-iti-galilei-di-convocazione-per-la-stipula-di-contratti-aa-tempo-determinato-del-personale-ata-10-settembre-c-o-iti-galilei-livorno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-determinato/1962-supplenze-temporanee-del-personale-ata-proroghe-contratti",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2992-decreto-usr-n-732-del-26-08-2026-nomine-in-ruolo-funzionari-elevata-qualificazione",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2990-personale-ata-decreto-n-4267-del-25-08-2026-nomina-in-ruolo-assistente-amministrativo-cambio-assegnazione-sede-buono-maria",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2981-circolare-n-3862-del-19-08-2025-personale-a-t-a-nomine-a-tempo-indeterminato-a-s-2026-2027-scelta-sedi-presentazione-istanza-attraverso-la-procedura-informatizzata-dal-18-al-23-agosto-elenco-sedi-disponibili",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2979-nomine-a-tempo-indeterminato-personale-a-t-a-a-s-2026-27-decreto-n-3861-del-19-08-2025-contingente-nomine-in-ruolo",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2095-decreto-n-3978-del-27-08-2025-di-rettifica-sede-provvisoria-nomina-in-ruolo-assistenti-amministrativi-corbisiero-patrizio-e-tuccillo-marilea",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2085-provvedimento-n-3935-del-25-08-2025-nomine-a-tempo-indeterminato-personale-a-t-a-a-s-2025-26-assegnazione-sedi",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2071-circolare-n-3862-del-19-08-2025-personale-a-t-a-nomine-a-tempo-indeterminato-a-s-2025-2026-scelta-sedi-presentazione-istanza-attraverso-la-procedura-informatizzata-dal-20-al-24-agosto-elenco-sedi-disponibili",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2069-nomine-a-tempo-indeterminato-personale-a-t-a-a-s-2025-26-decreto-n-3861-del-19-08-2024-contingente-nomine-in-ruolo",
+   "stato": 200,
+   "tipo": "text/html"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "provincia": "Siracusa",
+ "verificato": "2026-12-10T08:49:07.631Z",
+ "bollettini": [
+  {
+   "numero": 60,
+   "caricatoIl": null,
+   "url": "https://sr.usr.sicilia.it/download/1859/13758/13760/bollettino-1_totalenomine.xlsx",
+   "errore": "Invalid PDF structure."
+  },
+  {
+   "numero": 73,
+   "caricatoIl": null,
+   "url": "https://sr.usr.sicilia.it/download/1952/14256/14273/bollettino-3_totalenomine.xlsx",
+   "errore": "Invalid PDF structure."
+  },
+  {
+   "numero": 20,
+   "caricatoIl": null,
+   "url": "https://sr.usr.sicilia.it/download/2096/15018/15020/bollettino-6_totalenomine.xlsx",
+   "errore": "Invalid PDF structure."
+  }
+ ],
+ "graduatorie": []
+}

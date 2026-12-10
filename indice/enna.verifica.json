@@ -1,0 +1,25 @@
+{
+ "provincia": "Enna",
+ "verificato": "2026-12-10T08:45:14.164Z",
+ "bollettini": [
+  {
+   "numero": 82,
+   "caricatoIl": null,
+   "url": "https://cl-en.usr.sicilia.it/download/2353/15778/15782/bollettino-totale-nomine-enna-2.zip",
+   "errore": "Invalid PDF structure."
+  },
+  {
+   "numero": 79,
+   "caricatoIl": null,
+   "url": "https://cl-en.usr.sicilia.it/download/2533/16777/16779/bollettino-totale-nomine-enna-7.zip",
+   "errore": "Invalid PDF structure."
+  },
+  {
+   "numero": 57,
+   "caricatoIl": null,
+   "url": "https://cl-en.usr.sicilia.it/download/2531/16752/16757/bollettino-totale-nomine-enna-6.zip",
+   "errore": "Invalid PDF structure."
+  }
+ ],
+ "graduatorie": []
+}

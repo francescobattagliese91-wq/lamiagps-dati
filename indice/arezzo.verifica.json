@@ -1,0 +1,55 @@
+{
+ "provincia": "Arezzo",
+ "verificato": "2026-12-10T08:44:08.168Z",
+ "bollettini": [
+  {
+   "numero": 2,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Posti_orario/2_bollettino/Posti_Orario_AAAA.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 2,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Posti_orario/2_bollettino/Posti_Orario_EEEE.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 2,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Posti_orario/2_bollettino/Posti_Orario_MM.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 2,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Posti_orario/2_bollettino/Posti_Orario_SS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 27,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_13/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012501.04-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 27,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_9/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0011009.28-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 2,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Posti_orario/2_bollettino/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0009072.12-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 27,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_1/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0008333.29-08-2026.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

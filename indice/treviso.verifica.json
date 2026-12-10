@@ -1,0 +1,2884 @@
+{
+ "provincia": "Treviso",
+ "verificato": "2026-12-10T08:49:23.034Z",
+ "bollettini": [
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/BOLLETTINO-GPS-TURNO-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1727,
+   "gruppi": 136,
+   "gps": [
+    [
+     "A002",
+     "F2",
+     1,
+     1,
+     132.5
+    ],
+    [
+     "A008",
+     "F1",
+     3,
+     7,
+     46
+    ],
+    [
+     "A008",
+     "F2",
+     1,
+     65,
+     44.5
+    ],
+    [
+     "A009",
+     "F1",
+     3,
+     7,
+     98
+    ],
+    [
+     "A010",
+     "F1",
+     2,
+     3,
+     71
+    ],
+    [
+     "A010",
+     "F2",
+     1,
+     10,
+     69
+    ],
+    [
+     "A011",
+     "F1",
+     15,
+     52,
+     50
+    ],
+    [
+     "A013",
+     "F1",
+     1,
+     7,
+     100
+    ],
+    [
+     "A013",
+     "F2",
+     1,
+     7,
+     94
+    ],
+    [
+     "A015",
+     "F2",
+     2,
+     77,
+     56.5
+    ],
+    [
+     "A016",
+     "F2",
+     1,
+     103,
+     58
+    ],
+    [
+     "A018",
+     "F1",
+     9,
+     138,
+     55
+    ],
+    [
+     "A019",
+     "F1",
+     7,
+     47,
+     74
+    ],
+    [
+     "A020",
+     "F1",
+     1,
+     4,
+     113.5
+    ],
+    [
+     "A020",
+     "F2",
+     3,
+     111,
+     33
+    ],
+    [
+     "A026",
+     "F1",
+     14,
+     46,
+     38.5
+    ],
+    [
+     "A026",
+     "F2",
+     25,
+     120,
+     20
+    ],
+    [
+     "A027",
+     "F1",
+     12,
+     40,
+     34
+    ],
+    [
+     "A027",
+     "F2",
+     3,
+     55,
+     27
+    ],
+    [
+     "A028",
+     "F1",
+     17,
+     109,
+     34
+    ],
+    [
+     "A028",
+     "F2",
+     3,
+     89,
+     67
+    ],
+    [
+     "A031",
+     "F1",
+     1,
+     1,
+     139
+    ],
+    [
+     "A031",
+     "F2",
+     1,
+     3,
+     211
+    ],
+    [
+     "A034",
+     "F1",
+     2,
+     5,
+     101
+    ],
+    [
+     "A034",
+     "F2",
+     2,
+     109,
+     37
+    ],
+    [
+     "A037",
+     "F1",
+     2,
+     8,
+     68
+    ],
+    [
+     "A037",
+     "F2",
+     10,
+     170,
+     30.5
+    ],
+    [
+     "A040",
+     "F1",
+     2,
+     6,
+     45
+    ],
+    [
+     "A040",
+     "F2",
+     6,
+     39,
+     20
+    ],
+    [
+     "A041",
+     "F1",
+     3,
+     8,
+     64
+    ],
+    [
+     "A041",
+     "F2",
+     17,
+     87,
+     18.5
+    ],
+    [
+     "A042",
+     "F1",
+     3,
+     4,
+     79
+    ],
+    [
+     "A042",
+     "F2",
+     6,
+     23,
+     24
+    ],
+    [
+     "A045",
+     "F1",
+     8,
+     52,
+     74
+    ],
+    [
+     "A046",
+     "F1",
+     21,
+     74,
+     99
+    ],
+    [
+     "A047",
+     "F1",
+     4,
+     24,
+     51
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     34,
+     113.5
+    ],
+    [
+     "A050",
+     "F1",
+     11,
+     62,
+     69
+    ],
+    [
+     "A051",
+     "F1",
+     1,
+     1,
+     149.5
+    ],
+    [
+     "A051",
+     "F2",
+     2,
+     63,
+     24
+    ],
+    [
+     "A052",
+     "F1",
+     1,
+     2,
+     138
+    ],
+    [
+     "A054",
+     "F1",
+     4,
+     18,
+     97
+    ],
+    [
+     "A060",
+     "F1",
+     6,
+     48,
+     38
+    ],
+    [
+     "A060",
+     "F2",
+     9,
+     489,
+     21
+    ],
+    [
+     "A061",
+     "F1",
+     1,
+     1,
+     76
+    ],
+    [
+     "A061",
+     "F2",
+     3,
+     5,
+     82.5
+    ],
+    [
+     "A064",
+     "F2",
+     1,
+     3,
+     142
+    ],
+    [
+     "A065",
+     "F1",
+     1,
+     1,
+     74.5
+    ],
+    [
+     "A065",
+     "F2",
+     1,
+     31,
+     34
+    ],
+    [
+     "AAAA",
+     "F1",
+     14,
+     918,
+     10
+    ],
+    [
+     "AB56",
+     "F1",
+     2,
+     2,
+     131
+    ],
+    [
+     "AC55",
+     "F1",
+     1,
+     1,
+     96
+    ],
+    [
+     "AC56",
+     "F1",
+     2,
+     4,
+     43
+    ],
+    [
+     "ADAA",
+     "F1",
+     26,
+     920,
+     14
+    ],
+    [
+     "ADAA",
+     "F2",
+     21,
+     1017,
+     21
+    ],
+    [
+     "ADEE",
+     "F1",
+     89,
+     848,
+     10
+    ],
+    [
+     "ADEE",
+     "F2",
+     91,
+     976,
+     8
+    ],
+    [
+     "ADMM",
+     "F1",
+     274,
+     1025,
+     23
+    ],
+    [
+     "ADMM",
+     "F2",
+     28,
+     1602,
+     66
+    ],
+    [
+     "ADSS",
+     "F1",
+     305,
+     625,
+     44
+    ],
+    [
+     "AG56",
+     "F1",
+     1,
+     1,
+     66
+    ],
+    [
+     "AH55",
+     "F1",
+     1,
+     1,
+     222
+    ],
+    [
+     "AI55",
+     "F2",
+     2,
+     4,
+     35
+    ],
+    [
+     "AI56",
+     "F1",
+     2,
+     2,
+     49
+    ],
+    [
+     "AJ55",
+     "F1",
+     1,
+     3,
+     126
+    ],
+    [
+     "AJ56",
+     "F1",
+     2,
+     5,
+     135
+    ],
+    [
+     "AL55",
+     "F2",
+     1,
+     1,
+     136.5
+    ],
+    [
+     "AM01",
+     "F1",
+     12,
+     102,
+     33
+    ],
+    [
+     "AM12",
+     "F1",
+     42,
+     346,
+     49
+    ],
+    [
+     "AM2A",
+     "F1",
+     3,
+     38,
+     33
+    ],
+    [
+     "AM2B",
+     "F1",
+     10,
+     176,
+     36.5
+    ],
+    [
+     "AM2C",
+     "F1",
+     5,
+     46,
+     38
+    ],
+    [
+     "AM2C",
+     "F2",
+     1,
+     72,
+     55
+    ],
+    [
+     "AM2D",
+     "F1",
+     3,
+     31,
+     37
+    ],
+    [
+     "AM2D",
+     "F2",
+     4,
+     84,
+     31
+    ],
+    [
+     "AM30",
+     "F1",
+     5,
+     50,
+     29
+    ],
+    [
+     "AM30",
+     "F2",
+     1,
+     3,
+     299.5
+    ],
+    [
+     "AM48",
+     "F1",
+     12,
+     127,
+     57
+    ],
+    [
+     "AM56",
+     "F1",
+     2,
+     4,
+     105.5
+    ],
+    [
+     "AO55",
+     "F2",
+     1,
+     4,
+     87
+    ],
+    [
+     "AQ55",
+     "F2",
+     1,
+     2,
+     141
+    ],
+    [
+     "AS01",
+     "F1",
+     2,
+     70,
+     53.5
+    ],
+    [
+     "AS12",
+     "F1",
+     33,
+     447,
+     5
+    ],
+    [
+     "AS23",
+     "F1",
+     1,
+     6,
+     88
+    ],
+    [
+     "AS2A",
+     "F1",
+     8,
+     31,
+     57.5
+    ],
+    [
+     "AS2A",
+     "F2",
+     2,
+     54,
+     51.5
+    ],
+    [
+     "AS2B",
+     "F1",
+     25,
+     167,
+     44
+    ],
+    [
+     "AS2C",
+     "F1",
+     6,
+     40,
+     39
+    ],
+    [
+     "AS2C",
+     "F2",
+     3,
+     109,
+     33
+    ],
+    [
+     "AS2D",
+     "F1",
+     7,
+     31,
+     53
+    ],
+    [
+     "AS2D",
+     "F2",
+     1,
+     61,
+     47
+    ],
+    [
+     "AS2I",
+     "F1",
+     1,
+     1,
+     155.5
+    ],
+    [
+     "AS48",
+     "F1",
+     9,
+     38,
+     95
+    ],
+    [
+     "AS55",
+     "F2",
+     1,
+     1,
+     217.5
+    ],
+    [
+     "AW55",
+     "F2",
+     1,
+     1,
+     194.5
+    ],
+    [
+     "B003",
+     "F1",
+     3,
+     10,
+     44
+    ],
+    [
+     "B003",
+     "F2",
+     2,
+     86,
+     43
+    ],
+    [
+     "B005",
+     "F2",
+     1,
+     3,
+     61
+    ],
+    [
+     "B006",
+     "F1",
+     1,
+     2,
+     41
+    ],
+    [
+     "B011",
+     "F1",
+     3,
+     14,
+     73
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     5,
+     88
+    ],
+    [
+     "B012",
+     "F1",
+     6,
+     13,
+     38.5
+    ],
+    [
+     "B012",
+     "F2",
+     3,
+     34,
+     28.5
+    ],
+    [
+     "B014",
+     "F1",
+     7,
+     13,
+     34.5
+    ],
+    [
+     "B014",
+     "F2",
+     5,
+     55,
+     27.5
+    ],
+    [
+     "B015",
+     "F1",
+     9,
+     16,
+     53.5
+    ],
+    [
+     "B015",
+     "F2",
+     11,
+     224,
+     12.5
+    ],
+    [
+     "B016",
+     "F1",
+     5,
+     30,
+     58
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     36,
+     69
+    ],
+    [
+     "B017",
+     "F1",
+     5,
+     13,
+     46
+    ],
+    [
+     "B017",
+     "F2",
+     11,
+     79,
+     27
+    ],
+    [
+     "B018",
+     "F1",
+     1,
+     2,
+     82
+    ],
+    [
+     "B020",
+     "F1",
+     7,
+     30,
+     44.5
+    ],
+    [
+     "B020",
+     "F2",
+     1,
+     6,
+     111.5
+    ],
+    [
+     "B021",
+     "F1",
+     3,
+     13,
+     76.5
+    ],
+    [
+     "B021",
+     "F2",
+     4,
+     32,
+     31.5
+    ],
+    [
+     "B022",
+     "F1",
+     1,
+     2,
+     121
+    ],
+    [
+     "B022",
+     "F2",
+     4,
+     10,
+     37
+    ],
+    [
+     "B026",
+     "F2",
+     2,
+     4,
+     22
+    ],
+    [
+     "BB02",
+     "F2",
+     2,
+     9,
+     40.5
+    ],
+    [
+     "BC02",
+     "F1",
+     1,
+     1,
+     106
+    ],
+    [
+     "BC02",
+     "F2",
+     2,
+     3,
+     40.5
+    ],
+    [
+     "BE02",
+     "F2",
+     1,
+     1,
+     177
+    ],
+    [
+     "EEEE",
+     "F1",
+     186,
+     1103,
+     10
+    ],
+    [
+     "EEEE",
+     "F2",
+     6,
+     124,
+     9
+    ],
+    [
+     "EEEM",
+     "F1",
+     1,
+     2,
+     11
+    ],
+    [
+     "EEEM",
+     "F2",
+     56,
+     171,
+     22
+    ],
+    [
+     "EEHN",
+     "F1",
+     3,
+     22,
+     77
+    ],
+    [
+     "EEIL",
+     "F1",
+     1,
+     243,
+     153
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     18,
+     105
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Infanzia-disp.-15-turno-gps-ripubblicazione.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Primaria-disp.-15-turno-gps-ripubblicazione.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Primaria-disp.-PostiOrario-15%C2%B0-turno-gps-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/I-grado-disp.-15-turno-gps-ripubblicazione.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/II-grado-ripubblicazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Primaria-disp.-PostiOrario-15%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/I-grado-disp.-15%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/II-grado-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-turno14.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     2,
+     1035,
+     31
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     700,
+     21
+    ],
+    [
+     "ADSS",
+     "F2",
+     2,
+     42,
+     63
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/I-grado-disp.-14%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/II-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-13.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 9,
+   "gruppi": 5,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     702,
+     19
+    ],
+    [
+     "ADSS",
+     "F2",
+     2,
+     27,
+     89.5
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     59,
+     26.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     2,
+     1081,
+     12
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-integrazione-disp.-13%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-integrazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disp.-13%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disp.-13%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-Turno12.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 12,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     6,
+     699,
+     22
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     945,
+     40
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Infanzia-disp.-12%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disp.-12%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disp.-12%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-11.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 13,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A013",
+     "F2",
+     1,
+     28,
+     51
+    ],
+    [
+     "ADSS",
+     "F1",
+     7,
+     687,
+     31.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     928,
+     46
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disp.-11%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disp.-11%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-10.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 19,
+   "gruppi": 6,
+   "gps": [
+    [
+     "A013",
+     "F1",
+     1,
+     15,
+     38
+    ],
+    [
+     "ADSS",
+     "F1",
+     7,
+     680,
+     36
+    ],
+    [
+     "B021",
+     "F2",
+     1,
+     46,
+     25
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     923,
+     47
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Infanzia-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-disponibilita-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-integrazione-Disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-Disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/EE-disp.-6%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/MM-disp.-6%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-Disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-%E2%80%93-integrazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-posti-orario.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Personale-educativo-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/BOLLETTINO-GPS-4%C2%B0-TURNO.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 30,
+   "gruppi": 23,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     1,
+     106,
+     25.5
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     56,
+     26
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     165,
+     36.5
+    ],
+    [
+     "A037",
+     "F2",
+     1,
+     143,
+     37.5
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     18,
+     29.5
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     79,
+     98
+    ],
+    [
+     "AAAA",
+     "F1",
+     1,
+     189,
+     231
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     630,
+     43
+    ],
+    [
+     "AJ56",
+     "F1",
+     1,
+     6,
+     119
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     161,
+     49
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     23,
+     101
+    ],
+    [
+     "AS2B",
+     "F1",
+     2,
+     123,
+     73
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     64,
+     12.5
+    ],
+    [
+     "B014",
+     "F2",
+     2,
+     53,
+     30.5
+    ],
+    [
+     "B015",
+     "F2",
+     3,
+     76,
+     31
+    ],
+    [
+     "B017",
+     "F2",
+     3,
+     67,
+     31.5
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     27,
+     33.5
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     29,
+     15.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     1029,
+     17
+    ],
+    [
+     "EEEE",
+     "F2",
+     1,
+     100,
+     11.5
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     233,
+     19.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-integrazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-integrazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-posti-orario-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Primaria-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-posti-orario-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/II-grado-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/II-grado-%E2%80%93-posti-orario-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Personale-educativo-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-turno-3.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 57,
+   "gruppi": 27,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     2,
+     97,
+     29
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     34,
+     60
+    ],
+    [
+     "A028",
+     "F2",
+     2,
+     159,
+     38.5
+    ],
+    [
+     "A037",
+     "F2",
+     2,
+     127,
+     42
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     16,
+     32.5
+    ],
+    [
+     "A046",
+     "F1",
+     3,
+     81,
+     98
+    ],
+    [
+     "AAAA",
+     "F1",
+     2,
+     619,
+     66
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     634,
+     42
+    ],
+    [
+     "AM12",
+     "F1",
+     2,
+     184,
+     90
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     156,
+     52
+    ],
+    [
+     "AM30",
+     "F2",
+     1,
+     85,
+     73.5
+    ],
+    [
+     "AO55",
+     "F2",
+     1,
+     7,
+     43
+    ],
+    [
+     "AQ55",
+     "F2",
+     1,
+     6,
+     40.5
+    ],
+    [
+     "AS2B",
+     "F1",
+     3,
+     115,
+     77
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     56,
+     14.5
+    ],
+    [
+     "B014",
+     "F2",
+     2,
+     45,
+     35
+    ],
+    [
+     "B015",
+     "F2",
+     3,
+     71,
+     35
+    ],
+    [
+     "B017",
+     "F2",
+     3,
+     56,
+     37
+    ],
+    [
+     "B020",
+     "F2",
+     1,
+     12,
+     78
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     23,
+     34.5
+    ],
+    [
+     "B022",
+     "F2",
+     2,
+     20,
+     23
+    ],
+    [
+     "EEEE",
+     "F1",
+     5,
+     1048,
+     15
+    ],
+    [
+     "EEEE",
+     "F2",
+     10,
+     139,
+     8
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     105,
+     39
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     146,
+     39
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-turno-9.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 32,
+   "gruppi": 7,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     6,
+     883,
+     19
+    ],
+    [
+     "ADAA",
+     "F2",
+     1,
+     1010,
+     24.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     7,
+     1037,
+     31
+    ],
+    [
+     "ADMM",
+     "F2",
+     6,
+     1351,
+     89
+    ],
+    [
+     "ADSS",
+     "F1",
+     10,
+     668,
+     37
+    ],
+    [
+     "B021",
+     "F2",
+     1,
+     45,
+     26.5
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     37,
+     12
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-turno-8.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 83,
+   "gruppi": 11,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     21,
+     951,
+     11
+    ],
+    [
+     "ADAA",
+     "F2",
+     2,
+     58,
+     71
+    ],
+    [
+     "ADEE",
+     "F1",
+     2,
+     841,
+     10
+    ],
+    [
+     "ADEE",
+     "F2",
+     2,
+     933,
+     11.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     20,
+     1007,
+     33
+    ],
+    [
+     "ADMM",
+     "F2",
+     2,
+     90,
+     75
+    ],
+    [
+     "ADSS",
+     "F1",
+     21,
+     659,
+     38
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     54,
+     29
+    ],
+    [
+     "B021",
+     "F2",
+     1,
+     42,
+     28.5
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-turno-7.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     1,
+     115,
+     22.5
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     52,
+     30.5
+    ],
+    [
+     "B015",
+     "F2",
+     1,
+     56,
+     39
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     44,
+     26.5
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     23,
+     19.5
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-turno-6.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 10,
+   "gruppi": 7,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     1,
+     111,
+     22.5
+    ],
+    [
+     "B014",
+     "F2",
+     2,
+     66,
+     25
+    ],
+    [
+     "B015",
+     "F2",
+     1,
+     55,
+     40
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     71,
+     30
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     43,
+     27.5
+    ],
+    [
+     "B022",
+     "F2",
+     2,
+     31,
+     14
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-turno-5.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 14,
+   "gruppi": 12,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     1,
+     109,
+     24
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     206,
+     28.5
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     30,
+     12
+    ],
+    [
+     "AAAA",
+     "F1",
+     1,
+     216,
+     219
+    ],
+    [
+     "AS2B",
+     "F1",
+     1,
+     149,
+     55
+    ],
+    [
+     "B014",
+     "F2",
+     2,
+     58,
+     27
+    ],
+    [
+     "B015",
+     "F2",
+     1,
+     54,
+     40.5
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     68,
+     31
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     35,
+     30
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     30,
+     14.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     1080,
+     12
+    ]
+   ]
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-turno-2.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 206,
+   "gruppi": 60,
+   "gps": [
+    [
+     "A009",
+     "F1",
+     1,
+     2,
+     128
+    ],
+    [
+     "A011",
+     "F1",
+     1,
+     38,
+     67
+    ],
+    [
+     "A015",
+     "F2",
+     1,
+     101,
+     43
+    ],
+    [
+     "A021",
+     "F1",
+     1,
+     21,
+     46
+    ],
+    [
+     "A026",
+     "F1",
+     1,
+     42,
+     61
+    ],
+    [
+     "A026",
+     "F2",
+     6,
+     122,
+     19
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     16,
+     105
+    ],
+    [
+     "A028",
+     "F1",
+     1,
+     99,
+     52
+    ],
+    [
+     "A028",
+     "F2",
+     2,
+     141,
+     45
+    ],
+    [
+     "A037",
+     "F2",
+     3,
+     125,
+     43.5
+    ],
+    [
+     "A041",
+     "F2",
+     3,
+     92,
+     13
+    ],
+    [
+     "A042",
+     "F2",
+     2,
+     17,
+     31
+    ],
+    [
+     "A045",
+     "F1",
+     4,
+     76,
+     35
+    ],
+    [
+     "A045",
+     "F2",
+     1,
+     54,
+     67
+    ],
+    [
+     "A046",
+     "F1",
+     2,
+     75,
+     99
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     35,
+     112.5
+    ],
+    [
+     "A050",
+     "F1",
+     4,
+     78,
+     44
+    ],
+    [
+     "A050",
+     "F2",
+     1,
+     30,
+     102.5
+    ],
+    [
+     "A052",
+     "F2",
+     1,
+     42,
+     59
+    ],
+    [
+     "A060",
+     "F2",
+     1,
+     290,
+     41.5
+    ],
+    [
+     "AAAA",
+     "F1",
+     3,
+     275,
+     186
+    ],
+    [
+     "ADAA",
+     "F1",
+     7,
+     809,
+     38
+    ],
+    [
+     "ADMM",
+     "F1",
+     17,
+     986,
+     36
+    ],
+    [
+     "ADMM",
+     "F2",
+     2,
+     1324,
+     93
+    ],
+    [
+     "ADSS",
+     "F1",
+     18,
+     628,
+     43.5
+    ],
+    [
+     "AJ55",
+     "F1",
+     1,
+     6,
+     74
+    ],
+    [
+     "AJ55",
+     "F2",
+     1,
+     11,
+     93
+    ],
+    [
+     "AL55",
+     "F2",
+     1,
+     5,
+     19.5
+    ],
+    [
+     "AM01",
+     "F1",
+     3,
+     30,
+     121
+    ],
+    [
+     "AM12",
+     "F1",
+     5,
+     304,
+     59.5
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     25,
+     104
+    ],
+    [
+     "AM48",
+     "F1",
+     3,
+     163,
+     42
+    ],
+    [
+     "AM56",
+     "F2",
+     1,
+     8,
+     122
+    ],
+    [
+     "AO55",
+     "F2",
+     1,
+     6,
+     67.5
+    ],
+    [
+     "AQ55",
+     "F2",
+     1,
+     3,
+     136.5
+    ],
+    [
+     "AS12",
+     "F1",
+     4,
+     243,
+     73
+    ],
+    [
+     "AS2A",
+     "F2",
+     2,
+     58,
+     48
+    ],
+    [
+     "AS2B",
+     "F1",
+     7,
+     178,
+     39
+    ],
+    [
+     "AS48",
+     "F1",
+     2,
+     52,
+     87.5
+    ],
+    [
+     "B003",
+     "F2",
+     2,
+     105,
+     35.5
+    ],
+    [
+     "B011",
+     "F1",
+     3,
+     15,
+     72.5
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     10,
+     75.5
+    ],
+    [
+     "B012",
+     "F1",
+     1,
+     5,
+     106
+    ],
+    [
+     "B012",
+     "F2",
+     2,
+     38,
+     24.5
+    ],
+    [
+     "B014",
+     "F2",
+     2,
+     43,
+     36.5
+    ],
+    [
+     "B015",
+     "F2",
+     5,
+     68,
+     35.5
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     61,
+     49
+    ],
+    [
+     "B017",
+     "F2",
+     5,
+     123,
+     20
+    ],
+    [
+     "B020",
+     "F2",
+     1,
+     3,
+     167
+    ],
+    [
+     "B021",
+     "F2",
+     1,
+     20,
+     35
+    ],
+    [
+     "B022",
+     "F2",
+     2,
+     12,
+     29
+    ],
+    [
+     "B023",
+     "F1",
+     1,
+     1,
+     135
+    ],
+    [
+     "BB02",
+     "F2",
+     1,
+     12,
+     27
+    ],
+    [
+     "BC02",
+     "F2",
+     1,
+     4,
+     38.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     31,
+     1100,
+     10
+    ],
+    [
+     "EEEE",
+     "F2",
+     16,
+     131,
+     9
+    ],
+    [
+     "EEEM",
+     "F2",
+     6,
+     174,
+     21
+    ],
+    [
+     "PPPP",
+     "F2",
+     2,
+     70,
+     68
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/11/Bollettino_TotaleNomine-15.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 8,
+   "gruppi": 7,
+   "gps": [
+    [
+     "A011",
+     "F2",
+     1,
+     221,
+     45
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     786,
+     44
+    ],
+    [
+     "AM2C",
+     "F2",
+     1,
+     189,
+     25
+    ],
+    [
+     "AS2A",
+     "F2",
+     1,
+     136,
+     22
+    ],
+    [
+     "AS2B",
+     "F2",
+     1,
+     420,
+     32
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     21,
+     60.5
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/Bollettino_TotaleNomine-turno-12.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 20,
+   "gruppi": 5,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     10,
+     2607,
+     39
+    ],
+    [
+     "ADSS",
+     "F1",
+     7,
+     779,
+     45
+    ],
+    [
+     "AM30",
+     "F2",
+     1,
+     206,
+     41
+    ],
+    [
+     "AS2A",
+     "F2",
+     1,
+     78,
+     49
+    ],
+    [
+     "AS2B",
+     "F2",
+     1,
+     385,
+     34.5
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/Bollettino_TotaleNomine-9-turno_.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 4,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A037",
+     "F2",
+     1,
+     232,
+     44
+    ],
+    [
+     "A050",
+     "F2",
+     1,
+     333,
+     46.5
+    ],
+    [
+     "AS2B",
+     "F2",
+     1,
+     355,
+     38
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     32,
+     28
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005607.02-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005469.25-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005243.18-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005054.11-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0004895.05-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004747.29-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004645.23-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004556.19-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004438.12-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004358.05-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0004199.28-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0004057.21-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/decreto-nomina-GPS-2_R.0003928.15-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/m_pi.AOOUSPTV.REGISTRO-UFFICIALEU.0014078.01-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/decreto-nomina-GPS-1R.0003595.28-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/m_pi.AOOUSPTV.REGISTRO-UFFICIALEU.0014639.09-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003346.19-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005367.07-11-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0005168.28-10-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004942.17-10-2025.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": [
+  {
+   "grado": "AA",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__18082026.pdf",
+   "byte": 509365,
+   "formato": "altro"
+  },
+  {
+   "grado": "AA",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__18082026.pdf",
+   "byte": 233463,
+   "formato": "altro"
+  },
+  {
+   "grado": "EE",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__18082026.pdf",
+   "byte": 600768,
+   "formato": "altro"
+  },
+  {
+   "grado": "EE",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__18082026.pdf",
+   "byte": 271521,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__18082026.pdf",
+   "byte": 612535,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__18082026.pdf",
+   "byte": 498893,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__18082026.pdf",
+   "byte": 443605,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__18082026.pdf",
+   "byte": 1120747,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1-FASCIA__03082026.pdf",
+   "byte": 1478280,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2-FASCIA__03082026.pdf",
+   "byte": 2984739,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1-FASCIA__03082026.pdf",
+   "byte": 2867769,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2-FASCIA__03082026.pdf",
+   "byte": 10814748,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-1-FASCIA__14072026.pdf",
+   "byte": 1791621,
+   "formato": "altro"
+  },
+  {
+   "grado": "MM",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-2-FASCIA__14072026.pdf",
+   "byte": 5826591,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-1-FASCIA__14072026.pdf",
+   "byte": 3119653,
+   "formato": "altro"
+  },
+  {
+   "grado": "SS",
+   "fascia": 2,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-2-FASCIA__14072026.pdf",
+   "byte": 1959679,
+   "formato": "altro"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "provincia": "Alessandria",
+ "verificato": "2026-12-10T08:44:06.281Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/08/AL-Decreto-I-Turno_GPS-signed.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/AL-Decreto-XIX-Turno-GPS-signed.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

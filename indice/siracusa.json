@@ -1,0 +1,108 @@
+{
+ "provincia": "Siracusa",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/%7B%7Blinkdownload%7D%7D",
+   "tipo": "decreto-bollettino",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/download/1859/13758/13760/bollettino-1_totalenomine.xlsx",
+   "numero": 60,
+   "tipo": "bollettino",
+   "titolo": "Bollettino 1_TotaleNomine",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-3-a-s-2026-27/%7B%7Blinkdownload%7D%7D",
+   "tipo": "decreto-bollettino",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-3-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/download/1952/14256/14273/bollettino-3_totalenomine.xlsx",
+   "numero": 73,
+   "tipo": "bollettino",
+   "titolo": "Bollettino 3_TotaleNomine",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-3-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/%7B%7Blinkdownload%7D%7D",
+   "tipo": "decreto-bollettino",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/download/2096/15018/15020/bollettino-6_totalenomine.xlsx",
+   "numero": 20,
+   "tipo": "bollettino",
+   "titolo": "Bollettino 6_TotaleNomine",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-35/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-35/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-33/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-33/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-32/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-32/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

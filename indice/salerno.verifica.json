@@ -1,6 +1,6 @@
 {
  "provincia": "Salerno",
- "verificato": "2026-12-10T08:03:11.053Z",
+ "verificato": "2026-12-10T08:48:53.746Z",
  "bollettini": [
   {
    "numero": 1,
@@ -820,13 +820,27 @@
   },
   {
    "numero": 1,
+   "caricatoIl": "2026-08-31",
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/DECRETO+PUBBL.+1%C2%B0+BOLLETTINO.pdf/8f30e903-1a63-c925-bc57-4d890f9f71e9?version=1.0&t=1788186502682",
+   "vuoto": true
+  },
+  {
+   "numero": 1,
    "caricatoIl": "2026-09-04",
    "url": "https://www.mim.gov.it/documents/7673905/10323025/BOLLETTINO+RETTIFICHE+PRIVACY.pdf/1d65333f-829b-fc55-bcdc-cc60f27b9453?version=1.0&t=1788518050587",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 0,
-   "gruppi": 0,
-   "gps": []
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": "2026-09-09",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/decreto+nuova+rettifica+bollettino+A051.pdf/7a715600-0a54-fc5e-6d28-80a792e35827?version=1.0&t=1788949387477",
+   "vuoto": true
+  },
+  {
+   "numero": 2,
+   "caricatoIl": "2026-09-15",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/DECRETO+2+BOLLETTINO.pdf/a465a71c-83d6-82a9-6339-bc27fd20c97a?version=1.0&t=1789479563060",
+   "vuoto": true
   },
   {
    "numero": null,
@@ -1281,6 +1295,18 @@
    ]
   },
   {
+   "numero": 2,
+   "caricatoIl": "2026-09-18",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/decreto+rettifiche+2%C2%B0+bollettino.pdf/70d7d311-5acf-e518-e3a0-011c8d0f4b47?version=1.0&t=1789738940031",
+   "vuoto": true
+  },
+  {
+   "numero": 3,
+   "caricatoIl": "2026-09-28",
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/DECRETO+3%C2%B0+BOLLETTINO.pdf/31746ecb-df8e-236f-f040-873a7025014d?version=1.0&t=1790603246981",
+   "vuoto": true
+  },
+  {
    "numero": 3,
    "caricatoIl": "2026-09-28",
    "url": "https://www.mim.gov.it/documents/7673905/10936887/Bollettino_TotaleNomine_PRIVACY.pdf/9f711355-87c4-e4cd-cd4f-2d0e78c6656e?version=1.0&t=1790603291924",
@@ -1551,6 +1577,12 @@
    ]
   },
   {
+   "numero": 3,
+   "caricatoIl": "2026-09-30",
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/decreto+rettifiche+3%C2%B0+bollettino.pdf/cce90298-2354-dbe2-f5f4-8216ea7e20d4?version=1.0&t=1790776942936",
+   "vuoto": true
+  },
+  {
    "numero": 4,
    "caricatoIl": "2026-10-06",
    "url": "https://www.mim.gov.it/documents/7673905/11011788/4.+Bollettino_TotaleNomine+PRIVACY.pdf/d6931dad-0162-5d28-a853-6be67def8bbe?version=1.0&t=1791287196280",
@@ -1716,6 +1748,18 @@
    ]
   },
   {
+   "numero": 4,
+   "caricatoIl": "2026-10-06",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/DECRETO+PUBBLICAZIONE+4%C2%B0+BOLLETTINO.pdf/458f8d67-4b9d-071a-5a80-4f9f39535881?version=1.0&t=1791287195979",
+   "vuoto": true
+  },
+  {
+   "numero": 4,
+   "caricatoIl": "2026-10-08",
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/DECRETO+RETTIFICHE+4%C2%B0+BOLLETTINO+SUPPLENZE.pdf/cd9c9b84-ae51-69e8-0157-447c81f64aff?version=1.0&t=1791463257095",
+   "vuoto": true
+  },
+  {
    "numero": 5,
    "caricatoIl": "2026-10-13",
    "url": "https://www.mim.gov.it/documents/7673905/11011788/BOLLETTINO+TOTALE+NOMINA+PRIVACY.pdf/f9aa60d4-4770-a69f-4144-b1bc97bd31d1?version=1.0&t=1791896233486",
@@ -1818,6 +1862,12 @@
    ]
   },
   {
+   "numero": 5,
+   "caricatoIl": "2026-10-13",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/decreto+5%C2%B0+bollettino-signed.pdf/1e6c0406-4e46-594f-c3b4-c1da166c293e?version=1.0&t=1791896264800",
+   "vuoto": true
+  },
+  {
    "numero": 6,
    "caricatoIl": "2026-10-16",
    "url": "https://www.mim.gov.it/documents/7673905/10323025/sesto+bollettino+privacy.pdf/4ecc29f6-dd33-1a72-661c-0f5f960714be?version=1.0&t=1792147760755",
@@ -1878,6 +1928,12 @@
    ]
   },
   {
+   "numero": 6,
+   "caricatoIl": "2026-10-20",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/DECRETO+RETTIFICHE+ADEE+6%C2%B0+BOLLETTINO+SUPPLENZE.pdf/cc030a78-cc16-4dde-9f93-dfa812a4693c?version=1.0&t=1792486484824",
+   "vuoto": true
+  },
+  {
    "numero": 7,
    "caricatoIl": "2026-10-23",
    "url": "https://www.mim.gov.it/documents/7673905/10323025/settimo+bollettino+privacy.pdf/1f125be7-82d9-2813-786c-77a6476eb4e9?version=1.0&t=1792751016110",
@@ -1922,6 +1978,12 @@
      45
     ]
    ]
+  },
+  {
+   "numero": 7,
+   "caricatoIl": "2026-10-23",
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/DECRETO+SETTIMO+BOLLETTINO.pdf/fd356712-5fae-567f-d072-42c5a0367513?version=1.0&t=1792751016303",
+   "vuoto": true
   },
   {
    "numero": 8,
@@ -2040,6 +2102,12 @@
    ]
   },
   {
+   "numero": 8,
+   "caricatoIl": "2026-11-02",
+   "url": "https://www.mim.gov.it/documents/7673905/10323025/DECRETO+PUBBLICAZIONE+8%C2%B0+BOLLETTINO.pdf/c2551f17-eb6a-c32d-8b2c-55999fe46ac5?version=1.0&t=1793613444058",
+   "vuoto": true
+  },
+  {
    "numero": 9,
    "caricatoIl": "2026-11-12",
    "url": "https://www.mim.gov.it/documents/7673905/10936887/9.BOLLETTINO+PRIVACY.pdf/60e68ebe-5cff-9304-f91b-363e3be49756?version=1.0&t=1794495423289",
@@ -2156,6 +2224,12 @@
    ]
   },
   {
+   "numero": 9,
+   "caricatoIl": "2026-11-12",
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/DECRETO+PUBBLICAZIONE+9%C2%B0+BOLLETTINO+PROT.0028835.12-11-2026.pdf/9e54c3e4-bdf7-d113-ae77-6f930826961f?version=1.0&t=1794495386708",
+   "vuoto": true
+  },
+  {
    "numero": 10,
    "caricatoIl": "2026-11-19",
    "url": "https://www.mim.gov.it/documents/7673905/11011788/10.BOLLETTINO+PRIVACY.pdf/a05d4a0f-efdb-a1ae-3a55-94ad96acaab5?version=1.0&t=1795084505673",
@@ -2216,6 +2290,12 @@
    ]
   },
   {
+   "numero": 10,
+   "caricatoIl": "2026-11-19",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/Decreto+Pubblicazione+10%C2%B0+Bollettino+prot.+n.0029550.19-11-2026.pdf/694e36d3-0420-7546-c08d-be795b0ca9d1?version=1.0&t=1795084505432",
+   "vuoto": true
+  },
+  {
    "numero": 11,
    "caricatoIl": "2026-11-26",
    "url": "https://www.mim.gov.it/documents/7673905/0/11.BOLLETTINO+SUPPLENZE+PRIVACY.pdf/efaa496d-d3e1-4814-5a8f-de9f1ebb153a?version=1.0&t=1795686955891",
@@ -2269,6 +2349,12 @@
    ]
   },
   {
+   "numero": 11,
+   "caricatoIl": "2026-11-26",
+   "url": "https://www.mim.gov.it/documents/7673905/0/DECRETO+PUBBLICAZIONE+11%C2%B0+BOLLETTINO+PROT+N.0030439.26-11-2026.pdf/a01547f3-e66b-cdf0-b3a6-3c0c64806aab?version=1.0&t=1795686921113",
+   "vuoto": true
+  },
+  {
    "numero": 12,
    "caricatoIl": "2026-12-03",
    "url": "https://www.mim.gov.it/documents/7673905/11011788/12%C2%B0+bollettino+privacy.pdf/7b05d76a-4e7e-d44d-9e50-b607488aaa15?version=1.0&t=1796304298351",
@@ -2313,6 +2399,12 @@
      62
     ]
    ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": "2026-12-03",
+   "url": "https://www.mim.gov.it/documents/7673905/11011788/decreto+12%C2%B0+bollettino+supplenze.pdf/a8873fc7-49c8-aee8-cdeb-001fb5549e2f?version=1.0&t=1796304274470",
+   "vuoto": true
   }
  ],
  "graduatorie": [

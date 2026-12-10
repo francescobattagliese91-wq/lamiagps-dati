@@ -1,0 +1,130 @@
+{
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "pagine": [
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/DOC_disp.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/ATA/ATTR_POS_ECON/2024/PosEco.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GRADUATORIE/Doc_gae.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/GPS.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/ATA/gradIF/2026/perm2026.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/ATA/2009/DM75/DM75.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/ATA/TERZA_FASCIA/2024/ATA-terza_fascia2024-26.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2023/DISPONIBILITA",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/2022-23/DISPONIBILITA",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GRADUATORIE/2019-2022/DISPONIBILITA",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GRADUATORIE/2017-2020/Doc_grad_17_20.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GRADUATORIE/2014-2017/grad.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2011-14/grad.htm",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2010-11/DEF/grad.htm",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2009-10/provv/grad.htm",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/GPS2022_GRAD.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/GPS2022_td_2023_24.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/GPS2022_td_2022_23.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/GPS2020_GRAD.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/GPS2020_td_2021_22.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/GPS2020_td_2020_21.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/ATA/gradIF/2026/ATA-DISPONIBILITA",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/ATA/gradIF/2025/ATA-DISPONIBILITA",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/ATA/gradIF/2020/perm2020.htm",
+   "stato": 200,
+   "tipo": "text/html"
+  }
+ ]
+}

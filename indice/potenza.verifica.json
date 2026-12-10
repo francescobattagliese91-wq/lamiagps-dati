@@ -1,0 +1,194 @@
+{
+ "provincia": "Potenza",
+ "verificato": "2026-12-10T08:46:32.579Z",
+ "bollettini": [
+  {
+   "numero": 7,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/12/7_Bollettino-PRIVACY.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 7,
+   "gruppi": 6,
+   "gps": [
+    [
+     "A018",
+     "F1",
+     1,
+     41,
+     90
+    ],
+    [
+     "A041",
+     "F2",
+     1,
+     50,
+     26.5
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     21,
+     25
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     195,
+     101.5
+    ],
+    [
+     "AG56",
+     "F1",
+     1,
+     5,
+     72
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     256,
+     92.5
+    ]
+   ]
+  },
+  {
+   "numero": 6,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/11/6_Bollettino-PRIVACY.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 9,
+   "gruppi": 8,
+   "gps": [
+    [
+     "A040",
+     "F2",
+     1,
+     23,
+     19
+    ],
+    [
+     "A041",
+     "F2",
+     1,
+     49,
+     27
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     16,
+     31
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     59,
+     65
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     187,
+     103
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     45,
+     130
+    ]
+   ]
+  },
+  {
+   "numero": 5,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/11/5_Bollettino-PRIVACY.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 27,
+   "gruppi": 12,
+   "gps": [
+    [
+     "A027",
+     "F2",
+     1,
+     59,
+     21.5
+    ],
+    [
+     "A040",
+     "F2",
+     1,
+     20,
+     21.5
+    ],
+    [
+     "A041",
+     "F2",
+     2,
+     43,
+     29.5
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     14,
+     32
+    ],
+    [
+     "A046",
+     "F1",
+     2,
+     58,
+     66
+    ],
+    [
+     "A051",
+     "F2",
+     1,
+     49,
+     83
+    ],
+    [
+     "AAAA",
+     "F1",
+     1,
+     279,
+     78
+    ],
+    [
+     "ADSS",
+     "F1",
+     5,
+     185,
+     105
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     44,
+     131
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     540,
+     48
+    ]
+   ]
+  }
+ ],
+ "graduatorie": []
+}

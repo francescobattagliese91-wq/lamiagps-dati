@@ -1,0 +1,440 @@
+{
+ "provincia": "Parma",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Bollettino_TotaleNomine-2.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/30/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-28-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 28° turno a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/ReportDettDispScuola-4.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ReportDettDispScuola",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/30/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-28-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 28° turno a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Bollettino_Nomine.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Nomine",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/27/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-27-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 27° turno a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/ReportDettDispScuola-3.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ReportDettDispScuola",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/27/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-27-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 27° turno a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-AA-1-Fascia.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE AA - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-AA-2-Fascia.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE AA - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-1-Fascia.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE EE - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-2-Fascia.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE EE - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-MM-1-Fascia.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE MM - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-MM-2-Fascia.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE MM - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-SS-1-Fascia.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE SS - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-SS-2-Fascia.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE SS - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-INCROCIATA-MM-1-Fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA INCROCIATA MM - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-INCROCIATA-MM-2-Fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA INCROCIATA MM - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-INCROCIATA-SS-1-Fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA INCROCIATA SS - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-INCROCIATA-SS-2-Fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA INCROCIATA SS - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-Ed.-Motoria-1-Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE EE Ed. Motoria - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-Ed.-Motoria-2-Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE EE Ed. Motoria - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-PP-1-Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE PP - 1 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-PP-2-Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE PP - 2 Fascia",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/BOLLETTINO-NOMINE-ADAA-E-ADEE.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO NOMINE ADAA E ADEE",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/03/esiti-nomine-posti-di-sostegno-1-fascia-gps-per-infanzia-e-primaria/",
+   "titoloPagina": "Esiti nomine posti di sostegno 1^ fascia GPS per Infanzia e Primaria",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2024/11/BERNARDI-GIOVANNA-prot.8221-del-11-11-24.pdf",
+   "tipo": "altro-gps",
+   "titolo": "BERNARDI GIOVANNA prot.8221 del 11-11-24",
+   "pagina": "https://pr.istruzioneer.gov.it/2024/11/12/decreto-di-reinserimento-i-fascia-gps/",
+   "titoloPagina": "Decreto di reinserimento I fascia GPS",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011674.30-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0011674.30-11-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/30/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-28-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 28° turno a.s. 2026/27",
+   "data": "2026-11-30",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011626.27-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0011626.27-11-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/27/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-27-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 27° turno a.s. 2026/27",
+   "data": "2026-11-27",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011524.24-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0011524.24-11-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/24/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-26-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 26° turno a.s. 2026/27",
+   "data": "2026-11-24",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponibilita-turno-del-24-11-2026-.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno del 24-11-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/24/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-26-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 26° turno a.s. 2026/27",
+   "data": "2026-11-24",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-24-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esito turno del 24-11-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/11/24/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-26-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 26° turno a.s. 2026/27",
+   "data": "2026-11-24",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0007763.26-08-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0007763.26-08-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 3^ pubblicazione",
+   "data": "2026-08-26",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0007203.03-08-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0007203.03-08-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/08/03/esiti-nomine-posti-di-sostegno-1-fascia-gps-per-infanzia-e-primaria/",
+   "titoloPagina": "Esiti nomine posti di sostegno 1^ fascia GPS per Infanzia e Primaria",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0006558.15-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0006558.15-07-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/07/17/decreto-esclusione-gps-aa-ss-2026-2028-75/",
+   "titoloPagina": "Decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-07-15",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005755.23-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005755.23-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/23/avvio-procedimento-di-esclusione-gps-aa-ss-2026-2028-3/",
+   "titoloPagina": "Avvio procedimento di esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005754.23-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005754.23-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/23/avvio-procedimento-di-esclusione-gps-aa-ss-2026-2028-2/",
+   "titoloPagina": "Avvio procedimento di esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005748.23-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005748.23-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/23/avvio-procedimento-di-esclusione-gps-aa-ss-2026-2028/",
+   "titoloPagina": "Avvio procedimento di esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005784.23-06-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005784.23-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/23/rettifica-decreto-esclusione-gps-aa-ss-2026-2028/",
+   "titoloPagina": "Rettifica decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005756.23-06-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005756.23-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/23/rettifica-decreto-esclusione-gps-aa-ss-2024-2026-3/",
+   "titoloPagina": "Rettifica decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005760.23-06-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005760.23-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/23/rettifica-decreto-esclusione-gps-aa-ss-2024-2026-2/",
+   "titoloPagina": "Rettifica decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-23",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005672.18-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005672.18-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/18/decreto-esclusione-gps-aa-ss-2026-2028-74/",
+   "titoloPagina": "Decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-18",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005664.18-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005664.18-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/18/decreto-esclusione-gps-aa-ss-2026-2028-73/",
+   "titoloPagina": "Decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-18",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005656.18-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005656.18-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/18/decreto-esclusione-gps-aa-ss-2026-2028-72/",
+   "titoloPagina": "Decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-18",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005655.18-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005655.18-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/18/decreto-esclusione-gps-aa-ss-2026-2028-71/",
+   "titoloPagina": "Decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-18",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005654.18-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005654.18-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/18/decreto-esclusione-gps-aa-ss-2026-2028-70/",
+   "titoloPagina": "Decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-18",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/06/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005652.18-06-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0005652.18-06-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/06/18/decreto-esclusione-gps-aa-ss-2026-2028-69/",
+   "titoloPagina": "Decreto esclusione GPS aa.ss. 2026-2028",
+   "data": "2026-06-18",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/05/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0004204.16-05-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0004204.16-05-2025",
+   "pagina": "https://pr.istruzioneer.gov.it/2025/05/29/decreto-di-reinserimento-ii-fascia-gps/",
+   "titoloPagina": "Decreto di reinserimento II fascia GPS",
+   "data": "2025-05-16",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2024/11/VARANI-GIANPAOLO-prot.0008222.11-11-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "VARANI GIANPAOLO prot.0008222.11-11-2024",
+   "pagina": "https://pr.istruzioneer.gov.it/2024/11/12/decreto-di-reinserimento-i-fascia-gps/",
+   "titoloPagina": "Decreto di reinserimento I fascia GPS",
+   "data": "2024-11-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2024/11/FRONTERA-GRAZIELLA-prot.0008223.11-11-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "FRONTERA GRAZIELLA prot.0008223.11-11-2024",
+   "pagina": "https://pr.istruzioneer.gov.it/2024/11/12/decreto-di-reinserimento-i-fascia-gps/",
+   "titoloPagina": "Decreto di reinserimento I fascia GPS",
+   "data": "2024-11-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2022/01/DECRETO-REINSERIMENTO-I-FASCIA-AGG-.0000305.20-01-2022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO REINSERIMENTO I FASCIA AGG .0000305.20-01-2022",
+   "pagina": "https://pr.istruzioneer.gov.it/2022/01/20/decreto-di-reinserimento-i-fascia-aggiuntiva-gps/",
+   "titoloPagina": "Decreto di reinserimento I fascia aggiuntiva GPS",
+   "data": "2022-01-20",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

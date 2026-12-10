@@ -1,0 +1,385 @@
+{
+ "provincia": "Avellino",
+ "verificato": "2026-12-10T08:44:09.818Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/09/ELENCO-RETTIFICHE-15-SETTEMBRE-signed.pdf",
+   "dubbie": 13,
+   "data": null,
+   "nomine": 43,
+   "gruppi": 20,
+   "gps": [
+    [
+     "A011",
+     "F1",
+     2,
+     19,
+     68
+    ],
+    [
+     "A014",
+     "F1",
+     1,
+     57,
+     79
+    ],
+    [
+     "A021",
+     "F2",
+     1,
+     1,
+     178
+    ],
+    [
+     "A026",
+     "F1",
+     1,
+     3,
+     164
+    ],
+    [
+     "A028",
+     "F1",
+     6,
+     22,
+     145
+    ],
+    [
+     "A060",
+     "F1",
+     4,
+     17,
+     89
+    ],
+    [
+     "A064",
+     "F1",
+     2,
+     61,
+     174
+    ],
+    [
+     "A064",
+     "F2",
+     6,
+     17,
+     36
+    ],
+    [
+     "AB56",
+     "F1",
+     1,
+     2,
+     null
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     284,
+     110
+    ],
+    [
+     "ADEE",
+     "F2",
+     1,
+     5,
+     48
+    ],
+    [
+     "ADSS",
+     "F1",
+     5,
+     357,
+     92
+    ],
+    [
+     "AM12",
+     "F1",
+     2,
+     97,
+     150
+    ],
+    [
+     "AM2B",
+     "F1",
+     3,
+     45,
+     143
+    ],
+    [
+     "B003",
+     "F1",
+     1,
+     45,
+     121
+    ],
+    [
+     "EEEM",
+     "F1",
+     2,
+     50,
+     119
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     18,
+     76
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/11/Disponibilita-sesto-Turno-di-Nomina.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/11/SESTO-TURNO-DI-NOMINA-27NOV26-signed.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 25,
+   "gruppi": 17,
+   "gps": [
+    [
+     "A019",
+     "F1",
+     1,
+     49,
+     110
+    ],
+    [
+     "A031",
+     "F1",
+     1,
+     44,
+     87.5
+    ],
+    [
+     "A040",
+     "F2",
+     1,
+     60,
+     97.5
+    ],
+    [
+     "A052",
+     "F2",
+     1,
+     9,
+     85
+    ],
+    [
+     "ADAA",
+     "F1",
+     1,
+     138,
+     96
+    ],
+    [
+     "ADAA",
+     "F2",
+     1,
+     26,
+     65
+    ],
+    [
+     "ADEE",
+     "F1",
+     8,
+     388,
+     48
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     162,
+     131
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     224,
+     114
+    ],
+    [
+     "AM01",
+     "F1",
+     1,
+     156,
+     131
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     44,
+     82
+    ],
+    [
+     "AM55",
+     "F1",
+     1,
+     90,
+     121
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     3,
+     90
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     49,
+     65
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/11/Disponibilita-quinto-turno-signed.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/11/QUINTO-TURNO-DI-NOMINA-GPS-17NOV26-signed.pdf",
+   "dubbie": 1,
+   "data": null,
+   "nomine": 32,
+   "gruppi": 15,
+   "gps": [
+    [
+     "A019",
+     "F1",
+     1,
+     44,
+     116
+    ],
+    [
+     "A031",
+     "F1",
+     1,
+     41,
+     95
+    ],
+    [
+     "A040",
+     "F2",
+     1,
+     17,
+     131.5
+    ],
+    [
+     "A052",
+     "F2",
+     1,
+     6,
+     93
+    ],
+    [
+     "ADAA",
+     "F1",
+     2,
+     451,
+     69
+    ],
+    [
+     "ADAA",
+     "F2",
+     2,
+     22,
+     67.5
+    ],
+    [
+     "ADEE",
+     "F1",
+     10,
+     369,
+     52.5
+    ],
+    [
+     "ADEE",
+     "F2",
+     1,
+     866,
+     18
+    ],
+    [
+     "ADMM",
+     "F1",
+     4,
+     213,
+     117
+    ],
+    [
+     "ADSS",
+     "F1",
+     4,
+     215,
+     116.5
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     2,
+     123
+    ],
+    [
+     "B019",
+     "F1",
+     1,
+     46,
+     76
+    ],
+    [
+     "B020",
+     "F1",
+     1,
+     5,
+     115.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     5,
+     75
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/11/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0014282.27-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/11/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0013870.18-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://atavellino.it/wp-content/uploads/2026/09/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0011249.16-09-2026.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

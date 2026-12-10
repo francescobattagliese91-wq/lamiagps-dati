@@ -1,0 +1,641 @@
+{
+ "provincia": "Bari",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Bollettino-Nomine-Turno-II_Firmato-1.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno II_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/DISPONIBILITA-DI-OGNI-ORDINE-E-GRADO_Firmato-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; DI OGNI ORDINE E GRADO_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Posti-orario-di-ogni-ordine-e-grado_Firmato-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti orario di ogni ordine e grado_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Bollettino-Truno-IV_Firmato.pdf",
+   "numero": 9,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino Truno IV_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno IV",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/DISPONIBILITA-TUTTI-I-GRADI_Firmato3.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; TUTTI I GRADI_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno IV",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/PROSPETTO-POSTI-ORARIO_Firmato2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PROSPETTO POSTI ORARIO_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno IV",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XX_Firmato.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno XX_Firmato",
+   "pagina": "https://www.uspbari.it/",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XIX_Firmato.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno XIX_Firmato",
+   "pagina": "https://www.uspbari.it/",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XVIII_Firmato.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno XVIII_Firmato",
+   "pagina": "https://www.uspbari.it/",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Graduatoria-Provinciale-AT-11.08.26-PUBBLICAZIONE.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale AT 11.08.26 PUBBLICAZIONE",
+   "pagina": "https://www.uspbari.it/usp/tag/graduatorie-permanenti",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Graduatoria-Provinciale-CS-11.08.26-PUBBLICAZIONE.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale CS 11.08.26 PUBBLICAZIONE",
+   "pagina": "https://www.uspbari.it/usp/tag/graduatorie-permanenti",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-Provinciale-AA_DEF-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale AA_DEF (1)",
+   "pagina": "https://www.uspbari.it/usp/tag/rettifica",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeAT_DEF-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria ProvincialeAT_DEF (1)",
+   "pagina": "https://www.uspbari.it/usp/tag/rettifica",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeCO_DEF-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria ProvincialeCO_DEF (1)",
+   "pagina": "https://www.uspbari.it/usp/tag/rettifica",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeCS_DEF-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria ProvincialeCS_DEF (1)",
+   "pagina": "https://www.uspbari.it/usp/tag/rettifica",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeGA_DEF-1_Firmato.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria ProvincialeGA_DEF (1)_",
+   "pagina": "https://www.uspbari.it/usp/tag/rettifica",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeOA_DEF-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria ProvincialeOA_DEF (1)",
+   "pagina": "https://www.uspbari.it/usp/tag/rettifica",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-Turno-XX_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità Turno XX_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xx.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XX",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-turno-XIX_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XIX_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xix.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XIX",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-turno-XVIII_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XVIII_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xviii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XVIII",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2023/07/G2-17-07-23-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie",
+   "pagina": "https://www.uspbari.it/usp/category/graduatorie-permanenti/page/2",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Infanzia-posto-comune-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Infanzia &#8211; posto comune",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Infanzia-posto-sostegno-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Infanzia &#8211; posto sostegno",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Primaria-posto-comune-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Primaria &#8211; posto comune",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Primaria-posto-sostegno-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Primaria &#8211; posto sostegno",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Primaria-lingua-inglese-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Primaria &#8211; lingua inglese",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Personale-educativo-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Personale educativo",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/I-Grado-posto-comune-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "I Grado &#8211; posto comune",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/I-Grado-posto-sostegno.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "I Grado &#8211; posto sostegno",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/II-Grado-posto-comune-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "II Grado &#8211; posto comune",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/II-Grado-posto-sostegno-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "II Grado &#8211; posto sostegno",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2024/03/G2-02-03-24.zip",
+   "tipo": "altro-gps",
+   "titolo": "Allegati",
+   "pagina": "https://www.uspbari.it/usp/aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-ed-educativo-valevoli-per-gli-anni-scolastici-2024.html",
+   "titoloPagina": "Aggiornamento delle graduatorie ad esaurimento del personale docente ed educativo e delle graduatorie di istituto di I fascia del personale docente ed educativo, valevoli per gli anni scolastici 2024/2025 e 2025/26.",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/DISPONIBILITA-TUTTI-I-GRADI-TURNO-VI_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA TUTTI I GRADI TURNO VI_Firmato",
+   "pagina": "https://www.uspbari.it/usp/pubblicazione-delle-disponibilita-relative-a-tutti-i-gradi-di-istruzione-finalizzate-allindividuazione-dei-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-d-2.html",
+   "titoloPagina": "Pubblicazione delle disponibilità relative a tutti i gradi di istruzione finalizzate all&#8217;individuazione dei destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a.s. 2026/2027. Turno VI",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-37882-del-09-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 37882 del 09-12-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xx.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XX",
+   "data": "2026-12-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-37492-del-02-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 37492 del 02-12-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xix.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XIX",
+   "data": "2026-12-02",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-37258-del-01-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 37258 del 01-12-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xviii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XVIII",
+   "data": "2026-12-01",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064966.11-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU prot. n. 64966 del 11-11-2026",
+   "pagina": "https://www.uspbari.it/usp/prot-64966-dell11-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-am2a-lingue-e-culture-straniere-nellistruzione-secondaria-di-i-grado-francese-integrazione-della-graduatoria-d.html",
+   "titoloPagina": "PROT. 64966 DELL&#8217;11.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AM2A &#8211; Lingue e culture straniere nell&#8217;istruzione secondaria di I grado (FRANCESE). INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-8.zip",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/prot-64966-dell11-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-am2a-lingue-e-culture-straniere-nellistruzione-secondaria-di-i-grado-francese-integrazione-della-graduatoria-d.html",
+   "titoloPagina": "PROT. 64966 DELL&#8217;11.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AM2A &#8211; Lingue e culture straniere nell&#8217;istruzione secondaria di I grado (FRANCESE). INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064980.11-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU prot. n. 64980 del 11-11-2026",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-n-64980-dell11-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-am48-ex-a049-scienze-motorie-e-sportive-nellistruzione-secondaria-di-i-grado-integrazione-della-graduato.html",
+   "titoloPagina": "DDG PROT. N. 64980 DELL&#8217;11.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AM48 (ex A049) SCIENZE MOTORIE E SPORTIVE NELL&#8217;ISTRUZIONE SECONDARIA DI I GRADO &#8211; INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-9.zip",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-n-64980-dell11-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-am48-ex-a049-scienze-motorie-e-sportive-nellistruzione-secondaria-di-i-grado-integrazione-della-graduato.html",
+   "titoloPagina": "DDG PROT. N. 64980 DELL&#8217;11.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AM48 (ex A049) SCIENZE MOTORIE E SPORTIVE NELL&#8217;ISTRUZIONE SECONDARIA DI I GRADO &#8211; INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-11",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064548.09-11-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU prot. 64548 del 09-11-2026",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-n-64548-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-admm-sostegno-nella-scuola-secondaria-di-i-grado-integrazione-della-graduatoria-di-merito-per-surroga-regi.html",
+   "titoloPagina": "DDG PROT. N. 64548 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC ADMM &#8211; SOSTEGNO NELLA SCUOLA SECONDARIA DI I GRADO &#8211; INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-5.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-n-64548-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-admm-sostegno-nella-scuola-secondaria-di-i-grado-integrazione-della-graduatoria-di-merito-per-surroga-regi.html",
+   "titoloPagina": "DDG PROT. N. 64548 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC ADMM &#8211; SOSTEGNO NELLA SCUOLA SECONDARIA DI I GRADO &#8211; INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064534.09-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU prot. 64534 del 09-11-2026",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-n-64534-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-a060-tecnologia-nella-scuola-secondaria-di-i-grado-integrazione-della-graduatoria-di-merito-per-surroga-re.html",
+   "titoloPagina": "DDG PROT. N. 64534 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC A060 &#8211; TECNOLOGIA NELLA SCUOLA SECONDARIA DI I GRADO &#8211; INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-4.zip",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-n-64534-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-a060-tecnologia-nella-scuola-secondaria-di-i-grado-integrazione-della-graduatoria-di-merito-per-surroga-re.html",
+   "titoloPagina": "DDG PROT. N. 64534 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC A060 &#8211; TECNOLOGIA NELLA SCUOLA SECONDARIA DI I GRADO &#8211; INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064462.09-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU Prot. 64462 del 09-11-2026",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-64462-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-as2a-lingue-e-culture-straniere-nellistruzione-secondaria-di-ii-grado-francese-integrazione-della-graduatori.html",
+   "titoloPagina": "DDG PROT. 64462 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AS2A &#8211; Lingue e culture straniere nell&#8217;istruzione secondaria di II grado (FRANCESE). INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-3.zip",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-64462-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-as2a-lingue-e-culture-straniere-nellistruzione-secondaria-di-ii-grado-francese-integrazione-della-graduatori.html",
+   "titoloPagina": "DDG PROT. 64462 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AS2A &#8211; Lingue e culture straniere nell&#8217;istruzione secondaria di II grado (FRANCESE). INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064455.09-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU prot. 64455 del 09-11-2026",
+   "pagina": "https://www.uspbari.it/usp/prot-64455-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-as2b-lingue-e-culture-straniere-nellistruzione-secondaria-di-ii-grado-inglese-integrazione-della-graduatoria-di.html",
+   "titoloPagina": "PROT. 64455 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AS2B &#8211; Lingue e culture straniere nell&#8217;istruzione secondaria di II grado (INGLESE). INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/prot-64455-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-as2b-lingue-e-culture-straniere-nellistruzione-secondaria-di-ii-grado-inglese-integrazione-della-graduatoria-di.html",
+   "titoloPagina": "PROT. 64455 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AS2B &#8211; Lingue e culture straniere nell&#8217;istruzione secondaria di II grado (INGLESE). INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064442.09-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU prot. 64442 del 09-11-2026",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-64442-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-as12-discipline-letterarie-nellistruzione-secondaria-di-ii-grado-integrazione-della-graduatoria-di-meri.html",
+   "titoloPagina": "DDG PROT. 64442 DEL 09.11.2026 -D.D.G. n. 2939 del 09 ottobre 2025 – Concorso &#8211; CDC AS12 &#8211; Discipline letterarie nell&#8217;istruzione secondaria di II grado. INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-64442-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-as12-discipline-letterarie-nellistruzione-secondaria-di-ii-grado-integrazione-della-graduatoria-di-meri.html",
+   "titoloPagina": "DDG PROT. 64442 DEL 09.11.2026 -D.D.G. n. 2939 del 09 ottobre 2025 – Concorso &#8211; CDC AS12 &#8211; Discipline letterarie nell&#8217;istruzione secondaria di II grado. INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064574.09-11-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU prot. 64574 del 09-11-2026",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-64574-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-adss-sostegno-nella-scuola-secondaria-di-ii-grado-integrazione-della-graduatoria-di-merito-per-surroga-regione.html",
+   "titoloPagina": "DDG PROT. 64574 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC ADSS &#8211; SOSTEGNO NELLA SCUOLA SECONDARIA DI II GRADO. INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/allegati-6.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://www.uspbari.it/usp/ddg-prot-64574-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-adss-sostegno-nella-scuola-secondaria-di-ii-grado-integrazione-della-graduatoria-di-merito-per-surroga-regione.html",
+   "titoloPagina": "DDG PROT. 64574 DEL 09.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC ADSS &#8211; SOSTEGNO NELLA SCUOLA SECONDARIA DI II GRADO. INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
+   "data": "2026-11-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0030765.06-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPBA.REGISTRO UFFICIALE(U).0030765.06-10-2026",
+   "pagina": "https://www.uspbari.it/usp/pubblicazione-delle-disponibilita-relative-a-tutti-i-gradi-di-istruzione-finalizzate-allindividuazione-dei-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-d-2.html",
+   "titoloPagina": "Pubblicazione delle disponibilità relative a tutti i gradi di istruzione finalizzate all&#8217;individuazione dei destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a.s. 2026/2027. Turno VI",
+   "data": "2026-10-06",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-29452-del-24-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 29452 del 24-09-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno IV",
+   "data": "2026-09-24",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-27836-del-10-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 27836 del 10-09-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii-revoca-individuazioni.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II &#8211; revoca individuazioni",
+   "data": "2026-09-10",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0052610.10-09-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOODRPU.REGISTRO UFFICIALE(U).0052610.10-09-2026",
+   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-rettifica-as2b-foggia.html",
+   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA SEDE &#8211; ESITI FASE 2 &#8211; RETTIFICA AS2B &#8211; FOGGIA.",
+   "data": "2026-09-10",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-27679-del-09-09-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 27679 del 09-09-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II",
+   "data": "2026-09-09",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0021330.10-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 21330 del 10/07/2026",
+   "pagina": "https://www.uspbari.it/usp/graduatorie-ad-esaurimento-gae-della-provincia-di-bari-ogni-ordine-e-grado-biennio-20262028-pubblicazione-delle-graduatorie-definitive-integrazione.html",
+   "titoloPagina": "Graduatorie ad esaurimento (GAE) della Provincia di Bari – ogni ordine e grado – biennio 2026/2028 – Pubblicazione delle graduatorie definitive &#8211; integrazione",
+   "data": "2026-07-10",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/01/R4-12-1-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota della Regione Autonoma della Valle d&#8217;Aosta",
+   "pagina": "https://www.uspbari.it/usp/aggiornamento-per-la-regione-valle-daosta-delle-graduatorie-ad-esaurimento-anni-scolastici-20262027-e-20272028.html",
+   "titoloPagina": "Aggiornamento per la Regione Valle d’Aosta delle graduatorie ad esaurimento – anni scolastici 2026/2027 e 2027/2028",
+   "data": "2026-01-12",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/04/D1-22-04-25.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Prot. 10101 del 22/04/2025",
+   "pagina": "https://www.uspbari.it/usp/d-m-n-12-del-28-gennaio-2025-procedure-di-scioglimento-delle-riserve-e-di-inserimento-del-titolo-di-specializzazione-sul-sostegno-degli-aspiranti-presenti-nelle-graduatorie-regionali-ad-esauriment.html",
+   "titoloPagina": "D.M. n. 12 del 28 gennaio 2025 &#8211; Procedure di scioglimento delle riserve e di inserimento del titolo di specializzazione sul sostegno degli aspiranti presenti nelle graduatorie regionali ad esaurimento del personale docente per l&#8217;anno scolastico 2025/2026 &#8211; Modalità di presentazion",
+   "data": "2025-04-22",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2024/08/R2-2-8-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria provvisoria tutti i profili Provincia di Bari",
+   "pagina": "https://www.uspbari.it/usp/category/graduatorie-permanenti",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": "2024-08-02",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2024/08/R3-2-8-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria provvisoria tutti i profili Provincia di Barletta-Andria-Trani",
+   "pagina": "https://www.uspbari.it/usp/category/graduatorie-permanenti",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": "2024-08-02",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2024/08/R4-2-8-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto di esclusione candidati graduatoria 24 mesi Bari",
+   "pagina": "https://www.uspbari.it/usp/category/graduatorie-permanenti",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": "2024-08-02",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2024/08/R5-2-8-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto di esclusione candidati graduatoria 24 mesi BAT",
+   "pagina": "https://www.uspbari.it/usp/category/graduatorie-permanenti",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": "2024-08-02",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2024/03/G1-02-03-24.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOODRPU n. 11466 del 01/03/2024",
+   "pagina": "https://www.uspbari.it/usp/aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-ed-educativo-valevoli-per-gli-anni-scolastici-2024.html",
+   "titoloPagina": "Aggiornamento delle graduatorie ad esaurimento del personale docente ed educativo e delle graduatorie di istituto di I fascia del personale docente ed educativo, valevoli per gli anni scolastici 2024/2025 e 2025/26.",
+   "data": "2024-03-01",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2023/07/G1-22-07-23.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 22554 del 22/07/2023",
+   "pagina": "https://www.uspbari.it/usp/avvio-del-procedimento-di-depennamento-dalle-graduatorie-ad-esaurimento-gae-per-mancanza-del-titolo-di-accesso-2.html",
+   "titoloPagina": "Avvio del procedimento di depennamento dalle Graduatorie ad Esaurimento (GAE) per mancanza del titolo di accesso",
+   "data": "2023-07-22",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2023/07/G11-21-07-23.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 22532 del 21/07/2023",
+   "pagina": "https://www.uspbari.it/usp/avvio-del-procedimento-di-depennamento-dalle-graduatorie-ad-esaurimento-gae-per-mancanza-del-titolo-di-accesso.html",
+   "titoloPagina": "Avvio del procedimento di depennamento dalle Graduatorie ad Esaurimento (GAE) per mancanza del titolo di accesso",
+   "data": "2023-07-21",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2020/11/G1-25-11-20.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso AOOUSPBA n. 30558 del 22/11/2020",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II",
+   "data": "2020-11-22",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2012/11/1-22-11-2018.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Verbale dell’assemblea del personale del 21/11/2018",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II",
+   "data": "2018-11-21",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

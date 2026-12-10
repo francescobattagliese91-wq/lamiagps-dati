@@ -1,0 +1,350 @@
+{
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "pagine": [
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-primo-bollettino-incarichi-docenti.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/graduatorie-ad-esaurimento",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/graduatorie-ad-esaurimento-coda",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/graduatorie-ata",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/graduatorie-concorsi",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/gps",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/tag/graduatorie",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/tag/nomine-td",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/integrazione-gps-2026-27-bollettino-della-continuita-didattica-posto-sostegno.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/personale-a-t-a-decreto-di-nomina-per-il-conferimento-degli-incarichi-a-tempo-indeterminato-a-s-2026-2027-assegnazioni-sedi.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-adss.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-adss-gps.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-revoche-e-rettifiche-nomine-gps.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-aaaa.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/15-bollettino-gps-del-02-12-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/nomine/nomine-td",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/disponibilita-15-bollettino-gps-del-02-12-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/nomine-personale-docente-14-bollettino-gps-25-11-26.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/page/2",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-provinciali-ad-esaurimento-gae-definitive-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2026-27-e-2027-28.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-inserimento-aggiornamento-sedi-ai-fini-dellinclusione-nelle-graduatorie-distituto-di-prima-fasciagae.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-rettifica-punteggio-g-a-e-personale-educativo.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/g-a-e-provvisorie-2026-2028-si-comunica-che-non-risultano-candidati-inseriti-nelle-gae-per-il-sostegno-nella-scuola-primaria-per-il-sostegno-nella-scuola-secondaria-di-primo-grado-nonche.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-ministeriale-n-247-del-10-dicembre-2025-aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-d.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/interpello-finalizzato-ad-individuare-candidati-a-cui-assegnare-supplenze-di-scuola-primaria-posto-comune-e-o-sostegno-a-s-2025-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/riscontro-cumulativo-diffide-reclami-accessi-agli-atti-esiti-continuita-didattica-sul-sostegno-esiti-nomine-bollettini-gps-a-s-2025-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-ad-esaurimento-15.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/graduatorie-ad-esaurimento/page/2",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/gradutorie-provinciali-ad-esaurimento-graduatorie-esaurite-a-s-201415-integrazione-4.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/gradutorie-provinciali-ad-esaurimento-graduatorie-esaurite-a-s-201415-integrazione.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/riassuntivo-nomine-a-s-200910-e-201011.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/nomine",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/nomine/nomine-ti",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/esecuzione-delle-ordinanze-del-t-a-r-del-lazio-rettifica.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-ad-esaurimento-a-s-201011.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-rettifica-della-graduatoria-pev-ata-profilo-collaboratore-scolastico.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/rettifica-graduatoria-permanente-provinciale-definitiva-ata-a-s-2026-27-profilo-assistente-amministrativo.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/disponibilita-incarichi-a-td-personale-ata-operazioni-dell11-settembre-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/personale-ata-a-s-2026-27-avviso-di-pubblicazione-su-sito-web-istituzioni-scolastiche-graduatorie-iii-fascia-triennio-2024-2027-termine-unico-per-la-provincia-di-frosinone.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/calendario-di-convocazione-aspiranti-alla-stipula-di-contratti-di-lavoro-a-tempo-determinato-per-la-s-2026-2027-per-i-profili-del-personale-a-t-a-11-09-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/ripubblicazione-posti-disponibili-collaboratore-scolastico-incarichi-a-t-d-3-4-settembre-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/tag/nomine-ti",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-definitive-utilizzazioni-e-assegnazioni-provvisorie-personale-ata-a-s-2026-27.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/graduatorie-ata/page/2",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/integrazione-elenchi-aggiuntivi-sostegno-degli-aspiranti-inclusi-nelle-graduatorie-di-merito-dei-concorsi-per-titoli-ed-esami-termine-di-presentazione-dei-titoli-di-specializzazione.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-aggiuntive-di-sostegno.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-reinserimento-gps-adaa.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-revoca-incarico-gps-as-2026-2027.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-classe-adaa-e-revoca-incarico.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/gps/page/2",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-admm-adss-e-revoca-incarico-gps-admm.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/tag/graduatorie/page/2",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decimo-decreto-di-rettifica-nomine-11-bollettino-del-03-11-26.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/disponibilita-11-bollettino-gps-del-03-11-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/9-decreto-di-rettifiche-e-revoche-nomine-gps-a-s-2026-2027.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/10-bollettino-di-nomine-gps-del-27-10-26.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/tag/gps",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/disponibilita-10-bollettino-gps-del-27-10-26.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/9-bollettino-gps-del-21-10-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-per-la-classe-di-concorso-adee-sostegno-scuola-primaria.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/tag/nomine",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/ottavo-bollettino-di-nomina-gps-del-14-10-2026.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/tag/nomine-td/page/2",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-bollettino-della-continuita-didattica-posto-sostegno.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/calendario-convocazione-nomine-a-tempo-determinato-personale-ata-a-s-2026-27.html",
+   "stato": 200,
+   "tipo": "text/html"
+  }
+ ]
+}

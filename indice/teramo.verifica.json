@@ -1,0 +1,1522 @@
+{
+ "provincia": "Teramo",
+ "verificato": "2026-12-10T08:49:09.951Z",
+ "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Bollettino-DEFINITIVO.pdf",
+   "dubbie": 0,
+   "data": "02/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "EEEE",
+     "F1",
+     1,
+     870,
+     50
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-4.pdf",
+   "dubbie": 0,
+   "data": "27/11/2026",
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADEE",
+     "F1",
+     1,
+     244,
+     83.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     850,
+     54
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-3.pdf",
+   "dubbie": 0,
+   "data": "25/11/2026",
+   "nomine": 5,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     488,
+     78
+    ],
+    [
+     "EEEE",
+     "F1",
+     2,
+     798,
+     66
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-1.pdf",
+   "dubbie": 0,
+   "data": "09/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADEE",
+     "F1",
+     1,
+     241,
+     84
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Dispositivo-INCARICHI-A-TEMPO-DETERMINATO-13-processo-personale-Docente-a.s.-2021-22.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Bollettino_TotaleNomine-DEFINITIVO-4.pdf",
+   "dubbie": 0,
+   "data": "23/11/2021",
+   "nomine": 17,
+   "gruppi": 8,
+   "gps": [
+    [
+     "A037",
+     "",
+     1,
+     99,
+     36
+    ],
+    [
+     "AAAA",
+     "",
+     2,
+     725,
+     21
+    ],
+    [
+     "B014",
+     "",
+     1,
+     32,
+     28.5
+    ],
+    [
+     "B015",
+     "",
+     1,
+     13,
+     31
+    ],
+    [
+     "EEEE",
+     "",
+     1,
+     665,
+     22
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/12/Bollettino_TotaleNomine-DEFINITIVO-16.pdf",
+   "dubbie": 0,
+   "data": "02/12/2021",
+   "nomine": 4,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A037",
+     "",
+     1,
+     116,
+     34
+    ],
+    [
+     "AAAA",
+     "",
+     1,
+     740,
+     20
+    ],
+    [
+     "B016",
+     "",
+     1,
+     43,
+     30
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Bollettino_TotaleNomine-DEFINITIVO-2.pdf",
+   "dubbie": 0,
+   "data": "15/11/2021",
+   "nomine": 29,
+   "gruppi": 4,
+   "gps": [
+    [
+     "EEEE",
+     "",
+     1,
+     662,
+     22
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO.pdf",
+   "dubbie": 0,
+   "data": "03/11/2026",
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADEE",
+     "F1",
+     2,
+     240,
+     84
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/10/Bollettino-DEFINITIVO-2.pdf",
+   "dubbie": 0,
+   "data": "29/10/2026",
+   "nomine": 7,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADEE",
+     "F1",
+     7,
+     320,
+     59
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/10/Bollettino-DEFINITIVO-1.pdf",
+   "dubbie": 0,
+   "data": "21/10/2026",
+   "nomine": 79,
+   "gruppi": 6,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     21,
+     197,
+     64
+    ],
+    [
+     "ADEE",
+     "F1",
+     25,
+     452,
+     86
+    ],
+    [
+     "ADEE",
+     "F2",
+     3,
+     42,
+     80
+    ],
+    [
+     "ADMM",
+     "F1",
+     13,
+     482,
+     47
+    ],
+    [
+     "ADSS",
+     "F1",
+     9,
+     482,
+     80
+    ]
+   ]
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Bollettino-DEFINITIVO-1.pdf",
+   "dubbie": 0,
+   "data": "29/09/2026",
+   "nomine": 4,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     471,
+     81
+    ],
+    [
+     "AM12",
+     "F1",
+     2,
+     29,
+     146
+    ],
+    [
+     "AS2B",
+     "F1",
+     1,
+     16,
+     154.5
+    ]
+   ]
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Bollettino-DEFINITIVO-.pdf",
+   "dubbie": 0,
+   "data": "16/09/2026",
+   "nomine": 12,
+   "gruppi": 10,
+   "gps": [
+    [
+     "A018",
+     "F1",
+     1,
+     110,
+     56
+    ],
+    [
+     "A027",
+     "F1",
+     2,
+     12,
+     82
+    ],
+    [
+     "A037",
+     "F1",
+     1,
+     10,
+     72
+    ],
+    [
+     "A050",
+     "F1",
+     1,
+     3,
+     169.5
+    ],
+    [
+     "A061",
+     "F2",
+     1,
+     6,
+     59
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     25,
+     132
+    ],
+    [
+     "AS2B",
+     "F1",
+     1,
+     9,
+     171.5
+    ],
+    [
+     "B023",
+     "F1",
+     1,
+     2,
+     55
+    ],
+    [
+     "EEEE",
+     "F1",
+     2,
+     643,
+     88
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     52,
+     28.5
+    ]
+   ]
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Bollettino-DEFINITIVO-totale.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 51,
+   "gruppi": 14,
+   "gps": [
+    [
+     "A010",
+     "F2",
+     1,
+     5,
+     88.5
+    ],
+    [
+     "A011",
+     "F1",
+     1,
+     10,
+     127
+    ],
+    [
+     "A037",
+     "F1",
+     1,
+     9,
+     86
+    ],
+    [
+     "A060",
+     "F1",
+     1,
+     53,
+     36.5
+    ],
+    [
+     "AAAA",
+     "F1",
+     7,
+     750,
+     63
+    ],
+    [
+     "ADEE",
+     "F1",
+     3,
+     485,
+     62
+    ],
+    [
+     "ADEE",
+     "F2",
+     2,
+     60,
+     64
+    ],
+    [
+     "ADMM",
+     "F1",
+     6,
+     465,
+     54
+    ],
+    [
+     "ADSS",
+     "F1",
+     11,
+     467,
+     83
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     21,
+     108
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     37,
+     94
+    ],
+    [
+     "EEEE",
+     "F1",
+     7,
+     522,
+     97.5
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     14,
+     107
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%C3%A0-Didattica-a.s.-2026-2027-1.pdf",
+   "dubbie": 0,
+   "data": "27/08/2026",
+   "nomine": 656,
+   "gruppi": 8,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     31,
+     209,
+     48
+    ],
+    [
+     "ADAA",
+     "F2",
+     1,
+     2,
+     117
+    ],
+    [
+     "ADEE",
+     "F1",
+     204,
+     494,
+     49
+    ],
+    [
+     "ADEE",
+     "F2",
+     22,
+     62,
+     57
+    ],
+    [
+     "ADMM",
+     "F1",
+     176,
+     467,
+     54
+    ],
+    [
+     "ADSS",
+     "F1",
+     201,
+     561,
+     55.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-disponibili-incarichi-AT-a.s.-2026.2027.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-disponibili-incarichi-AA-a.s.-2026.2027.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-disponibili-incarichi-altri-profili-a.s.2026.2027.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/posti-disponibili-incarichi-CS-a.s.-2026.2027.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/10/Bollettino-DEFINITIVO.pdf",
+   "dubbie": 0,
+   "data": "06/10/2026",
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "AM12",
+     "F1",
+     2,
+     63,
+     125
+    ]
+   ]
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Bollettino-DEFINITIVO.pdf",
+   "dubbie": 0,
+   "data": "22/09/2026",
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "A018",
+     "F1",
+     1,
+     112,
+     55
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     29,
+     128
+    ],
+    [
+     "AS2B",
+     "F1",
+     1,
+     10,
+     171
+    ]
+   ]
+  },
+  {
+   "numero": 1,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/01/Bollettino_TotaleNomine-DEFINITIVO.pdf",
+   "dubbie": 0,
+   "data": "08/01/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADEE",
+     "F2",
+     1,
+     898,
+     16
+    ]
+   ]
+  },
+  {
+   "numero": 1,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/01/Bollettino-TotaleNomine-DEFINITIVO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-4.pdf",
+   "dubbie": 0,
+   "data": "29/12/2025",
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADEE",
+     "F2",
+     1,
+     894,
+     17
+    ],
+    [
+     "AH56",
+     "F2",
+     1,
+     5,
+     25.5
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-3.pdf",
+   "dubbie": 0,
+   "data": "11/12/2025",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADEE",
+     "F2",
+     1,
+     889,
+     20
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-2.pdf",
+   "dubbie": 0,
+   "data": "09/12/2025",
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     600,
+     73
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     836,
+     10
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     104,
+     103
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-1.pdf",
+   "dubbie": 0,
+   "data": "05/12/2025",
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     559,
+     77
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     834,
+     10
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     102,
+     103.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Turno-di-SURROGA-MANUALE-3bis-PRIMARIA-Rettifica.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/AVVISO-5.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/RUOLO-GAE-scuola-INFANZIA-privacy.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/RUOLO-GAE-scuola-PRIMARIA-privacy.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Bollettino_TotaleNomine-DEFINITIVO.pdf",
+   "dubbie": 0,
+   "data": "08/11/2021",
+   "nomine": 7,
+   "gruppi": 6,
+   "gps": [
+    [
+     "A022",
+     "",
+     1,
+     109,
+     47
+    ],
+    [
+     "A037",
+     "",
+     1,
+     94,
+     37
+    ],
+    [
+     "A049",
+     "",
+     1,
+     53,
+     38.5
+    ],
+    [
+     "AB25",
+     "",
+     1,
+     76,
+     45
+    ],
+    [
+     "EEEE",
+     "",
+     2,
+     643,
+     23
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Disponibilit%C3%A0-dopo-Immissioni-in-Ruolo-per-le-GPS-Scuola-Secondaria-di-I-grado.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": "28/09/2021",
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A018",
+     "",
+     1,
+     43,
+     43
+    ],
+    [
+     "A028",
+     "",
+     1,
+     134,
+     39.5
+    ],
+    [
+     "A034",
+     "",
+     1,
+     55,
+     34
+    ],
+    [
+     "AAAA",
+     "",
+     2,
+     692,
+     22.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Dispositivo-pubblicazione-esiti-turno-INS-n.-14-del-02.12.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-13-del-27.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-12-del-25.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/DISPONIBILITA-al-23.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-11-del-23.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-2.pdf",
+   "dubbie": 0,
+   "data": "23/11/2026",
+   "nomine": 18,
+   "gruppi": 5,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     3,
+     178,
+     82
+    ],
+    [
+     "ADEE",
+     "F1",
+     10,
+     237,
+     84.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     487,
+     78.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     2,
+     782,
+     68
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-10-del-9.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-9-del-03.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/10/Dispositivo-pubblicazione-esiti-turno-INS-n.-8-del-29.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/10/Dispositivo-pubblicazione-esiti-turno-INS-n.-7-del-21.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Dispositivo-pubblicazione-esiti-turno-INS-n.-5-del-29.9.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Dispositivo-pubblicazione-esiti-turno-INS-n.-3-del-16.9.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Dispositivo-pubblicazione-esiti-turno-INS-n.2-del-7.9.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/BOLLETTINO-DEFINITIVO.pdf",
+   "dubbie": 0,
+   "data": "28/08/2026",
+   "nomine": 715,
+   "gruppi": 77,
+   "gps": [
+    [
+     "A010",
+     "F1",
+     1,
+     2,
+     40
+    ],
+    [
+     "A011",
+     "F1",
+     3,
+     36,
+     65
+    ],
+    [
+     "A014",
+     "F2",
+     1,
+     5,
+     77
+    ],
+    [
+     "A015",
+     "F2",
+     1,
+     35,
+     75
+    ],
+    [
+     "A016",
+     "F2",
+     1,
+     14,
+     122
+    ],
+    [
+     "A018",
+     "F1",
+     3,
+     36,
+     109
+    ],
+    [
+     "A019",
+     "F1",
+     5,
+     7,
+     164.5
+    ],
+    [
+     "A020",
+     "F1",
+     1,
+     2,
+     104
+    ],
+    [
+     "A023",
+     "F1",
+     1,
+     6,
+     83
+    ],
+    [
+     "A023",
+     "F2",
+     1,
+     5,
+     118.5
+    ],
+    [
+     "A027",
+     "F1",
+     3,
+     10,
+     108
+    ],
+    [
+     "A028",
+     "F1",
+     2,
+     37,
+     113
+    ],
+    [
+     "A034",
+     "F1",
+     2,
+     8,
+     31
+    ],
+    [
+     "A034",
+     "F2",
+     1,
+     12,
+     113.5
+    ],
+    [
+     "A037",
+     "F1",
+     2,
+     8,
+     90
+    ],
+    [
+     "A040",
+     "F2",
+     2,
+     20,
+     42
+    ],
+    [
+     "A041",
+     "F1",
+     1,
+     5,
+     96
+    ],
+    [
+     "A041",
+     "F2",
+     1,
+     17,
+     57.5
+    ],
+    [
+     "A042",
+     "F1",
+     2,
+     8,
+     35
+    ],
+    [
+     "A044",
+     "F2",
+     1,
+     3,
+     74.5
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     45,
+     119
+    ],
+    [
+     "A050",
+     "F1",
+     2,
+     17,
+     118
+    ],
+    [
+     "A051",
+     "F1",
+     1,
+     3,
+     181.5
+    ],
+    [
+     "A053",
+     "F1",
+     1,
+     2,
+     104
+    ],
+    [
+     "A054",
+     "F1",
+     2,
+     11,
+     41
+    ],
+    [
+     "A057",
+     "F1",
+     2,
+     3,
+     145
+    ],
+    [
+     "A059",
+     "F1",
+     1,
+     1,
+     91.5
+    ],
+    [
+     "A060",
+     "F1",
+     2,
+     50,
+     38
+    ],
+    [
+     "A060",
+     "F2",
+     1,
+     111,
+     69.5
+    ],
+    [
+     "A061",
+     "F2",
+     1,
+     3,
+     93
+    ],
+    [
+     "A063",
+     "F1",
+     1,
+     2,
+     77.5
+    ],
+    [
+     "A065",
+     "F1",
+     1,
+     8,
+     82.5
+    ],
+    [
+     "AA56",
+     "F1",
+     1,
+     1,
+     123
+    ],
+    [
+     "AAAA",
+     "F1",
+     17,
+     563,
+     84
+    ],
+    [
+     "ADAA",
+     "F1",
+     54,
+     210,
+     47
+    ],
+    [
+     "ADEE",
+     "F1",
+     146,
+     493,
+     50.5
+    ],
+    [
+     "ADEE",
+     "F2",
+     14,
+     63,
+     56
+    ],
+    [
+     "ADMM",
+     "F1",
+     165,
+     526,
+     37
+    ],
+    [
+     "ADSS",
+     "F1",
+     132,
+     692,
+     36
+    ],
+    [
+     "AI56",
+     "F1",
+     1,
+     2,
+     46
+    ],
+    [
+     "AM01",
+     "F1",
+     1,
+     21,
+     123
+    ],
+    [
+     "AM12",
+     "F1",
+     3,
+     85,
+     112
+    ],
+    [
+     "AM2A",
+     "F1",
+     3,
+     22,
+     46.5
+    ],
+    [
+     "AM2C",
+     "F1",
+     1,
+     20,
+     94
+    ],
+    [
+     "AM48",
+     "F1",
+     1,
+     23,
+     115
+    ],
+    [
+     "AM55",
+     "F1",
+     1,
+     1,
+     81
+    ],
+    [
+     "AN55",
+     "F2",
+     1,
+     2,
+     52.5
+    ],
+    [
+     "AP55",
+     "F1",
+     1,
+     1,
+     133
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     30,
+     103
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     19,
+     139
+    ],
+    [
+     "AS2A",
+     "F1",
+     4,
+     21,
+     52
+    ],
+    [
+     "AS2B",
+     "F1",
+     2,
+     24,
+     136
+    ],
+    [
+     "AS2C",
+     "F1",
+     4,
+     21,
+     80
+    ],
+    [
+     "AS2D",
+     "F1",
+     3,
+     9,
+     121
+    ],
+    [
+     "AS48",
+     "F1",
+     3,
+     30,
+     102
+    ],
+    [
+     "B006",
+     "F1",
+     1,
+     2,
+     59.5
+    ],
+    [
+     "B006",
+     "F2",
+     1,
+     2,
+     81.5
+    ],
+    [
+     "B012",
+     "F1",
+     1,
+     2,
+     93
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     7,
+     59
+    ],
+    [
+     "B014",
+     "F1",
+     1,
+     4,
+     37
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     13,
+     68
+    ],
+    [
+     "B015",
+     "F1",
+     1,
+     1,
+     95
+    ],
+    [
+     "B017",
+     "F1",
+     2,
+     9,
+     49
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     7,
+     64.5
+    ],
+    [
+     "B019",
+     "F1",
+     2,
+     12,
+     66.5
+    ],
+    [
+     "B020",
+     "F1",
+     2,
+     11,
+     68
+    ],
+    [
+     "B021",
+     "F1",
+     1,
+     1,
+     161
+    ],
+    [
+     "BA02",
+     "F2",
+     1,
+     3,
+     38
+    ],
+    [
+     "BC02",
+     "F1",
+     1,
+     2,
+     114.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     30,
+     1003,
+     14
+    ],
+    [
+     "EEEM",
+     "F1",
+     1,
+     2,
+     30
+    ],
+    [
+     "EEEM",
+     "F2",
+     17,
+     42,
+     35
+    ],
+    [
+     "PPPP",
+     "F1",
+     2,
+     6,
+     29.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Dispositivo-pubblicazione-esiti-turno-ZERO-del-27.8.2026-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/DISPONIBILITA-INFANZIA-a.s.-2021-22-x-PUBBLICAZIONE-x-INCARICHI-ANNUALI-5-processo.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/Disponibilita_MEDIE-2021-22-dopo-la-quinta-informatizzazione.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/DIDPONIBILITA_SUPERIORI-5-processo.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

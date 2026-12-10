@@ -1,0 +1,249 @@
+{
+ "provincia": "Agrigento",
+ "verificato": "2026-12-10T08:44:04.036Z",
+ "bollettini": [
+  {
+   "numero": 24,
+   "caricatoIl": null,
+   "url": "https://ag.usr.sicilia.it/download/2198/20421/20424/bollettino-incarichi-a-t-d-da-gps_a_s_2026_2027.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 54,
+   "gruppi": 27,
+   "gps": [
+    [
+     "A014",
+     "F1",
+     1,
+     5,
+     33
+    ],
+    [
+     "A020",
+     "F1",
+     1,
+     8,
+     119
+    ],
+    [
+     "A023",
+     "F1",
+     1,
+     3,
+     83.5
+    ],
+    [
+     "A031",
+     "F1",
+     1,
+     5,
+     144
+    ],
+    [
+     "A034",
+     "F1",
+     4,
+     15,
+     36
+    ],
+    [
+     "A034",
+     "F2",
+     1,
+     75,
+     69
+    ],
+    [
+     "A041",
+     "F1",
+     1,
+     2,
+     197
+    ],
+    [
+     "A050",
+     "F1",
+     1,
+     40,
+     119
+    ],
+    [
+     "A054",
+     "F2",
+     1,
+     38,
+     100
+    ],
+    [
+     "AC55",
+     "F2",
+     1,
+     7,
+     46
+    ],
+    [
+     "AC56",
+     "F1",
+     1,
+     4,
+     105.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     12,
+     297,
+     125
+    ],
+    [
+     "ADSS",
+     "F1",
+     3,
+     437,
+     66
+    ],
+    [
+     "AG56",
+     "F1",
+     1,
+     1,
+     124
+    ],
+    [
+     "AM12",
+     "F1",
+     2,
+     273,
+     39
+    ],
+    [
+     "AM2B",
+     "F1",
+     2,
+     59,
+     98
+    ],
+    [
+     "AM48",
+     "F1",
+     2,
+     32,
+     119
+    ],
+    [
+     "AS2B",
+     "F1",
+     3,
+     20,
+     145.5
+    ],
+    [
+     "AS2C",
+     "F1",
+     1,
+     12,
+     56
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     27,
+     139
+    ],
+    [
+     "B006",
+     "F1",
+     1,
+     6,
+     105
+    ],
+    [
+     "B011",
+     "F1",
+     1,
+     2,
+     63.5
+    ],
+    [
+     "B016",
+     "F1",
+     1,
+     6,
+     136.5
+    ],
+    [
+     "B019",
+     "F1",
+     1,
+     11,
+     54
+    ],
+    [
+     "EEEM",
+     "F2",
+     4,
+     115,
+     39
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://ag.usr.sicilia.it/download/2428/22104/22108/bollettino-decimo-turno-nomine-gps-a_s_2026_2027.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     1,
+     170,
+     122
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ag.usr.sicilia.it/download/2428/22104/22109/prospetto-disponibilita-decimo-turno-nomine-gps-a_s_2026_2027.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ag.usr.sicilia.it/download/2416/21996/21998/esiti-nono-turno-di-nomina-gps-a_s_2026_2027.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     3,
+     164,
+     124
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     112,
+     187
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     181,
+     135
+    ]
+   ]
+  }
+ ],
+ "graduatorie": []
+}

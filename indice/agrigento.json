@@ -1,0 +1,127 @@
+{
+ "provincia": "Agrigento",
+ "aggiornato": "2026-12-10T08:33:24.534Z",
+ "documenti": [
+  {
+   "url": "https://ag.usr.sicilia.it/download/2198/20421/20424/bollettino-incarichi-a-t-d-da-gps_a_s_2026_2027.pdf",
+   "numero": 24,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino Incarichi a t.d. da GPS_A_S_2026_2027",
+   "pagina": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/nomine-a-tempo-determinato-da-gae-e-gps-continuita-didattica-su-posto-di-sostegno-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/nomine-a-tempo-determinato-da-gae-e-gps-continuita-didattica-su-posto-di-sostegno-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2428/22104/22108/bollettino-decimo-turno-nomine-gps-a_s_2026_2027.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Decimo Turno Nomine GPS A_S_2026_2027",
+   "pagina": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2428/22104/22109/prospetto-disponibilita-decimo-turno-nomine-gps-a_s_2026_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Prospetto disponibilità Decimo Turno Nomine GPS A_S_2026_2027",
+   "pagina": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2416/21996/21998/esiti-nono-turno-di-nomina-gps-a_s_2026_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esiti Nono Turno di Nomina GPS A_S_2026_2027",
+   "pagina": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2026-a-t-agrigento/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2026-a-t-agrigento/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2430/21119/22125/pdf_graduatoria_provvisoria_i-grado_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PDF_GRADUATORIA_PROVVISORIA_I GRADO_2027",
+   "pagina": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2026-a-t-agrigento/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2430/21119/22126/pdf_graduatoria_provvisoria_ii_grado_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PDF_GRADUATORIA_PROVVISORIA_II_GRADO_2027",
+   "pagina": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2026-a-t-agrigento/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2430/21119/22123/pdf_graduatoria_provvisoria_infanzia_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PDF_GRADUATORIA_PROVVISORIA_INFANZIA_2027",
+   "pagina": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2026-a-t-agrigento/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2430/21119/22122/pdf_graduatoria_provvisoria_primaria_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PDF_GRADUATORIA_PROVVISORIA_PRIMARIA_2027",
+   "pagina": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2026-a-t-agrigento/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/disponibilita-posti-comuni-e-di-sostegno-per-conferimento-incarichi-a-tempo-determinato-da-gps-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/disponibilita-posti-comuni-e-di-sostegno-per-conferimento-incarichi-a-tempo-determinato-da-gps-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  }
+ ]
+}

@@ -1,0 +1,1029 @@
+{
+ "provincia": "Padova",
+ "verificato": "2026-12-10T08:45:54.557Z",
+ "bollettini": [
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-I-turno-supplenze.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Quote-di-riserva-di-Legge.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Decreto-costituzione-Posti-orario-2026-27-signed.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/PostiOrario_SS_Padova-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/PostiOrario_MM_Padova-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/PostiOrario_EE_Padova1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/PostiOrario_AA_Padova-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Esito-individuazioni-fase-2-Turno-15-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Esito-individuazioni-fase-2-Turno-16.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XXII-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Posti-restituiti-XXII-turno-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XXI-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XX-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XIX-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XVIII-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XVII-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XVI-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-XV-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-delle-disponibilita-XIV-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-XIII-turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-XII-Turno-supplenze.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-XII-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-XII-Turno-20-10-26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     103,
+     76
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Posti-restituiti-XII-TURNO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-XI-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Posti-restituiti-XITurno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-X-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-IX-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-VIII-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-VII-Turno-supplenze-10-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Quadro-generale-delle-disponibilita-VII-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Posti-restituiti-VII-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-e-spezzoni-ord-restituiti-alle-scuole-per-esaurtimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-Orario-restituiti-alle-scuole-per-esaurtimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-2a-Restituzione-alle-scuole-di-posti-spezzoni-e-posti-orario-per-esaurimento-aspiranti-nominabili-da-GPS-Turno-II-signed.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Elenco-POSTI-restituiti-alle-scuole-capofila-allesito-del-II-Turno-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Elenco-POSTI-ORARIO-restituiti-alle-scuole-capofila-allesito-del-II-Turno-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-25-Conferimento-incarichi-di-supplenza-personale-docente-a.s.-2025-26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     402,
+     58.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-4.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-24-Conferimento-incarichi-di-supplenza-personale-docente-a.s.-2025-26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     3,
+     413,
+     51
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-23-Conferimento-incarichi-di-supplenza-personale-educativo-a.s.-2025-26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "PPPP",
+     "F2",
+     1,
+     270,
+     39.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-22-Conferimento-incarichi-di-supplenza-personale-docente-a.s.-2025-26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "AM30",
+     "F2",
+     1,
+     295,
+     30
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-21-Conferimento-incarichi-di-supplenza-personale-docente-a.s.-2025-26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     1,
+     3979,
+     30.5
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     115,
+     25
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-e-pubblicazione-Bollettino-XXII-Turno-supplenze-27.11.2026-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XXII-turno-GPS-27.11.2026-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A016",
+     "F2",
+     1,
+     110,
+     50
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     137,
+     47
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-e-pubblicazione-Bollettino-XXI-Turno-supplenze-24.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XXI-turno-GPS-24.11.2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A016",
+     "F2",
+     1,
+     27,
+     106
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     69,
+     20
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-e-pubblicazione-Bollettino-XX-Turno-supplenze-18.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XX-turno-GPS-18.11.2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AM30",
+     "F2",
+     1,
+     101,
+     50.5
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     61,
+     22
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-e-pubblicazione-Bollettino-XIX-Turno-supplenze-16.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XIX-turno-GPS-16.11.2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AM30",
+     "F2",
+     1,
+     94,
+     54
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     57,
+     23
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Posti-restituiti-allesito-del-XIX-turno-16.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-e-pubblicazione-Bollettino-XVIII-Turno-supplenze-09.11.2026-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XVIII-turno-9-11-2026-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 4,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A015",
+     "F2",
+     1,
+     63,
+     62.5
+    ],
+    [
+     "A045",
+     "F2",
+     1,
+     53,
+     70.5
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     67,
+     33
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     51,
+     24
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/POSTI-RESTITUITI-ALLESITO-DEL-XVIII-TURNO-09-11-2026-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-e-pubblicazione-Bollettino-XVII-Turno-supplenze-06.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XVII-turno-6.11.2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 4,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A015",
+     "F2",
+     1,
+     8,
+     121.5
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     111,
+     21
+    ],
+    [
+     "A045",
+     "F2",
+     1,
+     31,
+     94.5
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     40,
+     29.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/POSTI-RESTITUITI-ALLESITO-DEL-XVII-TURNO-06-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-e-pubblicazione-Bollettino-XVI-Turno-supplenze-04.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-XVI-turno-4.11.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-XV-Turno-supplenze-30.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-XV-turno-30.10.2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A018",
+     "F1",
+     1,
+     50,
+     100
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     481,
+     47
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     49,
+     71
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     30,
+     33
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-XIV-Turno-supplenze-27.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-XIV-turno-27.10.2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A026",
+     "F1",
+     1,
+     62,
+     48
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     479,
+     47
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     138,
+     102
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-XIII-Turno-supplenze-23.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-XIII-Turno-23-10-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 3,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     107,
+     71
+    ],
+    [
+     "ADSS",
+     "F1",
+     3,
+     480,
+     47
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Posti-restituiti-allesito-del-XIII-turno-di-nomina-GPS-23.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-XI-Turno-supplenze-16.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-XI-Turno-16-10-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A008",
+     "F2",
+     1,
+     95,
+     23
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     103,
+     85
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-X-Turno-supplenze-14.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-X-turno-14-10-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A008",
+     "F2",
+     1,
+     68,
+     34
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     101,
+     86
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-IX-Turno-supplenze-12.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-IX-turno-12-10-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "A008",
+     "F2",
+     1,
+     67,
+     34.5
+    ],
+    [
+     "A026",
+     "F2",
+     1,
+     128,
+     25.5
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     54,
+     108
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Decreto-approvazione-e-pubblicazione-Bollettino-VIII-Turno-supplenze-7.10.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-VIII-turno-07-10-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     1,
+     120,
+     27.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     477,
+     47
+    ],
+    [
+     "AM01",
+     "F2",
+     1,
+     187,
+     45
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino-VII-Turno-02-10-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "B003",
+     "F2",
+     1,
+     152,
+     21.5
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     24,
+     34.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-e-pubblicazione-Bollettino-VI-Turno-supplenze-30-9-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-VI-turno-supplenze-30-9-2026-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 13,
+   "gruppi": 10,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     1,
+     37,
+     82
+    ],
+    [
+     "A031",
+     "F2",
+     1,
+     180,
+     54.5
+    ],
+    [
+     "AAAA",
+     "F1",
+     1,
+     113,
+     265
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     474,
+     48
+    ],
+    [
+     "AM01",
+     "F2",
+     1,
+     125,
+     70
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     129,
+     95
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     120,
+     26.5
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     21,
+     38
+    ],
+    [
+     "PPPP",
+     "F2",
+     3,
+     228,
+     37.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Quadro-generale-delle-disponibilita-VI-Turno-30-9-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-restituiti-VI-Turno-30-9-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-3a-Restituzione-posti-per-esaurimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina-del-15-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Disponibilita-INFANZIA-I-turno-di-nomina-28-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Disponibilita-PRIMARIA-I-turno-di-nomina-28-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Disponibilita-sec-I-grado-I-turno-di-nomina-28-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Disponibilita-sec-II-grado-I-turno-di-nomina-28-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Disponibilita-Personale-Educativo-I-turno-di-nomina-28-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOODRVE.REGISTRO-UFFICIALEU.0026720.28-08-2026.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

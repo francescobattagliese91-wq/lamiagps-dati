@@ -1,0 +1,91 @@
+{
+ "provincia": "Caserta",
+ "verificato": "2026-12-10T08:45:02.239Z",
+ "bollettini": [
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-20261012.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-20261207.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-20261127.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-20261118.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/decreto-rettifiche-bollettini_PROTOCOLLATO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-20261109.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-20261021.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/decreto-rettifiche-bollettino-1-e-2_signed-PROTOCOLLATO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-20260921.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/secondo-decreto-rettifiche-bollettino-1_signed-PROTOCOLLATO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-Rettifiche-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-Rettifiche.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/decreto-bollettino-1_PROTOCOLLATO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine-20260831.pdf",
+   "vuoto": true
+  }
+ ],
+ "graduatorie": []
+}

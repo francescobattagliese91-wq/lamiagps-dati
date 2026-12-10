@@ -1,0 +1,135 @@
+{
+ "provincia": "Rieti",
+ "verificato": "2026-12-10T08:47:03.579Z",
+ "bollettini": [
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/11/Bollettino-nomine-TD-privacy-2.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     1,
+     217,
+     36
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     24,
+     46.5
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/11/Bollettino-nomine-TD-privacy-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 9,
+   "gruppi": 6,
+   "gps": [
+    [
+     "A034",
+     "F2",
+     1,
+     54,
+     12
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     123,
+     38
+    ],
+    [
+     "ADSS",
+     "F1",
+     4,
+     238,
+     72
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     22,
+     48.5
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/11/Bollettino-nomine-TD-privacy.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "A011",
+     "F1",
+     1,
+     5,
+     93
+    ],
+    [
+     "A034",
+     "F2",
+     1,
+     47,
+     24.5
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     21,
+     50
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/10/Bollettino-totaleNomine-privacy.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 4,
+   "gruppi": 3,
+   "gps": [
+    [
+     "A034",
+     "F2",
+     1,
+     42,
+     32
+    ],
+    [
+     "ADMM",
+     "F1",
+     2,
+     214,
+     36
+    ],
+    [
+     "AM2C",
+     "F2",
+     1,
+     29,
+     39.5
+    ]
+   ]
+  }
+ ],
+ "graduatorie": []
+}
