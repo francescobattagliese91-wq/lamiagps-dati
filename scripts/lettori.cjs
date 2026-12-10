@@ -86,8 +86,9 @@
       Object.keys(COL_GRAD).forEach(function (k) { idx[k] = H.findIndex(function (h) { return COL_GRAD[k].test(h); }); });
       var dati = righe.slice(iH + 1).filter(function (r) { return r && r[idx.cognome]; });
       var perClasse = {}, punteggi = {};
-      var mie = [];
+      var mie = [], tutte = [];
       dati.forEach(function (r) {
+        if (persona && persona.incroci) tutte.push([norm(r[idx.cognome]) + '|' + norm(r[idx.nome]), String(r[idx.classe] || '').trim().slice(0, 4), String(r[idx.fascia] || '').replace(/^F/, ''), numero(r[idx.posizione])]);
         var cl = String(r[idx.classe] || '').trim().slice(0, 4), f = String(r[idx.fascia] || '').replace(/^F/, '');
         var k = cl + '|' + f; perClasse[k] = (perClasse[k] || 0) + 1;
         (punteggi[k] = punteggi[k] || []).push([numero(r[idx.posizione]), numero(r[idx.punteggio])]);
@@ -96,7 +97,7 @@
             punteggio: numero(r[idx.punteggio]), riserva: idx.riserva >= 0 ? (r[idx.riserva] || '') : '' });
         }
       });
-      return { righeLette: dati.length, iscrittiPerClasse: perClasse, punteggi: punteggi, mie: mie };
+      return { righeLette: dati.length, iscrittiPerClasse: perClasse, punteggi: punteggi, mie: mie, tutte: persona && persona.incroci ? tutte : undefined };
     });
   }
 
@@ -264,7 +265,7 @@
   }
 
   function riassumi(righe, persona) {
-    var gruppi = {}, mie = [], date = {}, anonime = [];
+    var gruppi = {}, mie = [], date = {}, anonime = [], chiavi = [];
     righe.forEach(function (r) {
       var cl = /^([A-Z0-9]{4})\b/.exec(r.classe || ''); if (!cl) return;
       var k = cl[1] + '|' + (r.graduatoria || '') + '|' + (r.fascia || '');
@@ -276,11 +277,13 @@
       if (r.dataBollettino) date[r.dataBollettino] = true;
       // riga senza dati personali (niente nome, cognome, data di nascita)
       anonime.push([cl[1], r.graduatoria || '', r.fascia || '', pos, pt, r.scuola || '', r.denominazione || '', r.contratto || '', numero(r.ore), r.cattedra || '', r.posto || '']);
+      // solo per l'elaborazione sul server (incroci tra graduatorie): chiave del nome, mai salvata
+      if (persona && persona.incroci) chiavi.push(norm(r.cognome) + '|' + norm(r.nome));
       if (persona && stessaPersona(r.cognome, r.nome, persona) && (!persona.nascita || soloCifre(r.nascita) === soloCifre(persona.nascita))) {
         mie.push({ classe: cl[1], fascia: r.fascia, posizione: pos, scuola: r.scuola, denominazione: r.denominazione, contratto: r.contratto, ore: numero(r.ore), cattedra: r.cattedra });
       }
     });
-    return { nomineLette: righe.length, gruppi: Object.keys(gruppi).sort().map(function (k) { return gruppi[k]; }), mie: mie, anonime: anonime, dataBollettino: Object.keys(date)[0] || null };
+    return { nomineLette: righe.length, gruppi: Object.keys(gruppi).sort().map(function (k) { return gruppi[k]; }), mie: mie, anonime: anonime, chiavi: persona && persona.incroci ? chiavi : undefined, dataBollettino: Object.keys(date)[0] || null };
   }
 
   var api = { norm: norm, leggiGraduatoria: leggiGraduatoria, leggiBollettino: leggiBollettino, _righePagina: righePagina, _ancorePagina: ancorePagina };

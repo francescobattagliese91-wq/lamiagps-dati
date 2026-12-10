@@ -11,7 +11,7 @@ const L = require('./lettori.cjs');
 const XLSX = require('../vendor/sheetjs/xlsx.full.min.js');
 const RADICE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const UA = 'LaMiaGPS-verifica/0.1 (app non ufficiale)';
-const nessuno = { cognome: '-', nome: '-' };
+const nessuno = { cognome: '-', nome: '-', incroci: true }; // incroci: nomi usati solo in memoria per abbinare, mai salvati
 
 async function scarica(url) {
   const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(120000) });
@@ -25,6 +25,7 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
   const esito = { provincia: idx.provincia, verificato: new Date().toISOString(), bollettini: [], graduatorie: [] };
   // dati per la ricerca su qualsiasi graduatoria: SENZA nomi, cognomi o date di nascita
   const dati = { provincia: idx.provincia, aggiornato: new Date().toISOString(), campiNomina: ['posizione', 'punteggio', 'scuola', 'denominazione', 'contratto', 'ore', 'cattedra', 'posto'], bollettini: [], graduatorie: {} };
+  const nominati = new Map(); // chiave nome -> prima nomina; resta in memoria e non viene scritta
   const boll = idx.documenti.filter((d) => d.tipo === 'bollettino' && !d.sottotipo && !d.archivio && !d.nonPiuVisto && /\.pdf/i.test(d.url))
     .sort((a, b) => (a.caricatoIl || '').localeCompare(b.caricatoIl || ''));
   for (const d of boll) {
@@ -32,7 +33,11 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
     try {
       const b = await L.leggiBollettino(pdfjs, await scarica(d.url), nessuno);
       const perClasse = {};
-      for (const r of b.anonime) { const k = `${r[0]}|${r[1]}|${r[2]}`; (perClasse[k] = perClasse[k] || []).push(r.slice(3)); }
+      b.anonime.forEach((r, i) => {
+        const k = `${r[0]}|${r[1]}|${r[2]}`; (perClasse[k] = perClasse[k] || []).push(r.slice(3));
+        const chi = b.chiavi[i];
+        if (chi && !nominati.has(chi)) nominati.set(chi, { classe: r[0], grad: r[1], fascia: r[2], contratto: r[7], numero: d.numero ?? null });
+      });
       dati.bollettini.push({ numero: d.numero ?? null, data: b.dataBollettino, caricatoIl: d.caricatoIl ?? null, url: d.url, nomine: perClasse });
       // controllo qualità: righe senza posizione, punteggio o scuola
       e.dubbie = b.anonime.filter((r) => r[3] == null || r[4] == null || !/^[A-Z]{2}[A-Z0-9]{8}$/.test(r[5])).length;
@@ -50,6 +55,15 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
       e.formato = b0[0] === 0x50 && b0[1] === 0x4b ? 'xlsx' : b0[0] === 0xd0 && b0[1] === 0xcf ? 'xls-biff' : 'altro';
       if (e.formato !== 'altro') { const g = await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX); e.righe = g.righeLette; e.classi = Object.keys(g.iscrittiPerClasse).length;
         for (const [k, v] of Object.entries(g.punteggi)) dati.graduatorie[k] = { grado: d.grado, iscritti: v.length, punteggi: v.map((x) => x[1]) };
+        // occupati: chi in questa graduatoria ha già avuto una nomina (in qualsiasi classe). Si salvano solo posizione e classe della nomina.
+        const omonimi = {};
+        for (const [chi, cl, f] of g.tutte) { const kk = `${cl}|${f}|${chi}`; omonimi[kk] = (omonimi[kk] || 0) + 1; }
+        for (const [chi, cl, f, pos] of g.tutte) {
+          const n = nominati.get(chi); if (!n || pos == null) continue;
+          const gr = dati.graduatorie[`${cl}|${f}`]; if (!gr) continue;
+          const tipo = n.classe === cl && n.fascia === 'F' + f ? 'questa' : /^AD/.test(n.classe) ? 'sostegno' : 'altra';
+          (gr.occupati = gr.occupati || []).push([pos, n.classe, tipo, n.numero, omonimi[`${cl}|${f}|${chi}`] > 1 ? 1 : 0]);
+        }
       }
     } catch (err) { e.errore = String(err.message || err); }
     esito.graduatorie.push(e);
