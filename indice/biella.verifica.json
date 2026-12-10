@@ -1,17 +1,17 @@
 {
  "provincia": "Biella",
- "verificato": "2026-12-10T10:44:37.401Z",
+ "verificato": "2026-12-10T15:19:56.027Z",
  "bollettini": [
   {
-   "numero": 11,
+   "numero": 12,
    "caricatoIl": null,
-   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/11/Bollettino_TotaleNomine-1.pdf",
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/12/Bollettino_TotaleNomine-SITO.pdf",
    "vuoto": true
   },
   {
    "numero": 11,
    "caricatoIl": null,
-   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/11/Bollettino_TotaleNomine.pdf",
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/11/Bollettino_TotaleNomine-1.pdf",
    "vuoto": true
   },
   {

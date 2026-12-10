@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://venezia.istruzioneveneto.gov.it/",
@@ -23,6 +23,11 @@
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://venezia.istruzioneveneto.gov.it/20261210_34728/",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,7 +1,25 @@
 {
  "provincia": "Padova",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XXIII-turno-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Quadro generale delle disponibilità XXIII turno GPS",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/10/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xix-turno-di-nomina-2/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXIII turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Posti-restituiti-allesito-del-XXIII-turno-di-nomina-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti restituiti all&#8217;esito del XXIII turno di nomina GPS",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/10/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xix-turno-di-nomina-2/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXIII turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/AAAA-prima-fascia-_05092024.pdf",
    "tipo": "graduatoria",
@@ -4077,7 +4095,8 @@
    "pagina": "https://padova.istruzioneveneto.gov.it/2025/12/02/xxi-turno-conferimento-incarichi-a-tempo-determinato-supplenze-al-personale-docente-a-s-2025-26-bollettino-n-21/",
    "titoloPagina": "XXI turno conferimento incarichi a tempo determinato (supplenze) al personale docente – a.s. 2025/26. Bollettino n. 21",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita.pdf",
@@ -4086,7 +4105,27 @@
    "pagina": "https://padova.istruzioneveneto.gov.it/2025/12/02/xxi-turno-conferimento-incarichi-a-tempo-determinato-supplenze-al-personale-docente-a-s-2025-26-bollettino-n-21/",
    "titoloPagina": "XXI turno conferimento incarichi a tempo determinato (supplenze) al personale docente – a.s. 2025/26. Bollettino n. 21",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-e-pubblicazione-Bollettino-XXIII-Turno-supplenze-10.12.2026.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione e pubblicazione Bollettino XXIII Turno supplenze 10.12.2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/10/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xix-turno-di-nomina-2/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXIII turno di nomina.",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-XXIII-turno-GPS-10.12.2026.pdf",
+   "numero": 12,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino XXIII turno GPS 10.12.2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/10/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xix-turno-di-nomina-2/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXIII turno di nomina.",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOOUSPPD.REGISTRO-UFFICIALEI.0011096.30-11-2026-PROVV.APPROVAZIONE-CONVALIDE-ED-ESCLUSIONI.pdf",

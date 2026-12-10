@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -28,6 +28,16 @@
   },
   {
    "url": "https://www.uspsi.it/31-08-26-immissioni-in-ruolo-area-dei-funzionari-e-dellelevata-qualificazione-ex-dsga-a-s-2026-2027-rettifica-assegnazione-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/10-12-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xviii-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/10-12-26-ic-folgore-interpello-nazionale-supplenza-su-cdc-eeee-posto-comune-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -107,11 +117,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/4-12-26-ic-cetona-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspsi.it/03-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -172,11 +177,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/16-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-x-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspsi.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -202,6 +202,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/4-12-26-ic-cetona-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/26-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "stato": 200,
    "tipo": "text/html"
@@ -213,11 +218,6 @@
   },
   {
    "url": "https://www.uspsi.it/29-09-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-vii-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/27-11-26-iis-roncalli-interpello-nazionale-supplenza-cdc-as2b-lingue-e-culture-straniere/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -307,12 +307,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/21-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "url": "https://www.uspsi.it/16-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-x-turno-di-nomina-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/14-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "url": "https://www.uspsi.it/21-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "stato": 200,
    "tipo": "text/html"
   },

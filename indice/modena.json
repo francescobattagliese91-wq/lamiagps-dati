@@ -1,26 +1,7 @@
 {
  "provincia": "Modena",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
-  {
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-1.pdf",
-   "numero": 12,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine",
-   "pagina": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
-   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 15° TURNO",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-1.pdf",
-   "tipo": "altro-gps",
-   "titolo": "ReportDettDispScuola",
-   "pagina": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
-   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 15° TURNO",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/Allegati-A-_-Tabelle-valutazione-titoli.zip",
    "tipo": "graduatoria",
@@ -415,6 +396,25 @@
    "titolo": "Disponibilità-GPS-MM-7",
    "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
    "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-1.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 15° TURNO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ReportDettDispScuola",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 15° TURNO",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },

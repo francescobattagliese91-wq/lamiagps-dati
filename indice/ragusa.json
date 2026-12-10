@@ -1,7 +1,16 @@
 {
  "provincia": "Ragusa",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
   {
    "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/%7B%7Blinkdownload%7D%7D",
    "tipo": "graduatoria",
@@ -237,15 +246,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/%7B%7Blinkdownload%7D%7D",
-   "tipo": "rettifica",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://rg.usr.sicilia.it/procedura-informatizzata-immissioni-in-ruolo-personale-docente-a-s-2025-26-surroga-immissioni-in-ruolo-scuola-primaria-docenti-delle-graduatorie-ad-esaurimento-gae-della-provincia-di-ragu/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -259,6 +259,15 @@
    "tipo": "rettifica",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
    "pagina": "https://rg.usr.sicilia.it/gps-decreto-rettifica-punteggio-biennio-2024-2026-4/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"

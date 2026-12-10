@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -37,6 +37,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -47,12 +57,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/avviso-pubblicazione-posti-disponibili-e-spezzoni-orari-scuola-infanzia-primaria-secondaria-di-primo-e-secondo-grado-per-le-operazioni-propedeutiche-allavvio-del-nono-turno-nomine-personale-doce/",
+   "url": "https://ag.usr.sicilia.it/undicesimo-turno-di-nomine-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -127,6 +132,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino-esiti-undicesimo-turno-nomine-gps-a_s_2026_2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino-decimo-turno-nomine-gps-a_s_2026_2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -167,7 +177,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "url": "https://ag.usr.sicilia.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -187,6 +197,31 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027-cagliari/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -202,22 +237,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "url": "https://ag.usr.sicilia.it/undicesimo-turno-di-nomine-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
   {
-   "url": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/avviso-pubblicazione-posti-disponibili-e-spezzoni-orari-scuola-infanzia-primaria-secondaria-di-primo-e-secondo-grado-per-le-operazioni-propedeutiche-allavvio-del-nono-turno-nomine-personale-doce/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/avviso-pubblicazione-posti-disponibili-e-spezzoni-orari-scuola-infanzia-primaria-secondaria-di-primo-e-secondo-grado-per-le-operazioni-propedeutiche-allavvio-del-nono-turno-nomine-personale-doce/%7B%7Bviewerlink%7D%7D",
+   "url": "https://ag.usr.sicilia.it/undicesimo-turno-di-nomine-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
@@ -229,11 +254,6 @@
   {
    "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2026-a-t-agrigento/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027-cagliari/",
-   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -429,26 +449,6 @@
   {
    "url": "https://ag.usr.sicilia.it/avviso-gps-provincia-di-agrigento-biennio-2026-2028-consultazione-tramite-visualizzazione-web/",
    "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/pubblicazione-dellordinanza-ministeriale-n-88-del-16-maggio-2024-apertura-funzioni-presentazione-istanza-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
    "tipo": "text/html"
   }
  ]

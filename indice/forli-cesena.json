@@ -1,6 +1,6 @@
 {
  "provincia": "Forli'-Cesena",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
   {
    "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/08/Privacy.zip",
@@ -165,6 +165,16 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/12/Bollettino-totale-nomine-del-10-dicembre-signed.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine del 10 dicembre-signed",
+   "pagina": "https://fc.istruzioneer.gov.it/2026/12/10/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-10-12-2026/",
+   "titoloPagina": "Supplenze personale docente ed educativo a.s. 2026/2027 – turno 10/12/2026",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
+  {
    "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/12/Bollettino-totale-nomine-del-3-dicembre-signed.pdf",
    "numero": 12,
    "tipo": "bollettino",
@@ -172,7 +182,8 @@
    "pagina": "https://fc.istruzioneer.gov.it/2026/12/03/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-03-12-2026/",
    "titoloPagina": "Supplenze personale docente ed educativo a.s. 2026/2027 – turno 03/12/2026",
    "data": "2026-12-03",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/11/Bollettino-totale-nomine-del-30-novembre-signed.pdf",

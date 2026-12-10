@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -22,6 +22,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/",
    "stato": 200,
    "tipo": "text/html"
@@ -38,11 +43,6 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/12/02/interpello-per-una-supplenza-su-classe-di-concorso-eeee-posto-comune-primaria-30/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -277,6 +277,31 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
@@ -377,32 +402,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/",
+   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/",
    "stato": 200,
    "tipo": "text/html"
   },

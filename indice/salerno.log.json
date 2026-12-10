@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://www.uat-salerno.it/",
@@ -7,6 +7,11 @@
   },
   {
    "url": "https://www.mim.gov.it/web/miur-usr-campania/uat-salerno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-13-bollettino-supplenze",
    "stato": 200,
    "tipo": "text/html"
   },

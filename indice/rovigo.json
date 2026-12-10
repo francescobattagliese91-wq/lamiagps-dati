@@ -1,6 +1,6 @@
 {
  "provincia": "Rovigo",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/GPS-as-2025_2026_PRIVACY.zip",
@@ -22,6 +22,24 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/08/GPS-definitive-as-2025_2026_PRIVACY.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS definitive as 2025_2026_PRIVACY",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/08/20/graduatorie-provinciali-supplenze-gps-provincia-rovigo-i-fascia-2/",
+   "titoloPagina": "Graduatorie Provinciali Supplenze (GPS) provincia Rovigo",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/08/Decreto-esclusione-GPS-prot-3207-del-16_07_2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto esclusione GPS prot 3207 del 16_07_2025",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/08/20/graduatorie-provinciali-supplenze-gps-provincia-rovigo-i-fascia-2/",
+   "titoloPagina": "Graduatorie Provinciali Supplenze (GPS) provincia Rovigo",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/11/Bollettino-totale-nomine-turno-13-del-18-11-25_prot.pdf",
    "numero": 11,
    "tipo": "bollettino",
@@ -37,24 +55,6 @@
    "titolo": "Disponibilità per Bollettino n.13 del 18.11.25",
    "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/11/18/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-13/",
    "titoloPagina": "Nomine t. determinato (supplenze) personale docente – a.s. 2025/26. Bollettino n.13",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/08/GPS-definitive-as-2025_2026_PRIVACY.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS definitive as 2025_2026_PRIVACY",
-   "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/08/20/graduatorie-provinciali-supplenze-gps-provincia-rovigo-i-fascia-2/",
-   "titoloPagina": "Graduatorie Provinciali Supplenze (GPS) provincia Rovigo",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/08/Decreto-esclusione-GPS-prot-3207-del-16_07_2025.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Decreto esclusione GPS prot 3207 del 16_07_2025",
-   "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/08/20/graduatorie-provinciali-supplenze-gps-provincia-rovigo-i-fascia-2/",
-   "titoloPagina": "Graduatorie Provinciali Supplenze (GPS) provincia Rovigo",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
@@ -218,7 +218,8 @@
    "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/09/24/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-4/",
    "titoloPagina": "Nomine t. determinato (supplenze) personale docente – a.s. 2025/26. Bollettino n. 4.",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/ROVIGO-Disponibilita-per-INS-24.09.25.pdf",
@@ -227,26 +228,8 @@
    "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/09/24/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-4/",
    "titoloPagina": "Nomine t. determinato (supplenze) personale docente – a.s. 2025/26. Bollettino n. 4.",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-11-del-18.11.26.pdf",
-   "numero": 11,
-   "tipo": "bollettino",
-   "titolo": "Bollettino totale nomine turno 11 del 18.11.26",
-   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/18/bollettino-nomine-supplenze-n-11-del-18-11-26/",
-   "titoloPagina": "Bollettino nomine supplenze n.11 del 18/11/26",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XI.prot_.pdf",
-   "tipo": "decreto-bollettino",
-   "titolo": "Decreto approvazione nomine turno XI.prot",
-   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/18/bollettino-nomine-supplenze-n-11-del-18-11-26/",
-   "titoloPagina": "Bollettino nomine supplenze n.11 del 18/11/26",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/INCROCIATE-SOSTEGNO-GPS2026-28.zip",
@@ -301,6 +284,25 @@
    "titolo": "GRADUATORIE_PROVINCIALI 2026_ADAA ADEE ADMM ADSS_TAB7__",
    "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/07/14/graduatorie-gps-definitive-i-fascia-sostegno-2026-2027/",
    "titoloPagina": "Graduatorie GPS 2026/2028- I fascia sostegno",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-totale-nomine-turno-11-del-18.11.26.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 11 del 18.11.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/18/bollettino-nomine-supplenze-n-11-del-18-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.11 del 18/11/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Decreto-approvazione-nomine-turno-XI.prot_.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XI.prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/11/18/bollettino-nomine-supplenze-n-11-del-18-11-26/",
+   "titoloPagina": "Bollettino nomine supplenze n.11 del 18/11/26",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },

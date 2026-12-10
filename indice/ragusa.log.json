@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -53,11 +53,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-9/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/personale-ata-decreto-di-nomina-incarichi-a-tempo-determinato-a-s-2026-27-esiti-vi-convocazione/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -262,11 +257,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://rg.usr.sicilia.it/category/dirigenti-scolastici/incarichi-di-reggenza/",
    "stato": 200,
    "tipo": "text/html"
@@ -328,6 +318,11 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/procedura-immissioni-in-ruolo-insegnanti-di-religione-cattolica-diocesi-di-ragusa-a-s-2026-27-rettifica-assegnazione-sede/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -449,6 +444,11 @@
   {
    "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/",
+   "stato": 200,
    "tipo": "text/html"
   }
  ]

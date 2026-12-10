@@ -1,6 +1,6 @@
 {
  "provincia": "Ferrara",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/ReportDettDispScuola-TURNO-18-GPS-AS-2026-27.pdf",
@@ -797,6 +797,25 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-16-TURNO-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità 16 TURNO GPS",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/12/01/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-16/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 16",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino-16-TURNO-GPS.pdf",
+   "numero": 12,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino 16 TURNO GPS",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/12/01/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-16/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 16",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/IC-CENTO-NORD-Modulo-per-la-presentazione-delle-domande-di-supplenza-da-conferirsi-fuori-graduatoria.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
@@ -813,25 +832,6 @@
    "titolo": "IC CENTO NORD - Modulo per la presentazione delle domande di supplenza da conferirsi fuori graduatoria",
    "pagina": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/",
    "titoloPagina": "Interpello per una supplenza su classe di concorso ADEE – SOSTEGNO PRIMARIA",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-16-TURNO-GPS.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Disponibilità 16 TURNO GPS",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/12/01/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-16/",
-   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 16",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino-16-TURNO-GPS.pdf",
-   "numero": 12,
-   "tipo": "altro-gps",
-   "titolo": "Bollettino 16 TURNO GPS",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/12/01/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-16/",
-   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 16",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },

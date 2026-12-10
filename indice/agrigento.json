@@ -1,7 +1,46 @@
 {
  "provincia": "Agrigento",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
+  {
+   "url": "https://ag.usr.sicilia.it/download/2433/22141/22144/bollettino-esiti-undicesimo-turno-nomine-gps-a_s_2026_2027.pdf",
+   "numero": 44,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/%7B%7Blinkdownload%7D%7D",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2433/22141/22145/prospetto-disponibilia-undicesimo-turno-nomine-gps-a_s_2026_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Prospetto disponibilià Undicesimo Turno Nomine GPS A_S_2026_2027",
+   "pagina": "https://ag.usr.sicilia.it/undicesimo-turno-di-nomine-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
   {
    "url": "https://ag.usr.sicilia.it/download/2258/20838/20844/bollettino-terzo-turno-nomine-gps-a_s_2026_2027-1.pdf",
    "numero": 44,
@@ -169,15 +208,6 @@
    "tipo": "altro-gps",
    "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di II Grado",
    "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2206/20473/20475/primo-bollettino-rettificato-incarichi-gps.pdf",
-   "tipo": "rettifica",
-   "titolo": "PRIMO BOLLETTINO RETTIFICATO INCARICHI GPS",
-   "pagina": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
@@ -565,13 +595,24 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://ag.usr.sicilia.it/download/2206/20473/20475/primo-bollettino-rettificato-incarichi-gps.pdf",
+   "tipo": "rettifica",
+   "titolo": "PRIMO BOLLETTINO RETTIFICATO INCARICHI GPS",
+   "pagina": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
    "pagina": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://ag.usr.sicilia.it/pubblicazione-dellordinanza-ministeriale-n-88-del-16-maggio-2024-apertura-funzioni-presentazione-istanza-gps/%7B%7Blinkdownload%7D%7D",
@@ -580,7 +621,8 @@
    "pagina": "https://ag.usr.sicilia.it/pubblicazione-dellordinanza-ministeriale-n-88-del-16-maggio-2024-apertura-funzioni-presentazione-istanza-gps/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://ag.usr.sicilia.it/download/2198/20421/20424/bollettino-incarichi-a-t-d-da-gps_a_s_2026_2027.pdf",
@@ -626,24 +668,6 @@
    "tipo": "altro-gps",
    "titolo": "Prospetto disponibilità Decimo Turno Nomine GPS A_S_2026_2027",
    "pagina": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
-   "tipo": "altro-gps",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2416/21996/21998/esiti-nono-turno-di-nomina-gps-a_s_2026_2027.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Esiti Nono Turno di Nomina GPS A_S_2026_2027",
-   "pagina": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -704,13 +728,34 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2416/21996/21998/esiti-nono-turno-di-nomina-gps-a_s_2026_2027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Esiti Nono Turno di Nomina GPS A_S_2026_2027",
+   "pagina": "https://ag.usr.sicilia.it/decreto-nono-turno-di-nomine-gps-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "https://ag.usr.sicilia.it/download/2088/19320/19322/avviso-prot_15215-del-11-06-2026_gps-2.pdf",
    "tipo": "altro-gps",
    "titolo": "Avviso prot_15215. del 11-06-2026_GPS",
    "pagina": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-06-11",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://ag.usr.sicilia.it/download/1939/new-category-41/18016/om-gps_27_2026_avviso-errata-corrige_i-0004318-23-02-2026.pdf",

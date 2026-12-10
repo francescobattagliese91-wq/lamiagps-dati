@@ -1,31 +1,7 @@
 {
  "provincia": "Modena",
- "verificato": "2026-12-10T10:44:56.288Z",
+ "verificato": "2026-12-10T15:20:12.692Z",
  "bollettini": [
-  {
-   "numero": 12,
-   "caricatoIl": null,
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-1.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "AS12",
-     "F1",
-     1,
-     391,
-     48
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-1.pdf",
-   "vuoto": true
-  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -242,6 +218,30 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-MM-7.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AS12",
+     "F1",
+     1,
+     391,
+     48
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-1.pdf",
    "vuoto": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://www.istruzionepotenza.it/",
@@ -37,21 +37,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepotenza.it/4-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/category/graduatorie/gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/category/graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionepotenza.it/tag/graduatorie-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -67,6 +52,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepotenza.it/category/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepotenza.it/utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-a-s-202627-graduatorie-definitive/",
    "stato": 200,
    "tipo": "text/html"
@@ -78,6 +68,11 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/graduatorie-provvisorie-provinciali-a-s-202627-personale-ata-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/category/graduatorie/gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -122,6 +117,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepotenza.it/4-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepotenza.it/graduatorie/?q=tutti",
    "stato": 200,
    "tipo": "text/html"
@@ -143,46 +143,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/supplenze/?q=tutti",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/3-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/1-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/decreto-di-ripubblicazione-delle-gps-valevoli-per-il-biennio-2026-2028-per-la-provincia-di-potenza/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/dispositivo-di-pubblicazione-degli-esclusi-gps-per-il-biennio-202627-e-202728-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/decreto-di-pubblicazione-delle-gps-valevoli-per-il-biennio-2026-2028-per-la-provincia-di-potenza/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/gps/?q=tutti",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/2-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/graduatoria-provinciale-interpello-per-incarico-ad-interim-del-dsga-funzionario-eq-i-c-tito-avviso-di-pubblicazione/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -448,6 +408,46 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/decreto-di-rettifica-graduatorie-ad-esaurimento-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/tag/graduatorie-2/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/3-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/2-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/graduatoria-provinciale-interpello-per-incarico-ad-interim-del-dsga-funzionario-eq-i-c-tito-avviso-di-pubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/1-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/decreto-di-ripubblicazione-delle-gps-valevoli-per-il-biennio-2026-2028-per-la-provincia-di-potenza/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/dispositivo-di-pubblicazione-degli-esclusi-gps-per-il-biennio-202627-e-202728-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/decreto-di-pubblicazione-delle-gps-valevoli-per-il-biennio-2026-2028-per-la-provincia-di-potenza/",
    "stato": 200,
    "tipo": "text/html"
   }

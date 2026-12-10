@@ -1,7 +1,29 @@
 {
  "provincia": "Salerno",
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "documenti": [
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/bollettino+nomine+supplenze+num+13.pdf/3b0f8e41-08a0-998c-7ffc-3431abf90ac7?version=1.0&t=1796899864082",
+   "caricatoIl": "2026-12-10",
+   "numero": 13,
+   "tipo": "bollettino",
+   "titolo": "bollettino nomine supplenze num 13.pdf 3b0f8e41-08a0-998c-7ffc-3431abf90ac7",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-13-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
+  {
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/decreto+13%C2%B0+bollettino-signed.pdf/9c99c231-f518-434a-8063-69be7c1c2ffc?version=1.0&t=1796899893246",
+   "caricatoIl": "2026-12-10",
+   "numero": 13,
+   "tipo": "decreto-bollettino",
+   "titolo": "7673905 10936887 decreto 13° bollettino-signed.pdf 9c99c231-f518-434a-8063-69be7c1c2ffc",
+   "pagina": "https://www.mim.gov.it/web/miur-usr-campania/-/personale-docente-decreto-pubblicazione-13-bollettino-supplenze",
+   "titoloPagina": "Navigazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
+  },
   {
    "url": "https://www.mim.gov.it/documents/7673905/11011788/12%C2%B0+bollettino+privacy.pdf/7b05d76a-4e7e-d44d-9e50-b607488aaa15?version=1.0&t=1796304298351",
    "caricatoIl": "2026-12-03",

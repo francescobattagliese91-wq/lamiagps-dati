@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://www.uat-caserta.it/2026/10/12/terzo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
@@ -63,6 +63,11 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/04/10/ordinanza-ministeriale-n-27-del-16-febbraio-2026-recante-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/12/10/assunzioni-a-tempo-determinato-personale-a-t-a-a-s-2026-2027-invito-alla-stipula-del-contratto-individuale-di-lavoro-a-tempo-determinato-per-i-profili-professionali-di-collaboratore-scolastico-e-ass/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/04/15/avviso-d-m-n-247-del-10-dicembre-2025-relativo-allaggiornamento-delle-graduatorie-ad-esaurimento-per-il-personale-docente-ed-educativo-per-gli-anni-scolastici-2026-27e-2027-28-avviso-ape/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/04/10/pubblicazione-delle-graduatorie-ad-esaurimento-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2026-27-e-2027-28/",
    "stato": 200,
    "tipo": "text/html"
   }

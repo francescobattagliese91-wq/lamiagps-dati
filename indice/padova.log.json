@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:32:33.037Z",
+ "aggiornato": "2026-12-10T15:02:09.065Z",
  "pagine": [
   {
    "url": "https://padova.istruzioneveneto.gov.it/2026/08/28/conferimento-delle-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-i-turno-di-nomina/",
@@ -43,6 +43,11 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/category/graduatorie-provinciali-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/12/10/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xix-turno-di-nomina-2/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -227,12 +232,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/08/03/a-s-2026-27-conferimento-contratti-di-supplenza-a-tempo-determinato-docenti-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l-44-2023-e-art-4-comma-1-qui/",
+   "url": "https://padova.istruzioneveneto.gov.it/page/2/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/page/2/?s=graduatorie+provinciali+2026",
+   "url": "https://padova.istruzioneveneto.gov.it/2026/08/03/a-s-2026-27-conferimento-contratti-di-supplenza-a-tempo-determinato-docenti-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l-44-2023-e-art-4-comma-1-qui/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -342,11 +347,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/01/12/sesto-decreto-di-esclusione-gps-2024-26/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://padova.istruzioneveneto.gov.it/category/docenti-graduatorie-provinciali-per-le-supplenze-gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -358,6 +358,11 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/category/docenti-graduatorie-provinciali-per-le-supplenze-gps/page/4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/01/12/sesto-decreto-di-esclusione-gps-2024-26/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -382,11 +387,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/2025/12/02/xxi-turno-conferimento-incarichi-a-tempo-determinato-supplenze-al-personale-docente-a-s-2025-26-bollettino-n-21/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://padova.istruzioneveneto.gov.it/category/graduatorie-provinciali-gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -398,6 +398,11 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/category/graduatorie-provinciali-gps/page/4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/12/09/ic-rubano-interpello-n-2-supplenze-brevi-posto-comune-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2021/06/17/avviso-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/2021/04/22/indizione-dei-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-dellarea-a-e-b-del-personale-ata-indizione-dei-concorsi-nellanno-scol/",
    "stato": 200,
    "tipo": "text/html"
   }
