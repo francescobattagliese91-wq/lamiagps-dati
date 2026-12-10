@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:06:18.348Z",
+ "aggiornato": "2026-12-10T10:32:33.037Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -288,7 +288,8 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/personale-ata-provvedimento-di-rettifica-in-autotutela-trasferimento-dufficio-disposto-per-perdita-della-titolarita-della-sede-di-servizio/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://rg.usr.sicilia.it/notifica-per-pubblici-proclami-relativa-al-procedimento-proposto-da-selvagio-emanuela-cministero-istruzione-e-merito-gps-c-d-c-a001-oggi-am01-a002-a003-a005-a006-a007-a009/%7B%7Bopenpdflink%7D%7D",

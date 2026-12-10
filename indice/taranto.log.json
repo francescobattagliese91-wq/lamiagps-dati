@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:06:18.348Z",
+ "aggiornato": "2026-12-10T10:32:33.037Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -58,8 +58,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/12/09/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08062027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-20262027/",
-   "stato": 503,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://www.usptaranto.it/2026/12/04/i-interpello-nazionale-per-supplenza-classe-di-concorso-al56-strumento-musicale-nella-scuola-secondaria-di-i-grado-tromba/",
@@ -233,7 +232,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -278,7 +277,7 @@
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-distituto/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:06:18.348Z",
+ "aggiornato": "2026-12-10T10:32:33.037Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -22,6 +22,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/",
    "stato": 200,
    "tipo": "text/html"
@@ -38,11 +43,6 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-adee-sostegno-primaria-22/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -232,11 +232,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/10/14/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-8/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://fe.istruzioneer.gov.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -278,6 +273,31 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/02/23/interpello-per-supplenza-su-classe-di-concorso-as2b-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-inglese/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -382,32 +402,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/",
+   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-nelle-scuole-secondarie-di-secondo-grado-8/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -448,6 +443,11 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/07/09/o-m-n-27-2026-apertura-istanze-procedure-attribuzione-contratti-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/06/17/assegnazione-sedi-definitive-docenti-perdenti-posto-primaria-a-s-2026-27-rettifica/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Prato",
- "verificato": "2026-12-10T10:26:55.815Z",
+ "verificato": "2026-12-10T10:45:01.364Z",
  "bollettini": [
   {
    "numero": 1,
@@ -1005,5 +1005,6 @@
    "righe": 186
   }
  ],
- "classiGraduatoria": 183
+ "scartate": 144,
+ "classiGraduatoria": 39
 }

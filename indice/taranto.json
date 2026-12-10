@@ -1,7 +1,17 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-10T10:06:18.348Z",
+ "aggiornato": "2026-12-10T10:32:33.037Z",
  "documenti": [
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2025/12/BOLLETTINO-TOTALE-NOMINE-TURNO-13-GPS-TUTTI-GLI-ORDINI-E-GRADI.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO TOTALE NOMINE TURNO 13 &#8211; GPS &#8211; TUTTI GLI ORDINI E GRADI",
+   "pagina": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:32:33.037Z"
+  },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/07/GPS-INFANZIA-E-I-CICLO-PED.zip",
    "tipo": "altro-gps",

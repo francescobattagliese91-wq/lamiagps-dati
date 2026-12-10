@@ -1,6 +1,6 @@
 {
  "provincia": "Agrigento",
- "verificato": "2026-12-10T10:18:45.689Z",
+ "verificato": "2026-12-10T10:44:33.097Z",
  "bollettini": [
   {
    "numero": 44,
@@ -982,5 +982,5 @@
    "errore": "HTTP 404"
   }
  ],
- "classiGraduatoria": 18
+ "classiGraduatoria": 0
 }

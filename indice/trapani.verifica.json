@@ -1,6 +1,6 @@
 {
  "provincia": "Trapani",
- "verificato": "2026-12-10T10:30:11.347Z",
+ "verificato": "2026-12-10T10:45:15.365Z",
  "bollettini": [
   {
    "numero": 85,
@@ -1332,5 +1332,6 @@
    "errore": "HTTP 404"
   }
  ],
- "classiGraduatoria": 215
+ "scartate": 85,
+ "classiGraduatoria": 130
 }

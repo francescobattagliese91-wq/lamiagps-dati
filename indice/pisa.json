@@ -1,6 +1,6 @@
 {
  "provincia": "Pisa",
- "aggiornato": "2026-12-10T10:06:18.348Z",
+ "aggiornato": "2026-12-10T10:32:33.037Z",
  "documenti": [
   {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/07/Bollettino_TotaleNomine.pdf",
@@ -102,13 +102,23 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/Diritto-allo-studio-anno-solare-2027-decreto-e-graduatorie-definitive-m_pi.AOOUSPPI.REGISTRO-UFFICIALEU.0009983.10-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Diritto allo studio anno solare 2027- decreto e graduatorie definitive m_pi.AOOUSPPI.REGISTRO UFFICIALE(U).0009983.10-12-2026",
+   "pagina": "https://www.usp-pi.it/diritto-allo-studio-anno-solare-2027-decreto-e-graduatorie-definitive/",
+   "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T10:32:33.037Z"
+  },
+  {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/11/Diritto-allo-studio-anno-solare-2027-decreto-e-graduatorie-provvisorie-m_pi.AOOUSPPI.REGISTRO-UFFICIALEU.0009804.30-11-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Diritto allo studio anno solare 2027 decreto e graduatorie provvisorie m_pi.AOOUSPPI.REGISTRO UFFICIALE(U).0009804.30-11-2026",
    "pagina": "https://www.usp-pi.it/diritto-allo-studio-anno-solare-2027-decreto-e-graduatorie-provvisorie/",
    "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
    "data": "2026-11-30",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   }
  ]
 }

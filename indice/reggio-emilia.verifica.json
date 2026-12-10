@@ -1,6 +1,6 @@
 {
  "provincia": "Reggio Emilia",
- "verificato": "2026-12-10T10:27:52.998Z",
+ "verificato": "2026-12-10T10:45:07.215Z",
  "bollettini": [
   {
    "numero": 8,
@@ -463,5 +463,6 @@
    "righe": 0
   }
  ],
- "classiGraduatoria": 199
+ "scartate": 158,
+ "classiGraduatoria": 38
 }

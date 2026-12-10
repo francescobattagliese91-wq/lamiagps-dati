@@ -1,7 +1,17 @@
 {
  "provincia": "Treviso",
- "aggiornato": "2026-12-10T10:06:18.348Z",
+ "aggiornato": "2026-12-10T10:32:33.037Z",
  "documenti": [
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomineTurno15.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomineTurno15",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-15-a-s-2026-27/",
+   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 15 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:32:33.037Z"
+  },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/ELENCO-ALFABETICO-PRIVACY.pdf",
    "tipo": "altro-gps",
@@ -571,16 +581,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-10.pdf",
-   "numero": 11,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine turno 10",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-10-a-s-2026-27/",
-   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 10 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026.pdf",
    "tipo": "graduatoria",
    "titolo": "GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026",
@@ -595,6 +595,16 @@
    "titolo": "GRADUATORIA_PROVINCIALE_EEEE_TAB2__21082026",
    "pagina": "https://treviso.istruzioneveneto.gov.it/graduatorie-provinciali-per-le-supplenze-a-s-2026-2028/",
    "titoloPagina": "GRADUATORIE PROVINCIALI PER LE SUPPLENZE A.S. 2026-2028 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-10.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine turno 10",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-10-a-s-2026-27/",
+   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 10 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -991,7 +1001,8 @@
    "pagina": "https://treviso.istruzioneveneto.gov.it/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-inserimento-aggiornamento-sedi-ai-fini-dellinclusione-nelle-graduatorie-distituto-di-prima-fascia/",
    "titoloPagina": "Avviso apertura funzioni per la presentazione telematica delle istanze di inserimento/aggiornamento sedi per l’inclusione nelle graduatorie d’istituto di prima fascia &#8211; Ambito Territoriale di Treviso",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Graduatorie-definitive-1.zip",
@@ -1799,6 +1810,15 @@
    "nonPiuVisto": true
   },
   {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005753.10-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRVE.REGISTRO DECRETI(R).0005753.10-12-2026",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-15-a-s-2026-27/",
+   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 15 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T10:32:33.037Z"
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005607.02-12-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOODRVE.REGISTRO DECRETI(R).0005607.02-12-2026",
@@ -2074,7 +2094,8 @@
    "pagina": "https://treviso.istruzioneveneto.gov.it/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-inserimento-aggiornamento-sedi-ai-fini-dellinclusione-nelle-graduatorie-distituto-di-prima-fascia/",
    "titoloPagina": "Avviso apertura funzioni per la presentazione telematica delle istanze di inserimento/aggiornamento sedi per l’inclusione nelle graduatorie d’istituto di prima fascia &#8211; Ambito Territoriale di Treviso",
    "data": "2024-04-29",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2024/04/m_pi.AOOUSPTV.REGISTRO-UFFICIALEE.0003684.17-04-2024.pdf",

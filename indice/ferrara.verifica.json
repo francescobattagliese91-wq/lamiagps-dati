@@ -1,7 +1,31 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-10T10:20:32.944Z",
+ "verificato": "2026-12-10T10:44:49.036Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/ReportDettDispScuola-TURNO-18-GPS-AS-2026-27.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino_TotaleNomine-TURNO-18-GPS-as-2026-27.pdf",
+   "dubbie": 0,
+   "data": "10/12/2026",
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     2,
+     350,
+     56
+    ]
+   ]
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -303,37 +327,6 @@
    "vuoto": true
   },
   {
-   "numero": 10,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/BOLLETTINO-VIII-TURNO-DI-NOMINA.pdf",
-   "dubbie": 0,
-   "data": "14/10/2026",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "A020",
-     "F2",
-     1,
-     72,
-     27.5
-    ],
-    [
-     "B017",
-     "F2",
-     1,
-     40,
-     21
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-VIII-TURNO-DI-NOMINA.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 8,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Bollettino-privacy-ADEE-ADAA_Firmato.pdf",
@@ -423,6 +416,12 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-GPS-18-TURNO_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0011716.10-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-da-GPS-TURNO-17_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0011550.03-12-2026.pdf",
    "vuoto": true
   },
@@ -454,12 +453,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPOSITIVO-IX-TURNO-DI-NOMINA-PROT.9800_20.10.2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Nomine-GPS-TURNO-8_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0009635.14-10-2026.pdf",
    "vuoto": true
   },
   {

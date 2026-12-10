@@ -1,6 +1,6 @@
 {
  "provincia": "Piacenza",
- "verificato": "2026-12-10T10:24:59.276Z",
+ "verificato": "2026-12-10T10:45:01.319Z",
  "bollettini": [
   {
    "numero": 8,
@@ -1379,5 +1379,6 @@
    "righe": 0
   }
  ],
- "classiGraduatoria": 174
+ "scartate": 42,
+ "classiGraduatoria": 132
 }

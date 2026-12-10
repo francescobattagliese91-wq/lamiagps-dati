@@ -1,7 +1,53 @@
 {
  "provincia": "Treviso",
- "verificato": "2026-12-10T10:30:27.264Z",
+ "verificato": "2026-12-10T10:45:18.763Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomineTurno15.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 26,
+   "gruppi": 6,
+   "gps": [
+    [
+     "ADAA",
+     "F2",
+     1,
+     46,
+     115
+    ],
+    [
+     "ADMM",
+     "F1",
+     7,
+     1041,
+     29
+    ],
+    [
+     "ADMM",
+     "F2",
+     6,
+     1278,
+     98.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     7,
+     531,
+     74
+    ],
+    [
+     "ADSS",
+     "F2",
+     3,
+     40,
+     73
+    ]
+   ]
+  },
   {
    "numero": 1,
    "caricatoIl": null,
@@ -2550,6 +2596,12 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005753.10-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005607.02-12-2026.pdf",
    "vuoto": true
   },
@@ -2668,5 +2720,6 @@
    "righe": 0
   }
  ],
- "classiGraduatoria": 2
+ "scartate": 2,
+ "classiGraduatoria": 0
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T10:06:18.348Z",
+ "aggiornato": "2026-12-10T10:32:33.037Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
@@ -38,16 +38,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-per-la-scuola-primaria-rettifica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -127,6 +117,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/avviso-disponibilita-per-7-bollettino-contratti-t-d-docenti-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -188,26 +188,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-per-la-scuola-primaria-rettifica/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
