@@ -64,33 +64,58 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
     esito.bollettini.push(e);
     if (!e.vuoto) console.log(id, 'bollettino', e.numero, e.caricatoIl, e.errore || `${e.nomine} nomine, ${e.gruppi} gruppi, ${e.dubbie} righe dubbie`);
   }
-  for (const d of idx.documenti.filter((x) => x.tipo === 'graduatoria' && x.grado && !x.nonPiuVisto)) {
-    const e = { grado: d.grado, fascia: d.fascia, url: d.url };
+  // graduatorie GPS 2026-28 (xls, xlsx, pdf o zip che li contiene); escluse ATA, elenchi aggiuntivi e anni passati
+  const migliori = {}; // classe|fascia -> { punteggi, righe (chiave, posizione) } dal file più completo
+  const leggiFile = async (buf, nomeF) => {
+    const b0 = new Uint8Array(buf.slice(0, 4));
+    if (b0[0] === 0x50 && b0[1] === 0x4b && !/\.xlsx$/i.test(nomeF || '')) {
+      // zip: può essere un xlsx o un archivio di graduatorie
+      const z = await JSZip.loadAsync(buf);
+      if (z.file('xl/workbook.xml')) return [await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX)];
+      const out = [];
+      for (const f of Object.values(z.files)) {
+        if (f.dir || !/\.(pdf|xlsx?)$/i.test(f.name) || /elenc|metod|aggiuntiv|\bata\b/i.test(f.name)) continue;
+        try { out.push(...await leggiFile(await f.async('arraybuffer'), f.name)); } catch { /* file non leggibile */ }
+      }
+      return out;
+    }
+    if (b0[0] === 0x25 && b0[1] === 0x50) return [await L.leggiGraduatoriaPdf(pdfjs, buf, nessuno)];
+    if ((b0[0] === 0x50 && b0[1] === 0x4b) || (b0[0] === 0xd0 && b0[1] === 0xcf)) return [await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX)];
+    return [];
+  };
+  const gradDocs = idx.documenti.filter((x) => x.tipo === 'graduatoria' && !x.nonPiuVisto && /2026/.test(`${x.titolo} ${x.url} ${x.titoloPagina}`) &&
+    !/\bata\b|\bat \d|personale educativo|elenc|metodi|aggiuntiv|esclus|provvisori/i.test(`${x.titolo} ${x.url}`));
+  for (const d of gradDocs) {
+    const e = { url: d.url };
     try {
-      const g0 = await inCache(d.url, async () => {
-        const buf = await scarica(d.url), b0 = new Uint8Array(buf.slice(0, 4));
-        const formato = b0[0] === 0x50 && b0[1] === 0x4b ? 'xlsx' : b0[0] === 0xd0 && b0[1] === 0xcf ? 'xls-biff' : 'altro';
-        if (formato === 'altro') return { formato, byte: buf.byteLength };
-        const g = await L.leggiGraduatoria(JSZip, buf, nessuno, XLSX);
-        return { formato, byte: buf.byteLength, righeLette: g.righeLette, iscrittiPerClasse: g.iscrittiPerClasse, punteggi: g.punteggi, tutte: g.tutte };
+      const gs = await inCache(d.url + '#v2', async () => {
+        const lette = await leggiFile(await scarica(d.url), d.url.split('?')[0]);
+        return lette.map((g) => ({ righeLette: g.righeLette, punteggi: g.punteggi, tutte: g.tutte }));
       });
-      e.byte = g0.byte; e.formato = g0.formato;
-      if (e.formato !== 'altro') { const g = g0; e.righe = g.righeLette; e.classi = Object.keys(g.iscrittiPerClasse).length;
-        for (const [k, v] of Object.entries(g.punteggi)) dati.graduatorie[k] = { grado: d.grado, iscritti: v.length, punteggi: v.map((x) => x[1]) };
-        // occupati: chi in questa graduatoria ha già avuto una nomina (in qualsiasi classe). Si salvano solo posizione e classe della nomina.
-        const omonimi = {};
-        for (const [chi, cl, f] of g.tutte) { const kk = `${cl}|${f}|${chi}`; omonimi[kk] = (omonimi[kk] || 0) + 1; }
-        for (const [chi, cl, f, pos] of g.tutte) {
-          const n = nominati.get(chi); if (!n || pos == null) continue;
-          const gr = dati.graduatorie[`${cl}|${f}`]; if (!gr) continue;
-          const tipo = n.classe === cl && n.fascia === 'F' + f ? 'questa' : /^AD/.test(n.classe) ? 'sostegno' : 'altra';
-          (gr.occupati = gr.occupati || []).push([pos, n.classe, tipo, n.numero, omonimi[`${cl}|${f}|${chi}`] > 1 ? 1 : 0]);
-        }
+      e.righe = gs.reduce((t, g) => t + g.righeLette, 0);
+      for (const g of gs) for (const [k, v] of Object.entries(g.punteggi)) {
+        if (migliori[k] && migliori[k].punteggi.length >= v.length) continue;
+        const [cl, f] = k.split('|');
+        migliori[k] = { punteggi: v, righe: (g.tutte || []).filter((r) => r[1] === cl && String(r[2]) === f) };
       }
     } catch (err) { e.errore = String(err.message || err); }
     esito.graduatorie.push(e);
-    console.log(id, 'graduatoria', d.grado, d.fascia, e.errore || `${e.formato} ${e.byte} byte, ${e.righe ?? '?'} righe, ${e.classi ?? '?'} classi`);
+    console.log(id, 'graduatoria', e.errore || `${e.righe} righe`, (d.titolo || '').slice(0, 50));
   }
+  for (const [k, m] of Object.entries(migliori)) {
+    if (m.punteggi.length < 3) continue;
+    const gr = dati.graduatorie[k] = { iscritti: m.punteggi.length, punteggi: m.punteggi.map((x) => x[1]) };
+    // occupati: chi in questa graduatoria ha già avuto una nomina (in qualsiasi classe). Si salvano solo posizione e classe della nomina.
+    const [cl, f] = k.split('|');
+    const omonimi = {};
+    for (const [chi] of m.righe) omonimi[chi] = (omonimi[chi] || 0) + 1;
+    for (const [chi, , , pos] of m.righe) {
+      const n = nominati.get(chi); if (!n || pos == null) continue;
+      const tipo = n.classe === cl && n.fascia === 'F' + f ? 'questa' : /^AD/.test(n.classe) ? 'sostegno' : 'altra';
+      (gr.occupati = gr.occupati || []).push([pos, n.classe, tipo, n.numero, omonimi[chi] > 1 ? 1 : 0]);
+    }
+  }
+  esito.classiGraduatoria = Object.keys(dati.graduatorie).length;
   const dataOrd = (b) => b.caricatoIl || (b.data ? b.data.split('/').reverse().join('-') : '');
   dati.bollettini.sort((a, b) => dataOrd(a).localeCompare(dataOrd(b)));
   fs.writeFileSync(path.join(RADICE, 'indice', `${id}.verifica.json`), JSON.stringify(esito, null, 1));
