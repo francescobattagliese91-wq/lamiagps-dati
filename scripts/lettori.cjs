@@ -104,7 +104,13 @@
   /* ---------------- GRADUATORIA in PDF (modello ministeriale GRADUATORIA_PROVINCIALE_xxxx_TABn) ---------------- */
   // Ogni riga: [provincia] classe, [descrizione], fascia, [provincia], cognome, nome, posizione, punteggi parziali..., totale, [riserve], [data]
   var RE_INT = /^\d{1,5}$/, RE_PUNTI = /^\d{1,4}(?:[.,]\d{1,2})?$/, RE_CL = /^[A-Z0-9]{4}$/, RE_DATA_IT = /^\d{2}\/\d{2}\/\d{4}$/;
-  function righeGradPdf(items) {
+  function righeGradPdf(items, stato) {
+    stato = stato || {};
+    // colonne dall'intestazione (vale anche per le pagine seguenti): PUNTEGGIO TOTALE e POSIZIONE
+    var hTot = items.filter(function (t) { return /TOTALE/i.test(t.s) && !/[0-9]/.test(t.s); })[0];
+    if (hTot) stato.xTot = hTot.x;
+    var hInd = items.filter(function (t) { return /^INDICATORE/i.test(t.s); })[0];
+    if (hInd) stato.xInd = hInd.x;
     var perY = {};
     items.forEach(function (t) { var k = Math.round(t.y); (perY[k] = perY[k] || []).push(t); });
     var ys = Object.keys(perY).map(Number).sort(function (a, b) { return a - b; });
@@ -125,22 +131,29 @@
       if (nomi.length >= 3 && /^[A-Z]{2}$/.test(nomi[0])) nomi.shift(); // sigla della provincia
       if (nomi.length < 2 || k >= t.length) return;
       var pos = numero(t[k]);
-      var punti = t.slice(k + 1).filter(function (x) { return RE_PUNTI.test(x) && !RE_DATA_IT.test(x); });
-      if (!punti.length || pos == null) return;
-      out.push({ classe: t[iCl], fascia: t[iF], cognome: nomi[0], nome: nomi.slice(1).join(' '), posizione: pos, punteggio: numero(punti[punti.length - 1]) });
+      var dopo = r.t.filter(function (x) { return RE_PUNTI.test(x.s) && !RE_DATA_IT.test(x.s); }).sort(function (a, b) { return a.x - b.x; });
+      dopo = dopo.slice(dopo.findIndex(function (x) { return x.s === t[k]; }) + 1);
+      var tot = null;
+      if (stato.xTot != null) {
+        // il totale è il numero più vicino alla colonna "PUNTEGGIO TOTALE" (allineato a destra, quindi un po' più a destra)
+        dopo.forEach(function (x) { if (stato.xInd != null && x.x >= stato.xInd - 2) return; if (x.x > stato.xTot - 15 && x.x < stato.xTot + 45 && (!tot || Math.abs(x.x - stato.xTot - 15) < Math.abs(tot.x - stato.xTot - 15))) tot = x; });
+      }
+      if (!tot) { var prima = dopo.filter(function (x) { return stato.xInd == null || x.x < stato.xInd - 2; }); tot = prima[prima.length - 1]; }
+      if (!tot || pos == null) return;
+      out.push({ classe: t[iCl], fascia: t[iF], cognome: nomi[0], nome: nomi.slice(1).join(' '), posizione: pos, punteggio: numero(tot.s) });
     });
     return out;
   }
   function leggiGraduatoriaPdf(pdfjs, buffer, persona) {
     return pdfjs.getDocument({ data: new Uint8Array(buffer) }).promise.then(function (doc) {
-      var tutte = [];
+      var tutte = [], statoPdf = {};
       var n = 1;
       function pagina() {
         if (n > doc.numPages) return Promise.resolve();
         return doc.getPage(n++).then(function (pg) {
           var h = pg.getViewport({ scale: 1 }).height;
           return pg.getTextContent().then(function (tc) {
-            tutte = tutte.concat(righeGradPdf(tc.items.filter(function (t) { return t.str && t.str.trim(); }).map(function (t) { return { s: t.str.trim(), x: t.transform[4], y: h - t.transform[5] }; })));
+            tutte = tutte.concat(righeGradPdf(tc.items.filter(function (t) { return t.str && t.str.trim(); }).map(function (t) { return { s: t.str.trim(), x: t.transform[4], y: h - t.transform[5] }; }), statoPdf));
             pg.cleanup();
           });
         }).then(pagina);

@@ -88,7 +88,7 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
   for (const d of gradDocs) {
     const e = { url: d.url };
     try {
-      const gs = await inCache(d.url + '#v2', async () => {
+      const gs = await inCache(d.url + '#v3', async () => {
         const lette = await leggiFile(await scarica(d.url), d.url.split('?')[0]);
         return lette.map((g) => ({ righeLette: g.righeLette, punteggi: g.punteggi, tutte: g.tutte }));
       });
