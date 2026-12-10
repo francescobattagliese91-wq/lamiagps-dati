@@ -1,7 +1,32 @@
 {
  "provincia": "Reggio Emilia",
- "verificato": "2026-12-10T15:20:20.904Z",
+ "verificato": "2026-12-10T20:56:26.601Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/12/Bollettino_TotaleNomine-2.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     120,
+     32.5
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     12,
+     101
+    ]
+   ]
+  },
   {
    "numero": 8,
    "caricatoIl": null,
@@ -171,24 +196,6 @@
      1,
      20,
      152
-    ]
-   ]
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/11/Bollettino_TotaleNomine-3.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 1,
-   "gruppi": 1,
-   "gps": [
-    [
-     "A046",
-     "F1",
-     1,
-     18,
-     159
     ]
    ]
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Messina",
- "verificato": "2026-12-10T15:20:09.917Z",
+ "verificato": "2026-12-10T20:56:14.681Z",
  "bollettini": [
   {
    "numero": 38,
@@ -12,12 +12,6 @@
    "numero": 2,
    "caricatoIl": null,
    "url": "https://me.usr.sicilia.it/download/2785/28392/28395/all-2-bollettino_totale-nomine-seconda-rettifica-ix-turno.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://me.usr.sicilia.it/download/2771/28320/28322/rettifica-bollettino-ix-turno-di-nomine.pdf",
    "vuoto": true
   }
  ],

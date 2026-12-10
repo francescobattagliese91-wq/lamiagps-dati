@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T15:02:09.065Z",
+ "aggiornato": "2026-12-10T20:38:23.116Z",
  "pagine": [
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-20262027-ii-turno/",
@@ -43,6 +43,11 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/tabelle-di-associabilita-per-la-costituzione-delle-cattedre-orario-esterne-delle-province-di-caltanissetta-ed-enna-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/vi-convocazione-personale-ata-calendario-operazioni-di-nomina-tempo-determinato-a-s-2026-2027-provincia-di-caltanissetta/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -158,6 +163,21 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/interpello-per-supplenza-su-classe-di-concorso-am2a-lingue-e-culture-straniere-nellistruzione-secondaria-di-i-grado-francese-i-c-francesco-maria-luigi-salerno-di-n/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/vi-convocazione-personale-ata-calendario-operazioni-di-nomina-tempo-determinato-a-s-2026-2027-provincia-di-caltanissetta/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/vi-convocazione-personale-ata-calendario-operazioni-di-nomina-tempo-determinato-a-s-2026-2027-provincia-di-caltanissetta/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno-scuola-primar/",
    "stato": 200,
    "tipo": "text/html"
   },

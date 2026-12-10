@@ -1,6 +1,6 @@
 {
  "provincia": "Rovigo",
- "aggiornato": "2026-12-10T15:02:09.065Z",
+ "aggiornato": "2026-12-10T20:38:23.116Z",
  "documenti": [
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/GPS-as-2025_2026_PRIVACY.zip",
@@ -409,6 +409,34 @@
    "titoloPagina": "Bollettino nomine supplenze 04-11",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-15-del-10.12.26-2.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 15 del 10.12.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/10/bollettino-nomine-supplenze-n-15-del-10-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.15 del 10/12/2026",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XV-Turno-supplenze-10-12-2026-2.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita XV Turno supplenze - 10-12-2026",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/10/bollettino-nomine-supplenze-n-15-del-10-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.15 del 10/12/2026",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XV.prot_-2.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XV.prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/10/bollettino-nomine-supplenze-n-15-del-10-12-2026/",
+   "titoloPagina": "Bollettino nomine supplenze n.15 del 10/12/2026",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Disponibilita-restituite-04-12.pdf",

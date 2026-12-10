@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-10T15:02:09.065Z",
+ "aggiornato": "2026-12-10T20:38:23.116Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-11-supplenze-%E2%80%93-GPS-%E2%80%93-a.s.-2026-27-3.pdf",
@@ -30,8 +30,7 @@
    "pagina": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:32:33.037Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:32:33.037Z"
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/07/GPS-INFANZIA-E-I-CICLO-PED.zip",
@@ -135,7 +134,8 @@
    "pagina": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T09:14:48.270Z"
+   "trovatoIl": "2026-12-10T09:14:48.270Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/09/bollettino-turno-2-supplenze-GPS-GAE.pdf",
@@ -283,8 +283,7 @@
    "pagina": "https://www.usptaranto.it/2017/07/12/d-m-n-374-del-1-giugno-2017-aggiornamento-della-ii-e-iii-fascia-delle-graduatorie-di-circolo-e-d-istituto-del-personale-docente-ed-educativo-per-il-triennio-scolastico-20172020-costituzione-n/",
    "titoloPagina": "",
    "data": "2017-07-10",
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   }
  ]
 }

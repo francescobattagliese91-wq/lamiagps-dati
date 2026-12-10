@@ -1,6 +1,6 @@
 {
  "provincia": "Messina",
- "aggiornato": "2026-12-10T15:02:09.065Z",
+ "aggiornato": "2026-12-10T20:38:23.116Z",
  "documenti": [
   {
    "url": "https://me.usr.sicilia.it/gps-personale-docente-decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-della-provincia-di-messina-posto-comune-e-sostegno-del-personale-docente-ed/%7B%7Blinkdownload%7D%7D",
@@ -648,24 +648,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/%7B%7Blinkdownload%7D%7D",
-   "tipo": "rettifica",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/download/2771/28320/28322/rettifica-bollettino-ix-turno-di-nomine.pdf",
-   "tipo": "bollettino",
-   "titolo": "rettifica Bollettino IX turno di nomine",
-   "pagina": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-convalida-punteggio-gps-2026-28-musso-maria/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -711,13 +693,34 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2771/28320/28322/rettifica-bollettino-ix-turno-di-nomine.pdf",
+   "tipo": "bollettino",
+   "titolo": "rettifica Bollettino IX turno di nomine",
+   "pagina": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
    "pagina": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/2121/22392/22394/om-gps_27_2026_avviso-errata-corrige_i-0004318-23-02-2026.pdf",

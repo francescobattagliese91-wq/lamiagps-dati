@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T15:02:09.065Z",
+ "aggiornato": "2026-12-10T20:38:23.116Z",
  "pagine": [
   {
    "url": "https://www.istruzioneatprc.it/aoousprc14671-20260829/",
@@ -58,7 +58,13 @@
   },
   {
    "url": "https://www.istruzioneatprc.it/aoousprc21398-20261209/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoousprc21496-20261210/",
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.istruzioneatprc.it/aoousprc21397-20261209/",
@@ -111,11 +117,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzioneatprc.it/aoousprc18796-20261030/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzioneatprc.it/aoodrcal12234-20260415/",
    "stato": 200,
    "tipo": "text/html"
@@ -127,6 +128,11 @@
   },
   {
    "url": "https://www.istruzioneatprc.it/aoodrcal26547-20260820/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoousprc18796-20261030/",
    "stato": 200,
    "tipo": "text/html"
   },

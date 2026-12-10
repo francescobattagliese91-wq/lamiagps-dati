@@ -1,6 +1,6 @@
 {
  "provincia": "Rovigo",
- "verificato": "2026-12-10T15:20:24.434Z",
+ "verificato": "2026-12-10T20:56:34.656Z",
  "bollettini": [
   {
    "numero": 11,
@@ -527,6 +527,36 @@
      84.5
     ]
    ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-15-del-10.12.26-2.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     2,
+     483,
+     45.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XV-Turno-supplenze-10-12-2026-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XV.prot_-2.pdf",
+   "vuoto": true
   },
   {
    "numero": null,

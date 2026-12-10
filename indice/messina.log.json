@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T15:02:09.065Z",
+ "aggiornato": "2026-12-10T20:38:23.116Z",
  "pagine": [
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ii-turno-di-nomine/",
@@ -42,6 +42,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://me.usr.sicilia.it/category/dirigenti-scolastici/incarichi-di-reggenza/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-nomina-commissario-straordinario-i-i-s-alessandro-manzoni-e-i-c-tommaso-aversa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-x-turno-di-nomine/",
    "stato": 200,
    "tipo": "text/html"
@@ -53,11 +63,6 @@
   },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-seconda-rettifica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -83,11 +88,6 @@
   },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-busa-roberto/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-crisafulli-alessia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -172,6 +172,41 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://me.usr.sicilia.it/dirigenti-scolastici-operazioni-di-attribuzione-degli-incarichi-di-reggenza-ai-dirigenti-scolastici-per-lanno-scolastico-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/direttiva-concernente-la-conferma-degli-incarichi-di-presidenza-per-lanno-scolastico-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/operazioni-di-attribuzione-degli-incarichi-di-reggenza-ai-dirigenti-scolastici-per-lanno-scolastico-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/operazioni-di-attribuzione-degli-incarichi-di-reggenza-ai-dirigenti-scolastici-per-la-s-2024-25/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-nomina-commissario-straordinario-i-i-s-alessandro-manzoni-e-i-c-tommaso-aversa/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-nomina-commissario-straordinario-i-i-s-alessandro-manzoni-e-i-c-tommaso-aversa/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-breve-e-saltuaria-per-linsegnamento-eil-lingua-inglese-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-x-turno-di-nomine/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -189,21 +224,6 @@
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-seconda-rettifica/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine-rettifica/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ix-turno-di-nomine/",
-   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -257,13 +277,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-crisafulli-alessia/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-crisafulli-alessia/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
+   "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-crisafulli-alessia/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {
