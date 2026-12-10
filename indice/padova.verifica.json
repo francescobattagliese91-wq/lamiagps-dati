@@ -1,7 +1,183 @@
 {
  "provincia": "Padova",
- "verificato": "2026-12-10T09:23:48.659Z",
+ "verificato": "2026-12-10T10:23:03.773Z",
  "bollettini": [
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-IV-Turno-22-09-26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 32,
+   "gruppi": 23,
+   "gps": [
+    [
+     "A018",
+     "F1",
+     1,
+     118,
+     70
+    ],
+    [
+     "A026",
+     "F1",
+     1,
+     64,
+     44
+    ],
+    [
+     "A028",
+     "F2",
+     2,
+     185,
+     50.5
+    ],
+    [
+     "A031",
+     "F2",
+     1,
+     163,
+     59.5
+    ],
+    [
+     "A034",
+     "F2",
+     1,
+     172,
+     24
+    ],
+    [
+     "A041",
+     "F2",
+     2,
+     59,
+     36
+    ],
+    [
+     "A045",
+     "F1",
+     1,
+     67,
+     36
+    ],
+    [
+     "A051",
+     "F2",
+     1,
+     77,
+     22.5
+    ],
+    [
+     "AAAA",
+     "F1",
+     1,
+     696,
+     34
+    ],
+    [
+     "AAAA",
+     "F2",
+     1,
+     44,
+     31
+    ],
+    [
+     "AC56",
+     "F2",
+     1,
+     13,
+     30.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     469,
+     48
+    ],
+    [
+     "AM01",
+     "F1",
+     1,
+     72,
+     36
+    ],
+    [
+     "AM12",
+     "F1",
+     2,
+     199,
+     91
+    ],
+    [
+     "AM2B",
+     "F2",
+     2,
+     181,
+     38
+    ],
+    [
+     "AS12",
+     "F1",
+     2,
+     317,
+     58.5
+    ],
+    [
+     "B003",
+     "F2",
+     2,
+     102,
+     32
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     30,
+     33
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     77,
+     26
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     754,
+     46.5
+    ],
+    [
+     "PPPP",
+     "F2",
+     2,
+     208,
+     41
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Quadro-generale-delle-disponibilita-III-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-elaborazione-supplenze-II-Turno-signed.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Quadro-generale-delle-disponibilita-II-Turno.pdf",
+   "vuoto": true
+  },
   {
    "numero": 8,
    "caricatoIl": null,
@@ -985,7 +1161,815 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-e-pubblicazione-Bollettino-V-Turno-supplenze-25-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-V-Turno-supplenze-25-09-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 12,
+   "gruppi": 10,
+   "gps": [
+    [
+     "A028",
+     "F2",
+     1,
+     47,
+     112
+    ],
+    [
+     "A031",
+     "F2",
+     1,
+     179,
+     54.5
+    ],
+    [
+     "A041",
+     "F2",
+     1,
+     81,
+     27.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     472,
+     48
+    ],
+    [
+     "AK56",
+     "F2",
+     1,
+     2,
+     36
+    ],
+    [
+     "AS12",
+     "F1",
+     2,
+     322,
+     56
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     108,
+     32
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     20,
+     39
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     217,
+     39
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Quadro-generale-delle-disponibilita-V-Turno-25-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/5a-Restituzione-posti-alle-scuole-per-esautimento-aspiranti-in-GPS-25-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-e-pubblicazione-Bollettino-IV-Turno-supplenze-22-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/QUADRO-GENERALE-DELLE-DISPONIBILITA-22-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/4a-Restituzione-posti-alle-scuole-per-esaurimento-aspiranti-nominabili-da-GPS-22-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-e-pubblicazione-Bollettino-III-Turno-supplenze-15-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-definitivo-III-Turno-supplenze-15-09-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 51,
+   "gruppi": 29,
+   "gps": [
+    [
+     "A013",
+     "F1",
+     1,
+     13,
+     49
+    ],
+    [
+     "A018",
+     "F1",
+     1,
+     102,
+     77
+    ],
+    [
+     "A020",
+     "F2",
+     1,
+     167,
+     22
+    ],
+    [
+     "A026",
+     "F1",
+     1,
+     58,
+     53
+    ],
+    [
+     "A028",
+     "F1",
+     2,
+     111,
+     42
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     86,
+     91.5
+    ],
+    [
+     "A031",
+     "F2",
+     1,
+     156,
+     62
+    ],
+    [
+     "A034",
+     "F2",
+     1,
+     167,
+     25
+    ],
+    [
+     "A037",
+     "F2",
+     1,
+     5,
+     155
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     100,
+     79
+    ],
+    [
+     "A051",
+     "F2",
+     2,
+     72,
+     25.5
+    ],
+    [
+     "AAAA",
+     "F1",
+     5,
+     686,
+     36
+    ],
+    [
+     "ADSS",
+     "F1",
+     3,
+     467,
+     48
+    ],
+    [
+     "AJ56",
+     "F1",
+     1,
+     468,
+     48
+    ],
+    [
+     "AM01",
+     "F2",
+     1,
+     22,
+     77
+    ],
+    [
+     "AM12",
+     "F1",
+     3,
+     241,
+     39
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     372,
+     48
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     178,
+     44
+    ],
+    [
+     "AS12",
+     "F2",
+     1,
+     130,
+     56
+    ],
+    [
+     "AS2B",
+     "F1",
+     2,
+     290,
+     36
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     74,
+     73
+    ],
+    [
+     "B011",
+     "F1",
+     1,
+     19,
+     120
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     95,
+     33
+    ],
+    [
+     "EEEE",
+     "F2",
+     1,
+     29,
+     33
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     74,
+     26.5
+    ],
+    [
+     "PPPP",
+     "F2",
+     5,
+     192,
+     11
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-3a-Restituzione-posti-per-esaurimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina-del-15-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-supplenze-II-Turno-11-09-2026-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 280,
+   "gruppi": 72,
+   "gps": [
+    [
+     "A011",
+     "F1",
+     1,
+     49,
+     62
+    ],
+    [
+     "A013",
+     "F1",
+     1,
+     11,
+     56
+    ],
+    [
+     "A014",
+     "F2",
+     1,
+     15,
+     31
+    ],
+    [
+     "A016",
+     "F2",
+     1,
+     92,
+     65
+    ],
+    [
+     "A018",
+     "F1",
+     2,
+     57,
+     97
+    ],
+    [
+     "A019",
+     "F1",
+     1,
+     30,
+     109
+    ],
+    [
+     "A020",
+     "F2",
+     4,
+     165,
+     22.5
+    ],
+    [
+     "A021",
+     "F1",
+     2,
+     18,
+     60
+    ],
+    [
+     "A023",
+     "F2",
+     2,
+     24,
+     36
+    ],
+    [
+     "A026",
+     "F1",
+     1,
+     49,
+     72
+    ],
+    [
+     "A026",
+     "F2",
+     1,
+     112,
+     29
+    ],
+    [
+     "A027",
+     "F1",
+     1,
+     42,
+     53
+    ],
+    [
+     "A028",
+     "F1",
+     3,
+     116,
+     31
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     66,
+     102
+    ],
+    [
+     "A031",
+     "F2",
+     1,
+     152,
+     63
+    ],
+    [
+     "A034",
+     "F1",
+     1,
+     16,
+     59
+    ],
+    [
+     "A034",
+     "F2",
+     1,
+     123,
+     37.5
+    ],
+    [
+     "A037",
+     "F1",
+     1,
+     17,
+     80
+    ],
+    [
+     "A037",
+     "F2",
+     2,
+     168,
+     36
+    ],
+    [
+     "A040",
+     "F2",
+     2,
+     30,
+     38.5
+    ],
+    [
+     "A041",
+     "F2",
+     4,
+     97,
+     20
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     19,
+     29
+    ],
+    [
+     "A045",
+     "F1",
+     2,
+     66,
+     36
+    ],
+    [
+     "A046",
+     "F1",
+     6,
+     130,
+     55
+    ],
+    [
+     "A050",
+     "F1",
+     1,
+     54,
+     86
+    ],
+    [
+     "A051",
+     "F2",
+     1,
+     67,
+     29
+    ],
+    [
+     "A060",
+     "F2",
+     3,
+     219,
+     56.5
+    ],
+    [
+     "AAAA",
+     "F1",
+     6,
+     709,
+     30
+    ],
+    [
+     "AC56",
+     "F2",
+     1,
+     10,
+     47
+    ],
+    [
+     "ADAA",
+     "F2",
+     2,
+     8,
+     201
+    ],
+    [
+     "ADEE",
+     "F2",
+     1,
+     84,
+     86
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     14,
+     146
+    ],
+    [
+     "ADSS",
+     "F1",
+     54,
+     460,
+     49
+    ],
+    [
+     "AH56",
+     "F2",
+     1,
+     3,
+     45.5
+    ],
+    [
+     "AI56",
+     "F2",
+     1,
+     3,
+     96
+    ],
+    [
+     "AK55",
+     "F1",
+     1,
+     1,
+     130.5
+    ],
+    [
+     "AM01",
+     "F1",
+     2,
+     66,
+     46
+    ],
+    [
+     "AM12",
+     "F1",
+     5,
+     358,
+     51
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     69,
+     104
+    ],
+    [
+     "AM2B",
+     "F2",
+     1,
+     150,
+     47.5
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     68,
+     32
+    ],
+    [
+     "AM30",
+     "F2",
+     2,
+     44,
+     105
+    ],
+    [
+     "AM48",
+     "F1",
+     2,
+     64,
+     75.5
+    ],
+    [
+     "AM56",
+     "F2",
+     1,
+     12,
+     92.5
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     67,
+     53
+    ],
+    [
+     "AS01",
+     "F2",
+     1,
+     120,
+     62
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     112,
+     99
+    ],
+    [
+     "AS2A",
+     "F2",
+     1,
+     85,
+     24
+    ],
+    [
+     "AS2B",
+     "F1",
+     5,
+     184,
+     36
+    ],
+    [
+     "AS2C",
+     "F1",
+     1,
+     62,
+     35
+    ],
+    [
+     "AS2C",
+     "F2",
+     1,
+     39,
+     75.5
+    ],
+    [
+     "AS2D",
+     "F1",
+     2,
+     33,
+     36
+    ],
+    [
+     "AS2D",
+     "F2",
+     1,
+     38,
+     68
+    ],
+    [
+     "AS2E",
+     "F2",
+     1,
+     16,
+     26.5
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     16,
+     129
+    ],
+    [
+     "B003",
+     "F2",
+     2,
+     87,
+     34.5
+    ],
+    [
+     "B011",
+     "F2",
+     1,
+     28,
+     33.5
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     12,
+     59.5
+    ],
+    [
+     "B014",
+     "F1",
+     1,
+     16,
+     36.5
+    ],
+    [
+     "B015",
+     "F2",
+     2,
+     38,
+     47
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     48,
+     35
+    ],
+    [
+     "B018",
+     "F1",
+     1,
+     4,
+     46
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     8,
+     28
+    ],
+    [
+     "BB02",
+     "F2",
+     1,
+     2,
+     51
+    ],
+    [
+     "EEEE",
+     "F1",
+     12,
+     857,
+     12
+    ],
+    [
+     "EEEE",
+     "F2",
+     18,
+     166,
+     7
+    ],
+    [
+     "EEEM",
+     "F2",
+     3,
+     158,
+     19
+    ],
+    [
+     "PPPP",
+     "F2",
+     6,
+     196,
+     43
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-integrazione-elenco-posti-orario-10-09-2026_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-Orario-Aggiornamento-10-09-2026.pdf",
    "vuoto": true
   },
   {
@@ -1027,6 +2011,98 @@
  ],
  "graduatorie": [
   {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/AAAA-prima-fascia-_05092024.pdf",
+   "righe": 1410
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/AAAA-seconda-fascia-_05092024.pdf",
+   "righe": 180
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADAA-prima-fascia-_05092024.pdf",
+   "righe": 43
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADAA-seconda-fascia-_05092024.pdf",
+   "righe": 63
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADEE-prima-fascia-_05092024.pdf",
+   "righe": 69
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADEE-seconda-fascia-_05092024.pdf",
+   "righe": 245
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADMM-prima-fascia-_05092024.pdf",
+   "righe": 141
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADMM-seconda-fascia-_05092024.pdf",
+   "righe": 161
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADSS-prima-fascia-_05092024.pdf",
+   "righe": 422
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADSS-seconda-fascia-_05092024.pdf",
+   "righe": 113
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEE-prima-fascia-_05092024.pdf",
+   "righe": 1532
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEE-seconda-fascia-_05092024.pdf",
+   "righe": 237
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEM-motoria-primaria-prima-fascia-05092024.pdf",
+   "righe": 87
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEM-motoria-primaria-seconda-fascia-05092024.pdf",
+   "righe": 569
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEM-scienze-motorie-e-sportive-nella-scuola-primaria-prima-fascia-_05092024.pdf",
+   "righe": 1
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/MMMM-prima-fascia-_05092024.pdf",
+   "righe": 606
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/MMMM-seconda-fascia-_05092024.zip",
+   "righe": 6161
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/PPPP-prima-fascia-_05092024.pdf",
+   "righe": 4
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/PPPP-seconda-fascia-_05092024.pdf",
+   "righe": 532
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-prima-fascia-_05092024.pdf",
+   "righe": 874
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-seconda-fascia-da-cdc-A002-fino-a-A019.pdf",
+   "righe": 4858
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-seconda-fascia-da-A020-a-A050-1.pdf",
+   "righe": 7990
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-seconda-fascia-da-cdc-A051-a-BN02.pdf",
+   "righe": 5430
+  },
+  {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADAA_TAB7__14072026.pdf",
    "righe": 52
   },
@@ -1043,5 +2119,5 @@
    "righe": 647
   }
  ],
- "classiGraduatoria": 4
+ "classiGraduatoria": 198
 }

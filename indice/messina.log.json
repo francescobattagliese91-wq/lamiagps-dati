@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ii-turno-di-nomine/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://me.usr.sicilia.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -78,6 +88,61 @@
   },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-crisafulli-alessia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/gps-personale-docente-decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-della-provincia-di-messina-posto-comune-e-sostegno-del-personale-docente-ed/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-concorsi-a-soli-titoli-personale-ata-anno-scolastico-2025-26-pubblicazione-graduatorie-provinciali-provvisorie-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-de/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-avviso-procedura-di-aggiornamento-delle-graduatorie-provinciali-di-supplenza-biennio-2026-2028-informazioni-su-richieste-di-cancellazione-rettifica-titoli/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-delle-graduatorie-provinciali-e-interprovinciali-provvisorie-rettificate-in-allegato-distinte-per-profilo-del-personale-ata-aspirante-allutilizzazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-delle-graduatorie-provinciali-e-interprovinciali-provvisorie-in-allegato-distinte-per-profilo-del-personale-ata-aspirante-allutilizzazione-e-all/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/page/2/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -199,6 +264,176 @@
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-crisafulli-alessia/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/gps-personale-docente-decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-della-provincia-di-messina-posto-comune-e-sostegno-del-personale-docente-ed/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/gps-personale-docente-decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-della-provincia-di-messina-posto-comune-e-sostegno-del-personale-docente-ed/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-concorsi-a-soli-titoli-personale-ata-anno-scolastico-2025-26-pubblicazione-graduatorie-provinciali-provvisorie-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-concorsi-a-soli-titoli-personale-ata-anno-scolastico-2025-26-pubblicazione-graduatorie-provinciali-provvisorie-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/provvedimenti-di-nomina-presidenti-di-commissione-esami-di-idoneita-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-de/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-de/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/continuita-dei-docenti-a-tempo-determinato-su-posto-di-sostegno-per-lanno-scolastico-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-avviso-procedura-di-aggiornamento-delle-graduatorie-provinciali-di-supplenza-biennio-2026-2028-informazioni-su-richieste-di-cancellazione-rettifica-titoli/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-avviso-procedura-di-aggiornamento-delle-graduatorie-provinciali-di-supplenza-biennio-2026-2028-informazioni-su-richieste-di-cancellazione-rettifica-titoli/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/interpello-per-n1-supplenza-su-classe-di-concorso-a027-matematica-e-fisica-liceo-classico-scientifico-euclide-cagliari/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-scioglimento-della-riserva-casa-irene/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-delle-graduatorie-provinciali-e-interprovinciali-provvisorie-rettificate-in-allegato-distinte-per-profilo-del-personale-ata-aspirante-allutilizzazione/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-delle-graduatorie-provinciali-e-interprovinciali-provvisorie-rettificate-in-allegato-distinte-per-profilo-del-personale-ata-aspirante-allutilizzazione/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-delle-graduatorie-provinciali-e-interprovinciali-provvisorie-in-allegato-distinte-per-profilo-del-personale-ata-aspirante-allutilizzazione-e-all/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-delle-graduatorie-provinciali-e-interprovinciali-provvisorie-in-allegato-distinte-per-profilo-del-personale-ata-aspirante-allutilizzazione-e-all/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/avviso-assenza-posti-disponibili-per-la-procedura-straordinaria-di-conferimento-di-incarichi-di-supplenza-annuale-finalizzati-allimmissione-in-ruolo-da-graduatorie-provinciali-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/apertura-delle-funzioni-per-la-presentazione-delle-istanze-di-partecipazione-alle-procedure-di-attribuzione-dei-contratti-a-tempo-determinato-ai-sensi-dellarticolo-5-commi-da-5-a-12-del-dec/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi-2/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi-2/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/d-m-n-26-del-19-febbraio-2025-costituzione-degli-elenchi-aggiuntivi-alle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/riscontro-generalizzato-ai-reclami-relativi-allaggiornamento-delle-graduatorie-provinciali-per-le-supplenze-valide-per-il-biennio-2024-2026-ai-sensi-dello-m-n-88-del-16-05-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/gps-secondo-decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-bandi-ata-24-mesi-indizione-dei-concorsi-a-s-2025-2026-graduatorie-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-riscontro-generalizzato-reclami-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/page/1/?s=graduatorie+provinciali+2026",
+   "stato": 200,
    "tipo": "text/html"
   }
  ]

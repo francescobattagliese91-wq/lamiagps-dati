@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-2/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -29,6 +39,111 @@
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/disponibilita-nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-10/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/avviso-apertura-istanze-assunzioni-a-tempo-determinato-personale-ata-da-graduatorie-provinciali-di-i-e-ii-fascia-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/pubblicazione-graduatorie-provinciali-ata-ii-fascia-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/graduatorie-provinciali-definitive-i-fascia-ata-24-mesi-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/gps-2026-2027-pubblicazione-graduatorie-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/graduatorie-provinciali-definitive-posizioni-economiche-a-t-a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/graduatorie-provinciali-provvisorie-posizioni-economiche-a-t-a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/decreto-ministeriale-reclutamento-da-i-fascia-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/aggiornamento-gps-e-graduatorie-distituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-10/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-9/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-8/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-7/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-6/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/page/2/?s=bollettino+nomine+2026",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/page/4/?s=bollettino+nomine+2026",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -73,6 +188,71 @@
   },
   {
    "url": "https://istruzione.umbria.it/tag/incarichi-dirigenziali/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/concorso-funzionari-eq-scorrimento-graduatoria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/rettifica-immissioni-in-ruolo-funzionari-dellelevata-qualificazione-ex-dsga-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/nomina-commissione-provvidenze-avviso-prot-411-del-5-agosto-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/decreto-scorrimento-graduatoria-adss-umbria-ddg-2939-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/decreto-scorrimento-graduatoria-a028-umbria-ddg-2939-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/gps-2026-2027-pubblicazione-graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/rettifica-graduatoria-a045-umbria-ddg-2939-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/posti-disponibili-per-supplenze-personale-docente-a-s-2025-2026-6/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/posti-disponibili-per-supplenze-personale-docente-a-s-2025-2026-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/posti-disponibili-per-supplenze-personale-docente-a-s-2025-2026-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/posti-disponibili-per-supplenze-personale-docente-a-s-2025-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/posti-disponibili-per-supplenze-personale-docente-a-s-2025-26-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/decreto-di-nomina-commissario-straordinario-i-o-giano-bastardo-giano-dellumbria/",
    "stato": 200,
    "tipo": "text/html"
   }

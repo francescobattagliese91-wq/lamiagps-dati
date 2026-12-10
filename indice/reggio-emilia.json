@@ -1,7 +1,1358 @@
 {
  "provincia": "Reggio Emilia",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/1.-AA_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "1. AA_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/2.-AA_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "2. AA_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/3.-EE_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "3. EE_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/4.-EE_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "4. EE_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/5.-MM_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "5. MM_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/6.-MM_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "6. MM_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/7.-SS_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "7. SS_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/8.-SS_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "8. SS_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/9.-PP_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "9. PP_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/10.-PP_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "10. PP_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/11.-MM_PRIMA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "11. MM_PRIMA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/12.-MM_SECONDA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "12. MM_SECONDA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/13.-SS_PRIMA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "13. SS_PRIMA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/14.-SS_SECONDA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "14. SS_SECONDA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/ALLEGATO-A.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALLEGATO A",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/10/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-esclusioni-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – ESCLUSIONI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/1.-AA_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "1. AA_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/2.-AA_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "2. AA_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/3.-EE_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "3. EE_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/4.-EE_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "4. EE_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/5.-MM_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "5. MM_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/6.-MM_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "6. MM_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/7.-SS_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "7. SS_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/8.-SS_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "8. SS_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/9.-PP_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "9. PP_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/10.-PP_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "10. PP_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/11.-MM_PRIMA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "11. MM_PRIMA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/12.-MM_SECONDA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "12. MM_SECONDA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/13.-SS_PRIMA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "13. SS_PRIMA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/14.-SS_SECONDA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "14. SS_SECONDA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/ALLEGATO-A-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALLEGATO A",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/27/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-esclusioni-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – ESCLUSIONI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/AA_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/AA_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/EE_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/EE_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/PP_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/PP_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_PRIMA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM_PRIMA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_SECONDA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM_SECONDA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_PRIMA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS_PRIMA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_SECONDA-FASCIA-INCROCIATA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS_SECONDA FASCIA INCROCIATA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/ALLEGATO-A-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALLEGATO A",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-esclusioni/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – ESCLUSIONI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/1.GRADUATORIA_PROVINCIALE_AA-1__22072026.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "1.GRADUATORIA_PROVINCIALE_AA-1__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/2.GRADUATORIA_PROVINCIALE_AA-2__22072026.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "2.GRADUATORIA_PROVINCIALE_AA-2__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/3.GRADUATORIA_PROVINCIALE_EE-1_22072026.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "3.GRADUATORIA_PROVINCIALE_EE-1_22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/4.GRADUATORIA_PROVINCIALE_EE-2__22072026.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "4.GRADUATORIA_PROVINCIALE_EE-2__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/5.GRADUATORIA_PROVINCIALE_MM-1__22072026.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "5.GRADUATORIA_PROVINCIALE_MM-1__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/6.GRADUATORIA_PROVINCIALE_MM-2__22072026.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "6.GRADUATORIA_PROVINCIALE_MM-2__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/7.GRADUATORIA_PROVINCIALE_SS-1__22072026.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "7.GRADUATORIA_PROVINCIALE_SS-1__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/8.GRADUATORIA_PROVINCIALE_SS-2__22072026.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "8.GRADUATORIA_PROVINCIALE_SS-2__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/9.GRADUATORIA_INCROCIATA_MMMM_FSC1__22072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "9.GRADUATORIA_INCROCIATA_MMMM_FSC1__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/10.GRADUATORIA_INCROCIATA_MMMM_FSC2__22072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "10.GRADUATORIA_INCROCIATA_MMMM_FSC2__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/11.GRADUATORIA_INCROCIATA_SSSS_FSC1__22072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "11.GRADUATORIA_INCROCIATA_SSSS_FSC1__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/12.GRADUATORIA_INCROCIATA_SSSS_FSC2__22072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "12.GRADUATORIA_INCROCIATA_SSSS_FSC2__22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/13.-GRADUATORIA-PROVINCIALE-PPPP-1_22072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "13. GRADUATORIA PROVINCIALE PPPP -1_22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/14.GRADUATORIA_PROVINCIALE_PPPP-2_22072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "14.GRADUATORIA_PROVINCIALE_PPPP- 2_22072026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_1_Titoli_valutabili_infanzia_e_primaria_I_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_1_Titoli_valutabili_infanzia_e_primaria_I_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_3_titoli_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_3_titoli_secondaria_di_I_e_II_grado_I_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_4_titoli_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_4_titoli_secondaria_di_I_e_II_grado_II_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_5_titoli_ITP_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_5_titoli_ITP_secondaria_di_I_e_II_grado_I_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_6_titoli_ITP_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_6_titoli_ITP_secondaria_di_I_e_II_grado_II_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_7_titoli_I_fascia_SOS_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_7_titoli_I_fascia_SOS_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_8_titoli_II_fascia_SOS_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_8_titoli_II_fascia_SOS_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_9_Titoli_valutabili_personale_educativo_I_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_9_Titoli_valutabili_personale_educativo_I_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_10_Titoli_valutabili_personale_educativo_II_fascia_per-firma-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_10_Titoli_valutabili_personale_educativo_II_fascia_per firma-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/Allegato-B-1_Inf-e-prim_Riserve_OM-GPS-2026_2028-signed-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato B 1_Inf e prim_Riserve_OM GPS 2026_2028-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/Allegato-B2_Secondaria_Riserve_OM-GPS-2026_28_terza-versione-signed-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato B2_Secondaria_Riserve_OM GPS 2026_28_terza versione-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/Allegato-C-1_Genere_Inf-e-prim_OM-GPS-2026_2028-signed-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato C 1_Genere_Inf e prim_OM GPS 2026_2028-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/Allegato-C2_Genere_Secondaria_Om-GPS-2026_28_Terza-versione-signed-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato C2_Genere_Secondaria_Om GPS 2026_28_Terza versione-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/Allegato-D1_Elenco_Enti_Certificatori-pdf_Con-intestazione-signed-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato D1_Elenco_Enti_Certificatori pdf_Con intestazione-signed",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/ALLEGATO-A-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALLEGATO A",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/esclusione-dagli-elenchi-aggiuntivi-e-dalle-graduatorie-provinciali-per-le-supplenze-2025-2026-3/",
+   "titoloPagina": "Esclusione dagli elenchi aggiuntivi e dalle Graduatorie Provinciali per le supplenze – 2025/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/ALLEGATO-A.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALLEGATO A",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/27/esclusione-dagli-elenchi-aggiuntivi-e-dalle-graduatorie-provinciali-per-le-supplenze-2025-2026-2/",
+   "titoloPagina": "Esclusione dagli elenchi aggiuntivi e dalle Graduatorie Provinciali per le supplenze – 2025/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/BOLLETTINO-TOTALE-NOMINE-1.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO TOTALE NOMINE",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/07/procedura-straordinaria-ex-art-5-d-l-44-2023-pubblicazione-esiti-nomine-a-s-2026-2027-scorrimenti/",
+   "titoloPagina": "Procedura straordinaria ex art. 5 D.L. 44/2023 – PUBBLICAZIONE ESITI NOMINE – a.s. 2026/2027 – SCORRIMENTI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/BOLLETTINO-TOTALE-NOMINE.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO TOTALE NOMINE",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/procedura-straordinaria-ex-art-5-d-l-44-2023-pubblicazione-esiti-nomine-a-s-2026-2027/",
+   "titoloPagina": "Procedura straordinaria ex art. 5 D.L. 44/2023 – PUBBLICAZIONE ESITI NOMINE – a.s. 2026/2027",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/Bollettino_TotaleNomine.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/12/procedura-straordinaria-ex-art-5-d-l-44-2023-pubblicazione-esiti-nomine-a-s-2025-2026-scorrimenti/",
+   "titoloPagina": "Procedura straordinaria ex art. 5 D.L. 44/2023 – PUBBLICAZIONE ESITI NOMINE – a.s. 2025/2026 &#8211; SCORRIMENTI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/BOLLETTINO-TOTALE-NOMINE-1.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO TOTALE NOMINE",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/05/procedura-straordinaria-ex-art-5-d-l-44-2023-pubblicazione-esiti-nomine-a-s-2025-2026-rettifica/",
+   "titoloPagina": "Procedura straordinaria ex art. 5 D.L. 44/2023 – PUBBLICAZIONE ESITI NOMINE – a.s. 2025/2026 &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/BOLLETTINO-TOTALE-NOMINE.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO TOTALE NOMINE",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/procedura-straordinaria-ex-art-5-d-l-44-2023-pubblicazione-esiti-nomine-a-s-2025-2026/",
+   "titoloPagina": "Procedura straordinaria ex art. 5 D.L. 44/2023 – PUBBLICAZIONE ESITI NOMINE &#8211; a.s. 2025/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/PostiOrario_AA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PostiOrario_AA",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/modifica-posti-orario-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-gps-a-s-2026-27/",
+   "titoloPagina": "Modifica Posti orario scuola dell&#8217;infanzia, primaria e secondaria di II grado – GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/PostiOrario_EE.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PostiOrario_EE",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/modifica-posti-orario-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-gps-a-s-2026-27/",
+   "titoloPagina": "Modifica Posti orario scuola dell&#8217;infanzia, primaria e secondaria di II grado – GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/PostiOrario_SS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PostiOrario_SS",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/modifica-posti-orario-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-gps-a-s-2026-27/",
+   "titoloPagina": "Modifica Posti orario scuola dell&#8217;infanzia, primaria e secondaria di II grado – GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/1.-AA-ruolo.pdf",
+   "tipo": "altro-gps",
+   "titolo": "1. AA ruolo",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/2.-AA-sostegno-ruolo.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "2. AA sostegno ruolo",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/3.-AA-esclusi-ruolo.pdf",
+   "tipo": "altro-gps",
+   "titolo": "3. AA esclusi ruolo",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/4.-AA-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "4. AA tempo determinato",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/5.-AA-sostegno-tempo-determinato.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "5. AA sostegno tempo determinato",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/6.-AA-esclusi-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "6. AA esclusi tempo determinato",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/7.-EE-ruolo.pdf",
+   "tipo": "altro-gps",
+   "titolo": "7. EE ruolo",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/8.-EE-sostegno-ruolo.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "8. EE sostegno ruolo",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/9.-EE-lingua-ruolo.pdf",
+   "tipo": "altro-gps",
+   "titolo": "9. EE lingua ruolo",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/10.-EE-esclusi-ruolo.pdf",
+   "tipo": "altro-gps",
+   "titolo": "10. EE esclusi ruolo",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/11.-EE-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "11. EE tempo determinato",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/12.-EE-sostegno-tempo-determinato.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "12. EE sostegno tempo determinato",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/13.-EE-lingua-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "13. EE lingua tempo determinato",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/14.-EE-esclusi-tempo-determinato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "14. EE esclusi tempo determinato",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/AA_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/AA_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EE_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EE_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/PP_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/PP_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM_INCROCIATA-SOSTEGNO_PRIMA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "MM_INCROCIATA SOSTEGNO_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM_INCROCIATA-SOSTEGNO_SECONDA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "MM_INCROCIATA SOSTEGNO_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS_INCROCIATA-SOSTEGNO_PRIMA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "SS_INCROCIATA SOSTEGNO_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS_INCROCIATA-SOSTEGNO_SECONDA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "SS_INCROCIATA SOSTEGNO_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EEEM_PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM_PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EEEM_SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM_SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/AA-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/AA-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/EE-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/EE-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/MM-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/MM-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/SS-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/SS-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/PP-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/PP-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/EEEM-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/EEEM-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/MM-INCROCIATA-SOSTEGNO-PRIMA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "MM - INCROCIATA SOSTEGNO - PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/MM-INCROCIATA-SOSTEGNO-SECONDA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "MM - INCROCIATA SOSTEGNO - SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/SS-INCROCIATA-SOSTEGNO-PRIMA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "SS - INCROCIATA SOSTEGNO - PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/SS-INCROCIATA-SOSTEGNO-SECONDA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "SS - INCROCIATA SOSTEGNO - SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/AA-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/AA-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AA SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EE-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EE-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EE SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MM SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SS SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/PP-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/PP-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PP SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EEEM-PRIMA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/EEEM-SECONDA-FASCIA.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM-INCROCIATA-SOSTEGNO-PRIMA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "MM - INCROCIATA SOSTEGNO - PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/MM-INCROCIATA-SOSTEGNO-SECONDA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "MM - INCROCIATA SOSTEGNO - SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS-INCROCIATA-SOSTEGNO-PRIMA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "SS - INCROCIATA SOSTEGNO - PRIMA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/SS-INCROCIATA-SOSTEGNO-SECONDA-FASCIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "SS - INCROCIATA SOSTEGNO - SECONDA FASCIA",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/12/Bollettino_TotaleNomine-1.pdf",
    "numero": 12,
@@ -41,6 +1392,177 @@
    "titoloPagina": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – DICIANNOVESIMA FASE",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/m_pi.AOODRER.Registro-DecretiR.0001154.11-09-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001154.11-09-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": "2026-09-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/m_pi.AOOCSARE.REGISTRO-UFFICIALEU.0011225.11-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOCSARE.REGISTRO UFFICIALE(U).0011225.11-09-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/11/modifica-posti-orario-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-gps-a-s-2026-27/",
+   "titoloPagina": "Modifica Posti orario scuola dell&#8217;infanzia, primaria e secondaria di II grado – GPS a.s. 2026/27",
+   "data": "2026-09-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/m_pi.AOODRER.Registro-DecretiR.0001150.10-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001150.10-09-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/09/10/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-esclusioni-3/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – ESCLUSIONI",
+   "data": "2026-09-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/m_pi.AOODRER.Registro-DecretiR.0000959.28-08-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000959.28-08-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/28/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": "2026-08-28",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/m_pi.AOODRER.Registro-DecretiR.0000954.27-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000954.27-08-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/27/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-esclusioni-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – ESCLUSIONI",
+   "data": "2026-08-27",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/m_pi.AOODRER.Registro-DecretiR.0000860.04-08-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000860.04-08-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – RETTIFICA",
+   "data": "2026-08-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/m_pi.AOODRER.Registro-DecretiR.0000858.04-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000858.04-08-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-28-esclusioni/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/28 – ESCLUSIONI",
+   "data": "2026-08-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/m_pi.AOODRER.Registro-DecretiR.0000689.22-07-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000689.22-07-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/22/graduatorie-provinciali-per-le-supplenze-aa-ss-2026-27-2027-2028-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze aa.ss. 2026/27 – 2027/2028 – PUBBLICAZIONE",
+   "data": "2026-07-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/m_pi.AOOCSARE.REGISTRO-UFFICIALEU.0008646.16-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOCSARE.REGISTRO UFFICIALE(U).0008646.16-07-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/07/16/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-biennio-2026-27-e-2027-2028-2/",
+   "titoloPagina": "Graduatorie ad Esaurimento Definitive – personale docente ed educativo – biennio 2026/27 e 2027/2028",
+   "data": "2026-07-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026_Avviso Errata Corrige_(I).0004318.23-02-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOGABMI.Registro Decreti(R).0000027.16-02-2026",
+   "pagina": "https://re.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/m_pi.AOODRER.Registro-DecretiR.0001264.29-08-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001264.29-08-2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/esclusione-dagli-elenchi-aggiuntivi-e-dalle-graduatorie-provinciali-per-le-supplenze-2025-2026-3/",
+   "titoloPagina": "Esclusione dagli elenchi aggiuntivi e dalle Graduatorie Provinciali per le supplenze – 2025/2026",
+   "data": "2025-08-29",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/m_pi.AOODRER.Registro-DecretiR.0001265.29-08-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001265.29-08-2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/29/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze – RETTIFICA",
+   "data": "2025-08-29",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/m_pi.AOODRER.Registro-DecretiR.0001128.27-08-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001128.27-08-2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/27/esclusione-dagli-elenchi-aggiuntivi-e-dalle-graduatorie-provinciali-per-le-supplenze-2025-2026-2/",
+   "titoloPagina": "Esclusione dagli elenchi aggiuntivi e dalle Graduatorie Provinciali per le supplenze – 2025/2026",
+   "data": "2025-08-27",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2025/08/m_pi.AOODRER.Registro-DecretiR.0001070.20-08-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "Decreto n. 1070 del 20.08.2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/20/d-d-2575-2023-concorso-docenti-scuola-secondaria-graduatoria-ab24-rettifica-2/",
+   "titoloPagina": "D.D. 2575/2023: Concorso docenti scuola secondaria: Graduatoria AB24 – rettifica",
+   "data": "2025-08-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/m_pi.AOODRER.Registro-DecretiR.0000984.01-08-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000984.01-08-2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/08/01/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-graduatorie-provinciali-per-le-supplenze-rettifica/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e Graduatorie Provinciali per le supplenze &#8211; RETTIFICA",
+   "data": "2025-08-01",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/m_pi.AOODRER.Registro-DecretiR.0000972.31-07-2025-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000972.31-07-2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/31/esclusione-dagli-elenchi-aggiuntivi-e-dalle-graduatorie-provinciali-per-le-supplenze-2025-2026/",
+   "titoloPagina": "Esclusione dagli elenchi aggiuntivi e dalle Graduatorie Provinciali per le supplenze – 2025/2026",
+   "data": "2025-07-31",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/m_pi.AOODRER.Registro-DecretiR.0000887.25-07-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000887.25-07-2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/esclusione-dagli-elenchi-aggiuntivi-i-fascia-delle-graduatorie-provinciali-per-le-supplenze-2025-2026/",
+   "titoloPagina": "Esclusione dagli elenchi aggiuntivi e dalle Graduatorie Provinciali per le supplenze &#8211; 2025/2026",
+   "data": "2025-07-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/07/m_pi.AOODRER.Registro-DecretiR.0000888.25-07-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000888.25-07-2025",
+   "pagina": "https://re.istruzioneer.gov.it/2025/07/25/graduatorie-provinciali-per-le-supplenze-a-s-2025-26-pubblicazione-elenchi-aggiuntivi-e-rettifica-graduatorie-provinciali-per-le-supplenze/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze a.s. 2025/26 – pubblicazione elenchi aggiuntivi e rettifica Graduatorie Provinciali per le supplenze",
+   "data": "2025-07-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

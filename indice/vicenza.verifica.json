@@ -1,6 +1,6 @@
 {
  "provincia": "Vicenza",
- "verificato": "2026-12-10T09:25:50.976Z",
+ "verificato": "2026-12-10T10:30:53.998Z",
  "bollettini": [
   {
    "numero": null,
@@ -41,7 +41,15 @@
  ],
  "graduatorie": [
   {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/07/Guida_01-feed-reader-outlook.pdf",
+   "righe": 0
+  },
+  {
    "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/06/m_pi.AOOUSPVI.REGISTRO-UFFICIALEI.0006803.01-06-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
    "righe": 0
   }
  ],

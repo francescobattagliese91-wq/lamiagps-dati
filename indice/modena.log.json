@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://mo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -37,12 +47,202 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://mo.istruzioneer.gov.it/2026/11/25/d-d-g-2939-2025-concorso-docenti-gm-as48-scorrimento/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://mo.istruzioneer.gov.it/2026/11/18/ruolo-personale-docente-a-s-2026-27-nomine-giuridiche-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/07/17/personale-ata-graduatorie-provinciali-permanenti-definitive-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/06/29/personale-ata-graduatorie-provinciali-provvisorie-per-la-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/06/27/ata-avviso-concorso-per-laccesso-alle-graduatorie-provinciali-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/04/21/personale-ata-concorso-per-laccesso-alle-graduatorie-provinciali-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/gps-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/gps-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/graduatorie-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/graduatorie-provinciali-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/08/31/rettifica-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/ripubblicazione-gps-definitive-di-ogni-ordine-e-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/08/24/pubblicazione-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/graduatorie-gps-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/08/03/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/07/24/personale-ata-graduatorie-permanenti-definitive-a-s-2026-27-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/07/17/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/12/17/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xvi-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/gps-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/nomine-a-tempo-determianto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/12/10/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xv-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/12/03/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiv-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/11/26/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiii-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/11/19/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xii-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/11/12/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xi-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/11/05/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-x-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/10/29/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-ix-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/esiti-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/gps-gps-2025-gps-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/nomine-a-td/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/page/2/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/15-bollettino-nomine-gps-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -88,6 +288,166 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/tag/ruolo-personale-docente-a-s-2026-27-nomine-giuridiche/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/07/16/rettifica-disponibilita-per-immissioni-in-ruolo-docenti-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/07/23/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/gps-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/11/18/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2024-25-x-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/bollettino-x/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/11/12/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2024-25-ix-bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/disponibilita-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/08/12/gps-di-ogni-ordine-e-grado-della-provincia-di-modena-biennio-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/08/12/gps-2024-2026-dispositivo-prot-n-683-dell8-agosto-2024-esclusioni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/08/09/dispositivo-prot-n-684-dell8-agosto-2024-di-esclusione-dalle-gps-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/gps-esclusione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2022/08/29/graduatorie-provinciali-per-le-supplenze-provincia-di-modena-a-s-2022-24-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2022/08/02/graduatorie-provinciali-per-le-supplenze-provincia-di-modena-a-s-2022-23/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2021/08/13/pubblicazione-gps-ogni-ordine-e-grado-provincia-di-modena-a-s-2021-22-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/graduatorie-gps/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/08/26/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/07/08/gps-2024-istanze-scioglimento-riserva-per-inclusione-pieno-titolo-i-fascia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/05/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2024-25-e-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2022/05/12/aggiornamento-graduatorie-provinciali-e-di-istituto-2022-23-e-2023-24/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2020/09/03/graduatorie-provinciali-supplenze-gps-2020-21-modena/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/08/28/nomine-t-d-posto-sostegno-per-continuita-didattica-ogni-ordine-e-grado-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/08/31/posti-orario-ai-fini-del-conferimento-incarichi-a-t-d-gps-a-s-26-27-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/08/03/sedi-vacanti-per-nomine-a-td-finalizzato-al-ruolo-gps-sostegno-i-fsc-adaa-adee/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/07/31/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2025/04/17/personale-ata-concorso-per-laccesso-alle-graduatorie-provinciali-a-s-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/08/04/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adaa-adee-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adaa-a-s-26-27/",
    "stato": 200,
    "tipo": "text/html"
   }

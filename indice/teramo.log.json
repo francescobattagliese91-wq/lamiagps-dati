@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.csateramo.it/wpusp/archive/dispositivo-pubblicazione-esiti-turno-ins-n-1-del-28082026",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://www.csateramo.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.csateramo.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.csateramo.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,6 +1,6 @@
 {
  "provincia": "Siracusa",
- "verificato": "2026-12-10T09:25:13.481Z",
+ "verificato": "2026-12-10T10:30:04.896Z",
  "bollettini": [
   {
    "numero": 60,
@@ -21,6 +21,23 @@
    "errore": "Invalid PDF structure."
   }
  ],
- "graduatorie": [],
+ "graduatorie": [
+  {
+   "url": "https://sr.usr.sicilia.it/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/procedura-gestione-supplenze-per-le-graduatorie-provinciali-e-di-istituto-esaurite-interpello-a-norma-dellart-13-c-23-o-m-88-2024-anno-scolastico-2025-2026-c-d/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-a-s-2025-2026/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  }
+ ],
  "classiGraduatoria": 0
 }

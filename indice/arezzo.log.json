@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2082-pubblicazione-bollettino-turno-1-gps-a-s-2026-2027",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://www.arezzoistruzione.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -438,16 +448,6 @@
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/ata/graduatorie/prov-perm-24-mesi?rCH=-2",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/ata/graduatorie/dm-75?format=feed&type=rss",
-   "stato": 200,
-   "tipo": "application/rss+xml"
-  },
-  {
-   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/ata/graduatorie/dm-75/2090-personale-ata-calendario-convocazione-per-le-operazioni-di-individuazione-dei-destinatari-di-proposta-di-contratto-a-tempo-determinato-per-l-a-s-2026-27-da-d-m-75-2001",
    "stato": 200,
    "tipo": "text/html"
   }

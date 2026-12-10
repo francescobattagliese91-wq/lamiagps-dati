@@ -1,7 +1,25 @@
 {
  "provincia": "Novara",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2025/07/pubblicazione-graduatorie-GPS-2025.zip",
+   "tipo": "graduatoria",
+   "titolo": "pubblicazione graduatorie GPS 2025 [2 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/graduatorie-provinciali-per-le-supplenze-gps-pubblicazione-delle-graduatorie-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-valevoli-per-la-s-2025-2026/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2024/08/pubblicazione-GPS-2024.zip",
+   "tipo": "altro-gps",
+   "titolo": "pubblicazione GPS 2024 [2 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/graduatorie-provinciali-per-le-supplenze-aa-ss-2024-2026-aggiornate-al-29-08-2024/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/08/ripubblicazione_GPS_tutte_cdc_I_II_fascia.zip",
    "tipo": "altro-gps",
@@ -193,6 +211,66 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/10/Bollettino_TotaleNomine-del-12.10.2026-DEFINITIVO.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine del 12.10.2026 - DEFINITIVO [86 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-sesto-turno-3/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2026-10-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/10/Bollettino_TotaleNomine-del-05.10.2026-DEFINITIVO.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine del 05.10.2026 - DEFINITIVO [32 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-quinto-turno-3/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2026-10-05",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/09/Bollettino_TotaleNomine-del-28.09.2026-DEFINITIVO.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine del 28.09.2026 - DEFINITIVO [37 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-quarto-turno-3/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2026-09-28",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/09/Bollettino_TotaleNomine-del-17.09.2026-DEFINITIVO.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine del 17.09.2026 - DEFINITIVO [64 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-terzo-turno-3/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2026-09-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/09/Bollettino_TotaleNomine-del-09.09.2026-DEFINITIVO.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine del 09.09.2026 - DEFINITIVO [122 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-secondo-turno-4/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2026-09-09",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/09/Bollettino_TotaleNominedel08-09-2026_SITO.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNominedel08-09-2026_SITO [125 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-secondo-turno-3/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2026-09-08",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2026/08/Bollettino-Nomine-del-28.08.2026-DEFINITIVO.pdf",
    "numero": 8,
    "tipo": "bollettino",
@@ -201,6 +279,36 @@
    "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
    "data": "2026-08-28",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2025/12/Bollettino-Nomine-del-12.12.2025-DEFINITIVO.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino-Nomine-del-12.12.2025-DEFINITIVO [57 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-diciottesimo-turno-2/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2025-12-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2025/09/Bollettino-Nomine-del-05.09.2025-DEFINITIVO.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine del 05.09.2025 DEFINITIVO [165 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-secondo-turno-a-s-20/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2025-09-05",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/wp-content/uploads/sites/6/2025/08/Bollettino-Nomine-Supplenze-Definitivo-29.08.2025.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Supplenze Definitivo 29.08.2025 [1 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-primo-turno-a-s-2025-2026/",
+   "titoloPagina": "Ufficio VII &#8211; Ambito territoriale di Novara",
+   "data": "2025-08-29",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

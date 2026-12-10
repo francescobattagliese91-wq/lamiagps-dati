@@ -1,7 +1,91 @@
 {
  "provincia": "Verona",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/I-grado-accantonamenti-Integrazione.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ACCANTONAMENTI MM 2025-26",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/08/contratti-a-tempo-determinato-per-la-s-2025-2026-personale-docente-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduatorie-provinciali-per-le-supplenze-gps-a/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2025/2026 PERSONALE DOCENTE SCUOLA SECONDARIA DI PRIMO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI PER LE SUPPLENZE (GPS) – Accantonamenti posti riservati alle immissioni in ruolo da procedure concorsuali ai sensi dell’art. 2, comma 4, del D",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/I-grado-accantonamenti.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ACCANTONAMENTI MM 2025-26",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/28/contratti-a-tempo-determinato-per-la-s-2025-2026-personale-docente-scuola-secondaria-di-primo-e-secondo-grado-per-gli-aspiranti-inclusi-nelle-graduatorie-provinciali-per-le-supplenze-gps/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2025/2026 PERSONALE DOCENTE SCUOLA SECONDARIA DI PRIMO E SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI PER LE SUPPLENZE (GPS) – Accantonamenti posti riservati alle immissioni in ruolo da procedure concorsuali ai sensi dell’art. 2, comm",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/II-grado-accantonamenti.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ACCANTONAMENTI SS 2025-26",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/28/contratti-a-tempo-determinato-per-la-s-2025-2026-personale-docente-scuola-secondaria-di-primo-e-secondo-grado-per-gli-aspiranti-inclusi-nelle-graduatorie-provinciali-per-le-supplenze-gps/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2025/2026 PERSONALE DOCENTE SCUOLA SECONDARIA DI PRIMO E SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI PER LE SUPPLENZE (GPS) – Accantonamenti posti riservati alle immissioni in ruolo da procedure concorsuali ai sensi dell’art. 2, comm",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/Bollettino-n.-4.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "bollettino",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/05/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ed-educativo-ai-sensi-dellart-12-comma-5-dello-m-nr-88-2024/",
+   "titoloPagina": "Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente ed educativo, ai sensi dell’art. 12 comma 5 dell’O.M. nr. 88/2024",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/RIPUBBLICAZIONE-GAE-INFANZIA-PRIVACY.zip",
+   "tipo": "graduatoria",
+   "titolo": "allegati",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/07/22/ripubblicazione-graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-dellordine-infanzia-a-s-2025-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie provinciali ad esaurimento DEFINITIVE del personale docente dell’ordine Infanzia a.s. 2025/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/Graduatorie-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "allegati",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/07/11/pubblicazione-graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-dellordine-infanzia-primaria-secondaria-ii-grado-personale-educativo-a-s-2025-2026/",
+   "titoloPagina": "Pubblicazione Graduatorie provinciali ad esaurimento DEFINITIVE del personale docente dell’ordine Infanzia -Primaria- Secondaria II GRADO– Personale Educativo a.s. 2025/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIE_PROVINCIALI__27082026.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "Allegati",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/28/ripubblicazione-gps-2026-2028-posti-comuni-e-di-sostegno-docenti-di-ogni-ordine-e-grado-di-istruzione/",
+   "titoloPagina": "Ripubblicazione GPS 2026-2028 -posti comuni e di sostegno – docenti di ogni ordine e grado di istruzione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GPS-1.zip",
+   "tipo": "graduatoria",
+   "titolo": "Graduatorie provinciali per le supplenze (GPS)",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/gps-valide-per-la-s-2026-27-2027-28/",
+   "titoloPagina": "GPS valide per l’a.s. 2026/27 – 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Graduatorie-provinciali-per-le-supplenze-GPS-Sostegno-1-fascia.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "Graduatorie provinciali per le supplenze (GPS) Sostegno 1 fascia",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/gps-valide-per-la-s-2026-27-2027-28/",
+   "titoloPagina": "GPS valide per l’a.s. 2026/27 – 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-del-25.11.2026.pdf",
    "numero": 11,
@@ -21,6 +105,308 @@
    "titoloPagina": "Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente ed educativo, ai sensi dell’art. 2 comma 6 della O.M. nr. 27/2026",
    "data": "2026-11-20",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0015475.28-08-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Avviso prot nr. 15475 del 28/08/2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/28/ripubblicazione-gps-2026-2028-posti-comuni-e-di-sostegno-docenti-di-ogni-ordine-e-grado-di-istruzione/",
+   "titoloPagina": "Ripubblicazione GPS 2026-2028 -posti comuni e di sostegno – docenti di ogni ordine e grado di istruzione",
+   "data": "2026-08-28",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0014331.10-08-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "prot. n. 14331",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/10/contratti-a-tempo-determinato-per-la-s-2026-2027-su-posti-di-sostegno-personale-docente-scuola-primaria-gps-di-i-fascia-procedura-straordinaria-in-attuazione-dell/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2026/2027 su posti di sostegno personale docente scuola primaria – GPS di I fascia – Procedura Straordinaria in attuazione dell’articolo 18-bis, comma 5, così come modificato dall’articolo 4, comma 1-quinquies, del decreto-legge 9 settembre 2025, n. 127, conv",
+   "data": "2026-08-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-del-10.08.2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "decreto-bollettino",
+   "titolo": "Bollettino n. 2",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/10/contratti-a-tempo-determinato-per-la-s-2026-2027-su-posti-di-sostegno-personale-docente-scuola-primaria-gps-di-i-fascia-procedura-straordinaria-in-attuazione-dell/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2026/2027 su posti di sostegno personale docente scuola primaria – GPS di I fascia – Procedura Straordinaria in attuazione dell’articolo 18-bis, comma 5, così come modificato dall’articolo 4, comma 1-quinquies, del decreto-legge 9 settembre 2025, n. 127, conv",
+   "data": "2026-08-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0013687.03-08-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "prot. n. 13687",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/03/contratti-a-tempo-determinato-per-la-s-2026-2027-su-posti-di-sostegno-personale-docente-scuola-primaria-gps-di-i-fascia-procedura-straordinaria-in-attuazione-della/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2026/2027 su posti di sostegno personale docente scuola primaria – GPS di I fascia &#8211; Procedura Straordinaria in attuazione dell’articolo 18-bis, comma 5, così come modificato dall’articolo 4, comma 1-quinquies, del decreto-legge 9 settembre 2025, n. 127",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-n.-1-Sostegno-finalizzato-al-ruolo-03.08.2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "decreto-bollettino",
+   "titolo": "Bollettino n. 1",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/03/contratti-a-tempo-determinato-per-la-s-2026-2027-su-posti-di-sostegno-personale-docente-scuola-primaria-gps-di-i-fascia-procedura-straordinaria-in-attuazione-della/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2026/2027 su posti di sostegno personale docente scuola primaria – GPS di I fascia &#8211; Procedura Straordinaria in attuazione dell’articolo 18-bis, comma 5, così come modificato dall’articolo 4, comma 1-quinquies, del decreto-legge 9 settembre 2025, n. 127",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0013685.03-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso di pubblicazione prot. nr. 13685 del 03.08.2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/gps-valide-per-la-s-2026-27-2027-28/",
+   "titoloPagina": "GPS valide per l’a.s. 2026/27 – 2027/28",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2904-del-21.07.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 2904",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/21/decreti-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-7/",
+   "titoloPagina": "Decreti di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-07-21",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2905-del-21.07.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 2905",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/21/decreti-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-7/",
+   "titoloPagina": "Decreti di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-07-21",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Avviso-pubblicazione-GPS-I-fascia-sostegni.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso di pubblicazione prot. nr. 12798 del 21.07.2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/gps-valide-per-la-s-2026-27-2027-28/",
+   "titoloPagina": "GPS valide per l’a.s. 2026/27 – 2027/28",
+   "data": "2026-07-21",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2835-del-17.07.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "2835",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/17/decreti-di-cancellazione-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-9/",
+   "titoloPagina": "Decreti di cancellazione/esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-07-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2836-del-17.07.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "2836",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/17/decreti-di-cancellazione-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-9/",
+   "titoloPagina": "Decreti di cancellazione/esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-07-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002011.26-05-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "prot. n. 2011",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/05/26/commissione-giudicatrice-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-a-s-2025-26-graduatorie-a-s-2026-27/",
+   "titoloPagina": "Commissione giudicatrice concorsi per titoli per l’accesso ai ruoli provinciali dei profili professionali delle ex Aree A e B – a.s. 2025/26 – Graduatorie a.s. 2026/27",
+   "data": "2026-05-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002010.26-05-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 2010",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/05/26/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-33/",
+   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-05-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001364.03-04-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 1364",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/04/03/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-29/",
+   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-04-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000530.29-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 530",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/29/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-18/",
+   "titoloPagina": "Decreto di cancellazione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-01-29",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000382.22-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 382",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/22/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-17/",
+   "titoloPagina": "Decreto di cancellazione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-01-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000095.14-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "prot. nr. 95",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/14/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-27/",
+   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-01-14",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000008.07-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "prot. nr. 8",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/07/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-26/",
+   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-01-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0022782.27-11-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Nota prot. n. 22782/2025",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/27/turno-di-nomine-del-26-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduato/",
+   "titoloPagina": "Turno di nomine del 26.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI PRIMO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona. Restituzione p",
+   "data": "2025-11-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/I-GRADO_AM30.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Restituzione posti classi esaurite 2025/2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/27/turno-di-nomine-del-26-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduato/",
+   "titoloPagina": "Turno di nomine del 26.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI PRIMO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona. Restituzione p",
+   "data": "2025-11-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0022565.24-11-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Nota prot. n. 22565/2025",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/24/turno-di-nomine-del-21-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-secondo-grado-per-gli-aspiranti-inclusi-nelle-gradua/",
+   "titoloPagina": "Turno di nomine del 21.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona. Restituzione",
+   "data": "2025-11-21",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/DisponibilitaResidue_AS2B.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Restituzione posti classi esaurite 2025/2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/24/turno-di-nomine-del-21-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-secondo-grado-per-gli-aspiranti-inclusi-nelle-gradua/",
+   "titoloPagina": "Turno di nomine del 21.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona. Restituzione",
+   "data": "2025-11-21",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0021924.14-11-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Nota prot. n. 21924/2025",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/14/turno-di-nomine-del-14-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-e-secondo-grado-per-gli-aspiranti-inclus/",
+   "titoloPagina": "Turno di nomine del 14.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI PRIMO GRADO E SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona",
+   "data": "2025-11-14",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/Restituzione-posti-classi-esaurite-20252026.zip",
+   "tipo": "graduatoria",
+   "titolo": "Restituzione posti classi esaurite 2025/2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/14/turno-di-nomine-del-14-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-e-secondo-grado-per-gli-aspiranti-inclus/",
+   "titoloPagina": "Turno di nomine del 14.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI PRIMO GRADO E SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona",
+   "data": "2025-11-14",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0021600.11-11-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Nota prot. n. 21600/2025",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/11/turno-di-nomine-del-07-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduato/",
+   "titoloPagina": "Turno di nomine del 07.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI PRIMO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona. Restituzione p",
+   "data": "2025-11-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/Restituzione-posti-classi-esaurite-2025_2026.zip",
+   "tipo": "graduatoria",
+   "titolo": "Restituzione posti classi esaurite 2025/2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/11/turno-di-nomine-del-07-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduato/",
+   "titoloPagina": "Turno di nomine del 07.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI PRIMO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona. Restituzione p",
+   "data": "2025-11-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004732.07-10-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "prot. nr. 4732",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/10/07/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-21/",
+   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2025-10-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0004440.26-09-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 4440",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/26/decreto-di-riammissione-nelle-gps-e-gi/",
+   "titoloPagina": "Decreto di riammissione nelle GPS e GI",
+   "data": "2025-09-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0017486.08-09-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "prot. nr. 17486",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/08/contratti-a-tempo-determinato-per-la-s-2025-2026-personale-docente-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduatorie-provinciali-per-le-supplenze-gps-a/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2025/2026 PERSONALE DOCENTE SCUOLA SECONDARIA DI PRIMO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI PER LE SUPPLENZE (GPS) – Accantonamenti posti riservati alle immissioni in ruolo da procedure concorsuali ai sensi dell’art. 2, comma 4, del D",
+   "data": "2025-09-08",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0016567.28-08-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "prot. nr. 16567",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/28/contratti-a-tempo-determinato-per-la-s-2025-2026-personale-docente-scuola-secondaria-di-primo-e-secondo-grado-per-gli-aspiranti-inclusi-nelle-graduatorie-provinciali-per-le-supplenze-gps/",
+   "titoloPagina": "Contratti a tempo determinato per l’a.s. 2025/2026 PERSONALE DOCENTE SCUOLA SECONDARIA DI PRIMO E SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI PER LE SUPPLENZE (GPS) – Accantonamenti posti riservati alle immissioni in ruolo da procedure concorsuali ai sensi dell’art. 2, comm",
+   "data": "2025-08-28",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003778.14-08-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 3778",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/14/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-18/",
+   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "data": "2025-08-14",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0014474.22-07-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "prot. nr. 14474",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/07/22/ripubblicazione-graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-dellordine-infanzia-a-s-2025-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie provinciali ad esaurimento DEFINITIVE del personale docente dell’ordine Infanzia a.s. 2025/2026",
+   "data": "2025-07-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0013833.11-07-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "prot. nr. 13833",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/07/11/pubblicazione-graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-dellordine-infanzia-primaria-secondaria-ii-grado-personale-educativo-a-s-2025-2026/",
+   "titoloPagina": "Pubblicazione Graduatorie provinciali ad esaurimento DEFINITIVE del personale docente dell’ordine Infanzia -Primaria- Secondaria II GRADO– Personale Educativo a.s. 2025/2026",
+   "data": "2025-07-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

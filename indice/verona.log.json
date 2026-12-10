@@ -1,8 +1,18 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://verona.istruzioneveneto.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -27,7 +37,272 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/17/avviso-di-pubblicazione-graduatorie-provinciali-provvisorie-a-s-2026-27-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-pers/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/05/26/commissione-giudicatrice-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-a-s-2025-26-graduatorie-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/category/settori/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/02/23/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-all-articolo-4-commi-6-bis-e-6-ter-della-legge-3-ma/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/08/contratti-a-tempo-determinato-per-la-s-2025-2026-personale-docente-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduatorie-provinciali-per-le-supplenze-gps-a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/28/contratti-a-tempo-determinato-per-la-s-2025-2026-personale-docente-scuola-secondaria-di-primo-e-secondo-grado-per-gli-aspiranti-inclusi-nelle-graduatorie-provinciali-per-le-supplenze-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/14/avviso-di-pubblicazione-graduatorie-provinciali-definitive-a-s-2025-2026-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-de/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/3/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/8/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/11/20/disponibilita-per-supplenze-del-personale-docente-a-s-2026-27-11/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente/reclutamento/graduatorie-permanenti-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/17/decreti-di-cancellazione-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-9/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/20/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esito-della-procedura/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/05/26/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-33/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/27/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-1/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/21/gps-2026-27-prima-fascia-adaa-adee-admm-adss/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/21/decreti-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-7/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/04/15/d-m-n-247-del-10-dicembre-2025-relativo-allaggiornamento-delle-graduatorie-ad-esaurimento-per-il-personale-docente-ed-educativo-per-gli-anni-scolastici-2026-27e-2027-28-avviso-aperura-fun/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/04/03/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-29/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/10/07/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-21/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/26/decreto-di-riammissione-nelle-gps-e-gi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/category/settori/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/gps/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/category/settori/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/gps/page/3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/category/settori/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/gps/page/16/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/02/21/ordinanza-ministeriale-n-27-del-16-febbraio-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/05/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ed-educativo-ai-sensi-dellart-12-comma-5-dello-m-nr-88-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/14/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-18/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/07/22/ripubblicazione-graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-dellordine-infanzia-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/07/11/pubblicazione-graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-dellordine-infanzia-primaria-secondaria-ii-grado-personale-educativo-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/28/ripubblicazione-gps-2026-2028-posti-comuni-e-di-sostegno-docenti-di-ogni-ordine-e-grado-di-istruzione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/17/elenchi-e-graduatorie-definitive-del-personale-docente-aspirante-allutilizzazione-e-allassegnazione-provvisoria-provinciale-ed-interprovinciale-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/13/elenchi-e-graduatorie-definitive-del-personale-ata-aspirante-allutilizzazione-e-allassegnazione-provvisoria-provinciale-ed-interprovinciale-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/10/contratti-a-tempo-determinato-per-la-s-2026-2027-su-posti-di-sostegno-personale-docente-scuola-primaria-gps-di-i-fascia-procedura-straordinaria-in-attuazione-dell/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/10/elenchi-e-graduatorie-provvisorie-del-personale-docente-aspirante-allutilizzazione-e-allassegnazione-provvisoria-provinciale-ed-interprovinciale-per-la-s-2026-2027-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/07/elenchi-e-graduatorie-provvisorie-del-personale-docente-aspirante-allutilizzazione-e-allassegnazione-provvisoria-provinciale-ed-interprovinciale-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/07/elenchi-e-graduatorie-provvisorie-del-personale-ata-aspirante-allutilizzazione-e-allassegnazione-provvisoria-provinciale-ed-interprovinciale-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/1/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/4/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/08/03/contratti-a-tempo-determinato-per-la-s-2026-2027-su-posti-di-sostegno-personale-docente-scuola-primaria-gps-di-i-fascia-procedura-straordinaria-in-attuazione-della/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/gps-valide-per-la-s-2026-27-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/27/turno-di-nomine-del-26-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/24/turno-di-nomine-del-21-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-secondo-grado-per-gli-aspiranti-inclusi-nelle-gradua/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/14/turno-di-nomine-del-14-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-e-secondo-grado-per-gli-aspiranti-inclus/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/11/11/turno-di-nomine-del-07-11-2025-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-personale-docente-della-scuola-secondaria-di-primo-grado-per-gli-aspiranti-inclusi-nelle-graduato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/5/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/29/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-18/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/22/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-17/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/14/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/07/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/01/gps-2025-26-prima-fascia-adaa-adee-admm-adss-con-elenchi-aggiuntivi-in-coda-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2025/07/25/gps-2025-26-prima-fascia-adaa-adee-admm-adss-con-elenchi-aggiuntivi-in-coda/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/7/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/page/6/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   }

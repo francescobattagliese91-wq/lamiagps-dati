@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-primo-turno-nomine-da-gps-a-s-2026-27/",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://www.usp-pi.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -42,6 +52,96 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usp-pi.it/decreto-di-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/decreto-graduatorie-definitive-assegnazione-provvisorie-provinciali-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-pubblicazione-graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2011-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-ata-ai-sensi-de/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/bando-24-mesi-annulla-e-sostituisce-precedente-invio/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/graduatorie-provinciali-di-supplenza-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-pubblicazione-graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2011-per-la-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-a-t-a-procedura-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellex-area-a-e-b-del-personale-a-t-a-indizione-dei-concorsi-nellanno-scola/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-convocazione-centralizzata-nomine-a-tempo-determinato-8-9-10-settembre-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-bollettino-nomine-incarichi-a-tempo-determinato-profilo-cs-del-10-09-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-bollettino-nomine-incarichi-a-tempo-determinato-profilo-cs-del-09-09-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-bollettino-nomine-incarichi-a-tempo-determinato-aa-at-del-08-09-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/gps-2026-2028-incarichi-a-tempo-determinato-finalizzati-allimmissione-in-ruolo-da-gps-i-fascia-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-turno-nomine-da-gps-del-08-01-2026-a-s-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-bollettino-nomine-incarichi-a-tempo-determinato-profilo-cs-del-12-09-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-bollettino-nomine-incarichi-a-tempo-determinato-profilo-cs-del-10-09-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-bollettino-nomine-incarichi-a-tempo-determinato-aa-at-del-09-09-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usp-pi.it/decreto-esclusione-gps-gi-admm-adss-docente-a-a/",
    "stato": 200,
    "tipo": "text/html"
@@ -58,11 +158,6 @@
   },
   {
    "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-settimo-turno-nomine-da-gps-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-pi.it/decreto-di-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -88,6 +183,101 @@
   },
   {
    "url": "https://www.usp-pi.it/decreto-nomine-a-tempo-determinato-continuita-sul-sostegno-a-s-2026-2027-ai-sensi-dello-m-27-2026-nonche-della-nota-ministeriale-n-7766-del-26-marzo-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/interpello-nazionale-per-supplenza-classe-di-concorsoak56-strumento-musicale-nella-scuola-secondaria-di-i-grado-saxofono-ic-renato-fucini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-pubblicazione-graduatorie-definitive-della-procedura-selettiva-per-lattribuzione-delle-posizioni-economiche/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-concorsi-per-soli-titoli-di-cui-allart-554-del-decreto-legislativo-16-04-1994-n-297-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-concorsi-per-soli-titoli-di-cui-allart-554-del-decreto-legislativo-16-04-1994-n-297-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti-24-mesi-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-concorsi-per-soli-titoli-di-cui-allart-554-del-decreto-legislativo-16-04-1994-n-297-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/esami-di-stato-secondo-ciclo-a-s-2024-2025-disponibilita-alla-nomina-come-presidente-e-commissario-esterno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-scelta-delle-sedi-allegato-g-per-i-concorsi-dellanno-scolastico-2024-2025-in-relazione-alle-graduatorie-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-decreto-di-pubblicazione-della-graduatori-definitiva-per-la-copertura-dei-posti-nel-profilo-di-d-s-g-a-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-a-t-a-convocazione-aggiuntiva-centralizzata-per-incarichi-a-tempo-determinato-profilo-collaboratore-scolastico-a-s-26-27-giovedi-10-settembre-2026-presso-i-s-santoni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-prospetto-delle-disponibilita-residue-profilo-cs-aggiornate-al-09-09-2026-ore-1730-per-nomine-coordinate-aggiuntive-del-10-settembre-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-disponibilita-profilo-cs-aggiornate-al-08-09-2026-ore-1300-per-nomine-coordinate-del-9-settembre-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/gps-26-28-seconda-pubblicazione-a-seguito-di-rettifiche/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/immissioni-in-ruolo-personale-docente-a-s-2026-2027-turno-3-scorrimenti-assegnazione-province-e-scelta-sede/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/graduatoria-supplenze-interpello-per-sostegno-in-deroga-15-posti-circolare-16508-9-12-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-a-t-a-convocazione-aggiuntiva-centralizzata-per-incarichi-a-tempo-determinato-profilo-collaboratore-scolastico-a-s-25-26-venerdi-12-settembre-2025-presso-i-s-santoni-pisa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-disponibilita-aggiornate-al-09-09-2025-per-nomine-coordinate-profilo-cs-del-10-settembre-p-v/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-disponibilita-aggiornate-al-10-09-2025-per-nomine-coordinate-profilo-cs-di-venerdi-12-settembre-p-v/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-disponibilita-aggiornate-al-08-09-2025-ore-1530-per-nomine-coordinate-9-e-10-settembre-2025/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,19 +1,221 @@
 {
  "provincia": "Forli'-Cesena",
- "verificato": "2026-12-10T09:23:39.230Z",
+ "verificato": "2026-12-10T10:21:38.468Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/08/Disponibilita-per-supplenze-finalizzate-al-ruolo-a.s.-2026-27-signed.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,
    "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/12/Bollettino-totale-nomine-del-3-dicembre-signed.pdf",
    "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/11/Bollettino-totale-nomine-del-30-novembre-signed.pdf",
+   "dubbie": 0,
+   "data": "30/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     12,
+     78
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/10/Bollettino-totale-nomine-signed-1.pdf",
+   "dubbie": 3,
+   "data": "26/10/2026",
+   "nomine": 51,
+   "gruppi": 9,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     3,
+     696,
+     39
+    ],
+    [
+     "ADAA",
+     "F1",
+     4,
+     725,
+     10
+    ],
+    [
+     "ADAA",
+     "F2",
+     2,
+     800,
+     14
+    ],
+    [
+     "ADEE",
+     "F1",
+     2,
+     518,
+     38
+    ],
+    [
+     "ADEE",
+     "F2",
+     12,
+     707,
+     7
+    ],
+    [
+     "ADMM",
+     "F1",
+     11,
+     377,
+     69
+    ],
+    [
+     "ADSS",
+     "F1",
+     13,
+     268,
+     68
+    ],
+    [
+     "EEEE",
+     "F1",
+     2,
+     722,
+     18
+    ],
+    [
+     "EEEM",
+     "F2",
+     2,
+     63,
+     23.5
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/10/Bollettino-totale-nomine-del-22-ottobre-2026-signed.pdf",
+   "dubbie": 1,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": []
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/10/Bollettino-totale-nomine-signed.pdf",
+   "dubbie": 0,
+   "data": "15/10/2026",
+   "nomine": 7,
+   "gruppi": 3,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     3,
+     506,
+     82
+    ],
+    [
+     "AAAA",
+     "F2",
+     1,
+     114,
+     8
+    ],
+    [
+     "EEEE",
+     "F1",
+     3,
+     610,
+     70
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/08/m_pi.AOOCSAFO.REGISTRO-UFFICIALEU.0003930.03-08-2026.pdf",
+   "vuoto": true
   }
  ],
  "graduatorie": [
   {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/08/Privacy.zip",
+   "righe": 16131
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_1_Titoli_valutabili_infanzia_e_primaria_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_3_titoli_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_4_titoli_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_5_titoli_ITP_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_6_titoli_ITP_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_7_titoli_I_fascia_SOS_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_8_titoli_II_fascia_SOS_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_9_Titoli_valutabili_personale_educativo_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/A_10_Titoli_valutabili_personale_educativo_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/08/m_pi.AOOCSAFO.REGISTRO-UFFICIALEU.0003913.03-08-2026-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/08/m_pi.AOOCSAFO.REGISTRO-UFFICIALEU.0003920.03-08-2026.pdf",
+   "righe": 0
+  },
+  {
    "url": "http://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/mpi.AOOCSAFO.REGISTRO-UFFICIALE-806-DEL-20-02-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
    "righe": 0
   }
  ],
- "classiGraduatoria": 0
+ "classiGraduatoria": 182
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3001-nomine-da-gps-primo-turno",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://www.ustli.it/",
+   "stato": 403,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/?s=graduatorie+provinciali+2026",
+   "stato": 403,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustli.it/?s=bollettino+nomine+2026",
    "stato": 403,
    "tipo": "text/html"
   },
@@ -438,16 +448,6 @@
   },
   {
    "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2085-provvedimento-n-3935-del-25-08-2025-nomine-a-tempo-indeterminato-personale-a-t-a-a-s-2025-26-assegnazione-sedi",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2071-circolare-n-3862-del-19-08-2025-personale-a-t-a-nomine-a-tempo-indeterminato-a-s-2025-2026-scelta-sedi-presentazione-istanza-attraverso-la-procedura-informatizzata-dal-20-al-24-agosto-elenco-sedi-disponibili",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustli.it/usp_livorno/index.php/ata/nomine/a-tempo-indeterminato/2069-nomine-a-tempo-indeterminato-personale-a-t-a-a-s-2025-26-decreto-n-3861-del-19-08-2024-contingente-nomine-in-ruolo",
    "stato": 200,
    "tipo": "text/html"
   }

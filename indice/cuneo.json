@@ -1,7 +1,479 @@
 {
  "provincia": "Cuneo",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/DECRETO-RIPUBBLICAZIONE-GPS-2025-II_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO RIPUBBLICAZIONE GPS 2025 - II_Firmato [295 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_EDU_MOT_EEEM_FSC1__28082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__28082025 [41 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_EDU_MOT_EEEM_FSC2__28082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__28082025 [115 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__28082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__28082025 [159 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__28082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__28082025 [689 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__28082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__28082025 [229 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__28082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__28082025 [2 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_AA-1__28082025.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__28082025 [423 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_AA-2__28082025.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__28082025 [74 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_EE-1__28082025.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__28082025 [411 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_EE-2__28082025.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__28082025 [132 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_MM-1__28082025.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__28082025 [232 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_MM-2__28082025.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__28082025 [973 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_SS-1__28082025.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__28082025 [433 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_SS-2__28082025.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__28082025 [3 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-2/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/DECRETO-RIPUBBLICAZIONE-GPS-2025_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO RIPUBBLICAZIONE GPS 2025_Firmato [295 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_EDU_MOT_EEEM_FSC1__06082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__06082025 [41 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_EDU_MOT_EEEM_FSC2__06082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__06082025 [115 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__06082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__06082025 [159 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__06082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__06082025 [688 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__06082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__06082025 [230 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__06082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__06082025 [2 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_AA-1__06082025-1.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__06082025 (1) [423 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_AA-2__06082025.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__06082025 [74 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_EE-1__06082025.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__06082025 [411 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_EE-2__06082025.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__06082025 [132 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_MM-1__06082025.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__06082025 [233 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_MM-2__06082025.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__06082025 [972 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_SS-1__06082025.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__06082025 [435 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/GRADUATORIA_PROVINCIALE_SS-2__06082025.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__06082025 [3 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/ripubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/DECRETO-PUBBLICAZIONE-GPS-2025_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO PUBBLICAZIONE GPS 2025_Firmato [293 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_EDU_MOT_EEEM_FSC1__31072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__31072025 [41 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_EDU_MOT_EEEM_FSC2__31072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__31072025 [115 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_INCROCIATA_MM-PRIMO-GRADO-1-FASCIA.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MM-PRIMO-GRADO-1-FASCIA [159 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_INCROCIATA_MM-PRIMO-GRADO-2-FASCIA.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MM-PRIMO-GRADO-2-FASCIA [688 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_INCROCIATA_SS-SECONDO-GRADO-1-FASCIA.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SS-SECONDO-GRADO-1-FASCIA [230 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_INCROCIATA_SS-SECONDO-GRADO-2-FASCIA.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SS-SECONDO-GRADO-2-FASCIA [2 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_AA-1__31072025.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__31072025 [423 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_AA-2__31072025.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__31072025 [74 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_EE-1__31072025.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__31072025 [411 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_EE-2__31072025.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__31072025 [132 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_MM-PRIMO-GRADO-1-FASCIA.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-PRIMO-GRADO-1-FASCIA [233 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_MM-PRIMO-GRADO-2-FASCIA.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-PRIMO-GRADO-2-FASCIA [973 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_SS-SECONDO-GRADO-1-FASCIA.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-SECONDO-GRADO-1-FASCIA [436 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/07/GRADUATORIA_PROVINCIALE_SS-SECONDO-GRADO-2-FASCIA.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-SECONDO-GRADO-2-FASCIA [3 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/graduatoria-definitiva-con-privacy-ord.-pt.-da-pubblicare.pdf",
+   "tipo": "altro-gps",
+   "titolo": "graduatoria definitiva con privacy ord. pt. (da pubblicare) [113 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/decreto-di-approvazione-e-contestuale-pubblicazione-delle-graduatorie-provinciali-permanenti-definitive-del-personale-a-t-a-per-la-s-2025-26-per-la-provincia-di-cuneo/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/08/DISPONIBILITA-PER-NOMINE-GPS-I-GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA' PER NOMINE GPS I GRADO [166 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/disponibilita-posti-per-nomine-gps-tutti-gli-ordini-di-scuola/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/08/DISPONIBILITA-PER-NOMINE-GPS-II-GRADO-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA' PER NOMINE GPS II GRADO [230 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/disponibilita-posti-per-nomine-gps-tutti-gli-ordini-di-scuola/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/08/Decreto-Nomine-GPS-FASE-5.pdf",
    "tipo": "altro-gps",

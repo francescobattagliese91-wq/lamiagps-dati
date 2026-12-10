@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -7,7 +7,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -32,37 +47,52 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=facebook",
+   "url": "https://fe.istruzioneer.gov.it/category/graduatorie/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=linkedin",
+   "url": "https://fe.istruzioneer.gov.it/tag/graduatoriepermanentidefinitive-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=twitter",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=telegram",
+   "url": "https://fe.istruzioneer.gov.it/tag/gps-as-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=jetpack-whatsapp",
+   "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/tag/gps2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/07/03/ata-graduatorie-permanenti-provinciali-provvisorie-valide-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/tag/graduatorie-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/06/22/a-t-a-graduatorie-provinciali-permanenti-24-mesi-a-s-2026-27-scelta-sedi-inserimento-all-g/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -77,12 +107,37 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/02/20/interpello-per-supplenza-su-classe-di-concorso-a060-tecnologia-nella-scuola-secondaria-di-1-2/",
+   "url": "https://fe.istruzioneer.gov.it/2025/08/07/personale-a-t-a-graduatorie-permanenti-provinciali-definitive-valide-per-la-s-2025-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/02/23/interpello-per-supplenza-su-classe-di-concorso-as2b-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-inglese/",
+   "url": "https://fe.istruzioneer.gov.it/2025/07/08/ata-graduatorie-permanenti-provinciali-provvisorie-valide-per-las-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/09/08/ata-dispositivo-depennamento-graduatorie-provinciali-permanenti-profilo-di-collaboratore-scolastico/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/tag/graduatoria-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/28/quadro-disponibilita-nomine-a-t-d-da-gps-continuita-su-posti-di-sostegno-a-s-2026-27-docenti-di-ogni-ordine-e-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/page/4/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -133,6 +188,121 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/tag/supplenze-docenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/01/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-16/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/11/25/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-15/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/11/13/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-14/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/11/09/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-13/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/11/03/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-12/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/10/28/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-11/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/10/20/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-9/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/10/14/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-8/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/page/2/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/page/3/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/02/20/interpello-per-supplenza-su-classe-di-concorso-a060-tecnologia-nella-scuola-secondaria-di-1-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/02/23/interpello-per-supplenza-su-classe-di-concorso-as2b-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-inglese/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -237,32 +407,47 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/?share=facebook",
+   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/?share=linkedin",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/?share=twitter",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=linkedin",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/?share=telegram",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-7/?share=jetpack-whatsapp",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=telegram",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/01/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-16/",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/07/09/o-m-n-27-2026-apertura-istanze-procedure-attribuzione-contratti-t-d/",
    "stato": 200,
    "tipo": "text/html"
   }

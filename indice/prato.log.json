@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -28,6 +38,86 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/settore-v-gestione-del-personale-della-scuola/graduatorie-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-annullamento-in-autotutela-dellindividuazione-per-proposta-di-assunzione-a-tempo-determinato-da-graduatorie-provinciali-per-le-supplenze-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/graduatorie-24-mesi-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-del-punteggio-in-autotutela-graduatorie-provinciali-permanenti-a-s-2026-2027-personale-a-t-a-amelia-ferdinando/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/indizione-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-a-s-2025-26-graduatorie-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-elenchi-utilizzazione-e-graduatorie-provvisorie-assegnazioni-provvisorie-provinciali-e-interprovinciali-personale-docente-e-ata-a-s-2025_2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-ai-candidati-di-pubblicazione-delle-gps-provvisorie-e-modalita-di-trasmissione-delle-segnalazioni-reclami-o-m-27-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-rettifica-presa-di-servizio-docenti-nominati-da-gps-con-decreto-prot-n-9250-del-04-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-integrazione-pubblicazione-1-bollettino-di-nomina-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-i-turno-di-nomina-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -63,11 +153,6 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xviii-turno-di-nomina-gps-a-s-2026-27-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-annullamento-in-autotutela-dellindividuazione-per-proposta-di-assunzione-a-tempo-determinato-da-graduatorie-provinciali-per-le-supplenze-gps-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -122,8 +207,203 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/graduatorie-24-mesi-ata/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-annullamento-in-autotutela-dellindividuazione-per-proposta-di-assunzione-a-tempo-determinato-da-graduatorie-provinciali-per-le-supplenze-gps-a-s-2026-2027/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/graduatorie-24-mesi-ata/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/elenco-posti-disponibili-dopo-le-nomine-del-personale-ata-da-graduatoria-provincialedel-04-09-2026/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/nomine-a-tempo-determinato-da-graduatoria-provinciale-24-mesi-personale-ata-a-s-2026-2027-04-settembre-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-ata-nomine-a-tempo-determinato-a-s-2026-27-profili-aa-at-co-ga-inf-oa-cs/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/calendario-di-convocazioni-per-eventuali-assunzioni-con-contratto-di-lavoro-a-tempo-determinato-del-personale-ata-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/rettifica-immissioni-in-ruolo-personale-ata-a-s-2026-27-de-rasis-e-trapani/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-pubblicazione-graduatoria-definitiva-24-mesi-personale-ata-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-pubblicazione-graduatoria-provvisoria-24-mesi-personale-ata-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/scelta-delle-sedi-allegato-g-per-i-concorsi-dellanno-scolastico-2025-2026-in-relazione-alle-graduatorie-a-s-2026-2027_ata-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/nomina-commissione-24-mesi-ata-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/graduatorie-24-mesi-ata/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-del-punteggio-in-autotutela-graduatorie-provinciali-permanenti-a-s-2026-2027-personale-a-t-a-amelia-ferdinando/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/indizione-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-a-s-2025-26-graduatorie-2026-27/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-classe-di-concorso-as2i-lingue-e-culture-straniere-scuola-secondaria-di-ii-grado-cinese-convitto-cicognini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-elenchi-utilizzazione-e-graduatorie-provvisorie-assegnazioni-provvisorie-provinciali-e-interprovinciali-personale-docente-e-ata-a-s-2025_2026/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/errata-corrige-rettifica-parziale-del-decreto-prot-n-5089-del-18-07-2025-per-la-docente-fanciullacci-arianna-e-prot-n-5573-del-07-08-2025-per-la-docente-corsi-irene-e-la-docente-de-curtis-benedett/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-ad-esaurimento-d-m-75_2001/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/immissioni-in-ruolo-personale-docente-da-gm-a-s-2024-2025-assegnazione-sede-per-scorrimento-da-gm-admm-e-adss/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/operazioni-di-reclutamento-docenti-a-s-2024-25-apertura-turno-scelta-sede-da-graduatorie-ad-esaurimento-gae/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-totali-di-ogni-ordine-e-grado-per-nomine-gps-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-nomine-a-tempo-determinato-a-23/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/immissioni-in-ruolo-personale-docente-a-s-2026-2027-turno-4-scorrimenti-assegnazione-provincia-e-scelta-sede/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/graduatorie-provvisorie-del-personale-docente-e-ata-aspirante-allutilizzazione-o-allassegnazione-provvisoria-in-ambito-provinciale-ed-interprovinciale-per-la-provincia-di-prato-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-ai-candidati-di-pubblicazione-delle-gps-provvisorie-e-modalita-di-trasmissione-delle-segnalazioni-reclami-o-m-27-2026/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/nota-operativa-gestione-reclami-gps-2026-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative-2/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-avviso-gps-a-s-2026-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-breve-scuola-primaria-posto-di-sostegno-adee-i-c-don-l-milani/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-rettifica-presa-di-servizio-docenti-nominati-da-gps-con-decreto-prot-n-9250-del-04-12-2026/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-integrazione-pubblicazione-1-bollettino-di-nomina-gps-a-s-2026-2027/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-aggiornate-1-turno-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/nomine-a-tempo-determinato-da-gps-a-s-2026-27-riscontro-a-reclami-chiarimenti-sulla-continuita-didattica-e-sulla-procedura-di-assegnazione-delle-supplenze-di-cui-al-turno-0-del-31-08-2026-e-al-turn/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-i-turno-di-nomina-gps/wp-admin",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]

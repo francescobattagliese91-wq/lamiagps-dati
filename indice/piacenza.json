@@ -1,7 +1,660 @@
 {
  "provincia": "Piacenza",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_AA-1__04082026.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_AA-2__04082026.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_EE-1__04082026.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_EE-2__04082026.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB2__04082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEM_TAB2__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_MM-1__04082026.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_MM-2__04082026.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_SS-1__04082026.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_SS-2__04082026.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__04082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__04082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__04082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__04082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__04082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEIN_FSC1__04082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEIN_FSC1__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__04082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__04082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__04082026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_1-Titoli-valutabili-infanzia-e-primaria-I-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_1-Titoli-valutabili-infanzia-e-primaria-I-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_2-Titoli-valutabili-infanzia-e-primaria-II-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_2-Titoli-valutabili-infanzia-e-primaria-II-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_3-Titoli-secondaria-di-I-e-II-grado-I-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_3-Titoli-secondaria-di-I-e-II-grado-I-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_4-Titoli-secondaria-di-I-e-II-grado-II-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_4-Titoli-secondaria-di-I-e-II-grado-II-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_5-Titoli-ITP-secondaria-di-I-e-II-grado-I-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_5-Titoli-ITP-secondaria-di-I-e-II-grado-I-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_6-Titoli-ITP-secondaria-di-I-e-II-grado-II-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_6-Titoli-ITP-secondaria-di-I-e-II-grado-II-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_7-Titoli-I-fascia-SOS.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_7-Titoli-I-fascia-SOS",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_8-Titoli-II-fascia-SOS.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_8-Titoli-II-fascia-SOS",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_9-Titoli-valutabili-personale-educativo-I-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_9-Titoli-valutabili-personale-educativo-I-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/A_10-Titoli-valutabili-personale-educativo-II-fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "A_10-Titoli-valutabili-personale-educativo-II-fascia",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/Allegato-B1-infanzia-e-primaria-Riserve-OM-GPS-2026-2028.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato-B1-infanzia-e-primaria-Riserve-OM-GPS-2026-2028",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/Allegato-B2-secondaria-I-e-II-gardo-Riserve-OM-GPS-2026-2028.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato-B2-secondaria-I-e-II-gardo-Riserve-OM-GPS-2026-2028",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/Allegato-C1-Genere-infanzia-e-primaria-OM-GPS-2026-2028.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato-C1-Genere-infanzia-e-primaria-OM-GPS-2026-2028",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/Allegato-C2-Genere-secondaria-OM-GPS-2026-28-terza-versione.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato-C2-Genere-secondaria-OM-GPS-2026-28-terza-versione",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/Allegato-D1-Elenco-Enti-Certificatori.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato-D1-Elenco-Enti-Certificatori",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_EDU_MOT_EEEM_FSC1__16072025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_EDU_MOT_EEEM_FSC2__16072025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_INCROCIATA_MMMM_FSC1__16072025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_INCROCIATA_MMMM_FSC2__16072025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_INCROCIATA_SSSS_FSC1__16072025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_INCROCIATA_SSSS_FSC2__16072025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_AA-1__16072025.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_AA-2__16072025.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_EE-1__16072025.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_EE-2__16072025.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_MM-1__16072025.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_MM-2__16072025.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_SS-1__16072025.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/GRADUATORIA_PROVINCIALE_SS-2__16072025.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__16072025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2024/09/GPS-Piacenza-0909.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS Piacenza 0909",
+   "pagina": "https://pc.istruzioneer.gov.it/2024/09/09/graduatorie-provinciali-per-le-supplenze-biennio-2024-2026-ripubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze Biennio 2024 &#8211; 2026 – Ripubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_AA-1__14072026.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_AA-2__14072026.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_EE-1__14072026.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_EE-2__14072026.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_MM-1__14072026.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_MM-2__14072026.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_SS-1__14072026.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_SS-2__14072026.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_INCROCIATA_MMMM_FSC1__14072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_INCROCIATA_MMMM_FSC2__14072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_INCROCIATA_SSSS_FSC1__14072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_INCROCIATA_SSSS_FSC2__14072026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB1__14072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEM_TAB1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB2__14072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEM_TAB2__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__14072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEIN_FSC1__14072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEIN_FSC1__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__14072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__14072026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__14072026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/Bollettino_TotaleNomine.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/28/continuita-didattica-posto-sostegno-ogni-ordine-e-grado-nomine-a-td-a-s-26-27/",
+   "titoloPagina": "Continuità didattica posto sostegno ogni ordine e grado. Nomine a TD A.S. 26/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/BOLLETTINO-DEFINITIVO.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/procedura-reclutamento-ex-d-l-44-2023-nomine-da-prima-fascia-sostegno-gps-sostegno/",
+   "titoloPagina": "Procedura reclutamento ex D.L. 44/2023 nomine da prima fascia sostegno GPS SOSTEGNO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/Bollettino_TotaleNomine-002.pdf",
    "numero": 8,
@@ -19,44 +672,6 @@
    "titolo": "Bollettino_TotaleNomine",
    "pagina": "https://pc.istruzioneer.gov.it/2026/09/16/nomine-a-tempo-determinato-a-s-2026-2027-esito-terzo-turno/",
    "titoloPagina": "Nomine a tempo determinato A.S. 2026/2027 – Esito terzo turno",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2024/08/DECRETO-REINSERIMENTO.pdf",
-   "tipo": "altro-gps",
-   "titolo": "DECRETO REINSERIMENTO",
-   "pagina": "https://pc.istruzioneer.gov.it/2024/08/19/decreto-di-reinserimento-gps-2/",
-   "titoloPagina": "Decreto di reinserimento GPS",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2023/06/CONVALIDA-ADSS-II-FASCIA.pdf",
-   "tipo": "altro-gps",
-   "titolo": "CONVALIDA ADSS II FASCIA",
-   "pagina": "https://pc.istruzioneer.gov.it/2023/06/22/decreto-inserimento-ii-fascia-gps/",
-   "titoloPagina": "Decreto inserimento II Fascia GPS",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/10/BOLLETTINO-DEFINITIVO.pdf",
-   "numero": 10,
-   "tipo": "bollettino",
-   "titolo": "BOLLETTINO DEFINITIVO",
-   "pagina": "https://pc.istruzioneer.gov.it/2026/10/13/nomine-a-tempo-determinato-a-s-2026-2027-esito-turno-10/",
-   "titoloPagina": "Nomine a tempo determinato A.S. 2026/2027 – Esito turno 10",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/09/BOLLETTINO-DEFINITIVO-TURNO-IV.pdf",
-   "numero": 9,
-   "tipo": "bollettino",
-   "titolo": "BOLLETTINO DEFINITIVO - TURNO IV",
-   "pagina": "https://pc.istruzioneer.gov.it/2026/09/22/nomine-a-tempo-determinato-a-s-2026-2027-esito-quarto-turno/",
-   "titoloPagina": "Nomine a tempo determinato A.S. 2026/2027 – Esito quarto turno",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -294,6 +909,44 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2024/08/DECRETO-REINSERIMENTO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO REINSERIMENTO",
+   "pagina": "https://pc.istruzioneer.gov.it/2024/08/19/decreto-di-reinserimento-gps-2/",
+   "titoloPagina": "Decreto di reinserimento GPS",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2023/06/CONVALIDA-ADSS-II-FASCIA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "CONVALIDA ADSS II FASCIA",
+   "pagina": "https://pc.istruzioneer.gov.it/2023/06/22/decreto-inserimento-ii-fascia-gps/",
+   "titoloPagina": "Decreto inserimento II Fascia GPS",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/10/BOLLETTINO-DEFINITIVO.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/10/13/nomine-a-tempo-determinato-a-s-2026-2027-esito-turno-10/",
+   "titoloPagina": "Nomine a tempo determinato A.S. 2026/2027 – Esito turno 10",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/09/BOLLETTINO-DEFINITIVO-TURNO-IV.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO - TURNO IV",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/09/22/nomine-a-tempo-determinato-a-s-2026-2027-esito-quarto-turno/",
+   "titoloPagina": "Nomine a tempo determinato A.S. 2026/2027 – Esito quarto turno",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0008955.24-11-2026.pdf",
    "tipo": "rettifica",
    "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0008955.24-11-2026",
@@ -438,6 +1091,34 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0005032.04-08-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0005032.04-08-2026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) aa.ss. 2026/2028 – 2^ pubblicazione",
+   "data": "2026-08-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0005053.04-08-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0005053.04-08-2026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/08/04/procedura-reclutamento-ex-d-l-44-2023-nomine-da-prima-fascia-sostegno-gps-sostegno/",
+   "titoloPagina": "Procedura reclutamento ex D.L. 44/2023 nomine da prima fascia sostegno GPS SOSTEGNO",
+   "data": "2026-08-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0004591.20-07-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0004591.20-07-2026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "titoloPagina": "Pubblicazione Graduatorie GPS AA.SS. 2026/2027 – 2027/2028",
+   "data": "2026-07-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/07/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0004315.13-07-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0004315.13-07-2026",
@@ -445,6 +1126,70 @@
    "titoloPagina": "Decreto Esclusione da GPS biennio 2026-2028",
    "data": "2026-07-13",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/OM-GPS_27_2026-Avviso-Errata-Corrige_I.0004318.23-02-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM-GPS_27_2026-Avviso-Errata-Corrige_I.0004318.23-02-2026-1",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d’istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/12/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007866.15-12-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007866.15-12-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/12/15/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-23-turno-del-15-12-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 23^ turno del 15/12/2025",
+   "data": "2025-12-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/12/DISPONIBILITA-SCUOLA-SECONDARIA-I-GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SCUOLA SECONDARIA I GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/12/15/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-23-turno-del-15-12-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 23^ turno del 15/12/2025",
+   "data": "2025-12-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/12/DISPONIBILITA-SCUOLA-SECONDARIA-II-GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SCUOLA SECONDARIA II GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/12/15/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-23-turno-del-15-12-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 23^ turno del 15/12/2025",
+   "data": "2025-12-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/12/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007867.15-12-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007867.15-12-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/12/15/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-23-turno-del-15-12-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 23^ turno del 15/12/2025",
+   "data": "2025-12-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/12/BOLLETTINO-DEFINITIVO-23-TURNO.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO 23 TURNO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/12/15/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-23-turno-del-15-12-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 23^ turno del 15/12/2025",
+   "data": "2025-12-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0007448.20-11-2025.pdf",
@@ -456,6 +1201,218 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007410.19-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007410.19-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/19/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-turno-22-del-19-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – TURNO 22 del 19.11.2025",
+   "data": "2025-11-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007416.19-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007416.19-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/19/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-turno-22-del-19-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – TURNO 22 del 19.11.2025",
+   "data": "2025-11-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/Bollettino-definitivo-nomine-turno-22.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino definitivo nomine turno 22",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/19/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-turno-22-del-19-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – TURNO 22 del 19.11.2025",
+   "data": "2025-11-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/Disponibilita-turno-22-primo-grado.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno 22 primo grado",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/19/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-turno-22-del-19-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – TURNO 22 del 19.11.2025",
+   "data": "2025-11-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007297.13-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007297.13-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-21-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 21^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SECONDARIA-I-GRADO-4.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA I GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-21-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 21^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SCUOLA-SECONDARIA-II-GRADO-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SCUOLA SECONDARIA II GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-21-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 21^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007298.13-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007298.13-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-21-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 21^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/BOLLETTINO-DEFINITIVO-21%C2%B0-TURNO.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO 21° TURNO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-21-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 21^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007291.13-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007291.13-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-20-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 20^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SECONDARIA-I-GRADO-3.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA I GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-20-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 20^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SCUOLA-SECONDARIA-II-GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SCUOLA SECONDARIA II GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-20-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 20^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007292.13-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007292.13-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-20-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 20^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/BOLLETTINO-DEFINITIVO-20%C2%B0-TURNO.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO 20° TURNO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-20-turno-del-13-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 20^ turno del 13/11/2025",
+   "data": "2025-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007201.07-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007201.07-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/07/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-19-turno-del-07-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 19^ turno del 07/11/2025",
+   "data": "2025-11-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SECONDARIA-I-GRADO-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA I GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/07/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-19-turno-del-07-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 19^ turno del 07/11/2025",
+   "data": "2025-11-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007209.07-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007209.07-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/07/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-19-turno-del-07-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 19^ turno del 07/11/2025",
+   "data": "2025-11-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/BOLLETTINO-DEFINITIVO-19%C2%B0-TURNO.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO 19° TURNO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/07/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-19-turno-del-07-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 19^ turno del 07/11/2025",
+   "data": "2025-11-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007089.04-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007089.04-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/04/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-18-turno-del-04-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 18^ turno del 04/11/2025",
+   "data": "2025-11-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SECONDARIA-I-GRADO-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA I GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/04/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-18-turno-del-04-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 18^ turno del 04/11/2025",
+   "data": "2025-11-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SECONDARIA-II-GRADO-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA II GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/04/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-18-turno-del-04-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 18^ turno del 04/11/2025",
+   "data": "2025-11-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007090.04-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007090.04-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/04/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-18-turno-del-04-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 18^ turno del 04/11/2025",
+   "data": "2025-11-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/BOLLETTINO-DEFINITIVO-18%C2%B0-TURNO.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO 18° TURNO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/04/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-18-turno-del-04-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 18^ turno del 04/11/2025",
+   "data": "2025-11-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0007115.04-11-2025.pdf",
    "tipo": "rettifica",
    "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0007115.04-11-2025",
@@ -463,6 +1420,98 @@
    "titoloPagina": "Decreto di rettifica/esclusione GPS",
    "data": "2025-11-04",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007060.03-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007060.03-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/03/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-17-turno-del-03-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 17^ turno del 03/11/2025",
+   "data": "2025-11-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SECONDARIA-I-GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA I GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/03/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-17-turno-del-03-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 17^ turno del 03/11/2025",
+   "data": "2025-11-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/DISPONIBILITA-SECONDARIA-II-GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA II GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/03/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-17-turno-del-03-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 17^ turno del 03/11/2025",
+   "data": "2025-11-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007061.03-11-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007061.03-11-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/03/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-17-turno-del-03-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 17^ turno del 03/11/2025",
+   "data": "2025-11-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/11/BOLLETTINO-DEFINITIVO-17%C2%B0-TURNO.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO 17° TURNO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/11/03/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-17-turno-del-03-11-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 17^ turno del 03/11/2025",
+   "data": "2025-11-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/10/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007014.30-10-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007014.30-10-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/10/30/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-16-turno-del-30-10-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 16^ turno del 30/10/2025",
+   "data": "2025-10-30",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/10/DISPONIBILITA-SECONDARIA-I-GRADO-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA I GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/10/30/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-16-turno-del-30-10-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 16^ turno del 30/10/2025",
+   "data": "2025-10-30",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/10/DISPONIBILITA-SECONDARIA-II-GRADO-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SECONDARIA II GRADO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/10/30/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-16-turno-del-30-10-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 16^ turno del 30/10/2025",
+   "data": "2025-10-30",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/10/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0007018.30-10-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0007018.30-10-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/10/30/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-16-turno-del-30-10-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 16^ turno del 30/10/2025",
+   "data": "2025-10-30",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/10/BOLLETTINO-DEFINITIVO-16%C2%B0-TURNO.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO - 16° TURNO",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/10/30/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-16-turno-del-30-10-2025/",
+   "titoloPagina": "Disponibilità ed esiti nomine docenti a T.D. da GPS – 16^ turno del 30/10/2025",
+   "data": "2025-10-30",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/10/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0006918.27-10-2025-1.pdf",
@@ -474,6 +1523,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0004643.17-07-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0004643.17-07-2025",
+   "pagina": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – tutti gli ordini e gradi di istruzione, AA.SS. 2024/2026",
+   "data": "2025-07-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/01/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0000436.22-01-2025.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0000436.22-01-2025",
@@ -481,6 +1539,15 @@
    "titoloPagina": "Decreto Inserimento GPS",
    "data": "2025-01-22",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2024/09/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0005662.09-09-2024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(I).0005662.09-09-2024",
+   "pagina": "https://pc.istruzioneer.gov.it/2024/09/09/graduatorie-provinciali-per-le-supplenze-biennio-2024-2026-ripubblicazione/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze Biennio 2024 &#8211; 2026 – Ripubblicazione",
+   "data": "2024-09-09",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2024/08/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0005224.28-08-2024.pdf",

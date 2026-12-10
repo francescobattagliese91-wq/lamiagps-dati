@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/09/10/turno-ii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -92,12 +102,82 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://rn.istruzioneer.gov.it/2026/11/09/turno-x-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "url": "https://rn.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprovinciali-e-o-utilizzazioni-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/tag/graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/tag/graduatorie-definitive-assegnazioni-provvisorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/tag/graduatorie-definitive-utilizzazioni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/category/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/09/10/graduatorie-permanenti-provinciali-personale-ata-ricorso-ex-artt-414-e-700-c-p-c-presentato-da-gagliardi-vincenzo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/05/29/gps-2025-2026-incoronata-mollica-decreto-esclusione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/04/18/gps-2026-2028-cancellazione-ultra67enni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/01/08/docenti-ultimi-nominati-da-gae-gps-a-s-2025-2026-aggiornato-al-08-01-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/tag/posizione-e-punteggio-ultimi-nominati/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2025/12/17/docenti-ultimi-nominati-da-gae-gps-a-s-2025-2026-aggiornato-al-17-12-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/tag/ultimi-nominati-da-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/11/09/turno-x-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -318,6 +398,56 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/11/16/turno-xi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprovinciali-e-o-utilizzazioni-2026-27/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprovinciali-e-o-utilizzazioni-2026-27/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/18/personale-a-t-a-graduatoria-permanente-provinciale-definitiva-concorso-24-mesi-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2025/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprov-utilizzazioni-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2024/08/28/graduatorie-definitive-assegnazioni-prov-ed-interprov-utilizzazioni-2024-25/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2020/08/19/graduatorie-definitive-utilizzazioni-ass-provv-a-s-2020-2021-1-e-2-gr/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/07/31/gps-2026-reinserimenti-docenti-ex-reclami-accolti/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,7 +1,178 @@
 {
  "provincia": "Ragusa",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/download/1565/10611/10614/graduatoria-provinciale-definitiva-privacy-2.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE DEFINITIVA PRIVACY",
+   "pagina": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/download/1562/10597/10600/graduatoria-provinciale-definitiva-privacy.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA PROVINCIALE DEFINITIVA PRIVACY",
+   "pagina": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/download/1551/10537/10540/graduatorie-06-08-26.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie 06.08.26",
+   "pagina": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/download/1457/9889/9895/scuole-delegate-gps-2026-28.xlsx",
+   "tipo": "altro-gps",
+   "titolo": "scuole delegate GPS 2026.28",
+   "pagina": "https://rg.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-4/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-4/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreti-di-rettifica-4/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreti-di-rettifica-4/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-3/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-3/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-inserimento/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-inserimento/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/download/1555/10560/10567/1-0-modello-di-reclamo-util-ass-graduatorie-3.docx",
+   "tipo": "altro-gps",
+   "titolo": "1.0 - Modello di reclamo Util-ass GRADUATORIE",
+   "pagina": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",
@@ -109,6 +280,15 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-08-31",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

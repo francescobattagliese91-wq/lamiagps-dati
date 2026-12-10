@@ -1,7 +1,899 @@
 {
  "provincia": "Modena",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-1.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 15° TURNO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ReportDettDispScuola",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 15° TURNO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/Allegati-A-_-Tabelle-valutazione-titoli.zip",
+   "tipo": "graduatoria",
+   "titolo": "Allegati A _ Tabelle valutazione titoli",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d&#8217;istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/Allegato-B_Om-GPS-2026_28.zip",
+   "tipo": "altro-gps",
+   "titolo": "Allegato B_Om GPS 2026_28",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d&#8217;istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/Allegato-C_Om-GPS-2026_28.zip",
+   "tipo": "altro-gps",
+   "titolo": "Allegato C_Om GPS 2026_28",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d&#8217;istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/Allegato-D_Om-GPS-2026_28.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato D_Om GPS 2026_28",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d&#8217;istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/AAAA.zip",
+   "tipo": "rettifica",
+   "titolo": "AAAA",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/31/rettifica-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Rettifica GPS definitive di ogni ordine e grado &#8211; 2026-2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/EEEE.zip",
+   "tipo": "rettifica",
+   "titolo": "EEEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/31/rettifica-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Rettifica GPS definitive di ogni ordine e grado &#8211; 2026-2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/MM-2.zip",
+   "tipo": "rettifica",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/31/rettifica-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Rettifica GPS definitive di ogni ordine e grado &#8211; 2026-2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/PPPP.zip",
+   "tipo": "rettifica",
+   "titolo": "PPPP",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/31/rettifica-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Rettifica GPS definitive di ogni ordine e grado &#8211; 2026-2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/SS-2.zip",
+   "tipo": "rettifica",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/31/rettifica-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Rettifica GPS definitive di ogni ordine e grado &#8211; 2026-2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/AA-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "AA",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/24/pubblicazione-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS definitive di ogni ordine e grado 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/EE-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "EE",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/24/pubblicazione-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS definitive di ogni ordine e grado 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/MM-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/24/pubblicazione-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS definitive di ogni ordine e grado 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/SS-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/24/pubblicazione-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS definitive di ogni ordine e grado 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/PP-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "PP",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/24/pubblicazione-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS definitive di ogni ordine e grado 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/AA.zip",
+   "tipo": "altro-gps",
+   "titolo": "AA",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/EE.zip",
+   "tipo": "altro-gps",
+   "titolo": "EE",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/MM.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/PP.zip",
+   "tipo": "altro-gps",
+   "titolo": "PP",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/SS.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/07/AAAA-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "AAAA",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/07/17/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/07/EEEE-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "EEEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/07/17/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/07/MM-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/07/17/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/07/SS.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/07/17/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/07/PPPP.zip",
+   "tipo": "altro-gps",
+   "titolo": "PPPP",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/07/17/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Disponibilita-turno-GPS-MM-SS-17.12.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno GPS MM SS 17.12",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/17/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xvi-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XVI BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Bollettino_Totale_Nomine_XVI.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_XVI",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/17/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xvi-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XVI BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Disponibilita-turno-GPS-MM-SS-10-dicembre.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno GPS MM-SS 10 dicembre",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/10/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xv-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XV BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Bollettino_Totale_Nomine_XV.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_XV",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/10/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xv-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XV BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Bollettino_Totale_Nomine_XIV.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_XIV",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/03/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiv-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XIV BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-turno-GPS-MM-SS-26-novembre.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno GPS MM-SS 26 novembre",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/26/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XIII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_XIII.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_XIII",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/26/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XIII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-turno-GPS-MM-SS-19-novembre.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno GPS MM-SS 19 novembre",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/19/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_XII.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_XII",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/19/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-turno-GPS-MM-SS-12-novembre.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno GPS MM-SS 12 novembre",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/12/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xi-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XI BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_XI.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_XI",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/12/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xi-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XI BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-GPS-MM-SS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità-GPS-MM-SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/05/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-x-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- X BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_X.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_X",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/05/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-x-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- X BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-EEEM-MM-SS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità-GPS-EEEM-MM-SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/29/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-ix-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- IX BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_IX.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_IX",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/29/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-ix-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- IX BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-EEEM-MM-SS-8.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità-GPS-EEEM-MM-SS-8",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VIII.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_VIII",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VII.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_VII",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-MM-7.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità-GPS-MM-7",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/AAAA.zip",
+   "tipo": "altro-gps",
+   "titolo": "AAAA",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/23/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/EEEE.zip",
+   "tipo": "altro-gps",
+   "titolo": "EEEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/23/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/MM-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/23/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/PPPP.zip",
+   "tipo": "altro-gps",
+   "titolo": "PPPP",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/23/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/SS-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/23/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/Disp.-esoneri-e-semiesoneri.pdf",
+   "tipo": "bollettino",
+   "titolo": "Disp. esoneri e semiesoneri",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/11/18/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2024-25-x-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE–A.S.2024/25 – X BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/disponibilita-gps-12-nov.pdf",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità gps 12 nov",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/11/12/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2024-25-ix-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE–A.S.2024/25 – IX BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/AA.zip",
+   "tipo": "altro-gps",
+   "titolo": "AA",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-di-ogni-ordine-e-grado-della-provincia-di-modena-biennio-2024-2026/",
+   "titoloPagina": "GPS di ogni ordine e grado della provincia di Modena &#8211; biennio 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/EE.zip",
+   "tipo": "altro-gps",
+   "titolo": "EE",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-di-ogni-ordine-e-grado-della-provincia-di-modena-biennio-2024-2026/",
+   "titoloPagina": "GPS di ogni ordine e grado della provincia di Modena &#8211; biennio 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/MM.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-di-ogni-ordine-e-grado-della-provincia-di-modena-biennio-2024-2026/",
+   "titoloPagina": "GPS di ogni ordine e grado della provincia di Modena &#8211; biennio 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/SS.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-di-ogni-ordine-e-grado-della-provincia-di-modena-biennio-2024-2026/",
+   "titoloPagina": "GPS di ogni ordine e grado della provincia di Modena &#8211; biennio 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/PP.zip",
+   "tipo": "altro-gps",
+   "titolo": "PP",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-di-ogni-ordine-e-grado-della-provincia-di-modena-biennio-2024-2026/",
+   "titoloPagina": "GPS di ogni ordine e grado della provincia di Modena &#8211; biennio 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/Allegato-1-4.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato 1",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-2024-2026-dispositivo-prot-n-683-dell8-agosto-2024-esclusioni/",
+   "titoloPagina": "GPS 2024/2026 &#8211; dispositivo prot. n. 683 dell&#8217;8 agosto 2024 &#8211; esclusioni",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/Allegato-1-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato 1",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/09/dispositivo-prot-n-684-dell8-agosto-2024-di-esclusione-dalle-gps-2024-2026/",
+   "titoloPagina": "Dispositivo prot. n. 684 dell&#8217;8 agosto 2024 di esclusione dalle GPS 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2022/08/GPS-22-23-PRIVACY.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS 22-23 - PRIVACY",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/08/02/graduatorie-provinciali-per-le-supplenze-provincia-di-modena-a-s-2022-23/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze &#8211; Provincia di Modena &#8211; A.S. 2022-23",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2022/08/Graduatorie-incrociate-02082022.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie incrociate 02082022",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/08/02/graduatorie-provinciali-per-le-supplenze-provincia-di-modena-a-s-2022-23/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze &#8211; Provincia di Modena &#8211; A.S. 2022-23",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2021/08/GPS-SCUOLA-DELLINFANZIA-PRIVACY.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS SCUOLA DELL&#039;INFANZIA - PRIVACY",
+   "pagina": "https://mo.istruzioneer.gov.it/2021/08/13/pubblicazione-gps-ogni-ordine-e-grado-provincia-di-modena-a-s-2021-22-2/",
+   "titoloPagina": "PUBBLICAZIONE GPS OGNI ORDINE E GRADO PROVINCIA DI MODENA A.S. 2021-22",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2021/08/GPS-SCUOLA-PRIMARIA-PRIVACY.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS SCUOLA PRIMARIA - PRIVACY",
+   "pagina": "https://mo.istruzioneer.gov.it/2021/08/13/pubblicazione-gps-ogni-ordine-e-grado-provincia-di-modena-a-s-2021-22-2/",
+   "titoloPagina": "PUBBLICAZIONE GPS OGNI ORDINE E GRADO PROVINCIA DI MODENA A.S. 2021-22",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2021/08/GPS-SECONDARIA-PRIMO-GRADO-PRIVACY.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS SECONDARIA PRIMO GRADO - PRIVACY",
+   "pagina": "https://mo.istruzioneer.gov.it/2021/08/13/pubblicazione-gps-ogni-ordine-e-grado-provincia-di-modena-a-s-2021-22-2/",
+   "titoloPagina": "PUBBLICAZIONE GPS OGNI ORDINE E GRADO PROVINCIA DI MODENA A.S. 2021-22",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2021/08/GPS-SECONDARIA-SECONDO-GRADO-PRIVACY.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS SECONDARIA SECONDO GRADO - PRIVACY",
+   "pagina": "https://mo.istruzioneer.gov.it/2021/08/13/pubblicazione-gps-ogni-ordine-e-grado-provincia-di-modena-a-s-2021-22-2/",
+   "titoloPagina": "PUBBLICAZIONE GPS OGNI ORDINE E GRADO PROVINCIA DI MODENA A.S. 2021-22",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2021/08/GPS-INCROCIATE-SOSTEGNO-SEC.-PRIMO-E-SECONDO-GRADO-PRIVACY.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS INCROCIATE SOSTEGNO SEC. PRIMO E SECONDO GRADO - PRIVACY",
+   "pagina": "https://mo.istruzioneer.gov.it/2021/08/13/pubblicazione-gps-ogni-ordine-e-grado-provincia-di-modena-a-s-2021-22-2/",
+   "titoloPagina": "PUBBLICAZIONE GPS OGNI ORDINE E GRADO PROVINCIA DI MODENA A.S. 2021-22",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2021/08/GPS-PERSONALE-EDUCATIVO-PRIVACY.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS PERSONALE EDUCATIVO - PRIVACY",
+   "pagina": "https://mo.istruzioneer.gov.it/2021/08/13/pubblicazione-gps-ogni-ordine-e-grado-provincia-di-modena-a-s-2021-22-2/",
+   "titoloPagina": "PUBBLICAZIONE GPS OGNI ORDINE E GRADO PROVINCIA DI MODENA A.S. 2021-22",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/08/AAAA.zip",
+   "tipo": "altro-gps",
+   "titolo": "AAAA",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/08/26/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-4/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/08/EEEE.zip",
+   "tipo": "altro-gps",
+   "titolo": "EEEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/08/26/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-4/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/08/MM.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/08/26/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-4/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/08/SS.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/08/26/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-4/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/08/PPPP.zip",
+   "tipo": "altro-gps",
+   "titolo": "PPPP",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/08/26/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-4/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/05/Tabelle-di-valutazione_allegati-OM.zip",
+   "tipo": "graduatoria",
+   "titolo": "Tabelle di valutazione_allegati OM",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/05/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2024-25-e-2025-26/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze &#8211; biennio 2024/25 e 2025/26",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2022/05/Tabelle-di-Valutazione_allegati-OM.zip",
+   "tipo": "graduatoria",
+   "titolo": "Tabelle di Valutazione_allegati OM",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/05/12/aggiornamento-graduatorie-provinciali-e-di-istituto-2022-23-e-2023-24/",
+   "titoloPagina": "Aggiornamento Graduatorie Provinciali e di Istituto 2022/23 e 2023/24",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2020/09/GPS-MODENA-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS MODENA (2)",
+   "pagina": "https://mo.istruzioneer.gov.it/2020/09/03/graduatorie-provinciali-supplenze-gps-2020-21-modena/",
+   "titoloPagina": "Graduatorie provinciali supplenze (GPS) 2020/21 – Modena",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_AA_ADAA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_AA_ADAA",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/28/nomine-t-d-posto-sostegno-per-continuita-didattica-ogni-ordine-e-grado-a-s-26-27/",
+   "titoloPagina": "Nomine t.d posto sostegno per continuità didattica ogni ordine e grado a.s 26/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_EE_ADEE.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_EE_ADEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/28/nomine-t-d-posto-sostegno-per-continuita-didattica-ogni-ordine-e-grado-a-s-26-27/",
+   "titoloPagina": "Nomine t.d posto sostegno per continuità didattica ogni ordine e grado a.s 26/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_MM_ADMM.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_MM_ADMM",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/28/nomine-t-d-posto-sostegno-per-continuita-didattica-ogni-ordine-e-grado-a-s-26-27/",
+   "titoloPagina": "Nomine t.d posto sostegno per continuità didattica ogni ordine e grado a.s 26/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_SS_ADSS.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_SS_ADSS",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/28/nomine-t-d-posto-sostegno-per-continuita-didattica-ogni-ordine-e-grado-a-s-26-27/",
+   "titoloPagina": "Nomine t.d posto sostegno per continuità didattica ogni ordine e grado a.s 26/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/ADAA-disponibilita-sedi-nomine-t.d.-finalizzate-al-ruolo-GPS-1-fascia-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ADAA - disponibilità sedi nomine t.d. finalizzate al ruolo GPS 1 fascia",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/sedi-vacanti-per-nomine-a-td-finalizzato-al-ruolo-gps-sostegno-i-fsc-adaa-adee/",
+   "titoloPagina": "sedi vacanti per nomine a TD finalizzato al ruolo GPS sostegno I fsc &#8211; ADAA-ADEE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/ADEE-disponibilita-sedi-nomine-t.d.-finalizzate-al-ruolo-GPS-1-fascia-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "ADEE - disponibilità sedi nomine t.d. finalizzate al ruolo GPS 1 fascia",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/sedi-vacanti-per-nomine-a-td-finalizzato-al-ruolo-gps-sostegno-i-fsc-adaa-adee/",
+   "titoloPagina": "sedi vacanti per nomine a TD finalizzato al ruolo GPS sostegno I fsc &#8211; ADAA-ADEE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/AAAA-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "AAAA",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/31/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-3/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/EEEE-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "EEEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/31/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-3/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/MM-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/31/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-3/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/PPPP-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "PPPP",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/31/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-3/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/SS-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/31/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-3/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/09/AAAA.zip",
+   "tipo": "altro-gps",
+   "titolo": "AAAA",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/09/EEEE.zip",
+   "tipo": "altro-gps",
+   "titolo": "EEEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/09/MM.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/09/PP.zip",
+   "tipo": "altro-gps",
+   "titolo": "PP",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/09/SS.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/AA-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "AA",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/EE-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "EE",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/MM-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "MM",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/SS-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "SS",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/PP-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "PP",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_TotaleNomine-ADAA-ADEE-2.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine-ADAA-ADEE",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/04/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adaa-adee-a-s-26-27/",
+   "titoloPagina": "Esiti nomine a t.d. finalizzate al ruolo da 1^ fascia GPS ADAA-ADEE- a.s. 26/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_TotaleNomine.pdf",
    "numero": 8,
@@ -89,6 +981,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0020439.10-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOCSAMO.REGISTRO UFFICIALE(U).0020439.10-12-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-15-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 15° TURNO",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0020130.03-12-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOCSAMO.REGISTRO UFFICIALE(U).0020130.03-12-2026",
@@ -132,6 +1033,367 @@
    "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS 1° turno a.s. 2026/27",
    "data": "2026-08-31",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOODRER.Registro-DecretiR.0000978.31-08-2026-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000978.31-08-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/31/rettifica-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Rettifica GPS definitive di ogni ordine e grado &#8211; 2026-2028",
+   "data": "2026-08-31",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0014146.31-08-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOOCSAMO.REGISTRO UFFICIALE(U).0014146.31-08-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/31/posti-orario-ai-fini-del-conferimento-incarichi-a-t-d-gps-a-s-26-27-rettifica/",
+   "titoloPagina": "POSTI ORARIO AI FINI DEL CONFERIMENTO INCARICHI A T.D.-GPS A.S.26/27-RETTIFICA",
+   "data": "2026-08-31",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOODRER.Registro-DecretiR.0000929.24-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000929.24-08-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/24/pubblicazione-gps-definitive-di-ogni-ordine-e-grado-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS definitive di ogni ordine e grado 2026/2028",
+   "data": "2026-08-24",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0013038.04-08-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOCSAMO.REGISTRO UFFICIALE(U).0013038.04-08-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/04/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adaa-adee-a-s-26-27/",
+   "titoloPagina": "Esiti nomine a t.d. finalizzate al ruolo da 1^ fascia GPS ADAA-ADEE- a.s. 26/27",
+   "data": "2026-08-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOODRER.Registro-DecretiR.0000855.03-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000855.03-08-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0012948.03-08-2026-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOCSAMO.REGISTRO UFFICIALE(U).0012948.03-08-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/08/03/sedi-vacanti-per-nomine-a-td-finalizzato-al-ruolo-gps-sostegno-i-fsc-adaa-adee/",
+   "titoloPagina": "sedi vacanti per nomine a TD finalizzato al ruolo GPS sostegno I fsc &#8211; ADAA-ADEE",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/07/m_pi.AOODRER.Registro-DecretiR.0000686.17-07-2026-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000686.17-07-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/07/17/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2026-2028/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2026/2028",
+   "data": "2026-07-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026_Avviso Errata Corrige_(I).0004318.23-02-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d&#8217;istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOGABMI.Registro Decreti(R).0000027.16-02-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie provinciali e d&#8217;istituto per supplenze – biennio 2026/27 e 2027/28",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/m_pi.AOODRER.Registro-DecretiR.0001712.17-12-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001712.17-12-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/17/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xvi-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XVI BOLLETTINO",
+   "data": "2025-12-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/m_pi.AOODRER.Registro-DecretiR.0001700.10-12-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001700.10-12-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/10/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xv-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XV BOLLETTINO",
+   "data": "2025-12-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/m_pi.AOODRER.Registro-DecretiR.0001690.03-12-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001690.03-12-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/03/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiv-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XIV BOLLETTINO",
+   "data": "2025-12-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Disponibilita-MM-SS-03.12.2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "Disponibilità MM-SS 03.12.2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/12/03/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiv-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XIV BOLLETTINO",
+   "data": "2025-12-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001665.26-11-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001665.26-11-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/26/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xiii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XIII BOLLETTINO",
+   "data": "2025-11-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001660.19-11-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001660.19-11-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/19/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XII BOLLETTINO",
+   "data": "2025-11-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001564.12-11-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001564.12-11-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/12/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-xi-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- XI BOLLETTINO",
+   "data": "2025-11-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001534.05-11-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001534.05-11-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/11/05/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-x-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- X BOLLETTINO",
+   "data": "2025-11-05",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001515.29-10-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001515.29-10-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/29/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-ix-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- IX BOLLETTINO",
+   "data": "2025-10-29",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001469.22-10-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001469.22-10-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
+   "data": "2025-10-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001441.14-10-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001441.14-10-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
+   "data": "2025-10-14",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/08/m_pi.AOODRER.Registro-DecretiR.0001119.26-08-2025-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001119.26-08-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/08/26/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-4/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026.",
+   "data": "2025-08-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/m_pi.AOODRER.Registro-DecretiR.0000973.31-07-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000973.31-07-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/31/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-3/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": "2025-07-31",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/07/m_pi.AOODRER.Registro-DecretiR.0000881.23-07-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000881.23-07-2025",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/07/23/pubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Pubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": "2025-07-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/m_pi.AOODRER.Registro-DecretiR.0001276.18-11-2024.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001276.18-11-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/11/18/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2024-25-x-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE–A.S.2024/25 – X BOLLETTINO",
+   "data": "2024-11-18",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/m_pi.AOODRER.Registro-DecretiR.0001260.12-11-2024.pdf",
+   "tipo": "bollettino",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0001260.12-11-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/11/12/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2024-25-ix-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE–A.S.2024/25 – IX BOLLETTINO",
+   "data": "2024-11-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/09/m_pi.AOODRER.Registro-DecretiR.0000954.05-09-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000954.05-09-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena 2024/2026",
+   "data": "2024-09-05",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/m_pi.AOODRER.Registro-DecretiR.0000712.21-08-2024-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000712.21-08-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
+   "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
+   "data": "2024-08-21",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/m_pi.AOODRER.Registro-DecretiR.0000696.12-08-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000696.12-08-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-di-ogni-ordine-e-grado-della-provincia-di-modena-biennio-2024-2026/",
+   "titoloPagina": "GPS di ogni ordine e grado della provincia di Modena &#8211; biennio 2024/2026",
+   "data": "2024-08-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/m_pi.AOODRER.Registro-DecretiR.0000683.08-08-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000683.08-08-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/12/gps-2024-2026-dispositivo-prot-n-683-dell8-agosto-2024-esclusioni/",
+   "titoloPagina": "GPS 2024/2026 &#8211; dispositivo prot. n. 683 dell&#8217;8 agosto 2024 &#8211; esclusioni",
+   "data": "2024-08-08",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/m_pi.AOODRER.Registro-DecretiR.0000684.08-08-2024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000684.08-08-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/08/09/dispositivo-prot-n-684-dell8-agosto-2024-di-esclusione-dalle-gps-2024-2026/",
+   "titoloPagina": "Dispositivo prot. n. 684 dell&#8217;8 agosto 2024 di esclusione dalle GPS 2024/2026",
+   "data": "2024-08-08",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2024/07/Avviso-scioglimento-riserve_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0101498.04-07-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso prot. n. 101498 del 04-07-2024,",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/07/08/gps-2024-istanze-scioglimento-riserva-per-inclusione-pieno-titolo-i-fascia/",
+   "titoloPagina": "GPS 2024 – Istanze scioglimento riserva per inclusione pieno titolo I fascia",
+   "data": "2024-07-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/07/Avviso-scioglimento-riserve_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0101498.04-07-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso scioglimento riserve_m_pi.AOODGPER.REGISTRO UFFICIALE(I).0101498.04-07-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/07/08/gps-2024-istanze-scioglimento-riserva-per-inclusione-pieno-titolo-i-fascia/",
+   "titoloPagina": "GPS 2024 – Istanze scioglimento riserva per inclusione pieno titolo I fascia",
+   "data": "2024-07-04",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2024/05/m_pi.AOOGABMI.Registro-DecretiR.0000088.16-05-2024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ordinanza ministeriale del 16 maggio 2024, n. 88",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/05/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2024-25-e-2025-26/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze &#8211; biennio 2024/25 e 2025/26",
+   "data": "2024-05-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/05/m_pi.AOOGABMI.Registro-DecretiR.0000088.16-05-2024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOGABMI.Registro-DecretiR.0000088.16-05-2024",
+   "pagina": "https://mo.istruzioneer.gov.it/2024/05/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2024-25-e-2025-26/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze &#8211; biennio 2024/25 e 2025/26",
+   "data": "2024-05-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2022/08/m_pi.AOODRER.Registro-DecretiR.0000841.02-08-2022.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRER.Registro Decreti(R).0000841.02-08-2022",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/08/02/graduatorie-provinciali-per-le-supplenze-provincia-di-modena-a-s-2022-23/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze &#8211; Provincia di Modena &#8211; A.S. 2022-23",
+   "data": "2022-08-02",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2022/05/m_pi.AOODGPER.REGISTRO-UFFICIALEU.0018095.11-05-2022.pdf",
+   "tipo": "graduatoria",
+   "titolo": "l’avviso prot. n. 18095",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/05/12/aggiornamento-graduatorie-provinciali-e-di-istituto-2022-23-e-2023-24/",
+   "titoloPagina": "Aggiornamento Graduatorie Provinciali e di Istituto 2022/23 e 2023/24",
+   "data": "2022-05-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2022/05/m_pi.AOODGPER.REGISTRO-UFFICIALEU.0018095.11-05-2022.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODGPER.REGISTRO-UFFICIALEU.0018095.11-05-2022",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/05/12/aggiornamento-graduatorie-provinciali-e-di-istituto-2022-23-e-2023-24/",
+   "titoloPagina": "Aggiornamento Graduatorie Provinciali e di Istituto 2022/23 e 2023/24",
+   "data": "2022-05-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2022/05/Ordinanza-Ministeriale-n.-112-del-6.05.2022.zip",
+   "tipo": "graduatoria",
+   "titolo": "Ordinanza Ministeriale n. 112 del 6.05.2022",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/05/12/aggiornamento-graduatorie-provinciali-e-di-istituto-2022-23-e-2023-24/",
+   "titoloPagina": "Aggiornamento Graduatorie Provinciali e di Istituto 2022/23 e 2023/24",
+   "data": "2022-05-06",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2022/05/Ordinanza-Ministeriale-n.-112-del-6.05.2022.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Ordinanza Ministeriale n. 112 del 6.05.2022",
+   "pagina": "https://mo.istruzioneer.gov.it/2022/05/12/aggiornamento-graduatorie-provinciali-e-di-istituto-2022-23-e-2023-24/",
+   "titoloPagina": "Aggiornamento Graduatorie Provinciali e di Istituto 2022/23 e 2023/24",
+   "data": "2022-05-06",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2020/09/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0007339.02-09-2020.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOCSAMO.REGISTRO UFFICIALE(U).0007339.02-09-2020",
+   "pagina": "https://mo.istruzioneer.gov.it/2020/09/03/graduatorie-provinciali-supplenze-gps-2020-21-modena/",
+   "titoloPagina": "Graduatorie provinciali supplenze (GPS) 2020/21 – Modena",
+   "data": "2020-09-02",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

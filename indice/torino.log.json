@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.istruzionepiemonte.it/torino/2026/08/29/nota-16346-29-08-2026-1-turno-informatizzato-di-nomina-delle-supplenze-a-s-2026-27/",
@@ -7,7 +7,67 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepiemonte.it/torino/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepiemonte.it/torino/2026/08/29/disponibilita-ai-fini-del-1-turno-di-conferimento-delle-supplenze-tutti-gli-ordini-e-i-gradi-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/29/nota-16330-29-08-2026-o-m-n-27-del-16-febbraio-2026-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-per-il-personale-docente-ed-educativo-at-di-torino-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/24/nota-16067-24-08-2026-utilizzi-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-personale-docente-scuola-dellinfanzia-e-della-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/20/nota-prot-n-15894-del-20-08-2026-pubblicazione-graduatorie-definitive-utilizzi-e-assegnazioni-provvisorie-provinciali-ed-interprovinciali-personale-ata-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/04/nota-15086-04-08-2026-o-m-n-27-del-16-febbraio-2026-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-per-il-personale-docente-ed-educativo-at-di-torino-i-fascia-a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/03/nota-prot-n-15047-del-3-agosto-2026-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-statale-della-scuola-deposito-gr/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/07/15/nota-13190-15-07-2026-o-m-n-27-del-16-febbraio-2026-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-per-il-personale-docente-ed-educativo-at-di-torino-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/07/15/nota-prot-n-13193-del-15-luglio-2026-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-statale-della-scuola-deposito-gr/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/06/22/nota-prot-n-11366-del-22-06-2026-concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-de/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/page/3/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -18,6 +78,71 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/torino/2026/08/29/nota-16345-29-08-2026-decreto-di-rettifica-aggregazioni-orarie-ai-fini-del-conferimento-degli-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/tag/graduatorie-docenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/24/nota-16062-24-08-2026-pubblicazione-delle-graduatorie-definitive-del-personale-docente-della-scuola-secondaria-di-i-grado-richiedente-lutilizzazione-e-lassegnazione-provvisoria-prov/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/18/nota-prot-n-15747-del-18-08-2026-personale-ata-nomine-a-tempo-determinato-calendario-operazioni-di-nomina-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/08/04/nota-n-15130-del-04-08-2026-esiti-primo-turno-nomine-gps-i-fascia-adaa-adee/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2025/08/23/nota-12962-23-08-2025-utilizzi-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2025-2026-personale-docente-scuola-dellinfanzia-e-della-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2025/08/22/nota-12954-22-08-2025-utilizzi-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2025-2026-personale-docente-scuola-secondaria-di-i-grado-graduatorie-defini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2025/08/22/nota-12952-22-08-2025-utilizzi-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2025-2026-personale-docente-scuola-secondaria-di-ii-grado-graduatorie-definitive-con-sede-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2025/07/22/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2025-e-2025-2026-docenti-gia-titolari-di-contratto-a-tempo-indeterminato-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2025/07/17/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2025-e-2025-2026-docenti-gia-titolari-di-contratto-a-tempo-indeterminato-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2025/04/17/indizione-dei-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-graduatorie-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2024/12/06/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2026-fascia-ii-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2024/11/06/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2025-e-2025-2026-docenti-gia-titolari-di-contratto-a-tempo-indeterminato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/torino/2026/04/21/indizione-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-a-s-25-26-graduatorie-26-27/",
    "stato": 200,
    "tipo": "text/html"
   }

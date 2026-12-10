@@ -1,8 +1,18 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -62,7 +72,62 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/category/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/personale-ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-avviso-di-pubblicazione-graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-ata-per-lanno-scolastico-2026-27-graduatorie-provvisorie-relative-alle-assegnazioni-provvisorie-provinciali-e-interprovinciali/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/concorsi-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti-provinciali-di-cui-allart-554-del-d-lgs-16-4-1994-n-297-e-dello-m-23-2-2009-n/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/page/2/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -223,8 +288,7 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/personale-ata-provvedimento-di-rettifica-in-autotutela-trasferimento-dufficio-disposto-per-perdita-della-titolarita-della-sede-di-servizio/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://rg.usr.sicilia.it/notifica-per-pubblici-proclami-relativa-al-procedimento-proposto-da-selvagio-emanuela-cministero-istruzione-e-merito-gps-c-d-c-a001-oggi-am01-a002-a003-a005-a006-a007-a009/%7B%7Bopenpdflink%7D%7D",
@@ -244,6 +308,146 @@
   {
    "url": "https://rg.usr.sicilia.it/gps-decreto-rettifica-punteggio-biennio-2024-2026-4/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/incarichi-di-reggenza-dirigenti-scolastici-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/procedura-immissioni-in-ruolo-insegnanti-di-religione-cattolica-diocesi-di-ragusa-a-s-2026-27-rettifica-assegnazione-sede/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreti-di-rettifica-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-inserimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/category/gps/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/category/gps/page/3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/category/gps/page/21/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/personale-ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-avviso-di-pubblicazione-graduatorie-definitive/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/personale-ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-avviso-di-pubblicazione-graduatorie-definitive/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/procedura-immissioni-in-ruolo-insegnanti-di-religione-cattolica-diocesi-di-ragusa-a-s-2026-27-individuazione-aventi-diritto-nomine-in-surroga/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027-2/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027-2/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/procedura-informatizzata-immissioni-in-ruolo-personale-docente-da-gae-a-s-2026-27-rettifica-esiti-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/procedura-immissioni-in-ruolo-insegnanti-di-religione-cattolica-diocesi-di-ragusa-a-s-2026-27-nomina-aventi-diritto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-ata-per-lanno-scolastico-2026-27-graduatorie-provvisorie-relative-alle-assegnazioni-provvisorie-provinciali-e-interprovinciali/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-ata-per-lanno-scolastico-2026-27-graduatorie-provvisorie-relative-alle-assegnazioni-provvisorie-provinciali-e-interprovinciali/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]

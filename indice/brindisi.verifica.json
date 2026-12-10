@@ -1,6 +1,6 @@
 {
  "provincia": "Brindisi",
- "verificato": "2026-12-10T09:23:06.598Z",
+ "verificato": "2026-12-10T10:20:02.877Z",
  "bollettini": [
   {
    "numero": null,
@@ -16,6 +16,10 @@
   }
  ],
  "graduatorie": [
+  {
+   "url": "https://www.istruzionebrindisi.it/esaurimento-delle-graduatorie-provinciali-di-prima-e-seconda-fascia-profilo-a-a-a-t-e-c-s-anno-scolastico-2025-2026-posti-residui/?download=49831",
+   "righe": 0
+  },
   {
    "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52965",
    "righe": 1903
@@ -55,6 +59,18 @@
   {
    "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52974",
    "righe": 11667
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggi/?download=51806",
+   "righe": 0
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggi/?download=51805",
+   "righe": 0
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/esaurimento-delle-graduatorie-provinciali-di-prima-e-seconda-fascia-profilo-a-a-a-t-e-c-s-anno-scolastico-2025-2026-posti-residui/?download=49830",
+   "righe": 0
   }
  ],
  "classiGraduatoria": 203

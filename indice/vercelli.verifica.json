@@ -1,7 +1,32 @@
 {
  "provincia": "Vercelli",
- "verificato": "2026-12-10T09:25:50.972Z",
+ "verificato": "2026-12-10T10:30:32.884Z",
  "bollettini": [
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2025/10/Bollettino_TotaleNomine_9-turno-2.pdf",
+   "dubbie": 0,
+   "data": "03/10/2025",
+   "nomine": 3,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADSS",
+     "F2",
+     2,
+     1001,
+     32.5
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     102,
+     16
+    ]
+   ]
+  },
   {
    "numero": null,
    "caricatoIl": null,

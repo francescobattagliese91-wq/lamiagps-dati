@@ -1,8 +1,18 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -42,7 +52,77 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-posti-comuni-e-di-sostegno-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-bien/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-avviso-di-pubblicazione-graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-ripubblicazione-graduatorie-provinciali-permanenti-24-mesi-definitive-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-assegnazioni-e-utilizzazioni-provvisorie-provinciali-e-interprovinciali-della-scuola-dellinfanzia-primaria-e-del-personale-educativo-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/scuola-secondaria-di-i-grado-pubblicazione-decreto-graduatorie-definitive-assegnazioni-provvisorie-utilizzazioni-provinciali-e-interprovinciali-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/scuola-secondaria-di-i-grado-pubblicazione-decreto-graduatorie-provvisorie-assegnazioni-provvisorie-utilizzazioni-provinciali-e-interprovinciali-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-pubblicazione-graduatorie-provinciali-permanenti-24-mesi-definitive-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-bienni-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provvisorie-relative-alle-utilizzazioni-assegnazioni-provvisorie-provinciali-e-interprovinciali-del-personale-ata-per-la-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/avviso-di-pubblicazione-delle-graduatorie-provinciali-permanenti-definitive-personale-a-t-a-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-7-nomine-t-d-docenti-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-5-del-04-11-2026-nomine-a-t-d-docenti-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-bollettino-totale-n-1-nomine-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-da-gps-a-s-2025-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -68,11 +148,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/disponibilita-per-sesto-bollettino-nomine-docenti-a-tempo-determinato-a-s-26-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-5-del-04-11-2026-nomine-a-t-d-docenti-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -133,6 +208,206 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-posti-comuni-e-di-sostegno-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-bien/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-posti-comuni-e-di-sostegno-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-bien/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-avviso-di-pubblicazione-graduatorie-definitive/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-avviso-di-pubblicazione-graduatorie-definitive/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/scuola-infanzia-e-primaria-decreto-di-rettifica-e-integrazione-assegnazioni-provvisorie-provinciali-e-interprovinciali-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-ripubblicazione-graduatorie-provinciali-permanenti-24-mesi-definitive-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-ripubblicazione-graduatorie-provinciali-permanenti-24-mesi-definitive-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-assegnazioni-e-utilizzazioni-provvisorie-provinciali-e-interprovinciali-della-scuola-dellinfanzia-primaria-e-del-personale-educativo-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-assegnazioni-e-utilizzazioni-provvisorie-provinciali-e-interprovinciali-della-scuola-dellinfanzia-primaria-e-del-personale-educativo-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/scuola-secondaria-di-i-grado-pubblicazione-decreto-graduatorie-definitive-assegnazioni-provvisorie-utilizzazioni-provinciali-e-interprovinciali-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/scuola-secondaria-di-i-grado-pubblicazione-decreto-graduatorie-definitive-assegnazioni-provvisorie-utilizzazioni-provinciali-e-interprovinciali-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/sostegno-decreto-3-rettifica-ripartizione-posti-di-in-deroga-o-f-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/scuola-secondaria-di-i-grado-pubblicazione-decreto-graduatorie-provvisorie-assegnazioni-provvisorie-utilizzazioni-provinciali-e-interprovinciali-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/scuola-secondaria-di-i-grado-pubblicazione-decreto-graduatorie-provvisorie-assegnazioni-provvisorie-utilizzazioni-provinciali-e-interprovinciali-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-pubblicazione-graduatorie-provinciali-permanenti-24-mesi-definitive-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-pubblicazione-graduatorie-provinciali-permanenti-24-mesi-definitive-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-di-consolidamento-della-posizione-e-per-leffetto-lo-scioglimento-della-riserva-del-titolo-estero-di-accesso-gia-dichiarato-con-relativo-inserimento-a-pieno-titolo-nella-i-fascia-per/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-decreto-di-depennamento-dalle-graduatorie-provinciali-permanenti-24-mesi-profilo-cs-e-rettifica-esclusione-precedente-profilo-co/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-bienni-2026-2028/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-bienni-2026-2028/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/gae-ripubblicazione-graduatorie-provinciali-ad-esaurimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/personale-ata-pubblicazione-graduatorie-provvisorie-valide-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provvisorie-relative-alle-utilizzazioni-assegnazioni-provvisorie-provinciali-e-interprovinciali-del-personale-ata-per-la-s-2025-2026/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-graduatorie-provvisorie-relative-alle-utilizzazioni-assegnazioni-provvisorie-provinciali-e-interprovinciali-del-personale-ata-per-la-s-2025-2026/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/avviso-di-pubblicazione-delle-graduatorie-provinciali-permanenti-definitive-personale-a-t-a-a-s-2025-2026/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/avviso-di-pubblicazione-delle-graduatorie-provinciali-permanenti-definitive-personale-a-t-a-a-s-2025-2026/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-della-provincia-di-trapani-posti-comuni-e-di-sostegno-del-personale-docente-di-ogni-ordine-e-grado-e-del-persona/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-di-pubblicazione-graduatorie-provinciali-per-le-supplenze-gps-valevoli-per-il-biennio-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/bandi-ata-24-mesi-graduatorie-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/page/1/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-7-nomine-t-d-docenti-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-7-nomine-t-d-docenti-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-5-del-04-11-2026-nomine-a-t-d-docenti-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-5-del-04-11-2026-nomine-a-t-d-docenti-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/avviso-disponibilita-posti-per-la-stipula-dei-contratti-a-tempo-determinato-personale-docente-bollettino-5-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/disponibilita-per-3-bollettino-per-la-stipula-di-contratti-a-t-d-28-09-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-bollettino-totale-n-1-nomine-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-da-gps-a-s-2025-2026/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-bollettino-totale-n-1-nomine-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-da-gps-a-s-2025-2026/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   }

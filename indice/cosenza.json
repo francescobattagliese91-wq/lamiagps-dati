@@ -1,7 +1,16 @@
 {
  "provincia": "Cosenza",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/08/ELENCO-ESCLUSI-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ELENCO ESCLUSI",
+   "pagina": "https://www.istruzione.calabria.it/cosenza/decreto-approvazione-e-pubblicazione-graduatorie-permanenti-provinciali-definitive-per-la-s-2026-27/",
+   "titoloPagina": "Personale ATA &#8211; Decreto approvazione e pubblicazione graduatorie permanenti provinciali definitive per l’a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/08/BollettinoTotaleNomine-4.pdf",
    "numero": 8,
@@ -85,6 +94,24 @@
    "titoloPagina": "GPS 2026/28 &#8211; Pubblicazione decreto esecuzione provvedimento giurisdizionale &#8211; reinserimento CdC AAAA &#8211; EEEE",
    "data": "2026-11-23",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/08/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0012142.18-08-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPCS.REGISTRO UFFICIALE(U).0012142.18-08-2026",
+   "pagina": "https://www.istruzione.calabria.it/cosenza/decreto-approvazione-e-pubblicazione-graduatorie-permanenti-provinciali-definitive-per-la-s-2026-27/",
+   "titoloPagina": "Personale ATA &#8211; Decreto approvazione e pubblicazione graduatorie permanenti provinciali definitive per l’a.s. 2026/27",
+   "data": "2026-08-18",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/08/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0012144.18-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPCS.REGISTRO UFFICIALE(U).0012144.18-08-2026",
+   "pagina": "https://www.istruzione.calabria.it/cosenza/pubblicazione-graduatorie-definitive-mobilita-annuale-a-s-2026-27/",
+   "titoloPagina": "Personale ATA &#8211; Pubblicazione graduatorie definitive mobilità annuale &#8211; A.S. 2026/27",
+   "data": "2026-08-18",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

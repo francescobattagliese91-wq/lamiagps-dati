@@ -1,8 +1,18 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-1-supplenze-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -18,6 +28,56 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/rettifiche-bollettino-n-1-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-pubblicazione-graduatorie-definitive-e-assegnazioni-a-s-2026-27-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/utilizzazioni-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-graduatorie-definitive_integrazione-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-pubblicazione-graduatorie-definitive-e-designazioni-asti-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/utilizzazioni-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-graduatorie-definitive-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie-integrazione-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/utilizzazioni-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-graduatorie-definitive-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/utilizzazioni-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-graduatorie-provvisorie-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/page/3/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -123,6 +183,96 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bolletino-1-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/graduatorie-ata-ex-art-554-d-lgs-297-1994-i-rettifica-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/espressione-preferenze-province-classe-di-concorso-tipo-di-posto-da-gm-su-scorrimento-parziale-rettifica-convocazione-di-cui-allavviso-prot-19371-dell11-08-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/immissioni-in-ruolo-personale-docente-a-s-2026-2027-assegnazione-provincia-e-attivazione-turno-scelta-sede-da-procedure-concorsuali-scorrimento-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-graduatorie-provvisorie-utilizzazione-e-assegnazione-provvisoria-provinciale-e-interprovinciale-a-s-26-27-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/utilizzazioni-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-a-s-2026-2027-graduatorie-provvisorie-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-graduatorie-provinciali-permanenti-utili-per-a-s-2026-27-concorso-24-mesi-graduatorie-definitive-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-graduatorie-provinciali-permanenti-utili-per-a-s-2026-27-concorso-24-mesi-graduatorie-provvisorie-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/o-m-27-2026-graduatorie-provinciali-supplenze-gps-individuazione-scuole-polo_-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/pubblicazione-graduatorie-ad-esaurimento-provinciali-definitive-biennio-2026-2028-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/pubblicazione-graduatorie-ad-esaurimento-provinciali-definitive-biennio-2026-2028-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/personale-docente-pubblicazione-graduatorie-ad-esaurimento-provinciali-provvisorie-biennio-2026-2028_alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/personale-docente-pubblicazione-graduatorie-ad-esaurimento-provinciali-provvisorie-biennio-2026-2028-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-alessandria-aggiornamento-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/ata-utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-s-2025-2026-pubblicazione-elenchi-provvisori-e-graduatorie-provvisorie-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/pubblicazione-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-s-2025-2026-pubblicazione-elenchi-provvisori-e-graduatorie-provvisorie-personale-docente-di-ogni-ordine-e-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/gps-pubblicazione-graduatorie-provinciali-per-le-supplenze-a-s-2025-2026-asti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/amm-trasparente/incarichi-conferiti-e-autorizzati-ai-dipendenti-dirigenti-e-non-dirigenti/",
    "stato": 200,
    "tipo": "text/html"
   }

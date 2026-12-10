@@ -1,6 +1,6 @@
 {
  "provincia": "Messina",
- "verificato": "2026-12-10T09:23:46.412Z",
+ "verificato": "2026-12-10T10:22:07.864Z",
  "bollettini": [
   {
    "numero": 38,
@@ -21,6 +21,63 @@
    "vuoto": true
   }
  ],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24109/graduatoria_provinciale_aa-1__24072026.xls",
+   "righe": 2754
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24107/graduatoria_provinciale_aa-2__24072026.xls",
+   "righe": 135
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24105/graduatoria_provinciale_ee-1__24072026.xls",
+   "righe": 3244
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24102/graduatoria_provinciale_ee-2__24072026.xls",
+   "righe": 501
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24104/graduatoria_provinciale_mm-1__24072026.xls",
+   "righe": 2686
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24106/graduatoria_provinciale_mm-2__24072026.xls",
+   "righe": 4319
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24103/graduatoria_provinciale_pppp-2__24072026.xls",
+   "righe": 852
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24096/graduatoria_provinciale_pppp_-1__24072026.xls",
+   "righe": 37
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24098/graduatoria_provinciale_ss-1__24072026.xls",
+   "righe": 4459
+  },
+  {
+   "url": "https://me.usr.sicilia.it/download/2394/24093/24101/graduatoria_provinciale_ss-2__24072026.xls",
+   "righe": 20401
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-avviso-procedura-di-aggiornamento-delle-graduatorie-provinciali-di-supplenza-biennio-2026-2028-informazioni-su-richieste-di-cancellazione-rettifica-titoli/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/riscontro-generalizzato-ai-reclami-relativi-allaggiornamento-delle-graduatorie-provinciali-per-le-supplenze-valide-per-il-biennio-2024-2026-ai-sensi-dello-m-n-88-del-16-05-2024/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  }
+ ],
+ "classiGraduatoria": 229
 }

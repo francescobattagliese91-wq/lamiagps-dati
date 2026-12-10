@@ -1,7 +1,837 @@
 {
  "provincia": "Prato",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_AA_I_fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_AA_I_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_AA_II_fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_AA_II_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_EE_II_fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_EE_II_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_EE_I_fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_EE_I_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_MM_I_fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_MM_I_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_MM_II_fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_MM_II_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_SS_1_fascia-1.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_SS_1_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_SS_II_fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_SS_II_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_EEMM_I_Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_EEMM_I_Fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_EEMM_II_Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_EEMM_II_Fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_PPPP_I_Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_PPPP_I_Fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_PPPP_II_Fascia.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria_Provinciale_PPPP_II_Fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Incrociata_MMMM_I_fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria_Incrociata_MMMM_I_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Incrociata_MMMM_II_fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria_Incrociata_MMMM_II_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Incrociata_SSSS_1_fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria_Incrociata_SSSS_1_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Incrociata_SSSS_II_fascia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria_Incrociata_SSSS_II_fascia",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-provvisorie-della-provincia-di-prato-aa-ss-2026-2028/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_EDU_MOT_EEEM_FSC1__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_EDU_MOT_EEEM_FSC2__23082024.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__23082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_AA-1__21082024.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_AA-2__21082024.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_EE-1__21082024.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_EE-2__21082024.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_MM-1__21082024.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_MM-2__21082024.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_SS-1__21082024.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_SS-2__21082024.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__21082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-dopo-i-reclami-valevoli-per-la-s-2024-2026-del-personale-docente-ed-educativo-per-posti-comuni-e-di-sostegno-di-o/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_AA-1__08082024-1.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_AA-2__08082024-1.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_EE-1__08082024-1.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_EE-2__08082024-1.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__09082024-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__09082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__09082024-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__09082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_MM-1__08082024-1.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_MM-2__08082024-1.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_SS-1__08082024-1.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_PROVINCIALE_SS-2__08082024-1.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__08082024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__08082024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__08082024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__08082024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_EDU_MOT_EEEM_FSC2__08082024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2024/08/GRADUATORIA_EDU_MOT_EEEM_FSC1__08082024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__08082024",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-prato-aa-ss-2024-2026-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB1__28082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEM_TAB1__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__28082026.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__28082026.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__28082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__28082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__28082026.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__28082026.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB2__28082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEM_TAB2__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__28082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__28082026.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__28082026.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__28082026.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__28082026.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__28082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__28082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__28082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__28082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA_1_FASCIA__10082026.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA_1_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA_2_FASCIA_10082026.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA_2_FASCIA_10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE_1_FASCIA_10082026.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE_1_FASCIA_10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE_2_FASCIA_10082026.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE_2_FASCIA_10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM_1_FASCIA_10082026.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM_1_FASCIA_10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM_2_FASCIA_10082026.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM_2_FASCIA_10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS_1_FASCIA_10082026.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS_1_FASCIA_10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS_2_FASCIA_10082026.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS_2_FASCIA_10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_1_FASCIA__10082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEM_1_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_2_FASCIA__10082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EEEM_2_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_1_FASCIA__10082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_1_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_2_FASCIA__10082026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_2_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_MMMM_1_FASCIA__10082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_1_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_MMMM_2_FASCIA__10082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_2_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_SSSS_1_FASCIA__10082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_1_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_SSSS_2_FASCIA__10082026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_2_FASCIA__10082026",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/pubblicazione-graduatorie-provinciali-di-supplenza-di-ogni-ordine-e-grado-della-provincia-di-prato/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/Bollettino-totale-1-turno-di-nomina-da-GPS-a.s.-2026-27-1.pdf",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale 1 turno di nomina da GPS a.s. 2026-27.",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-integrazione-pubblicazione-1-bollettino-di-nomina-gps-a-s-2026-2027/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/Posti-disponibili-di-ogni-ordine-e-grado-per-nomine-GPS-a.s.-2026-27.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti disponibili di ogni ordine e grado per nomine GPS a.s. 2026-27",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-totali-di-ogni-ordine-e-grado-per-nomine-gps-a-s-2026-27/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/08/posti-disponibili-per-nomine-da-gps.pdf",
+   "tipo": "altro-gps",
+   "titolo": "posti disponibili per nomine da gps",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-aggiornate-1-turno-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine.pdf",
    "numero": 9,

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.ustfoggia.it/2026/09/15/esiti-conferimento-incarichi-a-tempo-determinato-personale-docente-ed-educativo-secondo-turno-a-s-2026-2027/",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://www.ustfoggia.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -322,6 +332,26 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ustfoggia.it/2026/08/08/rinnovazione-della-pubblicazione-delle-graduatorie-permanenti-provinciali-ata-24-mesi-2026-per-la-provincia-di-foggia-a-valersi-per-lanno-scolastico-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/08/07/o-m-n-27-del-16-02-2026-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/07/16/o-m-n-27-del-16-02-2026-pubblicazione-delle-graduatorie-provvisorie-provinciali-per-le-supplenze-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/06/23/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ustfoggia.it/2026/08/28/riepilogo-degli-esiti-delle-proposte-di-conferimento-di-incarichi-di-lavoro-a-tempo-determinato-c-d-supplenze-per-il-personale-ata-per-lanno-scolastico-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -412,42 +442,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ustfoggia.it/2026/08/07/o-m-n-27-del-16-02-2026-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-g-p-s/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.ustfoggia.it/2026/08/06/rettifica-decreto-esclusione-graduatorie-provinciali-per-le-supplenze-g-p-s/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.ustfoggia.it/2026/08/05/rettifica-punteggio-dinserimento-nelle-g-p-s-in-esecuzione-di-provvedimento-giurisdizionale-8/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustfoggia.it/2026/08/05/esclusioni-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustfoggia.it/2026/08/05/rettifica-decreto-esclusione-mancato-inserimento-traduzione-titolo-estero-di-sostegno-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustfoggia.it/2026/08/04/rettifica-punteggio-dinserimento-nelle-g-p-s-in-esecuzione-di-provvedimento-giurisdizionale-7/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustfoggia.it/2026/08/03/riscontro-massivo-ai-reclami-e-alle-diffide-graduatorie-provinciali-per-le-supplenze/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustfoggia.it/2026/07/27/rettifica-punteggio-dinserimento-nelle-g-p-s-in-esecuzione-di-provvedimento-giurisdizionale-6/",
    "stato": 200,
    "tipo": "text/html"
   }

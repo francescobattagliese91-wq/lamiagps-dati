@@ -1,7 +1,190 @@
 {
  "provincia": "Barletta-Andria-Trani",
- "verificato": "2026-12-10T09:23:04.651Z",
+ "verificato": "2026-12-10T10:19:23.830Z",
  "bollettini": [
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2025/08/Bollettino-Nomine-Continuita-Infanzia_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 71,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     52,
+     286,
+     47
+    ],
+    [
+     "ADAA",
+     "F2",
+     6,
+     17,
+     57
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2025/08/Bollettino-Nomine-Continuita-Primaria_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 718,
+   "gruppi": 10,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     52,
+     286,
+     47
+    ],
+    [
+     "ADAA",
+     "F2",
+     6,
+     17,
+     57
+    ],
+    [
+     "ADEE",
+     "F1",
+     118,
+     364,
+     50
+    ],
+    [
+     "ADEE",
+     "F2",
+     35,
+     68,
+     41
+    ],
+    [
+     "ADMM",
+     "F1",
+     125,
+     463,
+     9
+    ],
+    [
+     "ADSS",
+     "F1",
+     226,
+     598,
+     33
+    ],
+    [
+     "ADSS",
+     "F2",
+     1,
+     23,
+     43
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2025/08/Bollettino-nomine-continuita-1-grado_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 149,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     147,
+     463,
+     9
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2025/08/Bollettino-Nomine-Continuita-II-Grado_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 229,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     228,
+     598,
+     33
+    ],
+    [
+     "ADSS",
+     "F2",
+     1,
+     23,
+     43
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2025/12/Bollettino-Totale-Nomine-TURNO-IX_signed-2.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A031",
+     "F2",
+     1,
+     14,
+     102
+    ],
+    [
+     "B006",
+     "F2",
+     1,
+     8,
+     29.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2026/09/Provvedimento-GPS-Turno-1-BAT_RETTIFICA-2_VARIAZIONI-DI-NOMINA.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2026/09/Provvedimento-GPS-Turno-1-BAT_RETTIFICA-2_REVOCHE.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2026/09/Provvedimento-GPS-Turno-1-BAT_RETTIFICA_REVOCHE-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2026/09/Provvedimento-GPS-Turno-1-BAT_RETTIFICA_VARIAZIONI-DI-NOMINA-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionebat.it/wp-content/uploads/2026/09/Provvedimento-GPS-Turno-1-BAT_RETTIFICA_NUOVE-INDIVIDUAZIONI.pdf",
+   "vuoto": true
+  },
   {
    "numero": 9,
    "caricatoIl": null,

@@ -1,7 +1,125 @@
 {
  "provincia": "Reggio Emilia",
- "verificato": "2026-12-10T09:24:59.553Z",
+ "verificato": "2026-12-10T10:27:52.998Z",
  "bollettini": [
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/BOLLETTINO-TOTALE-NOMINE-1.pdf",
+   "dubbie": 0,
+   "data": "14/10/1979",
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADEE",
+     "F1",
+     2,
+     97,
+     114
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/BOLLETTINO-TOTALE-NOMINE.pdf",
+   "dubbie": 0,
+   "data": "10/10/1977",
+   "nomine": 60,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADEE",
+     "F1",
+     60,
+     124,
+     70
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 4,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     4,
+     149,
+     36
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/BOLLETTINO-TOTALE-NOMINE-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 46,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     31,
+     101,
+     36
+    ],
+    [
+     "ADSS",
+     "F1",
+     15,
+     181,
+     45
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2025/08/BOLLETTINO-TOTALE-NOMINE.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 69,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     2,
+     19,
+     109
+    ],
+    [
+     "ADEE",
+     "F1",
+     21,
+     59,
+     80
+    ],
+    [
+     "ADMM",
+     "F1",
+     31,
+     180,
+     44
+    ],
+    [
+     "ADSS",
+     "F1",
+     15,
+     355,
+     45
+    ]
+   ]
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -75,6 +193,275 @@
    ]
   }
  ],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/1.-AA_PRIMA-FASCIA.pdf",
+   "righe": 751
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/2.-AA_SECONDA-FASCIA.pdf",
+   "righe": 155
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/3.-EE_PRIMA-FASCIA.pdf",
+   "righe": 879
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/4.-EE_SECONDA-FASCIA.pdf",
+   "righe": 466
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/5.-MM_PRIMA-FASCIA.pdf",
+   "righe": 1244
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/6.-MM_SECONDA-FASCIA.pdf",
+   "righe": 1833
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/7.-SS_PRIMA-FASCIA.pdf",
+   "righe": 2274
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/8.-SS_SECONDA-FASCIA.pdf",
+   "righe": 6559
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/9.-PP_PRIMA-FASCIA.pdf",
+   "righe": 6
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/10.-PP_SECONDA-FASCIA.pdf",
+   "righe": 274
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/11.-MM_PRIMA-FASCIA-INCROCIATA.pdf",
+   "righe": 722
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/12.-MM_SECONDA-FASCIA-INCROCIATA.pdf",
+   "righe": 1211
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/13.-SS_PRIMA-FASCIA-INCROCIATA.pdf",
+   "righe": 1099
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/14.-SS_SECONDA-FASCIA-INCROCIATA.pdf",
+   "righe": 3361
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/1.-AA_PRIMA-FASCIA.pdf",
+   "righe": 751
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/2.-AA_SECONDA-FASCIA.pdf",
+   "righe": 155
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/3.-EE_PRIMA-FASCIA.pdf",
+   "righe": 876
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/4.-EE_SECONDA-FASCIA.pdf",
+   "righe": 466
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/5.-MM_PRIMA-FASCIA.pdf",
+   "righe": 1235
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/6.-MM_SECONDA-FASCIA.pdf",
+   "righe": 1839
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/7.-SS_PRIMA-FASCIA.pdf",
+   "righe": 2264
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/8.-SS_SECONDA-FASCIA.pdf",
+   "righe": 6563
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/9.-PP_PRIMA-FASCIA.pdf",
+   "righe": 6
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/10.-PP_SECONDA-FASCIA.pdf",
+   "righe": 274
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/11.-MM_PRIMA-FASCIA-INCROCIATA.pdf",
+   "righe": 725
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/12.-MM_SECONDA-FASCIA-INCROCIATA.pdf",
+   "righe": 1215
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/13.-SS_PRIMA-FASCIA-INCROCIATA.pdf",
+   "righe": 1098
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/14.-SS_SECONDA-FASCIA-INCROCIATA.pdf",
+   "righe": 3363
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/AA_PRIMA-FASCIA.pdf",
+   "righe": 752
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/AA_SECONDA-FASCIA.pdf",
+   "righe": 155
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/EE_PRIMA-FASCIA.pdf",
+   "righe": 880
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/EE_SECONDA-FASCIA.pdf",
+   "righe": 467
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_PRIMA-FASCIA.pdf",
+   "righe": 1248
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_SECONDA-FASCIA.pdf",
+   "righe": 1840
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_PRIMA-FASCIA.pdf",
+   "righe": 2284
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_SECONDA-FASCIA.pdf",
+   "righe": 6567
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/PP_PRIMA-FASCIA.pdf",
+   "righe": 6
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/PP_SECONDA-FASCIA.pdf",
+   "righe": 274
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_PRIMA-FASCIA-INCROCIATA.pdf",
+   "righe": 723
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/MM_SECONDA-FASCIA-INCROCIATA.pdf",
+   "righe": 1212
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_PRIMA-FASCIA-INCROCIATA.pdf",
+   "righe": 1107
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/SS_SECONDA-FASCIA-INCROCIATA.pdf",
+   "righe": 3359
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/1.GRADUATORIA_PROVINCIALE_AA-1__22072026.pdf",
+   "righe": 1288
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/2.GRADUATORIA_PROVINCIALE_AA-2__22072026.pdf",
+   "righe": 176
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/3.GRADUATORIA_PROVINCIALE_EE-1_22072026.pdf",
+   "righe": 1291
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/4.GRADUATORIA_PROVINCIALE_EE-2__22072026.pdf",
+   "righe": 589
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/5.GRADUATORIA_PROVINCIALE_MM-1__22072026.pdf",
+   "righe": 1379
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/6.GRADUATORIA_PROVINCIALE_MM-2__22072026.pdf",
+   "righe": 3066
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/7.GRADUATORIA_PROVINCIALE_SS-1__22072026.pdf",
+   "righe": 2464
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/8.GRADUATORIA_PROVINCIALE_SS-2__22072026.pdf",
+   "righe": 11297
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/13.-GRADUATORIA-PROVINCIALE-PPPP-1_22072026.pdf",
+   "righe": 10
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/14.GRADUATORIA_PROVINCIALE_PPPP-2_22072026.pdf",
+   "righe": 439
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_1_Titoli_valutabili_infanzia_e_primaria_I_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_3_titoli_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_4_titoli_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_5_titoli_ITP_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_6_titoli_ITP_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_7_titoli_I_fascia_SOS_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_8_titoli_II_fascia_SOS_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_9_Titoli_valutabili_personale_educativo_I_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/A_10_Titoli_valutabili_personale_educativo_II_fascia_per-firma-signed-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/09/m_pi.AOODRER.Registro-DecretiR.0001154.11-09-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/m_pi.AOODRER.Registro-DecretiR.0000959.28-08-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/08/m_pi.AOODRER.Registro-DecretiR.0000860.04-08-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/07/m_pi.AOODRER.Registro-DecretiR.0000689.22-07-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026-1.pdf",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 199
 }

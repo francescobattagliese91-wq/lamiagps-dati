@@ -1,7 +1,350 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_AA-1__03082026.xlsx",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di I fascia AAAA",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_AA-2__03082026.xlsx",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di II fascia AAAA",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_EE-1__03082026.xlsx",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di I fascia EEEE",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_EE-2__03082026.xlsx",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di II fascia EEEE",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_MM-1__03082026.xlsx",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di I fascia MM",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_MM-2__03082026.xlsx",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di II fascia MM",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_PROVINCIALE_SS-1__03082026.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di I fascia SS",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_SS-2__03082026.xlsx",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di II fascia SS",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_PPPP_TAB9__03082026.xlsx",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di I fascia PPPP",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__03082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale di II fascia PPPP",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__03082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale Incrociata di I fascia MM",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__03082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale Incrociata di II fascia MM",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__03082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale Incrociata di I fascia SS",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__03082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale Incrociata di II fascia SS",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_1_Titoli_valutabili_infanzia_e_primaria_I_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 1 Titoli valutabili infanzia e primaria I fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 2 Titoli valutabili infanzia e primaria II fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_3_titoli_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 3 titoli secondaria di I e II grado I fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_4_titoli_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 4 titoli secondaria di I e II grado II fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_5_titoli_ITP_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 5 titoli ITP secondaria di I e II grado I fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_6_titoli_ITP_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 6 titoli ITP secondaria di I e II grado II fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_7_titoli_I_fascia_SOS_per-firma-signed.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 7 titoli I fascia Sostegno",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_8_titoli_II_fascia_SOS_per-firma-signed.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 8 titoli II fascia Sostegno",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_9_Titoli_valutabili_personale_educativo_I_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 9 Titoli valutabili personale educativo I fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_10_Titoli_valutabili_personale_educativo_II_fascia_per-firma-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato A 10 Titoli valutabili personale educativo II fascia",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/Allegato-B-1_Inf-e-prim_Riserve_OM-GPS-2026_2028-signed.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato B1 – Percentuale riservisti infanzia e primaria",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/Allegato-B2_Secondaria_Riserve_OM-GPS-2026_28_terza-versione-signed.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato B2 – Percentuale riservisti secondaria I e II grado",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/Allegato-C-1_Genere_Inf-e-prim_OM-GPS-2026_2028-signed.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato C1 – Tabella per rappr. di genere infanzia e primaria",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/Allegato-C2_Genere_Secondaria_Om-GPS-2026_28_Terza-versione-signed.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato C1 – Tabella per rappr. di genere secondaria I e II grado",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/Allegato-D1_Elenco_Enti_Certificatori-pdf_Con-intestazione-signed.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Allegato D1 &#8211; Elenco enti certificazioni",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/erratacorrige.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM 27/2026 &#8211; Errata Corrige",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/23/gps-2026-2028-errata-corrige/",
+   "titoloPagina": "GPS 2026/2028: ERRATA CORRIGE",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/Allegato-A-DispScuola-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALLEGATO A – posti disponibili",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "titoloPagina": "GPS: Esiti del secondo turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/Bollettino_TotaleNomine-1.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "ALLEGATO B – Bollettino di nomina docenti",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "titoloPagina": "GPS: Esiti del secondo turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/AA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti Orario AA",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "titoloPagina": "GPS: Esiti del secondo turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/PostiOrario_EE_.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti orario EE",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "titoloPagina": "GPS: Esiti del secondo turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/PostiOrario_MM_.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti orario MM",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "titoloPagina": "GPS: Esiti del secondo turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/POSTI-ORARI-2-TURNO-SS-1-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti orario SS",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "titoloPagina": "GPS: Esiti del secondo turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/ALLEGATO-A.pdf",
    "tipo": "altro-gps",
@@ -1244,6 +1587,25 @@
    "titolo": "Graduatoria Provinciale Incrociata di II fascia SS",
    "pagina": "https://ra.istruzioneer.gov.it/2026/07/16/graduatorie-provinciali-di-supplenza-2026-2028-pubblicazione-graduatorie/",
    "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Pubblicazione Graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/ReportDettDispScuola.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALLEGATO A: Posti Disponibili",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/10/30/gps-a-s-2026-27-esiti-del-quattordicesimo-turno-di-nomina/",
+   "titoloPagina": "GPS a.s. 2026/27: Esiti del quattordicesimo turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/Bollettino_TotaleNomine.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "ALLEGATO B: Bollettino di nomina",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/10/30/gps-a-s-2026-27-esiti-del-quattordicesimo-turno-di-nomina/",
+   "titoloPagina": "GPS a.s. 2026/27: Esiti del quattordicesimo turno di nomina",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -8025,25 +8387,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/ReportDettDispScuola.pdf",
-   "tipo": "altro-gps",
-   "titolo": "ALLEGATO A: Posti Disponibili",
-   "pagina": "https://ra.istruzioneer.gov.it/2026/10/30/gps-a-s-2026-27-esiti-del-quattordicesimo-turno-di-nomina/",
-   "titoloPagina": "GPS a.s. 2026/27: Esiti del quattordicesimo turno di nomina",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/Bollettino_TotaleNomine.pdf",
-   "numero": 10,
-   "tipo": "bollettino",
-   "titolo": "ALLEGATO B: Bollettino di nomina",
-   "pagina": "https://ra.istruzioneer.gov.it/2026/10/30/gps-a-s-2026-27-esiti-del-quattordicesimo-turno-di-nomina/",
-   "titoloPagina": "GPS a.s. 2026/27: Esiti del quattordicesimo turno di nomina",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://cspace.spaggiari.eu/pub/RAME0019/Interpelli/F_9198-convocazione%20infanzia%2010.11.2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Link",
@@ -8116,6 +8459,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0006493.09-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo di nomina",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "titoloPagina": "GPS: Esiti del secondo turno di nomina",
+   "data": "2026-09-09",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0006084.25-08-2026-1.pdf",
    "tipo": "rettifica",
    "titolo": "NS/6084-26",
@@ -8125,6 +8477,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/disp_5581-26.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Dispositivo 5581 del 03/08/2026",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
+   "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Nuova Pubblicazione Graduatorie",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_gp_pubblicazione.pdf",
    "tipo": "graduatoria",
    "titolo": "Dispositivo 5034 del 16/07/2026",
@@ -8132,6 +8493,15 @@
    "titoloPagina": "Graduatorie Provinciali di Supplenza 2026/2028 – Pubblicazione Graduatorie",
    "data": "2026-07-16",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/06/Avviso-prot_15215.-del-11-06-2026_GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso MIM prot. n. 15215 del 11/06/2026",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/06/12/gps-avviso-apertura-funzioni-istanza-scioglimento-di-riserva/",
+   "titoloPagina": "GPS &#8211; Avviso apertura funzioni istanza scioglimento di Riserva",
+   "data": "2026-06-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0003527.29-05-2026.pdf",
@@ -8150,6 +8520,15 @@
    "titoloPagina": "Graduatorie a Esaurimento 2026/2028: Graduatorie Definitive",
    "data": "2026-04-10",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Ordinanza Ministeriale n. 27 del 16 febbraio 2026",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/01/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0000014.05-01-2026.pdf",
@@ -8186,6 +8565,15 @@
    "titoloPagina": "Dispositivi di esclusione GPS 2024/26",
    "data": "2024-08-02",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2024/06/m_pi.AOOGABMI.Registro_DecretiR.0000114.10-06-2024-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM 144/24",
+   "pagina": "https://ra.istruzioneer.gov.it/2024/06/11/gps-2024-2026-avviso-proroga-termine-di-presentazione-delle-istanze/",
+   "titoloPagina": "GPS 2024/2026 &#8211; Avviso proroga termine di presentazione delle istanze",
+   "data": "2024-06-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2023/08/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0004509.08-08-2023.pdf",

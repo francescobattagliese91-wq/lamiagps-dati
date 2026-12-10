@@ -1,7 +1,47 @@
 {
  "provincia": "Potenza",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/10/4_Bollettino-PRIVACY.pdf",
+   "numero": 4,
+   "tipo": "bollettino",
+   "titolo": "4_Bollettino &#8211; PRIVACY",
+   "pagina": "https://www.istruzionepotenza.it/4-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/10/3_Bollettino-PRIVACY.pdf",
+   "numero": 3,
+   "tipo": "bollettino",
+   "titolo": "3_Bollettino &#8211; PRIVACY",
+   "pagina": "https://www.istruzionepotenza.it/3-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/09/2_Bollettino-PRIVACY.pdf",
+   "numero": 2,
+   "tipo": "bollettino",
+   "titolo": "2_Bollettino &#8211; PRIVACY",
+   "pagina": "https://www.istruzionepotenza.it/2-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/09/1_Bollettino-PRIVACY.pdf",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "1_Bollettino &#8211; PRIVACY",
+   "pagina": "https://www.istruzionepotenza.it/41010-2/",
+   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/12/7_Bollettino-PRIVACY.pdf",
    "numero": 7,

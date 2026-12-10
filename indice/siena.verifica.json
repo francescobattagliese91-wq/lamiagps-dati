@@ -1,14 +1,47 @@
 {
  "provincia": "Siena",
- "verificato": "2026-12-10T09:25:13.481Z",
+ "verificato": "2026-12-10T10:30:01.647Z",
  "bollettini": [
   {
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.uspsi.it/wp-content/uploads/2026/08/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0005318.28-08-2026.pdf",
    "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0000132.12-01-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0000053.08-01-2026.pdf",
+   "vuoto": true
   }
  ],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GRADUATORIE-GPS-2026-28.zip",
+   "righe": 18535
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000166.17-04-2025_AA-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000167.17-04-2025_AT-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000168.17-04-2025_OSA-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000169.17-04-2025_CS-1.pdf",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 177
 }

@@ -1,7 +1,64 @@
 {
  "provincia": "Palermo",
- "verificato": "2026-12-10T09:23:50.576Z",
+ "verificato": "2026-12-10T10:23:16.708Z",
  "bollettini": [],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2026-2028-della-provincia-di-palermo/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9333/graduatoria_provinciale_aa-1__24072026.xls",
+   "righe": 6868
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9330/graduatoria_provinciale_aa-2__24072026.xls",
+   "righe": 486
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9335/graduatoria_provinciale_ee-1__24072026.xls",
+   "righe": 8491
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9331/graduatoria_provinciale_ee-2__24072026.xls",
+   "righe": 1384
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9329/graduatoria_provinciale_pppp_tab9__24072026.xls",
+   "righe": 96
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9332/graduatoria_provinciale_pppp_tab10__24072026.xls",
+   "righe": 2846
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9334/graduatoria_provinciale_mm-1__24072026.xls",
+   "righe": 7137
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9336/graduatoria_provinciale_mm-2__24072026.xls",
+   "righe": 10702
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9337/graduatoria_provinciale_ss-1__24072026.xls",
+   "righe": 11251
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/download/1013/9316/9338/graduatoria_provinciale_ss-2__24072026.xls",
+   "righe": 41765
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-personale-docente-e-educativo-valide-per-la-s-2025-2026-ripubblicazione/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-personale-docente-e-educativo-valevoli-per-il-biennio-2024-2025-2025-2026-ulteriore-ripubblicazione/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-personale-docente-e-educativo-valevoli-per-il-biennio-2024-2025-2025-2026-ripubblicazione/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  }
+ ],
+ "classiGraduatoria": 259
 }

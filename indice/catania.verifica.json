@@ -1,7 +1,44 @@
 {
  "provincia": "Catania",
- "verificato": "2026-12-10T09:23:19.827Z",
+ "verificato": "2026-12-10T10:20:22.733Z",
  "bollettini": [],
- "graduatorie": [],
+ "graduatorie": [
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/personale-docente-ed-educativo-graduatorie-provinciali-a-esaurimento-definitive-valide-per-la-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-definitive-permessi-per-il-diritto-allo-studio-anno-solare-2026-personale-docente-ed-a-t-a-rettifiche-e-integrazioni/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-definitive-permessi-per-il-diritto-allo-studio-anno-solare-2026-personale-docente-ed-a-t-a/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-a-s-2025-2026-2/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2024-2025-e-2025-2026-rettifiche/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2024-2025-e-2025-2026-ripubblicazione/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2024-2025-e-2025-2026/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  }
+ ],
  "classiGraduatoria": 0
 }

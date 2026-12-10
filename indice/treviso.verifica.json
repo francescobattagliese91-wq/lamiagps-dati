@@ -1,7 +1,46 @@
 {
  "provincia": "Treviso",
- "verificato": "2026-12-10T09:25:17.284Z",
+ "verificato": "2026-12-10T10:30:27.264Z",
  "bollettini": [
+  {
+   "numero": 1,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/01/Bollettino-totale-nomine-28.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A037",
+     "F2",
+     1,
+     361,
+     29
+    ],
+    [
+     "A051",
+     "F2",
+     2,
+     117,
+     25.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     826,
+     42.5
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     139,
+     52.5
+    ]
+   ]
+  },
   {
    "numero": 8,
    "caricatoIl": null,
@@ -1223,554 +1262,6 @@
    ]
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Infanzia-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-disponibilita-3.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-3.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-integrazione-Disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-Disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/EE-disp.-6%C2%B0-turno-gps.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/MM-disp.-6%C2%B0-turno-gps.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-Disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-%E2%80%93-integrazione-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-posti-orario.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Personale-educativo-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 9,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/BOLLETTINO-GPS-4%C2%B0-TURNO.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 30,
-   "gruppi": 23,
-   "gps": [
-    [
-     "A026",
-     "F2",
-     1,
-     106,
-     25.5
-    ],
-    [
-     "A027",
-     "F2",
-     1,
-     56,
-     26
-    ],
-    [
-     "A028",
-     "F2",
-     1,
-     165,
-     36.5
-    ],
-    [
-     "A037",
-     "F2",
-     1,
-     143,
-     37.5
-    ],
-    [
-     "A042",
-     "F2",
-     1,
-     18,
-     29.5
-    ],
-    [
-     "A046",
-     "F1",
-     1,
-     79,
-     98
-    ],
-    [
-     "AAAA",
-     "F1",
-     1,
-     189,
-     231
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     630,
-     43
-    ],
-    [
-     "AJ56",
-     "F1",
-     1,
-     6,
-     119
-    ],
-    [
-     "AM2B",
-     "F1",
-     1,
-     161,
-     49
-    ],
-    [
-     "AS01",
-     "F1",
-     1,
-     23,
-     101
-    ],
-    [
-     "AS2B",
-     "F1",
-     2,
-     123,
-     73
-    ],
-    [
-     "B012",
-     "F2",
-     1,
-     64,
-     12.5
-    ],
-    [
-     "B014",
-     "F2",
-     2,
-     53,
-     30.5
-    ],
-    [
-     "B015",
-     "F2",
-     3,
-     76,
-     31
-    ],
-    [
-     "B017",
-     "F2",
-     3,
-     67,
-     31.5
-    ],
-    [
-     "B021",
-     "F2",
-     2,
-     27,
-     33.5
-    ],
-    [
-     "B022",
-     "F2",
-     1,
-     29,
-     15.5
-    ],
-    [
-     "EEEE",
-     "F1",
-     1,
-     1029,
-     17
-    ],
-    [
-     "EEEE",
-     "F2",
-     1,
-     100,
-     11.5
-    ],
-    [
-     "PPPP",
-     "F2",
-     1,
-     233,
-     19.5
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-integrazione-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-integrazione-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-posti-orario-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Primaria-%E2%80%93-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-disponibilita-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-posti-orario-3.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/II-grado-%E2%80%93-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/II-grado-%E2%80%93-posti-orario-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Personale-educativo-%E2%80%93-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 9,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-turno-3.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 57,
-   "gruppi": 27,
-   "gps": [
-    [
-     "A026",
-     "F2",
-     2,
-     97,
-     29
-    ],
-    [
-     "A027",
-     "F2",
-     1,
-     34,
-     60
-    ],
-    [
-     "A028",
-     "F2",
-     2,
-     159,
-     38.5
-    ],
-    [
-     "A037",
-     "F2",
-     2,
-     127,
-     42
-    ],
-    [
-     "A042",
-     "F2",
-     1,
-     16,
-     32.5
-    ],
-    [
-     "A046",
-     "F1",
-     3,
-     81,
-     98
-    ],
-    [
-     "AAAA",
-     "F1",
-     2,
-     619,
-     66
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     634,
-     42
-    ],
-    [
-     "AM12",
-     "F1",
-     2,
-     184,
-     90
-    ],
-    [
-     "AM2B",
-     "F1",
-     1,
-     156,
-     52
-    ],
-    [
-     "AM30",
-     "F2",
-     1,
-     85,
-     73.5
-    ],
-    [
-     "AO55",
-     "F2",
-     1,
-     7,
-     43
-    ],
-    [
-     "AQ55",
-     "F2",
-     1,
-     6,
-     40.5
-    ],
-    [
-     "AS2B",
-     "F1",
-     3,
-     115,
-     77
-    ],
-    [
-     "B012",
-     "F2",
-     1,
-     56,
-     14.5
-    ],
-    [
-     "B014",
-     "F2",
-     2,
-     45,
-     35
-    ],
-    [
-     "B015",
-     "F2",
-     3,
-     71,
-     35
-    ],
-    [
-     "B017",
-     "F2",
-     3,
-     56,
-     37
-    ],
-    [
-     "B020",
-     "F2",
-     1,
-     12,
-     78
-    ],
-    [
-     "B021",
-     "F2",
-     2,
-     23,
-     34.5
-    ],
-    [
-     "B022",
-     "F2",
-     2,
-     20,
-     23
-    ],
-    [
-     "EEEE",
-     "F1",
-     5,
-     1048,
-     15
-    ],
-    [
-     "EEEE",
-     "F2",
-     10,
-     139,
-     8
-    ],
-    [
-     "EEEM",
-     "F2",
-     1,
-     105,
-     39
-    ],
-    [
-     "PPPP",
-     "F2",
-     1,
-     146,
-     39
-    ]
-   ]
-  },
-  {
    "numero": 10,
    "caricatoIl": null,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-turno-9.pdf",
@@ -2088,6 +1579,350 @@
      1,
      1080,
      12
+    ]
+   ]
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/BOLLETTINO-GPS-4%C2%B0-TURNO.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 30,
+   "gruppi": 23,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     1,
+     106,
+     25.5
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     56,
+     26
+    ],
+    [
+     "A028",
+     "F2",
+     1,
+     165,
+     36.5
+    ],
+    [
+     "A037",
+     "F2",
+     1,
+     143,
+     37.5
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     18,
+     29.5
+    ],
+    [
+     "A046",
+     "F1",
+     1,
+     79,
+     98
+    ],
+    [
+     "AAAA",
+     "F1",
+     1,
+     189,
+     231
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     630,
+     43
+    ],
+    [
+     "AJ56",
+     "F1",
+     1,
+     6,
+     119
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     161,
+     49
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     23,
+     101
+    ],
+    [
+     "AS2B",
+     "F1",
+     2,
+     123,
+     73
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     64,
+     12.5
+    ],
+    [
+     "B014",
+     "F2",
+     2,
+     53,
+     30.5
+    ],
+    [
+     "B015",
+     "F2",
+     3,
+     76,
+     31
+    ],
+    [
+     "B017",
+     "F2",
+     3,
+     67,
+     31.5
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     27,
+     33.5
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     29,
+     15.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     1029,
+     17
+    ],
+    [
+     "EEEE",
+     "F2",
+     1,
+     100,
+     11.5
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     233,
+     19.5
+    ]
+   ]
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-turno-3.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 57,
+   "gruppi": 27,
+   "gps": [
+    [
+     "A026",
+     "F2",
+     2,
+     97,
+     29
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     34,
+     60
+    ],
+    [
+     "A028",
+     "F2",
+     2,
+     159,
+     38.5
+    ],
+    [
+     "A037",
+     "F2",
+     2,
+     127,
+     42
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     16,
+     32.5
+    ],
+    [
+     "A046",
+     "F1",
+     3,
+     81,
+     98
+    ],
+    [
+     "AAAA",
+     "F1",
+     2,
+     619,
+     66
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     634,
+     42
+    ],
+    [
+     "AM12",
+     "F1",
+     2,
+     184,
+     90
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     156,
+     52
+    ],
+    [
+     "AM30",
+     "F2",
+     1,
+     85,
+     73.5
+    ],
+    [
+     "AO55",
+     "F2",
+     1,
+     7,
+     43
+    ],
+    [
+     "AQ55",
+     "F2",
+     1,
+     6,
+     40.5
+    ],
+    [
+     "AS2B",
+     "F1",
+     3,
+     115,
+     77
+    ],
+    [
+     "B012",
+     "F2",
+     1,
+     56,
+     14.5
+    ],
+    [
+     "B014",
+     "F2",
+     2,
+     45,
+     35
+    ],
+    [
+     "B015",
+     "F2",
+     3,
+     71,
+     35
+    ],
+    [
+     "B017",
+     "F2",
+     3,
+     56,
+     37
+    ],
+    [
+     "B020",
+     "F2",
+     1,
+     12,
+     78
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     23,
+     34.5
+    ],
+    [
+     "B022",
+     "F2",
+     2,
+     20,
+     23
+    ],
+    [
+     "EEEE",
+     "F1",
+     5,
+     1048,
+     15
+    ],
+    [
+     "EEEE",
+     "F2",
+     10,
+     139,
+     8
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     105,
+     39
+    ],
+    [
+     "PPPP",
+     "F2",
+     1,
+     146,
+     39
     ]
    ]
   },
@@ -2509,142 +2344,208 @@
    ]
   },
   {
-   "numero": 11,
+   "numero": null,
    "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/11/Bollettino_TotaleNomine-15.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 8,
-   "gruppi": 7,
-   "gps": [
-    [
-     "A011",
-     "F2",
-     1,
-     221,
-     45
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     786,
-     44
-    ],
-    [
-     "AM2C",
-     "F2",
-     1,
-     189,
-     25
-    ],
-    [
-     "AS2A",
-     "F2",
-     1,
-     136,
-     22
-    ],
-    [
-     "AS2B",
-     "F2",
-     1,
-     420,
-     32
-    ],
-    [
-     "B012",
-     "F2",
-     1,
-     21,
-     60.5
-    ]
-   ]
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Infanzia-disponibilita.pdf",
+   "vuoto": true
   },
   {
-   "numero": 10,
+   "numero": null,
    "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/Bollettino_TotaleNomine-turno-12.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 20,
-   "gruppi": 5,
-   "gps": [
-    [
-     "ADMM",
-     "F2",
-     10,
-     2607,
-     39
-    ],
-    [
-     "ADSS",
-     "F1",
-     7,
-     779,
-     45
-    ],
-    [
-     "AM30",
-     "F2",
-     1,
-     206,
-     41
-    ],
-    [
-     "AS2A",
-     "F2",
-     1,
-     78,
-     49
-    ],
-    [
-     "AS2B",
-     "F2",
-     1,
-     385,
-     34.5
-    ]
-   ]
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disponibilita.pdf",
+   "vuoto": true
   },
   {
-   "numero": 10,
+   "numero": null,
    "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/Bollettino_TotaleNomine-9-turno_.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 4,
-   "gruppi": 4,
-   "gps": [
-    [
-     "A037",
-     "F2",
-     1,
-     232,
-     44
-    ],
-    [
-     "A050",
-     "F2",
-     1,
-     333,
-     46.5
-    ],
-    [
-     "AS2B",
-     "F2",
-     1,
-     355,
-     38
-    ],
-    [
-     "B022",
-     "F2",
-     1,
-     32,
-     28
-    ]
-   ]
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-disponibilita-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-integrazione-Disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-Disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/EE-disp.-6%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/MM-disp.-6%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-Disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-%E2%80%93-integrazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Infanzia-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Primaria-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/I-grado-posti-orario.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/II-grado-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/10/Personale-educativo-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-integrazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-integrazione-disponibilita.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Infanzia-%E2%80%93-posti-orario-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Primaria-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/I-grado-%E2%80%93-posti-orario-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/II-grado-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/II-grado-%E2%80%93-posti-orario-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Personale-educativo-%E2%80%93-disponibilita-1.pdf",
+   "vuoto": true
   },
   {
    "numero": null,
@@ -2745,25 +2646,7 @@
   {
    "numero": null,
    "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003346.19-08-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005367.07-11-2025.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0005168.28-10-2025.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004942.17-10-2025.pdf",
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/01/decreto-m_pi.AOOUSPTV.REGISTRO-UFFICIALEU.0000054.07-01-2026.pdf",
    "vuoto": true
   }
  ],
@@ -2777,245 +2660,13 @@
    "righe": 148
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__18082026.pdf",
-   "righe": 952
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOOUSPTV.REGISTRO-UFFICIALEU.0007061.20-05-2026.pdf",
+   "righe": 0
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__18082026.pdf",
-   "righe": 183
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__18082026.pdf",
-   "righe": 29
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB8__18082026.pdf",
-   "righe": 61
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__18082026.pdf",
-   "righe": 136
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB8__18082026.pdf",
-   "righe": 146
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__18082026.pdf",
-   "righe": 342
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB8__18082026.pdf",
-   "righe": 99
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__18082026.pdf",
-   "righe": 702
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB8__18082026.pdf",
-   "righe": 42
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__18082026.pdf",
-   "righe": 1241
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__18082026.pdf",
-   "righe": 578
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB1__18082026.pdf",
-   "righe": 2
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB2__18082026.pdf",
-   "righe": 284
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__18082026.pdf",
-   "righe": 1289
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__18082026.pdf",
-   "righe": 2751
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__18082026.pdf",
-   "righe": 5
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__18082026.pdf",
-   "righe": 240
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__18082026.pdf",
-   "righe": 2231
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__18082026.pdf",
-   "righe": 8884
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB1__03082026.pdf",
-   "righe": 923
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__03082026.pdf",
-   "righe": 122
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__03082026.pdf",
-   "righe": 29
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB8__03082026.pdf",
-   "righe": 61
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__03082026.pdf",
-   "righe": 136
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB8__03082026.pdf",
-   "righe": 146
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__03082026.pdf",
-   "righe": 342
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB8__03082026.pdf",
-   "righe": 99
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__03082026.pdf",
-   "righe": 702
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB8__03082026.pdf",
-   "righe": 42
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEE_TAB1__03082026.pdf",
-   "righe": 1103
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEE_TAB2__03082026.pdf",
-   "righe": 148
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB1__03082026.pdf",
-   "righe": 3
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB2__03082026.pdf",
-   "righe": 284
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1-FASCIA__03082026.pdf",
-   "righe": 1180
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2-FASCIA__03082026.pdf",
-   "righe": 2515
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__03082026.pdf",
-   "righe": 5
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__03082026.pdf",
-   "righe": 240
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1-FASCIA__03082026.pdf",
-   "righe": 2347
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2-FASCIA__03082026.pdf",
-   "righe": 9146
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AAAA_TAB1__14072026.pdf",
-   "righe": 1660
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AAAA_TAB2__14072026.pdf",
-   "righe": 137
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADAA_TAB7__14072026.pdf",
-   "righe": 57
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADAA_TAB8__14072026.pdf",
-   "righe": 91
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADEE_TAB7__14072026.pdf",
-   "righe": 257
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADEE_TAB8__14072026.pdf",
-   "righe": 318
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADMM_TAB7__14072026.pdf",
-   "righe": 454
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADMM_TAB8__14072026.pdf",
-   "righe": 158
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADSS_TAB7__14072026.pdf",
-   "righe": 854
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADSS_TAB8__14072026.pdf",
-   "righe": 71
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEE_TAB1__14072026.pdf",
-   "righe": 1602
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEE_TAB2__14072026.pdf",
-   "righe": 166
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB1__14072026.pdf",
-   "righe": 3
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB2__14072026.pdf",
-   "righe": 284
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-1-FASCIA__14072026.pdf",
-   "righe": 1446
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-2-FASCIA__14072026.pdf",
-   "righe": 4927
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__14072026.pdf",
-   "righe": 7
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__14072026.pdf",
-   "righe": 396
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-1-FASCIA__14072026.pdf",
-   "righe": 2553
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-2-FASCIA__14072026.pdf",
-   "righe": 16193
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOOUSPTV.REGISTRO-UFFICIALEU.0006781.14-05-2026.pdf",
+   "righe": 0
   }
  ],
- "classiGraduatoria": 225
+ "classiGraduatoria": 2
 }

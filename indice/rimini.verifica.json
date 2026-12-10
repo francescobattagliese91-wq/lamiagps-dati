@@ -1,6 +1,6 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-10T09:24:59.555Z",
+ "verificato": "2026-12-10T10:29:37.306Z",
  "bollettini": [
   {
    "numero": null,
@@ -1683,6 +1683,18 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/01/08/docenti-ultimi-nominati-da-gae-gps-a-s-2025-2026-aggiornato-al-08-01-2026/?download=17734",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2025/12/17/docenti-ultimi-nominati-da-gae-gps-a-s-2025-2026-aggiornato-al-17-12-2025/?download=17649",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2025/12/15/xxv-turno-nomine-a-tempo-determinato-da-gae-gps-a-s-2025-26-docenti/?download=17619",
    "vuoto": true
   },
@@ -1724,6 +1736,23 @@
    "vuoto": true
   }
  ],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/?download=20442",
+   "righe": 0
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/?download=20443",
+   "righe": 15944
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva-2/?download=20653",
+   "righe": 15943
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/18/personale-a-t-a-graduatoria-permanente-provinciale-definitiva-concorso-24-mesi-rettifica/?download=20551",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 179
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.istruzionebat.it/2026/09/01/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://www.istruzionebat.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -47,6 +57,76 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionebat.it/2026/11/12/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-la-s-202-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/11/10/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-la-s-202/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/10/29/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-8/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/10/27/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-7/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/10/27/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-6/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/10/13/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/category/bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/10/08/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/10/08/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/10/07/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/09/30/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempodeterminato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-dibarletta-andria-trani-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2025/09/17/integrazione-ai-bollettino-turno-1-seconda-integrazione-prot-12483-del-5-9-2025-prot-12655-del-9-9-25-prot-12766-del-10-9-25-individuazione-destinatari-della-proposta-di-stipula-del-contratto-a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2025/08/29/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bat-per-la-s-2025-2026-continuita-didattica-dei-docenti-a-tempo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionebat.it/2026/11/19/gps-decreto-di-esclusione-c-d-c-a020-a026-a040-b016-ii-fascia/",
    "stato": 200,
    "tipo": "text/html"
@@ -62,27 +142,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebat.it/2026/11/12/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-la-s-202-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/2026/11/10/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-la-s-202/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebat.it/2026/11/06/gps-decreto-di-reinserimento-c-d-c-admm-i-fascia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/2026/10/27/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-7/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/2026/10/27/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-6/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -108,26 +168,6 @@
   },
   {
    "url": "https://www.istruzionebat.it/2026/10/23/gps-esclusione-nanula-ruggiero-alessandro-a045-i-fascia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/2026/10/13/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-5/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/2026/10/07/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/2026/09/30/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempodeterminato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-dibarletta-andria-trani-per-l/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/category/bollettino/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -208,6 +248,86 @@
   },
   {
    "url": "https://www.istruzionebat.it/2026/09/02/art-13-dello-m-n-27-2026-conferma-dei-docenti-su-posto-di-sostegno-ai-fini-della-continuita-didattica-per-la-s-2026-2027-seconda-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/11/09/ddg-prot-64574-del-09-11-2026-d-d-g-n-2939-del-09-ottobre-2025-concorso-cdc-adss-sostegno-nella-scuola-secondaria-di-ii-grado-integrazione-della-graduatoria-di-merito-per-surrog/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2025/12/31/oggetto-individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bat-per-la-s-2025-2026-turno-ix/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/09/09/nota-prot-aoouspbat-n-12397-del-01-09-2026-individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dell-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/09/09/nota-prot-aoouspbat-n-12397-del-01-09-2026-individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dell-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/09/07/nota-prot-aoouspbat-n-12397-del-01-09-2026-individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dell/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/09/07/decreto-di-esclusione-dalla-i-e-ii-fascia-delle-graduatorie-provinciali-per-le-supplenze-gps-per-mancanza-del-requisito-previsto-dallart-7-comma-4-lett-e-punto-ii-dello-m-n-27-del-16-fe/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/09/03/6602/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/08/27/decreto-di-esclusione-dalla-i-e-ii-fascia-delle-graduatorie-provinciali-per-le-supplenze-gps-per-mancanza-del-requisito-previsto-dallart-7-comma-4-lett-e-punto-ii-dello-m-n-27-de/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/08/25/nota-aoouspbat-n-11778-del-20-08-2026-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-anno-scolastico2026-2027-posti-c/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/08/24/nota-aoouspbat-n-11778-del-20-08-2026-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-anno-scolastico-2026-2027-posti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/08/20/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scu/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/08/19/avvio-del-procedimento-amministrativo-finalizzato-allesclusione-dalla-i-e-ii-fascia-delle-graduatorie-provinciali-per-le-supplenze-gps-per-mancanza-del-requisito-previsto-dallart-7-comma-4-le/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/page/3/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/page/4/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2025/09/17/gps-bat-esclusione-ii-fascia-cdc-a023-am2b-am2c/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2025/08/29/liberatoria-assunzioni-da-graduatorie-distituto-tutti-i-profili-del-personale-ata-esaurimento-delle-graduatorie-provinciali-di-prima-e-seconda-fascia-a-s-2025-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

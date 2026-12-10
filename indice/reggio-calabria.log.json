@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.istruzioneatprc.it/aoousprc14671-20260829/",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://www.istruzioneatprc.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -58,7 +68,8 @@
   },
   {
    "url": "https://www.istruzioneatprc.it/aoousprc21067-20261202/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.istruzioneatprc.it/aoousprc20564-20261125/",
@@ -106,7 +117,57 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzioneatprc.it/aoodrcal12234-20260415/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzioneatprc.it/aoodrcal26547-20260820/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoodrcal24990-20260803/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoodgper16012-20260618/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoodgper10009-20260415/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoogabmi27-20260216/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoodgper-141435-20250620/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoogabmi26-20250219/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/aoodgper15221-20260611/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/page/1/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   }

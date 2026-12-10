@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://pc.istruzioneer.gov.it/2026/08/31/nomine-a-tempo-determinato-a-s-2026-2027-esito-primo-turno/",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://pc.istruzioneer.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -112,6 +122,121 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://pc.istruzioneer.gov.it/2026/08/24/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/08/04/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-2-pubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/07/03/personale-ata-graduatorie-permanenti-provinciali-provvisorie-per-la-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-aa-ss-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/tag/pubblicazione-graduatorie-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2024/09/09/graduatorie-provinciali-per-le-supplenze-biennio-2024-2026-ripubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/09/02/personale-ata-disponibilita-posti-dopo-nomine-a-td-da-grad-prov-perm-26-27-agosto-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/08/26/posti-disponibili-per-incarico-a-tempo-determinato-personale-ata-grad-provinciale-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/tag/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/tag/supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/08/21/personale-ata-graduatorie-permanenti-provinciali-decreto-esclusione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/07/20/pubblicazione-graduatorie-gps-aa-ss-2026-2027-2027-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/08/28/continuita-didattica-posto-sostegno-ogni-ordine-e-grado-nomine-a-td-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2026/08/04/procedura-reclutamento-ex-d-l-44-2023-nomine-da-prima-fascia-sostegno-gps-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/12/15/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-23-turno-del-15-12-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/11/19/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-turno-22-del-19-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-21-turno-del-13-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/11/13/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-20-turno-del-13-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/11/07/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-19-turno-del-07-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/11/04/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-18-turno-del-04-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/11/03/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-17-turno-del-03-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/2025/10/30/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-16-turno-del-30-10-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://pc.istruzioneer.gov.it/2026/11/23/decreto-di-rettifica-gps-73-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -173,11 +298,6 @@
   },
   {
    "url": "https://pc.istruzioneer.gov.it/2026/09/10/decreto-esclusione-gps-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/08/21/personale-ata-graduatorie-permanenti-provinciali-decreto-esclusione/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -267,11 +387,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://pc.istruzioneer.gov.it/2026/08/24/graduatorie-provinciali-per-le-supplenze-gps-aa-ss-2026-2028-3-pubblicazione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://pc.istruzioneer.gov.it/2026/08/11/decreto-esclusione-da-gps-biennio-2026-2028/",
    "stato": 200,
    "tipo": "text/html"
@@ -333,41 +448,6 @@
   },
   {
    "url": "https://pc.istruzioneer.gov.it/2026/09/16/disponibilita-prima-delle-operazioni-di-nomina-a-tempo-determinato-a-s-2026-27-turno-3/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/09/16/annullamento-nomina-admm/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/09/18/immissioni-in-ruolo-degli-insegnanti-di-religione-cattolica-irc-a-s-2026-2027-parziale-rettifica-sedi/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/09/18/immissioni-in-ruolo-degli-insegnanti-di-religione-cattolica-irc-a-s-2026-2027-parziale-rettifica-sedi/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/09/18/immissioni-in-ruolo-degli-insegnanti-di-religione-cattolica-irc-a-s-2026-2027-parziale-rettifica-sedi/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/09/18/immissioni-in-ruolo-degli-insegnanti-di-religione-cattolica-irc-a-s-2026-2027-parziale-rettifica-sedi/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/09/18/immissioni-in-ruolo-degli-insegnanti-di-religione-cattolica-irc-a-s-2026-2027-parziale-rettifica-sedi/?share=x",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pc.istruzioneer.gov.it/2026/09/18/immissioni-in-ruolo-degli-insegnanti-di-religione-cattolica-irc-a-s-2026-2027-parziale-rettifica-sedi/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   }

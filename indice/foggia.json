@@ -1,7 +1,16 @@
 {
  "provincia": "Foggia",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/GRADUATORIE.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE",
+   "pagina": "https://www.ustfoggia.it/2026/07/16/o-m-n-27-del-16-02-2026-pubblicazione-delle-graduatorie-provvisorie-provinciali-per-le-supplenze-g-p-s/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.ustfoggia.it/wp-content/uploads/2026/08/GRADUATORIE.zip",
    "tipo": "altro-gps",

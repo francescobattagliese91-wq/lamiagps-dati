@@ -1,7 +1,13 @@
 {
  "provincia": "Asti",
- "verificato": "2026-12-10T09:23:00.918Z",
+ "verificato": "2026-12-10T10:18:55.150Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/05/GPS-2026-IndividuazioneScuolePolo-signed.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -9,6 +15,11 @@
    "vuoto": true
   }
  ],
- "graduatorie": [],
+ "graduatorie": [
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/04/Graduatoria-provinciale-definitiva-scuola-dellinfanzia.pdf",
+   "righe": 0
+  }
+ ],
  "classiGraduatoria": 0
 }

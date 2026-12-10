@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -132,6 +142,161 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-utilizzazioni-ed-assegnazioni-provvisorie-personale-ata-a-s-2026-27-pubblicazione-graduatorie-definitive-interprovinciali-e-sedi-assegnate/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/nomine-a-tempo-indeterminato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/graduatorie-provinciali-per-le-supplenze-a-s-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/graduatorie-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-utilizzazioni-ed-assegnazioni-provvisorie-personale-ata-a-s-2026-27-pubblicazione-graduatorie-definitive-provinciali-e-sedi-assegnate/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/graduatorie-dm-75/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-pubblicazione-graduatorie-provinciali-ad-esaurimento-definitive-del-personale-ata-d-m-75-2001-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/avviso-di-pubblicazione-delle-graduatorie-provinciali-provvisorie-a-s-2026-2027-concorsi-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti-p/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/secondo-avviso-per-i-candidati-inseriti-nelle-graduatorie-provinciali-per-le-supplenze-e-delle-graduatorie-di-istituto-costituite-ai-sensi-dello-m-n-27-2026-per-la-provincia-di-treviso/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/avviso-per-i-candidati-inseriti-nelle-graduatorie-provinciali-per-le-supplenze-e-delle-graduatorie-di-istituto-costituite-ai-sensi-dello-m-n-27-2026-per-la-provincia-di-treviso-bi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/graduatorie-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/om-27-del-16-02-2026-graduatorie-provinciali-di-supplenza/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/graduatorie-provinciali-e-di-istituto-di-supplenza-aa-ss-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/avviso-assunzioni-a-tempo-indeterminato-personale-ata-dalle-graduatorie-permamenti-della-provincia-di-treviso-costituite-ai-sensi-dellart-554-del-d-lvo-n-297-94-a-s-2026-27-prese/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/mobilita-in-organico-di-fatto-a-s-2026-27-graduatorie-provvisorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-pubblicazione-graduatorie-provinciali-permanenti-definitive-personale-ata-a-s-26-27-concorsi-per-soli-titoli-di-cui-allart-554-del-d-lgs-297-1994-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/graduatorie-provinciali-per-le-supplenze-gps-definitive-della-provincia-di-treviso-posto-sostegno-del-personale-docente-adaa-adee-admm-adss-valevoli-per-lanno-scolas/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/commissione-giudicatrice-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-a-s-2024-25-graduatorie-a-s-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/gps-graduatorie-provinciali-per-le-supplenze-definitive-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-9-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-8-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-7-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-6-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-5-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-4-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-3-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-2-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/contratti-a-tempo-determinato-finalizzati-al-reclutamento-a-tempo-indeterminato-su-posti-di-sostegno-ruolo-gps-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/contratti-a-tempo-determinato-finalizzati-al-reclutamento-a-tempo-indeterminato-su-posti-di-sostegno-ruolo-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/esito-ventottesimo-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-10-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -177,22 +342,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-4-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://treviso.istruzioneveneto.gov.it/integrazione-alle-disponibilita-per-il-turno-4-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-4-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-3-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -208,36 +363,6 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/nomine-a-tempo-determinato/page/37/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-9-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-8-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-7-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-6-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-5-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-2-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -258,16 +383,6 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/rettifica-esiti-operazioni-di-continuita-per-docenti-su-posto-di-sostegno-d-m-32-2025-turno-0/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/nomine-a-tempo-indeterminato/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/graduatorie-provinciali-per-le-supplenze-a-s-2026-2028/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -333,121 +448,6 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-inserimento-aggiornamento-sedi-ai-fini-dellinclusione-nelle-graduatorie-distituto-di-prima-fascia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/regione-valle-daosta-aggiornamento-graduatorie-ad-esaurimento/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-1-e-avvio-fase-2-tur/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-1-avvio-fase-2-19-0/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/procedura-straordinaria-di-cui-allart-18-bis-comma-5-del-decreto-legislativo-13-aprile-2017-n-59-e-s-m-i-a-s-2026-2027-pubblicazione-graduatoria-esiti-fase-1-ed-avvio-fase-2-p/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-1-18-08-2026-19-08/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/personale-docente-mobilita-fatto-a-s-2026-27-pubblicazione-graduatorie-definitive-ed-esiti/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/gps-biennio-2026-28-a-s-2026-27-decreto-di-ripubblicazione-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/graduatorie/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/graduatorie/page/3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/graduatorie/page/6/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/gps-2/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/gps-2/page/3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/gps-2/page/5/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/graduatorie-dm-75/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/graduatorie-24-mesi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-esiti-interpello-per-il-conferimento-di-incarichi-di-funzionario-dellelevata-qualificazione-feq-su-posti-vacanti-e-o-disponibili-a-s-2026-2027-per-lambito-te/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/gps-docenti/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/gps-biennio-2026-28-a-s-2026-27-decreto-di-ripubblicazione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/gps-biennio-2026-28-a-s-2026-27-decreto-di-pubblicazione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/avviso-apertura-delle-funzioni-per-la-presentazione-delle-istanze-di-partecipazione-alle-procedure-di-attribuzione-dei-contratti-a-tempo-determinato-ai-sensi-dellarticolo-5-commi-da-5-a-12/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/esito-quindicesimo-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/esito-dodicesimo-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/esito-nono-turno-di-nomina-gps/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://lnx.csalaquila.it/wp/2026/08/28/bollettino-n-1-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
@@ -13,6 +13,26 @@
   },
   {
    "url": "https://lnx.csalaquila.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -102,6 +122,71 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://lnx.csalaquila.it/wp/2026/08/25/ripubblicazione-graduatorie-provinciali-per-le-supplenze-definitive-gps-di-prima-e-seconda-fascia-valide-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/08/11/graduatorie-provinciali-per-le-supplenze-definitive-gps-di-prima-e-seconda-fascia-valide-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/07/21/integrazione-graduatorie-provinciali-per-le-supplenze-gps-di-prima-e-seconda-fascia-valide-per-il-biennio-2026-2028-relativamente-alle-seguenti-c-d-c-aw55-tab3-b003-tab5-a003-tab3-as30-tab3-e/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-di-prima-e-seconda-fascia-valide-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/07/10/ripubblicazione-delle-graduatorie-provinciali-ad-esaurimento-del-personale-docente-ed-educativo-per-la-provincia-dellaquila-limitatamente-alla-c-d-c-adss-a-seguito-dello-scioglimento-della/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/06/19/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/05/05/decreto-di-rettifica-delega-alle-scuole-delle-attivita-di-valutazione-delle-istanze-di-aggiornamento-trasferimento-e-di-nuovo-inserimento-nelle-graduatorie-provinciali-per-le-supplenze-relative-al-bi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/05/04/indizione-dei-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-dellarea-a-e-b-del-personale-ata-indizione-dei-concorsi-nellanno-scol-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/04/30/delega-alle-scuole-delle-attivita-di-valutazione-delle-istanze-di-aggiornamento-trasferimento-e-di-nuovo-inserimento-nelle-graduatorie-provinciali-per-le-supplenze-relative-al-biennio-2026-2027-e-202/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/04/28/graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-ed-educativo-per-la-provincia-di-laquila-le-graduatorie-hanno-validita-per-gli-anni-scolastici-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/04/21/indizione-dei-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-dellarea-a-e-b-del-personale-ata-indizione-dei-concorsi-nellanno-scol-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/04/13/graduatorie-provinciali-ad-esaurimento-provvisorie-del-personale-docente-ed-educativo-per-la-provincia-dellaquila-le-graduatorie-hanno-validita-per-gli-anni-scolastici-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://lnx.csalaquila.it/wp/2026/12/01/bollettino-n-11-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -127,12 +212,27 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://lnx.csalaquila.it/wp/2026/11/04/decreto-applicazione-ordinanza-cautelare-n-5873-2026-tar-lazio-graduatoria-definitiva-per-laccesso-al-profilo-professionale-degli-assistenti-tecnici-e-dei-collaboratori-scolastici-di-gius/",
+   "url": "https://lnx.csalaquila.it/wp/2026/10/29/bollettino-n-6-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://lnx.csalaquila.it/wp/2026/10/29/bollettino-n-6-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
+   "url": "https://lnx.csalaquila.it/wp/2026/09/25/bollettino-n-4-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/09/16/bollettino-n-3-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/09/08/bollettino-n-2-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/2026/11/04/decreto-applicazione-ordinanza-cautelare-n-5873-2026-tar-lazio-graduatoria-definitiva-per-laccesso-al-profilo-professionale-degli-assistenti-tecnici-e-dei-collaboratori-scolastici-di-gius/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -187,27 +287,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://lnx.csalaquila.it/wp/2026/07/10/ripubblicazione-delle-graduatorie-provinciali-ad-esaurimento-del-personale-docente-ed-educativo-per-la-provincia-dellaquila-limitatamente-alla-c-d-c-adss-a-seguito-dello-scioglimento-della/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://lnx.csalaquila.it/wp/2026/06/12/graduatorie-provinciali-ad-esaurimento-apertura-funzioni-telematiche-per-la-presentazione-delle-istanze-di-cui-allarticolo-4-comma-10-e-allarticolo-10-del-decreto-ministeriale-n/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://lnx.csalaquila.it/wp/2026/04/28/graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-ed-educativo-per-la-provincia-di-laquila-le-graduatorie-hanno-validita-per-gli-anni-scolastici-2026-27-e-2027-28/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://lnx.csalaquila.it/wp/2026/04/15/d-m-n-247-del-10-dicembre-2025-relativo-allaggiornamento-delle-graduatorie-ad-esaurimento-per-il-personale-docente-ed-educativo-per-gli-anni-scolastici-2026-27e-2027-28-avviso-aperura-fun/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2026/04/13/graduatorie-provinciali-ad-esaurimento-provvisorie-del-personale-docente-ed-educativo-per-la-provincia-dellaquila-le-graduatorie-hanno-validita-per-gli-anni-scolastici-2026-27-e-2027-28/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -363,91 +448,6 @@
   },
   {
    "url": "https://lnx.csalaquila.it/wp/category/graduatorie-e-concorsi/graduatorie-e-concorsi-docenti/concorso-ordinario-i-e-ii-grado-2020/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2023/06/28/graduatoria-concorso-ordinario-a-posti-di-scuola-infanzia-comune-con-rettifica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2023/06/28/graduatoria-concorso-ordinario-a-posti-di-scuola-primaria-comune-con-sessione-suppletiva/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2023/06/06/ripubblicazione-graduatoria-del-concorso-ordinario-infanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2023/04/12/d-m-n-51-del-17-marzo-2023-recante-costituzione-degli-elenchi-aggiuntivi-alle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-in-applicazione-dellart/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/category/graduatorie-e-concorsi/graduatorie-e-concorsi-docenti/graduatorie-e-concorsi-docenti-concorso-ordinario-infanzia-e-primaria/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2022/03/16/concorso-docenti-d-d-g-85-2018-approvazione-graduatorie-di-merito-classe-di-concorso-ac55/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2024/02/09/concorso-fit-ddg-85-2018-rettifica-graduatoria-a028-matematica-e-scienze-regione-abruzzo-di-cioccio-anna-gina-giovanna/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2024/02/09/concorso-fit-ddg-85-2018-rettifica-graduatoria-a045-scienze-economico-aziendali-regione-abruzzo-troiani-rosella/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2024/02/09/concorso-fit-ddg-85-2018-rettifica-graduatoria-a045-scienze-economico-aziendali-regione-abruzzo-recchiuti-giovanni/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2024/02/07/concorso-fit-ddg-85-2018-rettifica-graduatoria-a045-scienze-economico-aziendali/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2024/02/07/concorso-fit-ddg-85-2018-rettifica-graduatoria-a028-matematica-e-scienze/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2023/08/08/concorso-docenti-d-d-g-85-2018-rettifica-graduatorie-di-merito-classe-di-concorso-a053/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2022/07/11/graduatorie-di-merito-del-concorso-indetto-con-d-d-g-85-del-1-febbraio-2018-cdc-aw55/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2022/05/05/concorso-docenti-d-d-g-85-2018-approvazione-graduatorie-di-merito-classe-di-concorso-am55/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2022/02/10/pubblicazione-graduatoria-ddg-85-2018-classe-di-concorso-a054/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2026/09/01/immissioni-in-ruolo-per-laccesso-allarea-dei-funzionari-e-dellelevata-qualificazione-d-s-g-a-a-s-2026-2027-dispositivo-di-individuazione-a-seguito-di-scorrimento-del/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://lnx.csalaquila.it/wp/2026/08/26/nomine-a-tempo-determinato-personale-a-t-a-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   }

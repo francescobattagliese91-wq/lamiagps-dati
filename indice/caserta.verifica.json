@@ -1,6 +1,6 @@
 {
  "provincia": "Caserta",
- "verificato": "2026-12-10T09:23:19.827Z",
+ "verificato": "2026-12-10T10:20:14.134Z",
  "bollettini": [
   {
    "numero": 10,
@@ -27,12 +27,6 @@
    "vuoto": true
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/decreto-rettifiche-bollettini_PROTOCOLLATO.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 11,
    "caricatoIl": null,
    "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-20261109.pdf",
@@ -45,15 +39,33 @@
    "vuoto": true
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/decreto-rettifiche-bollettino-1-e-2_signed-PROTOCOLLATO.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 9,
    "caricatoIl": null,
    "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-20260921.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/decreto-bollettino-1_PROTOCOLLATO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine-20260831.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/decreto-rettifiche-bollettini_PROTOCOLLATO.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/decreto-rettifiche-bollettino-1-e-2_signed-PROTOCOLLATO.pdf",
    "vuoto": true
   },
   {
@@ -73,20 +85,105 @@
    "caricatoIl": null,
    "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-Rettifiche.pdf",
    "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/decreto-bollettino-1_PROTOCOLLATO.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 8,
-   "caricatoIl": null,
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine-20260831.pdf",
-   "vuoto": true
   }
  ],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__28082026.xls",
+   "righe": 2537
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__28082026.xls",
+   "righe": 82
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__28082026.xls",
+   "righe": 2522
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__28082026.xls",
+   "righe": 438
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__28082026.xls",
+   "righe": 3090
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__28082026.xls",
+   "righe": 3126
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__28082026.xls",
+   "righe": 28
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__28082026.xls",
+   "righe": 473
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__28082026.xls",
+   "righe": 4361
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__28082026.xls",
+   "righe": 13379
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__07082026.xls",
+   "righe": 388
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__07082026.xls",
+   "righe": 628
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__07082026.xls",
+   "righe": 996
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__07082026.xls",
+   "righe": 1110
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AA-1__24072026.xls",
+   "righe": 3992
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AA-2__24072026.xls",
+   "righe": 140
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EE-1__24072026.xls",
+   "righe": 3939
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EE-2__24072026.xls",
+   "righe": 476
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-1__24072026.xls",
+   "righe": 3807
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-2__24072026.xls",
+   "righe": 5740
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-1__24072026.xls",
+   "righe": 5580
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-2__24072026.xls",
+   "righe": 24180
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__24072026.xls",
+   "righe": 49
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__24072026.xls",
+   "righe": 726
+  }
+ ],
+ "classiGraduatoria": 242
 }

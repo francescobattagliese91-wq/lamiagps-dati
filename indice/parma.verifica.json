@@ -1,7 +1,55 @@
 {
  "provincia": "Parma",
- "verificato": "2026-12-10T09:23:50.576Z",
+ "verificato": "2026-12-10T10:23:28.387Z",
  "bollettini": [
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": "23/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     70,
+     37
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/ReportDettDispScuola-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": "09/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "AC55",
+     "F1",
+     1,
+     113,
+     132
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/ReportDettDispScuola-1.pdf",
+   "vuoto": true
+  },
   {
    "numero": 11,
    "caricatoIl": null,
@@ -91,9 +139,319 @@
      173
     ]
    ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011412.23-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011396.20-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponibilta-turno-del-20-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-20-11-2026.pdf",
+   "dubbie": 0,
+   "data": "20/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     68,
+     39
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011302.18-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponibilita-turno-del-18-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-18-11-2026.pdf",
+   "dubbie": 0,
+   "data": "18/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     64,
+     53
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011255.17-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponibilita-turno-del-17-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-17-11-2026.pdf",
+   "dubbie": 0,
+   "data": "17/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     47,
+     73.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.00011213.16-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponiblita-turno-del-16-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-16-11-2026.pdf",
+   "dubbie": 0,
+   "data": "16/11/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A046",
+     "F1",
+     1,
+     29,
+     95
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0010998.11-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponibilita-turno-del-11-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-11-11-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0010883.09-11-2026.pdf",
+   "vuoto": true
   }
  ],
  "graduatorie": [
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_AA-1__03082026.pdf",
+   "righe": 655
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_AA-2__03082026.pdf",
+   "righe": 111
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_EE-1__03082026.pdf",
+   "righe": 792
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_EE-2__03082026.pdf",
+   "righe": 401
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_MM-1__03082026.pdf",
+   "righe": 1114
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_MM-2__03082026.pdf",
+   "righe": 1831
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_SS-1__03082026.pdf",
+   "righe": 1853
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_SS-2__03082026.pdf",
+   "righe": 6015
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__03082026.pdf",
+   "righe": 3
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__03082026.pdf",
+   "righe": 316
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_AA-1__17072026-1.pdf",
+   "righe": 1108
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_AA-2__17072026-1.pdf",
+   "righe": 132
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_EE-1__17072026-1.pdf",
+   "righe": 1145
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_EE-2__17072026-1.pdf",
+   "righe": 500
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_MM-1__17072026.pdf",
+   "righe": 1297
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_MM-2__17072026.pdf",
+   "righe": 3310
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_SS-1__17072026.pdf",
+   "righe": 2091
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_SS-2__17072026.pdf",
+   "righe": 11220
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_1-Titoli-valutabili-infanzia-e-primaria-I-fascia.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_2-Titoli-valutabili-infanzia-e-primaria-II-fascia.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_3-Titoli-secondaria-di-I-e-II-grado-I-fascia.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_4-Titoli-secondaria-di-I-e-II-grado-II-fascia.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_5-Titoli-ITP-secondaria-di-I-e-II-grado-I-fascia.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_6-Titoli-ITP-secondaria-di-I-e-II-grado-II-fascia.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_7-Titoli-I-fascia-SOS.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/A_8-Titoli-II-fascia-SOS.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-AA-1-FASCIA.pdf",
+   "righe": 1051
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-AA-2-FASCIA.pdf",
+   "righe": 115
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-EE-1-FASCIA.pdf",
+   "righe": 984
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-EE-2-FASCIA.pdf",
+   "righe": 313
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-MM-1-FASCIA.pdf",
+   "righe": 845
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-MM-2-FASCIA.pdf",
+   "righe": 3421
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-SS-1-FASCIA.pdf",
+   "righe": 1313
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-SS-2-FASCIA.pdf",
+   "righe": 10914
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-PP-1-FASCIA.pdf",
+   "righe": 7
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/GRADUATORIA-PROVINCIALE-PP-2-FASCIA.pdf",
+   "righe": 506
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB1__20072026.pdf",
+   "righe": 10
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB2__20072026.pdf",
+   "righe": 203
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__20072026.pdf",
+   "righe": 5
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__20072026.pdf",
+   "righe": 540
+  },
   {
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-AA-1-Fascia.pdf",
    "righe": 655
@@ -145,7 +503,23 @@
   {
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0007763.26-08-2026.pdf",
    "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0007202.03-08-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/07/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0006631.17-07-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2025/07/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0005851.15-07-2025-1.pdf",
+   "righe": 0
   }
  ],
- "classiGraduatoria": 193
+ "classiGraduatoria": 216
 }

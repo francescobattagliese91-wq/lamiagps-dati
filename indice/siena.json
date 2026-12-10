@@ -1,7 +1,72 @@
 {
  "provincia": "Siena",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/08/GPS-2026-28-III-PUBBLICAZIONE.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2026-28 III PUBBLICAZIONE",
+   "pagina": "https://www.uspsi.it/20-08-26-gps-provincia-di-siena-2026-28-iii-pubblicazione/",
+   "titoloPagina": "20.08.26 GPS provincia di Siena 2026/28 – III pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GPS-2026-28-II-PUBBLICAZIONE.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2026-28 &#8211; II PUBBLICAZIONE",
+   "pagina": "https://www.uspsi.it/31-07-26-gps-provincia-di-siena-2026-28-ii-pubblicazione/",
+   "titoloPagina": "31.07.26 GPS provincia di Siena 2026/28 – II pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GRADUATORIE-GPS-2026-28.zip",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIE GPS 2026 28",
+   "pagina": "https://www.uspsi.it/pubblicazione-gps-2026-28-di-ogni-ordine-e-grado-della-provincia-di-siena-di-cui-allo-m-n-27-del-14-febbraio-2026/",
+   "titoloPagina": "14.07.26 Pubblicazione GPS 2026/28 di ogni ordine e grado della provincia di Siena di cui all’O.M. n. 27 del 14 febbraio 2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/Disponibilita-al-31.12.25-1.xlsx",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità al 31.12.25",
+   "pagina": "https://www.uspsi.it/12-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxix-turno/",
+   "titoloPagina": "12.01.26 Nomine a tempo determinato da GPS a.s. 2025/26 – XXIX turno",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/Bollettino_TotaleNomine_12.01.26.xlsx",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_12.01.26",
+   "pagina": "https://www.uspsi.it/12-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxix-turno/",
+   "titoloPagina": "12.01.26 Nomine a tempo determinato da GPS a.s. 2025/26 – XXIX turno",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/Bollettino_TotaleNomine-08.01.26.xlsx",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine 08.01.26",
+   "pagina": "https://www.uspsi.it/08-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxviii-turno/",
+   "titoloPagina": "08.01.26 Nomine a tempo determinato da GPS a.s. 2025/26 – XXVIII turno",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/Disponibilita-al-31.12.25.xlsx",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità al 31.12.25",
+   "pagina": "https://www.uspsi.it/08-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxviii-turno/",
+   "titoloPagina": "08.01.26 Nomine a tempo determinato da GPS a.s. 2025/26 – XXVIII turno",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/08/Bollettino-totale-nomine-28.08.26.xlsx",
    "numero": 8,
@@ -148,6 +213,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/11/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006882.03-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0006882.03-11-2026",
+   "pagina": "https://www.uspsi.it/03-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "titoloPagina": "03.11.26 Esclusione da graduatorie provinciali di supplenza (GPS) O.M. 27/2026",
+   "data": "2026-11-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/11/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006826.02-11-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0006826.02-11-2026",
@@ -166,6 +240,33 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/10/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006711.27-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0006711.27-10-2026",
+   "pagina": "https://www.uspsi.it/30-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "30.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-10-27",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/10/Decreto-prot.-6711-del-27.10.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto prot. 6711 del 27.10.2026",
+   "pagina": "https://www.uspsi.it/30-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "30.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-10-27",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/10/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006693.26-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0006693.26-10-2026",
+   "pagina": "https://www.uspsi.it/26-10-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "titoloPagina": "26.10.26 Esclusione da graduatorie provinciali di supplenza (GPS) O.M. 27/2026",
+   "data": "2026-10-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/10/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006572.21-10-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0006572.21-10-2026",
@@ -182,6 +283,42 @@
    "titoloPagina": "26.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-10-21",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/10/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006426.15-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0006426.15-10-2026",
+   "pagina": "https://www.uspsi.it/21-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "21.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-10-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/10/Decreto-prot.-6426-del-15.10.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto prot. 6426 del 15.10.2026",
+   "pagina": "https://www.uspsi.it/21-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "21.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-10-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/10/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006336.12-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0006336.12-10-2026",
+   "pagina": "https://www.uspsi.it/14-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "14.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-10-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/10/Decreto-prot.-6336-del-12.10.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto prot. 6336 del 12.10.2026",
+   "pagina": "https://www.uspsi.it/14-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "14.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-10-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/10/Decreto-prot.-6196-del-06.10.2026.pdf",
@@ -227,6 +364,123 @@
    "titoloPagina": "28.08.26 Nomine a tempo determinato del personale docente a.s. 2026/2027 – GPS Turno 1",
    "data": "2026-08-28",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/08/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0005175.20-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0005175.20-08-2026",
+   "pagina": "https://www.uspsi.it/20-08-26-gps-provincia-di-siena-2026-28-iii-pubblicazione/",
+   "titoloPagina": "20.08.26 GPS provincia di Siena 2026/28 – III pubblicazione",
+   "data": "2026-08-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/08/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0004992.06-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0004992.06-08-2026",
+   "pagina": "https://www.uspsi.it/06-08-26-decreto-di-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "titoloPagina": "06.08.26 Decreto di esclusione da graduatorie provinciali di supplenza (GPS) O.M. 27/2026",
+   "data": "2026-08-06",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0004893.31-07-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0004893.31-07-2026 (1)",
+   "pagina": "https://www.uspsi.it/31-07-26-gps-provincia-di-siena-2026-28-ii-pubblicazione/",
+   "titoloPagina": "31.07.26 GPS provincia di Siena 2026/28 – II pubblicazione",
+   "data": "2026-07-31",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0004780.27-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0004780.27-07-2026",
+   "pagina": "https://www.uspsi.it/27-07-26-decreto-di-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "titoloPagina": "27.07.26 Decreto di esclusione da graduatorie provinciali di supplenza (GPS) O.M. 27/2026",
+   "data": "2026-07-27",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0004446.14-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0004446.14-07-2026",
+   "pagina": "https://www.uspsi.it/pubblicazione-gps-2026-28-di-ogni-ordine-e-grado-della-provincia-di-siena-di-cui-allo-m-n-27-del-14-febbraio-2026/",
+   "titoloPagina": "14.07.26 Pubblicazione GPS 2026/28 di ogni ordine e grado della provincia di Siena di cui all’O.M. n. 27 del 14 febbraio 2026",
+   "data": "2026-07-14",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/06/Avviso-prot_15215.-del-11-06-2026_GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso prot_15215. del 11-06-2026_GPS",
+   "pagina": "https://www.uspsi.it/11-06-26-gps-avviso-apertura-funzioni-scioglimento-riserva/",
+   "titoloPagina": "11.06.26 GPS &#8211; Avviso apertura funzioni scioglimento riserva",
+   "data": "2026-06-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0000260.19-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0000260.19-01-2026",
+   "pagina": "https://www.uspsi.it/19-01-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-88-2024/",
+   "titoloPagina": "19.01.26 Esclusione da graduatorie provinciali di supplenza (GPS) O.M. 88/2024",
+   "data": "2026-01-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0000132.12-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0000132.12-01-2026",
+   "pagina": "https://www.uspsi.it/12-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxix-turno/",
+   "titoloPagina": "12.01.26 Nomine a tempo determinato da GPS a.s. 2025/26 – XXIX turno",
+   "data": "2026-01-12",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/01/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0000053.08-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0000053.08-01-2026",
+   "pagina": "https://www.uspsi.it/08-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxviii-turno/",
+   "titoloPagina": "08.01.26 Nomine a tempo determinato da GPS a.s. 2025/26 – XXVIII turno",
+   "data": "2026-01-08",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000166.17-04-2025_AA-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000166.17-04-2025_AA",
+   "pagina": "https://www.uspsi.it/17-04-2025-procedura-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellex-area-a-e-b-del-personale-a-t-a-indizione-dei-concorsi-nellanno-scolastico-2024-202/",
+   "titoloPagina": "17.04.2025 &#8211; Procedura per l’accesso ai ruoli provinciali dei profili professionali dell’ex area A e B del personale A.T.A. Indizione dei concorsi nell’anno scolastico 2024/2025 – Graduatorie a.s. 2025/2026",
+   "data": "2025-04-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000167.17-04-2025_AT-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000167.17-04-2025_AT",
+   "pagina": "https://www.uspsi.it/17-04-2025-procedura-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellex-area-a-e-b-del-personale-a-t-a-indizione-dei-concorsi-nellanno-scolastico-2024-202/",
+   "titoloPagina": "17.04.2025 &#8211; Procedura per l’accesso ai ruoli provinciali dei profili professionali dell’ex area A e B del personale A.T.A. Indizione dei concorsi nell’anno scolastico 2024/2025 – Graduatorie a.s. 2025/2026",
+   "data": "2025-04-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000168.17-04-2025_OSA-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000168.17-04-2025_OSA",
+   "pagina": "https://www.uspsi.it/17-04-2025-procedura-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellex-area-a-e-b-del-personale-a-t-a-indizione-dei-concorsi-nellanno-scolastico-2024-202/",
+   "titoloPagina": "17.04.2025 &#8211; Procedura per l’accesso ai ruoli provinciali dei profili professionali dell’ex area A e B del personale A.T.A. Indizione dei concorsi nell’anno scolastico 2024/2025 – Graduatorie a.s. 2025/2026",
+   "data": "2025-04-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000169.17-04-2025_CS-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODRTO.Registro regionale dei decreti direttoriali(R).0000169.17-04-2025_CS",
+   "pagina": "https://www.uspsi.it/17-04-2025-procedura-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellex-area-a-e-b-del-personale-a-t-a-indizione-dei-concorsi-nellanno-scolastico-2024-202/",
+   "titoloPagina": "17.04.2025 &#8211; Procedura per l’accesso ai ruoli provinciali dei profili professionali dell’ex area A e B del personale A.T.A. Indizione dei concorsi nell’anno scolastico 2024/2025 – Graduatorie a.s. 2025/2026",
+   "data": "2025-04-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

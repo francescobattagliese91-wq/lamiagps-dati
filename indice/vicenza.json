@@ -1,7 +1,16 @@
 {
  "provincia": "Vicenza",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/07/Guida_01-feed-reader-outlook.pdf",
+   "tipo": "graduatoria",
+   "titolo": "wp-content uploads 2021 07 Guida 01-feed-reader-outlook.pdf",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/?s=graduatorie+provinciali+2026",
+   "titoloPagina": "Risultati della ricerca per &#8220;graduatorie provinciali 2026&#8221; &#8211; Ambito Territoriale di Vicenza",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
   {
    "url": "http://www.istruzionevicenza.it/wordpress/wp-content/uploads/2017/08/GRADUATORIA-PROVINCIALE-DEFINITIVA-SCUOLA-INFANZIA.pdf",
    "tipo": "graduatoria",
@@ -827,15 +836,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/07/Guida_01-feed-reader-outlook.pdf",
-   "tipo": "altro-gps",
-   "titolo": "wp-content uploads 2021 07 Guida 01-feed-reader-outlook.pdf",
-   "pagina": "https://vicenza.istruzioneveneto.gov.it/graduatorie-ad-esaurimento/",
-   "titoloPagina": "Graduatorie ad esaurimento",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/EL.-ESCLUSI-DEF.NOMINE-TEMPO-DETERMINATO-SCUOLA-PRIMARIA-PRIVACY.pdf",
    "tipo": "altro-gps",
    "titolo": "EL. ESCLUSI DEF.NOMINE TEMPO DETERMINATO-SCUOLA PRIMARIA-PRIVACY",
@@ -1280,7 +1280,8 @@
    "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
    "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/08/Restituzione-posti-AT-as-2022_23.pdf",
@@ -1289,7 +1290,8 @@
    "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
    "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/08/Restituzione-posti-CS-as-2022_23.pdf",
@@ -1298,7 +1300,8 @@
    "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
    "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/06/m_pi.AOOUSPVI.REGISTRO-UFFICIALEI.0006803.01-06-2026.pdf",
@@ -1310,13 +1313,32 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026_Avviso Errata Corrige_(I).0004318.23-02-2026",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2026/02/25/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-m/",
+   "titoloPagina": "Ordinanza ministeriale del 16 febbraio 2026, n. 27: Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto di cui all’articolo 4, commi 6-bis e 6-ter, della legge 3 maggio 1999, n. 124, e di conferimento delle relative supplenze per il personale docente ed educativo per gli",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOGABMI.Registro Decreti(R).0000027.16-02-2026",
+   "pagina": "https://vicenza.istruzioneveneto.gov.it/2026/02/25/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-m/",
+   "titoloPagina": "Ordinanza ministeriale del 16 febbraio 2026, n. 27: Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto di cui all’articolo 4, commi 6-bis e 6-ter, della legge 3 maggio 1999, n. 124, e di conferimento delle relative supplenze per il personale docente ed educativo per gli",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/08/Personale-A.T.A.-Restituzione-posti-disponibili-Conferimento-delle-supplenze-da-graduatoria-distituto-a.s.2022_23.-m_pi.AOOUSPVI.REGISTRO-UFFICIALEU.0010324.30-08-2022.pdf",
    "tipo": "altro-gps",
    "titolo": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022_23. m_pi.AOOUSPVI.REGISTRO UFFICIALE(U).0010324.30-08-2022",
    "pagina": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
    "titoloPagina": "Personale A.T.A. Restituzione posti disponibili &#8211; Conferimento delle supplenze da graduatoria d’istituto a.s.2022/23",
    "data": "2022-08-30",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2022/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002015.07-06-2022.pdf",

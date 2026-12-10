@@ -1,7 +1,265 @@
 {
  "provincia": "Ravenna",
- "verificato": "2026-12-10T09:24:41.172Z",
+ "verificato": "2026-12-10T10:27:13.405Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/Allegato-A-DispScuola-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": "09/09/2026",
+   "nomine": 76,
+   "gruppi": 34,
+   "gps": [
+    [
+     "A011",
+     "F1",
+     2,
+     29,
+     62
+    ],
+    [
+     "A015",
+     "F2",
+     1,
+     52,
+     46.5
+    ],
+    [
+     "A026",
+     "F2",
+     1,
+     40,
+     54.5
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     26,
+     60
+    ],
+    [
+     "A041",
+     "F2",
+     1,
+     36,
+     30
+    ],
+    [
+     "A046",
+     "F1",
+     2,
+     73,
+     55
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     69,
+     91.5
+    ],
+    [
+     "A050",
+     "F1",
+     1,
+     34,
+     46
+    ],
+    [
+     "A054",
+     "F1",
+     1,
+     14,
+     105
+    ],
+    [
+     "A060",
+     "F2",
+     2,
+     181,
+     33
+    ],
+    [
+     "AAAA",
+     "F1",
+     4,
+     97,
+     142
+    ],
+    [
+     "ADMM",
+     "F2",
+     1,
+     14,
+     125.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     11,
+     417,
+     43
+    ],
+    [
+     "AM01",
+     "F1",
+     1,
+     57,
+     37
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     155,
+     63
+    ],
+    [
+     "AM2C",
+     "F2",
+     2,
+     51,
+     27.5
+    ],
+    [
+     "AM30",
+     "F1",
+     1,
+     19,
+     101.5
+    ],
+    [
+     "AM48",
+     "F2",
+     1,
+     10,
+     105
+    ],
+    [
+     "AS2A",
+     "F1",
+     1,
+     16,
+     33
+    ],
+    [
+     "AS2A",
+     "F2",
+     2,
+     48,
+     30.5
+    ],
+    [
+     "AS2B",
+     "F1",
+     2,
+     97,
+     36
+    ],
+    [
+     "AS2C",
+     "F2",
+     1,
+     7,
+     116
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     51,
+     26.5
+    ],
+    [
+     "B014",
+     "F2",
+     1,
+     36,
+     29
+    ],
+    [
+     "B015",
+     "F2",
+     2,
+     39,
+     26
+    ],
+    [
+     "B017",
+     "F2",
+     3,
+     52,
+     22.5
+    ],
+    [
+     "B020",
+     "F2",
+     1,
+     7,
+     86.5
+    ],
+    [
+     "B024",
+     "F2",
+     1,
+     7,
+     20.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     10,
+     527,
+     28
+    ],
+    [
+     "EEEE",
+     "F2",
+     2,
+     70,
+     13
+    ],
+    [
+     "EEEM",
+     "F2",
+     2,
+     61,
+     24
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/AA.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/PostiOrario_EE_.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/PostiOrario_MM_.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/POSTI-ORARI-2-TURNO-SS-1-1.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -394,43 +652,6 @@
   {
    "numero": null,
    "caricatoIl": null,
-   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/disp_7232-26_viii.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7232-26_all_a.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7232-26_all_b.pdf",
-   "dubbie": 0,
-   "data": "29/11/1973",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "AAAA",
-     "F1",
-     1,
-     380,
-     63
-    ],
-    [
-     "AAAA",
-     "F2",
-     1,
-     85,
-     8
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/ReportDettDispScuola.pdf",
    "vuoto": true
   },
@@ -497,6 +718,43 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/disp_7232-26_viii.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7232-26_all_a.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7232-26_all_b.pdf",
+   "dubbie": 0,
+   "data": "29/11/1973",
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     380,
+     63
+    ],
+    [
+     "AAAA",
+     "F2",
+     1,
+     85,
+     8
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/11/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007931.06-11-2026.pdf",
    "vuoto": true
   },
@@ -523,9 +781,103 @@
    "caricatoIl": null,
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0006658.15-09-2026.pdf",
    "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0006493.09-09-2026.pdf",
+   "vuoto": true
   }
  ],
  "graduatorie": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_AA-1__03082026.xlsx",
+   "righe": 606
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_AA-2__03082026.xlsx",
+   "righe": 123
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_EE-1__03082026.xlsx",
+   "righe": 694
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_EE-2__03082026.xlsx",
+   "righe": 325
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_MM-1__03082026.xlsx",
+   "righe": 858
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_MM-2__03082026.xlsx",
+   "righe": 1398
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_PROVINCIALE_SS-1__03082026.xls",
+   "righe": 1619
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_SS-2__03082026.xlsx",
+   "righe": 4466
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_PPPP_TAB9__03082026.xlsx",
+   "righe": 3
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__03082026.xls",
+   "righe": 96
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__03082026.xls",
+   "righe": 522
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__03082026.xls",
+   "righe": 907
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__03082026.xls",
+   "righe": 738
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__03082026.xls",
+   "righe": 2086
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_1_Titoli_valutabili_infanzia_e_primaria_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_3_titoli_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_4_titoli_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_5_titoli_ITP_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_6_titoli_ITP_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_7_titoli_I_fascia_SOS_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/A_8_titoli_II_fascia_SOS_per-firma-signed.pdf",
+   "righe": 0
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_AAAA_I_FASCIA.xls",
    "righe": 949
@@ -583,7 +935,15 @@
    "righe": 3721
   },
   {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/disp_5581-26.pdf",
+   "righe": 0
+  },
+  {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_gp_pubblicazione.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
    "righe": 0
   }
  ],

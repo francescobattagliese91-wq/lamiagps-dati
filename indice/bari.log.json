@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://www.uspbari.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -77,6 +87,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxi.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xx.html",
    "stato": 200,
    "tipo": "text/html"
@@ -115,6 +130,186 @@
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/1_Allegato-A_MODULO-PER-LA-PRESENTAZIONE-DELLE-DOMANDE-DI-SUPPLENZA.doc",
    "stato": 200,
    "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/liberatoria-profili-del-personale-ata-assistente-amministrativo-assistente-tecnico-collaboratore-scolastico-operatore-addetto-alle-aziende-agrarie-cuoco-guardarobiere-esaurimento-delle-gradua.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/pubblicazione-delle-graduatorie-definitive-nonche-delle-sedi-assegnate-per-le-utilizzazioni-e-le-assegnazioni-provvisorie-provinciali-e-interprovinciali-del-personale-della-scuola-secondaria-di-ii-gra.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-secondaria-di-ii-grado-anno-scolastico-20262027.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-e-secondaria-di-i-grado-anno-scolastico-2.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-secondaria-di-ii-grado-anno-scolastico-20262027-posti.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-sec-2.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-sec.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/personale-a-t-a-graduatorie-provvisorie-utilizzazioni-ed-assegnazioni-provvisorie-provinciali-ed-interprovinciali-anno-scolastico-20262027.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/personale-ata-avviso-di-pubblicazione-dei-bandi-di-concorso-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-a-t-a-ai.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/indizione-ai-sensi-dellarticolo-554-del-decreto-legislativo-n-2971994-e-dellordinanza-ministeriale-23-febbraio-2009-n-21-dei-concorsi-per-titoli-per-laggiornamento-e-2.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/avviso-di-pubblicazione-dei-bandi-di-concorso-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-a-t-a-ai-sensi-dell.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/ordinanza-ministeriale-n-27-del-16-febbraio-2026-recante-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/liberatoria-profili-assistente-amministrativo-e-assistente-tecnico-del-personale-ata-esaurimento-delle-graduatorie-provinciali-di-prima-e-seconda-fascia-a-s-20252026-individuazione-da.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/personale-ata-concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/esito-turni-di-convocazione-per-le-assunzioni-a-tempo-indeterminato-del-personale-ata-profilo-professionale-di-collaboratore-scolastico-dalle-graduatorie-permanenti-provinciali-di-cui-allart-554.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/esito-turni-di-convocazione-per-le-assunzioni-a-tempo-indeterminato-del-personale-ata-profilo-professionale-di-collaboratore-scolastico-dalle-graduatorie-permanenti-provinciali-di-cui-allart.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/assunzioni-a-tempo-indeterminato-del-personale-ata-dalle-graduatorie-permanenti-provinciali-di-cui-allart-554-d-lgs-2971994-per-la-provincia-di-bari-scorrimento-graduatoria-assistente-tecnico.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/esito-turni-di-convocazione-per-le-assunzioni-a-tempo-indeterminato-del-personale-ata-profili-professionali-di-assistente-amministrativo-assistente-tecnico-cuoco-e-guardarobiere-dalle-graduatorie-p.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xvii.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xvi.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xv.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xiv.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xiii.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xii.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xi.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-x.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-viii.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-vi.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iii.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-i.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-continuita-didattica-dei-docenti-a-tempo.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xviii.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvii.html",
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/category/graduatorie-permanenti/page/2",
@@ -243,6 +438,16 @@
   },
   {
    "url": "https://www.uspbari.it/usp/interpello-per-n-due-supplenze-su-classe-di-concorso-adee-sostegno-eh-scuola-primaria-i-c-papa-giovanni-xxiii-capozzi-galilei-valenzano-2.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/procedura-selettiva-per-lattribuzione-delle-posizioni-economiche-finalizzate-alla-valorizzazione-professionale-del-personale-a-t-a-graduatorie-provinciali-definitive.html",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,8 +1,18 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.istruzionepotenza.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -47,6 +57,71 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepotenza.it/gps-graduatorie-provinciali-per-le-supplenze-esaurite-a-s-20262027-scuola-secondaria-di-ii-grado-bb02/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/decreto-pubblicazione-sedi-graduatorie-definitive-utilizzazioni-e-assegnazioni-a-s-202627-provinciali-ed-interprovinciali-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-a-s-202627-graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-a-s-202627-graduatorie-provvisorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/graduatorie-provvisorie-provinciali-a-s-202627-personale-ata-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/avviso-di-pubblicazione-dei-bandi-di-concorso-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-aree-del-personale-ata-indizione-dei-concorsi-nell-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/gps-graduatorie-provinciali-per-le-supplenze-esaurite-a-s-20252026-scuola-secondaria-di-ii-grado-c-d-c-a041/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/6-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/5-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/4-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/3-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/2-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/41010-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepotenza.it/graduatorie/?q=tutti",
    "stato": 200,
    "tipo": "text/html"
@@ -57,17 +132,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepotenza.it/6-decreto-di-conferimento-delle-nomine-a-t-d/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-6/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/5-decreto-di-conferimento-delle-nomine-a-t-d/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -383,11 +448,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/decreto-di-rettifica-graduatorie-ad-esaurimento-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/tag/graduatorie-2/page/2/",
    "stato": 200,
    "tipo": "text/html"
   }

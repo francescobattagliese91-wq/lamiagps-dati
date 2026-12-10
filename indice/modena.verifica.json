@@ -1,7 +1,267 @@
 {
  "provincia": "Modena",
- "verificato": "2026-12-10T09:23:46.413Z",
+ "verificato": "2026-12-10T10:22:16.522Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-1.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AS12",
+     "F1",
+     1,
+     391,
+     48
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Disponibilita-turno-GPS-MM-SS-17.12.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Bollettino_Totale_Nomine_XVI.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Disponibilita-turno-GPS-MM-SS-10-dicembre.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Bollettino_Totale_Nomine_XV.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "B017",
+     "F2",
+     1,
+     206,
+     23.5
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Bollettino_Totale_Nomine_XIV.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "B017",
+     "F2",
+     1,
+     203,
+     23.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-turno-GPS-MM-SS-26-novembre.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_XIII.pdf",
+   "dubbie": 0,
+   "data": "26/11/2025",
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AM2B",
+     "F2",
+     1,
+     339,
+     37
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-turno-GPS-MM-SS-19-novembre.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_XII.pdf",
+   "dubbie": 0,
+   "data": "19/11/2025",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": []
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-turno-GPS-MM-SS-12-novembre.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_XI.pdf",
+   "dubbie": 0,
+   "data": "12/11/2025",
+   "nomine": 3,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AM2B",
+     "F2",
+     1,
+     307,
+     39
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Disponibilita-GPS-MM-SS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/Bollettino_Totale_Nomine_X.pdf",
+   "dubbie": 0,
+   "data": "05/11/2025",
+   "nomine": 6,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     800,
+     44
+    ],
+    [
+     "AM2B",
+     "F2",
+     1,
+     278,
+     43
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     154,
+     34
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-EEEM-MM-SS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_IX.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     771,
+     47
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     113,
+     33
+    ],
+    [
+     "EEEM",
+     "F2I",
+     1,
+     297,
+     30.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-EEEM-MM-SS-8.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VIII.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VII.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-MM-7.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/Disp.-esoneri-e-semiesoneri.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/disponibilita-gps-12-nov.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_TotaleNomine-ADAA-ADEE-2.pdf",
+   "vuoto": true
+  },
   {
    "numero": 8,
    "caricatoIl": null,
@@ -952,6 +1212,12 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0020439.10-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0020130.03-12-2026.pdf",
    "vuoto": true
   },
@@ -978,8 +1244,107 @@
    "caricatoIl": null,
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0014163.31-08-2026.pdf",
    "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0014146.31-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0013038.04-08-2026-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/m_pi.AOODRER.Registro-DecretiR.0001712.17-12-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/m_pi.AOODRER.Registro-DecretiR.0001700.10-12-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/m_pi.AOODRER.Registro-DecretiR.0001690.03-12-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/12/Disponibilita-MM-SS-03.12.2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001665.26-11-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001660.19-11-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001564.12-11-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/11/m_pi.AOODRER.Registro-DecretiR.0001534.05-11-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001515.29-10-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001469.22-10-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001441.14-10-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/m_pi.AOODRER.Registro-DecretiR.0001276.18-11-2024.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/m_pi.AOODRER.Registro-DecretiR.0001260.12-11-2024.pdf",
+   "vuoto": true
   }
  ],
- "graduatorie": [],
+ "graduatorie": [
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/Allegati-A-_-Tabelle-valutazione-titoli.zip",
+   "righe": 0
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
+   "righe": 0
+  }
+ ],
  "classiGraduatoria": 0
 }

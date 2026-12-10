@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs12781-20260829/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -67,12 +77,32 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzione.calabria.it/cosenza/personale-ata-graduatorie-permanenti-provinciali-personale-ata-a-s-2026-2027-rettificate/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/decreto-approvazione-e-pubblicazione-graduatorie-permanenti-provinciali-definitive-per-la-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzione.calabria.it/cosenza/personale-ata-supplenze-a-s-2026-2027-esiti-convocazione-7-settembre-2026-profilo-collaboratore-scolastico/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/ic-terranova-da-sibari-avviso-finalizzato-al-reclutamento-di-docenti-forniti-di-specializzazione-per-la-classe-di-concorso-adaa-sostegno-scuola-infanzia-supplenza-breve/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/personale-ata-procedura-di-nomina-per-il-conferimento-degli-incarichi-a-tempo-indeterminato-anno-scolastico-2026-2027-scelta-delle-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/pubblicazione-graduatorie-definitive-mobilita-annuale-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   }

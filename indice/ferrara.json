@@ -1,7 +1,626 @@
 {
  "provincia": "Ferrara",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__31072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__31072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__03082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__03082026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__03082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__03082026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_AA-1__31072026.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_AA-2__31072026.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_EE-1__31072026.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_EE-2__31072026.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_MM-1__31072026.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_MM-2__31072026.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_SS-1__31072026.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_PROVINCIALE_SS-2__31072026.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__31072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__31072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__31072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__31072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__31072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__31072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-1__17072026.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_AA-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-2__17072026.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_AA-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-1__17072026.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_EE-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-2__17072026.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_EE-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-1__17072026.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_MM-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-2__17072026.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_MM-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-1__17072026.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_SS-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-2__17072026.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_SS-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB9__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_PPPP_TAB9__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB10__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_PPPP_TAB10__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADMM_FSC1__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADMM_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADMM_FSC2__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADMM_FSC2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADSS_FSC1__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADSS_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADSS_FSC2__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADSS_FSC2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2025/08/HNKG04.FE_.HNKG08_elenco-alfabetico.pdf",
+   "tipo": "graduatoria",
+   "titolo": "HNKG04.FE.HNKG08_elenco alfabetico",
+   "pagina": "https://fe.istruzioneer.gov.it/2025/08/07/personale-a-t-a-graduatorie-permanenti-provinciali-definitive-valide-per-la-s-2025-2026/",
+   "titoloPagina": "Personale A.T.A. – Graduatorie permanenti provinciali DEFINITIVE valide per l’A.S. 2025/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2025/08/HNKG04.FE_.HNKG10_privacy.pdf",
+   "tipo": "graduatoria",
+   "titolo": "HNKG04.FE.HNKG10_privacy",
+   "pagina": "https://fe.istruzioneer.gov.it/2025/08/07/personale-a-t-a-graduatorie-permanenti-provinciali-definitive-valide-per-la-s-2025-2026/",
+   "titoloPagina": "Personale A.T.A. – Graduatorie permanenti provinciali DEFINITIVE valide per l’A.S. 2025/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/DispComplessive-turno-0.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "DispComplessive turno 0",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/28/quadro-disponibilita-nomine-a-t-d-da-gps-continuita-su-posti-di-sostegno-a-s-2026-27-docenti-di-ogni-ordine-e-grado/",
+   "titoloPagina": "Quadro disponibilità nomine a T.D. da GPS Continuità su posti di sostegno a.s. 2026-27 – docenti di ogni ordine e grado",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disponibilita-TURNO-15-GPS-2026-27.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità TURNO 15 - GPS 2026-27",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/25/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-15/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 15",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Bollettino-TURNO-15-GPS-2026-27.pdf",
+   "numero": 11,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino TURNO 15 - GPS 2026-27",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/25/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-15/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 15",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/BOLLETTINO-XIV-TURNO-DI-NOMINA.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO XIV TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/13/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-14/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 14",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/DISPOSITIVO-XIV-TURNO-DI-NOMINA-PROT.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPOSITIVO XIV TURNO DI NOMINA PROT",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/13/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-14/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 14",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/DISPONIBILITA-14-TURNO-DI-NOMINA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; 14 TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/13/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-14/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 14",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disp.-nomine-XIII-turno-GPS-PROT.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disp. nomine XIII turno GPS PROT.",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/09/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-13/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 13",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/BOLLETTINO-XIII-TURNO-DI-NOMINA.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO XIII TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/09/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-13/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 13",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/disponibilita-XIII-Turno-di-nomina.pdf",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità XIII Turno di nomina",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/09/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-13/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 13",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/BOLLETTINO-NOMINE-XII-TURNO-GPS.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO NOMINE XII TURNO GPS",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/03/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-12/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 12",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/DISPONIBILITA-XII-TURNO-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; XII TURNO GPS",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/03/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-12/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 12",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/bollettino-11-turno-di-nomina.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "bollettino 11 turno di nomina",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/28/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-11/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 11",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/disponibilita-11-turno.pdf",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità 11 turno",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/28/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-11/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 11",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-SCUOLE-X-TURNO-DI-NOMINA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; SCUOLE X TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Copia-di-BOLLETTINO-NOMINE-X-TURNO-DI-NOMINA.pdf",
+   "tipo": "bollettino",
+   "titolo": "Copia di BOLLETTINO NOMINE X TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/dispositivo-di-nomina-X-turno-di-nomina-prot.pdf",
+   "tipo": "altro-gps",
+   "titolo": "dispositivo di nomina X turno di nomina prot.",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-SCUOLE-X-TURNO-DI-NOMINA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SCUOLE X TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Copia-di-BOLLETTINO-NOMINE-X-TURNO-DI-NOMINA.pdf",
+   "tipo": "bollettino",
+   "titolo": "Copia di BOLLETTINO NOMINE X TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/dispositivo-di-nomina-X-turno-di-nomina-prot.pdf",
+   "tipo": "altro-gps",
+   "titolo": "dispositivo di nomina X turno di nomina prot.",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/BOLLETTINO-IX-TURNO-DI-NOMINA.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO IX TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/20/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-9/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 9",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-IX-TURNO-DI-NOMINA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; IX TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/20/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-9/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 9",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/BOLLETTINO-VIII-TURNO-DI-NOMINA.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "BOLLETTINO VIII TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/14/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-8/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 8",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-VIII-TURNO-DI-NOMINA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; VIII TURNO DI NOMINA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/14/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-8/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 8",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/DISPONIBILITA-SOSTEGNO-INFANZIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SOSTEGNO INFANZIA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/DISPONIBILITA-SOSTEGNO-PRIMARIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SOSTEGNO PRIMARIA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Bollettino-privacy-ADEE-ADAA_Firmato.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino privacy ADEE - ADAA_Firmato",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_AA_privacy-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale_definitiva_AA_privacy",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
+   "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_CS_privacy-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale_definitiva_CS_privacy",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
+   "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per-firma-signed.pdf",
    "tipo": "graduatoria",
@@ -214,6 +833,115 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disp.-nomine-GPS-TURNO-15_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0011243.25-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disp. nomine GPS TURNO 15_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0011243.25-11-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/25/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-15/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 15",
+   "data": "2026-11-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disp.-XII-TURNO-GPS_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0010375.03-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disp. XII TURNO GPS_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0010375.03-11-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/11/03/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-12/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 12",
+   "data": "2026-11-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Disp.-Nomine-GPS-11-TURNO_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0010152.28-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disp. Nomine GPS 11 TURNO_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0010152.28-10-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/28/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-11/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 11",
+   "data": "2026-10-28",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPOSITIVO-IX-TURNO-DI-NOMINA-PROT.9800_20.10.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPOSITIVO IX TURNO DI NOMINA PROT.9800_20.10.2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/20/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-9/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 9",
+   "data": "2026-10-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Nomine-GPS-TURNO-8_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0009635.14-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nomine GPS TURNO 8_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0009635.14-10-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/10/14/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-8/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 8",
+   "data": "2026-10-14",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Avviso-posti-dip.-continuita_sostegno_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0007801.28-08-2026.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Avviso posti dip. continuità_sostegno_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0007801.28-08-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/28/quadro-disponibilita-nomine-a-t-d-da-gps-continuita-su-posti-di-sostegno-a-s-2026-27-docenti-di-ogni-ordine-e-grado/",
+   "titoloPagina": "Quadro disponibilità nomine a T.D. da GPS Continuità su posti di sostegno a.s. 2026-27 – docenti di ogni ordine e grado",
+   "data": "2026-08-28",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0007130.11-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0007130.11-08-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
+   "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
+   "data": "2026-08-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Disp.GPS-DEFINITIVE-AS-2026-27_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0006877.03-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disp.GPS DEFINITIVE AS 2026-27_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0006877.03-08-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27 &#8211; Definitive",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Disp.-TURNO-GPS-DL-44-2023-A.S.-2026-27_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0006887.03-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disp. TURNO GPS DL 44-2023 A.S. 2026-27_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0006887.03-08-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
+   "data": "2026-08-03",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/DISP_PUB_GPS_FE_AS2026-27_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0006214.17-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISP_PUB_GPS_FE_AS2026-27_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0006214.17-07-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": "2026-07-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2026/07/Avviso_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0017710.08-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso prot. AOODGPER 17710 del 08.07.2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/09/o-m-n-27-2026-apertura-istanze-procedure-attribuzione-contratti-t-d/",
+   "titoloPagina": "O.M. n. 27/2026: Apertura istanze procedure attribuzione contratti t.d. da GPS",
+   "data": "2026-07-08",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/Avviso_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0017710.08-07-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0017710.08-07-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/09/o-m-n-27-2026-apertura-istanze-procedure-attribuzione-contratti-t-d/",
+   "titoloPagina": "O.M. n. 27/2026: Apertura istanze procedure attribuzione contratti t.d. da GPS",
+   "data": "2026-07-08",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "OM GPS_27_2026_Avviso Errata Corrige_(I).0004318.23-02-2026",
@@ -230,6 +958,15 @@
    "titoloPagina": "Graduatorie Provinciali e di Istituto per supplenze biennio 2026/27 e 2027/28",
    "data": "2026-02-16",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2025/08/m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0007238.07-08-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0007238.07-08-2025",
+   "pagina": "https://fe.istruzioneer.gov.it/2025/08/07/personale-a-t-a-graduatorie-permanenti-provinciali-definitive-valide-per-la-s-2025-2026/",
+   "titoloPagina": "Personale A.T.A. – Graduatorie permanenti provinciali DEFINITIVE valide per l’A.S. 2025/2026",
+   "data": "2025-08-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

@@ -1,7 +1,19 @@
 {
  "provincia": "Biella",
- "verificato": "2026-12-10T09:23:06.596Z",
+ "verificato": "2026-12-10T10:19:27.783Z",
  "bollettini": [
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/11/Bollettino_TotaleNomine-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 11,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/11/Bollettino_TotaleNomine.pdf",
+   "vuoto": true
+  },
   {
    "numero": 8,
    "caricatoIl": null,
@@ -13,6 +25,23 @@
    "gps": []
   }
  ],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__03082026-1.xls",
+   "righe": 20
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__03082026-1.xls",
+   "righe": 26
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__03082026-1.xls",
+   "righe": 91
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__03082026-1.xls",
+   "righe": 223
+  }
+ ],
+ "classiGraduatoria": 4
 }

@@ -1,7 +1,45 @@
 {
  "provincia": "Terni",
- "verificato": "2026-12-10T09:25:15.280Z",
- "bollettini": [],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "verificato": "2026-12-10T10:30:09.863Z",
+ "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/10/D.D.-n.-885-del-30-10-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/09/Bollettino_nomine-19.09.2025.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "EEEM",
+     "F2I",
+     1,
+     80,
+     33
+    ]
+   ]
+  }
+ ],
+ "graduatorie": [
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/02/Procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/graduatorie-provinciali-20.07.2026-parte-1.zip",
+   "righe": 25461
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/graduatorie-provinciali-20.07.2026-parte-2.zip",
+   "righe": 17419
+  }
+ ],
+ "classiGraduatoria": 214
 }

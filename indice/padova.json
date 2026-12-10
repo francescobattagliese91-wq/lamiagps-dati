@@ -1,7 +1,296 @@
 {
  "provincia": "Padova",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/AAAA-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AAAA prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/AAAA-seconda-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "AAAA seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADAA-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADAA prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADAA-seconda-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADAA seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADEE-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADEE prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADEE-seconda-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADEE seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADMM-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADMM prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADMM-seconda-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADMM seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADSS-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADSS prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/ADSS-seconda-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ADSS seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEE-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEE prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEE-seconda-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEE seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEM-motoria-primaria-prima-fascia-05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM motoria primaria &#8211; prima fascia 05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEM-motoria-primaria-seconda-fascia-05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM motoria primaria &#8211; seconda fascia 05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/EEEM-scienze-motorie-e-sportive-nella-scuola-primaria-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "EEEM scienze motorie e sportive nella scuola primaria &#8211; prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/MMMM-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "MMMM prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/MMMM-seconda-fascia-_05092024.zip",
+   "tipo": "graduatoria",
+   "titolo": "MMMM seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/MMMM_GRADUATORIA_INCROCIATA-prima-fascia-_05092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "MMMM_GRADUATORIA_INCROCIATA prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/MMMM_GRADUATORIA_INCROCIATA-seconda-fascia-_05092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "MMMM_GRADUATORIA_INCROCIATA seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/PPPP-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PPPP prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/PPPP-seconda-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "PPPP seconda fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-prima-fascia-_05092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SSSS prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-seconda-fascia-da-cdc-A002-fino-a-A019.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SSSS seconda fascia da cdc A002 fino a A019",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-seconda-fascia-da-A020-a-A050-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SSSS seconda fascia da A020 a A050",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS-seconda-fascia-da-cdc-A051-a-BN02.pdf",
+   "tipo": "graduatoria",
+   "titolo": "SSSS seconda fascia da cdc A051 a BN02",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS_GRADUATORIA_INCROCIATA-prima-fascia-_05092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "SSSS_GRADUATORIA_INCROCIATA prima fascia _05092024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS_GRADUATORIA_INCROCIATA-seconda-fascia-_da-pos_1-a-4699.pdf",
+   "tipo": "altro-gps",
+   "titolo": "SSSS_GRADUATORIA_INCROCIATA seconda fascia _da pos_1 a 4699",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/SSSS_GRADUATORIA_INCROCIATA-seconda-fascia-_da-pos_4700-a-9494.pdf",
+   "tipo": "altro-gps",
+   "titolo": "SSSS_GRADUATORIA_INCROCIATA seconda fascia _da pos_4700 a 9494",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-IV-Turno-22-09-26.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino IV Turno &#8211; 22-09-26",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/22/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-iv-turno-di-nomina-e-4a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino IV turno di nomina e 4a Restituzione di posti alle scuole per esaurimetno aspiranti nominabili da GPS.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Quadro-generale-delle-disponibilita-III-Turno.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro-generale-delle-disponibilita-III-Turno",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/15/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-iii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino III turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-elaborazione-supplenze-II-Turno-signed.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione elaborazione supplenze II Turno",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/11/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-ii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino II turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Quadro-generale-delle-disponibilita-II-Turno.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilità &#8211; II Turno",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/11/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-ii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino II turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-I-turno-supplenze.pdf",
    "numero": 8,
@@ -3400,15 +3689,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/04/AOODGPER.REGISTRO-UFFICIALE.2024.0060742.pdf",
-   "tipo": "altro-gps",
-   "titolo": "AOODGPER.REGISTRO UFFICIALE.2024.0060742",
-   "pagina": "https://padova.istruzioneveneto.gov.it/2024/04/29/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-inserimento-aggiornamento-sedi-per-linclusione-nelle-graduatorie-distituto-di-prima-fascia/",
-   "titoloPagina": "Avviso apertura funzioni per la presentazione telematica delle istanze di inserimento/aggiornamento sedi per l’inclusione nelle graduatorie d’istituto di prima fascia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Quadro-generale-delle-disponibilita-XVIII-turno.pdf",
    "tipo": "bollettino",
    "titolo": "Quadro generale delle disponibilità XVIII turno",
@@ -3572,6 +3852,35 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-2%C2%B0-turno-per-scorrimento-su-rinuncia-Supplenze-finalizzate-al-ruolo-ADEE.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino 2° turno per scorrimento su rinuncia &#8211; Supplenze finalizzate al ruolo -ADEE",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/08/07/2-turno-per-scorrimento-su-posto-rinunciato-relativo-alle-operazioni-di-conferimento-di-supplenza-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l/",
+   "titoloPagina": "2° Turno per scorrimento su posto rinunciato relativo alle operazioni di conferimento di supplenza su posti di sostegno finalizzati al ruolo, ai sensi dell&#8217;art. 5, commi da 5 a 12, del D.L. 44/2023 e art. 4 , comma 1-quinquies, del D.L. 127/2025. A.S. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-Supplenze-finalizzate-al-ruolo-posti-di-sostegno-as-2026-27-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino Supplenze finalizzate al ruolo &#8211; posti di sostegno as 2026-27",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/08/03/a-s-2026-27-conferimento-contratti-di-supplenza-a-tempo-determinato-docenti-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l-44-2023-e-art-4-comma-1-qui/",
+   "titoloPagina": "A.S. 2026/27. Conferimento contratti di supplenza a tempo determinato docenti su posti di sostegno finalizzati al ruolo, ai sensi dell&#8217;art. 5, commi da 5 a 12, del D.L. 44/2023 e art. 4 , comma 1-quinquies, del D.L. 127/2025. Pubblicazione Bollettino nomine e indicazioni procedurali.",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/04/AOODGPER.REGISTRO-UFFICIALE.2024.0060742.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AOODGPER.REGISTRO UFFICIALE.2024.0060742",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/04/29/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-inserimento-aggiornamento-sedi-per-linclusione-nelle-graduatorie-distituto-di-prima-fascia/",
+   "titoloPagina": "Avviso apertura funzioni per la presentazione telematica delle istanze di inserimento/aggiornamento sedi per l’inclusione nelle graduatorie d’istituto di prima fascia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-e-spezzoni-ord-restituiti-alle-scuole-per-esaurtimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina.pdf",
    "tipo": "altro-gps",
    "titolo": "Posti e spezzoni ord restituiti alle scuole per esaurtimento aspiranti GPS all&#8217;esito del III Turno di nomina",
@@ -3613,26 +3922,6 @@
    "titolo": "Elenco POSTI ORARIO restituiti alle scuole capofila all&#8217;esito del II Turno GPS",
    "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/11/2a-restituzione-posti-per-esaurimento-aspiranti-in-gps-allesito-del-ii-turno-di-supplenze/",
    "titoloPagina": "2a Restituzione posti per esaurimento aspiranti in GPS all&#8217;esito del II Turno di supplenze.",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-2%C2%B0-turno-per-scorrimento-su-rinuncia-Supplenze-finalizzate-al-ruolo-ADEE.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "Bollettino 2° turno per scorrimento su rinuncia &#8211; Supplenze finalizzate al ruolo -ADEE",
-   "pagina": "https://padova.istruzioneveneto.gov.it/2026/08/07/2-turno-per-scorrimento-su-posto-rinunciato-relativo-alle-operazioni-di-conferimento-di-supplenza-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l/",
-   "titoloPagina": "2° Turno per scorrimento su posto rinunciato relativo alle operazioni di conferimento di supplenza su posti di sostegno finalizzati al ruolo, ai sensi dell&#8217;art. 5, commi da 5 a 12, del D.L. 44/2023 e art. 4 , comma 1-quinquies, del D.L. 127/2025. A.S. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-Supplenze-finalizzate-al-ruolo-posti-di-sostegno-as-2026-27-1.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "Bollettino Supplenze finalizzate al ruolo &#8211; posti di sostegno as 2026-27",
-   "pagina": "https://padova.istruzioneveneto.gov.it/2026/08/03/a-s-2026-27-conferimento-contratti-di-supplenza-a-tempo-determinato-docenti-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l-44-2023-e-art-4-comma-1-qui/",
-   "titoloPagina": "A.S. 2026/27. Conferimento contratti di supplenza a tempo determinato docenti su posti di sostegno finalizzati al ruolo, ai sensi dell&#8217;art. 5, commi da 5 a 12, del D.L. 44/2023 e art. 4 , comma 1-quinquies, del D.L. 127/2025. Pubblicazione Bollettino nomine e indicazioni procedurali.",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -4559,6 +4848,89 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-e-pubblicazione-Bollettino-V-Turno-supplenze-25-09-2026.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione e pubblicazione Bollettino V Turno supplenze 25-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/25/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-v-turno-di-nomina-e-5a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino V turno di nomina e 5a Restituzione di posti alle scuole per esaurimento aspiranti nominabili da GPS.",
+   "data": "2026-09-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-V-Turno-supplenze-25-09-2026.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino V Turno supplenze 25-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/25/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-v-turno-di-nomina-e-5a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino V turno di nomina e 5a Restituzione di posti alle scuole per esaurimento aspiranti nominabili da GPS.",
+   "data": "2026-09-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Quadro-generale-delle-disponibilita-V-Turno-25-09-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilità &#8211; V Turno 25-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/25/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-v-turno-di-nomina-e-5a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino V turno di nomina e 5a Restituzione di posti alle scuole per esaurimento aspiranti nominabili da GPS.",
+   "data": "2026-09-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/5a-Restituzione-posti-alle-scuole-per-esautimento-aspiranti-in-GPS-25-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "5a Restituzione posti alle scuole per esautimento aspiranti in GPS 25-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/25/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-v-turno-di-nomina-e-5a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino V turno di nomina e 5a Restituzione di posti alle scuole per esaurimento aspiranti nominabili da GPS.",
+   "data": "2026-09-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-e-pubblicazione-Bollettino-IV-Turno-supplenze-22-09-2026.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione e pubblicazione Bollettino IV Turno supplenze 22-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/22/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-iv-turno-di-nomina-e-4a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino IV turno di nomina e 4a Restituzione di posti alle scuole per esaurimetno aspiranti nominabili da GPS.",
+   "data": "2026-09-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/QUADRO-GENERALE-DELLE-DISPONIBILITA-22-09-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "QUADRO GENERALE DELLE DISPONIBILITA 22-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/22/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-iv-turno-di-nomina-e-4a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino IV turno di nomina e 4a Restituzione di posti alle scuole per esaurimetno aspiranti nominabili da GPS.",
+   "data": "2026-09-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/4a-Restituzione-posti-alle-scuole-per-esaurimento-aspiranti-nominabili-da-GPS-22-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "4a Restituzione posti alle scuole per esaurimento aspiranti nominabili da GPS &#8211; 22-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/22/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-iv-turno-di-nomina-e-4a-restituzione-di-posti-alle-scuole-per-esaurimetno-aspiranti-nominabili-da-gps/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino IV turno di nomina e 4a Restituzione di posti alle scuole per esaurimetno aspiranti nominabili da GPS.",
+   "data": "2026-09-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-approvazione-e-pubblicazione-Bollettino-III-Turno-supplenze-15-09-2026.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione e pubblicazione Bollettino III Turno supplenze 15-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/15/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-iii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino III turno di nomina.",
+   "data": "2026-09-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-definitivo-III-Turno-supplenze-15-09-2026.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino definitivo III Turno supplenze 15-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/15/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-iii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino III turno di nomina.",
+   "data": "2026-09-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-3a-Restituzione-posti-per-esaurimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina-del-15-09-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Decreto 3a Restituzione posti per esaurimento aspiranti GPS all&#8217;esito del III Turno di nomina del 15-09-2026",
@@ -4566,6 +4938,34 @@
    "titoloPagina": "3a Restituzione posti per esaurimento aspiranti in GPS all&#8217;esito del III Turno di supplenze.",
    "data": "2026-09-15",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Bollettino-supplenze-II-Turno-11-09-2026-1.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino supplenze II Turno &#8211; 11-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/11/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-ii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino II turno di nomina.",
+   "data": "2026-09-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-integrazione-elenco-posti-orario-10-09-2026_Firmato.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "DECRETO integrazione elenco posti orario 10-09-2026_Firmato",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/11/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-ii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino II turno di nomina.",
+   "data": "2026-09-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-Orario-Aggiornamento-10-09-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "ELENCO Posti Orario &#8211; Aggiornamento &#8211; 10-09-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/11/conferimento-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-ii-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l&#8217;a.s. 2026/27. Bollettino II turno di nomina.",
+   "data": "2026-09-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Disponibilita-INFANZIA-I-turno-di-nomina-28-08-2026.pdf",
@@ -4660,6 +5060,15 @@
    "titoloPagina": "Decreto del Ministero dell’Istruzione e del Merito n.12 del 28/01/2025 – Procedure di scioglimento delle riserve e di inserimento dei titoli di specializzazione sul sostegno e di didattica differenziata degli aspiranti presenti nelle graduatorie ad esaurimento (GAE)",
    "data": "2025-01-28",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOOUSPPD.REGISTRO-UFFICIALEI.0006465.06-09-2024-decreto-ripubblicazione-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto n. 6465 del 06-09-2024",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "titoloPagina": "Ripubblicazione Graduatorie Provinciali per le Supplenze – 2024/2026",
+   "data": "2024-09-06",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2024/04/GI_GAE_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0060623.29-04-2024.pdf",

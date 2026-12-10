@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -68,6 +78,66 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-13-turno-di-nomine-a-tempo-determinato-personale-docente-da-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/aspiranti-convocati-per-la-stipula-dei-contratti-di-lavoro-a-tempo-determinato-scuola-secondaria-e-personale-educativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/mobilita-ruolo/ruolo-ata/graduatorie-provvisorie-24-mesi-ata-26-27-personale-ata-avviso-di-pubblicazione-delle-graduatorie-provinciali-provvisorie-a-s-2026-2027-concorsi-per-soli-titoli-per-lagg/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/graduatorie/pubblicazione-graduatorie-provinciali-ad-esaurimento-gia-permanenti-definitive-relative-alla-i-ii-e-iii-fascia-del-personale-docente-di-scuola-dellinfanzia-primaria-di-i-e-ii-grado-e-del-personale-edu/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-1/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-1-e-avvio-f-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-1-e-avvio-f-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-1-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-1-e-avvio-f-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-t/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-1-e-avvio-f-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -357,11 +427,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-1-3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-5-turno-di-nomine-a-tempo-determinato-personale-docente-ed-educativo-da-g-p-s/",
    "stato": 200,
    "tipo": "text/html"
@@ -377,7 +442,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/rettifica-supplenze-gps-rettifica-a012-a-s-23-24/",
+   "url": "http://belluno.istruzioneveneto.gov.it/graduatorie%20New/",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esito-della-procedura-2/",
    "stato": 200,
    "tipo": "text/html"
   }

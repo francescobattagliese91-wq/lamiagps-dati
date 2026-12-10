@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -47,17 +57,107 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/graduatorie-provinciali-definitive-i-fascia-ata-24-mesi-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/pubblicazione-graduatorie-ata-ii-fascia-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/gps-2026-2027-pubblicazione-graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/graduatorie-provinciali-provvisorie-posizioni-economiche-a-t-a-provincia-di-perugia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/decreto-ministeriale-reclutamento-da-i-fascia-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/aggiornamento-gps-e-graduatorie-distituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/pubblicazione-graduatorie-ata-ii-fascia-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/avviso-convocazione-supplenze-personale-a-t-a/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-20/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-19/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-18/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-17/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-16/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-15/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-14/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/page/2/?s=bollettino+nomine+2026",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/page/7/?s=bollettino+nomine+2026",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-12/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/disponibilita-nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-10/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-20/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -83,6 +183,66 @@
   },
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/rettifica-posti-disponibili-per-supplenze-personale-docente-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/decreto-esclusione-gps-biennio-2026-2027-2027-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/decreto-esclusione-gps-e-gi-aa-ss-2026-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/gps-2026-2027-pubblicazione-graduatorie-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/rettifica-graduatoria-a045-umbria-ddg-2939-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/usr-umbria/variazione-denominazione-e-legale-rappresentante-scuola-dellinfanzia-paritaria-ente-santa-croce-maria-montessori-pg1a01900a-perugia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/procedura-per-il-conferimento-degli-incarichi-di-elevata-qualificazione-di-direttore-dei-servizi-generali-e-amministrativi-d-s-g-a-per-la-copertura-di-posti-vacanti-e-disponibili-a-s-2026-2027-pr/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-18/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-17/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-15/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/disponibilita-nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-7/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-14/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-13/",
    "stato": 200,
    "tipo": "text/html"
   }

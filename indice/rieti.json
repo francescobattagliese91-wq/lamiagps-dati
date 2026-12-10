@@ -1,7 +1,168 @@
 {
  "provincia": "Rieti",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_MMMM_FSC1__13072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_MMMM_FSC2__13072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_SSSS_FSC1__14072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__14072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_SSSS_FSC2__14072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__14072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AA-1__13072026.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AA-2__13072026.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EE-1__13072026.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EE-2__13072026.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-1__13072026.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-2__13072026.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__13072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__14072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__14072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__14072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__14072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-1__14072026.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__14072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-2__14072026.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__14072026 [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2025/07/ELENCHI-PRIVACY-GPS-2025_26-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "ELENCHI PRIVACY GPS 2025_26 (2) [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2025/07/16/graduatorie-provinciali-per-le-supplenze-definitive-a-s-2025-2026/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2025/08/Bollettino_TotaleNomine.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2025/08/05/nomine-gps-i-fascia-sostegno-finalizzate-al-ruolo-a-s-2025-26/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.usp-rieti.it/wp-content/uploads/2026/08/Bollettino-1-Totale-Nomine-privacy.xlsx",
    "numero": 8,
@@ -70,6 +231,15 @@
    "titoloPagina": "Ambito Territoriale di Rieti",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/06/Avviso-prot_15215.-del-11-06-2026_GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso prot_15215. del 11-06-2026_GPS [0 bytes]",
+   "pagina": "https://www.usp-rieti.it/2026/06/12/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fascia-delle-gps-e-di-conferma-del-servizio/",
+   "titoloPagina": "Ambito Territoriale di Rieti",
+   "data": "2026-06-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

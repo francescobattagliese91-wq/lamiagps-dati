@@ -1,7 +1,292 @@
 {
  "provincia": "Vercelli",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_EDU_MOT_EEEM_FSC1__08082024.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__08082024 [16 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__08082024.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__08082024 [45 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__08082024.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__08082024 [479 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_EE-1__08082024.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__08082024 [90 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_EE-2__08082024.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__08082024 [46 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_MM-1__08082024.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__08082024 [44 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_MM-2__08082024.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__08082024 [309 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_SS-1__08082024.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__08082024 [87 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_SS-2__08082024.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__08082024 [919 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_AA-1__08082024.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__08082024 [105 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_PROVINCIALE_AA-2__08082024.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__08082024 [29 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_EDU_MOT_EEEM_FSC2__08082024.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__08082024 [42 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__08082024.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__08082024 [33 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__08082024.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__08082024 [210 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-provinciali-biennio-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/05/Ordinanza-ministeriale-88-del-16-maggio-2024-Procedure-aggiornamento-graduatorie-provinciali-e-di-istituto-personale-docente-ed-educativo.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Ordinanza-ministeriale-88-del-16-maggio-2024-Procedure-aggiornamento-graduatorie-provinciali-e-di-istituto-personale-docente-ed-educativo [443 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/graduatorie-provinciali-di-supplenza-2024-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_AA-1__29072022.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__29072022 [406 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_AA-2__29072022.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__29072022 [64 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_EE-1__29072022.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__29072022 [370 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_EE-2__29072022.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__29072022 [138 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_MM-1__29072022.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__29072022 [112 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_MM-2__29072022.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__29072022 [1 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_SS-1__29072022.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__29072022 [218 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_PROVINCIALE_SS-2__29072022.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__29072022 [4 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_INCROCIATA_MMMM_FSC1__29072022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__29072022 [77 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_INCROCIATA_MMMM_FSC2__29072022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__29072022 [849 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_INCROCIATA_SSSS_FSC1__29072022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__29072022 [121 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2022/07/GRADUATORIA_INCROCIATA_SSSS_FSC2__29072022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__29072022 [2 MB]",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/gps-pubblicazione-graduatorie-valevoli-per-il-biennio-2022-2024-provincia-di-vercelli/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2025/10/Bollettino_TotaleNomine_9-turno-2.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_9 turno",
+   "pagina": "https://www.istruzionepiemonte.it/vercelli/ins-9-turno-pubblicazione-nomine-a-tempo-determinato-a-s-2025-2026/",
+   "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2026/08/INS_3-Turno_Bollettino_TotaleNomine.pdf",
    "tipo": "bollettino",

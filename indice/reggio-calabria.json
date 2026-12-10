@@ -1,5 +1,51 @@
 {
  "provincia": "Reggio Calabria",
- "aggiornato": "2026-12-10T09:14:48.270Z",
- "documenti": []
+ "aggiornato": "2026-12-10T10:06:18.348Z",
+ "documenti": [
+  {
+   "url": "https://www.istruzioneatprc.it/wp-content/uploads/2026/06/AOODGPER.REGISTRO-UFFICIALE.2026.0016012.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AOODGPER.REGISTRO UFFICIALE.2026.0016012",
+   "pagina": "https://www.istruzioneatprc.it/aoodgper16012-20260618/",
+   "titoloPagina": "GP ATA 24 MESI &#8211; Scelta sedi (Allegato G) per concorsi dell’A.S. 2025/26 in relazione alle graduatorie A.S. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/wp-content/uploads/2026/06/AOODGPER.REGISTRO-UFFICIALE.2026.0015221.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AOODGPER.REGISTRO UFFICIALE.2026.0015221",
+   "pagina": "https://www.istruzioneatprc.it/aoodgper15221-20260611/",
+   "titoloPagina": "AVVISO apertura funzioni presentazione telematica istanze scioglimento riserva GPS I fascia e conferma servizio A.S. in corso",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/wp-content/uploads/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOGABMI.Registro Decreti(R).0000027.16-02-2026",
+   "pagina": "https://www.istruzioneatprc.it/aoogabmi27-20260216/",
+   "titoloPagina": "Personale Docente ed Educativo &#8211; O.M. n. 27 del 16 febbraio 2026 &#8211; Procedure di aggiornamento e rinnovo GPS",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/wp-content/uploads/2025/06/m_pi.AOODGPER.REGISTRO-UFFICIALEU.0141435.20-06-2025.pdf",
+   "tipo": "graduatoria",
+   "titolo": "m_pi.AOODGPER.REGISTRO UFFICIALE(U).0141435.20-06-2025",
+   "pagina": "https://www.istruzioneatprc.it/aoodgper-141435-20250620/",
+   "titoloPagina": "Personale ATA: Concorsi per titoli per aggiornamento e integrazione graduatorie di accesso ai ruoli provinciali dei profili area A e B",
+   "data": "2025-06-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzioneatprc.it/wp-content/uploads/2025/03/Decreto-n.-26-del-19.02.2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto n. 26 del 19.02.2025",
+   "pagina": "https://www.istruzioneatprc.it/aoogabmi26-20250219/",
+   "titoloPagina": "GPS – Costituzione elenchi aggiuntivi personale docente ed educativo A.S. 2025/2026 &#8211; D.M. n. 26 del 19 febbraio 2025",
+   "data": "2025-02-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  }
+ ]
 }

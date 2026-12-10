@@ -1,7 +1,28 @@
 {
  "provincia": "Ragusa",
- "verificato": "2026-12-10T09:24:41.170Z",
+ "verificato": "2026-12-10T10:27:09.735Z",
  "bollettini": [],
- "graduatorie": [],
+ "graduatorie": [
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027-2/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/rettifica-graduatorie-provinciali-permanenti-valide-per-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  }
+ ],
  "classiGraduatoria": 0
 }

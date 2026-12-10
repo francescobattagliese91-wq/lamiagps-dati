@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/09/15/anno-scolastico-2026-2027-nomine-a-tempo-determinato-per-supplenze-di-ogni-ordine-e-grado-turno-n-2-del-15-09-2026/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -88,6 +98,126 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/category/Nomine/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/07/07/avviso-di-pubblicazione-delle-graduatorie-provinciali-provvisorie-a-s-2026-2027-concorsi-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti-p/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/02/25/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-m/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/category/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/07/28/gps2026-2028-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-gps-e-graduatorie-di-istituto-gi-di-cui-allarticolo-4-commi-6-e-8-della-legge-3-maggio-1999-n-124-ai-sensi-dellar/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/03/gps2026-2028-esclusione-principe-saverio-dalle-graduatorie-provinciali-per-le-supplenze-gps-e-graduatorie-di-istituto-gi-di-cui-allarticolo-4-commi-6-e-8-della-legge-3-maggio-1999-n-124/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/07/15/gps2026-2028esclusione-dalle-graduatorie-provinciali-per-le-supplenze-gps-e-graduatorie-di-istituto-gi-di-cui-allarticolo-4-commi-6-e-8-della-legge-3-maggio-1999-n-124-ai-sensi-dellart/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/07/16/gps2026-2028-esclusione-naputano-marcelo-dalle-graduatorie-provinciali-per-le-supplenze-gps-e-graduatorie-di-istituto-gi-di-cui-allarticolo-4-commi-6-e-8-della-legge-3-maggio-1999-n-124/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/07/16/gps2026-2028-esclusione-cipriano-maddalena-dalle-graduatorie-provinciali-per-le-supplenze-gps-e-graduatorie-di-istituto-gi-di-cui-allarticolo-4-commi-6-e-8-della-legge-3-maggio-1999-n-124/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/09/24/cancellazione-dalle-graduatorie-provinciali-per-le-supplenze-gps-e-dalle-graduatorie-di-istituto-gi-di-cui-o-m-27-del-16-02-2026-cracco-elisa-a023/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/11/23/prot-n-5401-del-23-11-2026-gps2026-2028-primo-decreto-di-convalida-punteggi-graduatorie-provinciali-per-le-supplenze-gps-e-graduatorie-di-istituto-gi-di-cui-allarticolo-4-commi-6-e-8-dell/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/page/3/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/page/7/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/09/24/anno-scolastico-2026-2027-nomine-a-tempo-determinato-per-supplenze-di-ogni-ordine-e-grado-turno-n-3-del-24-09-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/31/anno-scolastico-2026-2027-nomine-a-tempo-determinato-per-supplenze-di-ogni-ordine-e-grado-turno-n-1-del-31-08-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2025/08/30/nomine-supplenti-individuazione-dei-docenti-destinatari-per-lanno-scolastico-2025-2026-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-tutti-gli-ordini-di-scuola/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2025/09/05/nomine-docenti-a-t-d-individuazione-per-scorrimento-delle-graduatorie-provinciali-supplenze-dei-docenti-destinatari-per-lanno-scolastico-2025-2026-di-una-proposta-di-stipula-di-contratt/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2025/09/15/nomine-docenti-a-t-d-individuazione-per-scorrimento-delle-graduatorie-provinciali-supplenze-dei-docenti-destinatari-per-lanno-scolastico-2025-2026-di-una-proposta-di-stipula-di-contrat/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2025/09/22/nomine-docenti-a-t-d-individuazione-per-scorrimento-delle-graduatorie-provinciali-supplenze-dei-docenti-destinatari-per-lanno-scolastico-2025-2026-di-una-proposta-di-stipula-di-contrat-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2025/09/29/nomine-docenti-a-t-d-individuazione-per-scorrimento-delle-graduatorie-provinciali-supplenze-dei-docenti-destinatari-per-lanno-scolastico-2025-2026-di-una-proposta-di-stipula-di-contrat-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2025/10/06/nomine-docenti-a-t-d-individuazione-per-scorrimento-delle-graduatorie-provinciali-supplenze-dei-docenti-destinatari-per-lanno-scolastico-2025-2026-di-una-proposta-di-stipula-di-contrat-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2025/10/10/nomine-docenti-a-t-d-individuazione-per-scorrimento-delle-graduatorie-provinciali-supplenze-dei-docenti-destinatari-per-lanno-scolastico-2025-2026-di-una-proposta-di-stipula-di-contrat-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/page/2/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/page/3/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -267,11 +397,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/14/personale-ata-assunzioni-a-tempo-indeterminato-dalle-graduatorie-permanenti-provinciali-costituite-ai-sensi-dellart-554-del-decreto-legislativo-n-297-94-per-la-provincia-di-vicenza-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -283,11 +408,6 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/06/personale-ata-graduatorie-provinciali-permanenti-definitive-relative-ai-profili-professionali-delle-ex-aree-a-e-b-anno-scolastico-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/07/07/avviso-di-pubblicazione-delle-graduatorie-provinciali-provvisorie-a-s-2026-2027-concorsi-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti-p/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -328,126 +448,6 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2024/09/09/personale-ata-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2024-25/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2024/08/09/pubblicazione-graduatorie-provvisorie-di-circolo-e-di-istituto-di-iii-fascia-del-personale-ata-valide-per-il-triennio-scolastico-2024-2025-2025-2026-e-2026-2027-ai-sensi-e-per-gli-effetti-del-d-m-n/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2024/05/31/procedure-di-aggiornamento-delle-graduatorie-di-circolo-e-di-istituto-di-terza-fascia-del-personale-ata-triennio-scolastico-2024-27-d-m-89-del-21-maggio-2024/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2022/08/30/personale-a-t-a-restituzione-posti-disponibili-conferimento-delle-supplenze-da-graduatoria-distituto-a-s-2022-23/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2021/08/31/personale-ata-restituzione-posti-disponibili-e-ore-residue-per-conferimento-supplenze-da-graduatorie-distituto-a-s-2021-22/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2021/08/04/graduatoria-di-circolo-e-di-istituto-di-iii-fascia-per-il-personale-ata-triennio-2021-2024-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/ata-graduatorie-distituto/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/14/elenco-disponibilita-per-le-nomine-da-conferire-al-personale-ata-beneficiario-l-68-1999/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/14/posti-disponibili-per-le-nomine-in-ruolo-del-personale-ata-per-la-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2025/09/05/personale-ata-restituzione-posti-disponibili-per-esaurimento-graduatoria-provinciale-permanente-conferimento-supplenze-da-graduatoria-distituto-a-s-2025-26/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/nomine/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/ata-posti-disponibili-per-nomine/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/09/01/a-parziale-rettifica-integrazione-esiti-avviso-pubblico-prot-n-11973-del-25-08-2026-conferimento-di-incarico-di-funzionario-delle-elevate-qualificazioni-fueq-ex-dsga-fino-al-31-8-2027-pr/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/ata-nomine-a-tempo-determinato/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/ata-nomine-a-tempo-determinato/page/3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/ata-nomine-a-tempo-determinato/page/7/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/tag/nomine-docenti-a-t-d/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/tag/nomine-docenti-a-t-d/page/3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/tag/nomine-docenti-a-t-d/page/11/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/gps/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/gps/page/3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/gps/page/73/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/28/pubblicazione-integrazione-assunzioni-a-tempo-indeterminato-a-s-2026-2027-per-scorrimento-graduatoria-profilo-collaboratore-scolastico/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/08/03/pubblicazione-dei-tabulati-del-sidi-che-riportano-le-disponibilita-per-le-nomine-da-conferire-al-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-vicenza-beneficiari-della-legge-68-1999/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/07/30/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esito-assegnazione-di-sede/",
    "stato": 200,
    "tipo": "text/html"
   }

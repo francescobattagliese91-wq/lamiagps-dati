@@ -1,7 +1,32 @@
 {
  "provincia": "Venezia",
- "verificato": "2026-12-10T09:25:50.972Z",
+ "verificato": "2026-12-10T10:30:29.289Z",
  "bollettini": [],
- "graduatorie": [],
+ "graduatorie": [
+  {
+   "url": "https://venezia.istruzioneveneto.gov.it/20260508_33879/?download=33892",
+   "righe": 0
+  },
+  {
+   "url": "https://venezia.istruzioneveneto.gov.it/20260416_33840/?download=33845",
+   "righe": 0
+  },
+  {
+   "url": "https://venezia.istruzioneveneto.gov.it/20250710_32126/?download=32128",
+   "righe": 0
+  },
+  {
+   "url": "https://venezia.istruzioneveneto.gov.it/20260508_33879/?download=33895",
+   "righe": 0
+  },
+  {
+   "url": "https://venezia.istruzioneveneto.gov.it/20260416_33840/?download=33847",
+   "righe": 0
+  },
+  {
+   "url": "https://venezia.istruzioneveneto.gov.it/20250710_32126/?download=32127",
+   "righe": 0
+  }
+ ],
  "classiGraduatoria": 0
 }

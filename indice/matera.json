@@ -1,7 +1,27 @@
 {
  "provincia": "Matera",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/9%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "9°-Bollettino-nomine-a-tempo-determinato",
+   "pagina": "https://www.istruzionematera.it/decreto-9-bollettino-nomine-a-t-d-2026-27/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/09/2%C2%B0-Bollettino-nomine-a-t.d..pdf",
+   "numero": 2,
+   "tipo": "bollettino",
+   "titolo": "2°-Bollettino-nomine-a-t.d.",
+   "pagina": "https://www.istruzionematera.it/decreto-2-bollettino-nomine-a-t-d-2026/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/09/1%C2%B0-Bollettino-nomine-a-t.d.-a.s.-26_27.pdf",
    "tipo": "bollettino",
@@ -243,7 +263,8 @@
    "pagina": "https://www.istruzionematera.it/decreto-xvi-bollettino-nomine-a-t-d-personale-docente-a-s-2025-26/",
    "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2025/10/VI-Bollettino-nomine-a-td.pdf",
@@ -252,7 +273,8 @@
    "pagina": "https://www.istruzionematera.it/vi-bollettino-nomine-a-t-d/",
    "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/06/Avviso-prot_15215.-del-11-06-2026_GPS.pdf",

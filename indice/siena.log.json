@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://www.uspsi.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -102,7 +112,77 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/27-11-26-iis-roncalli-interpello-nazionale-supplenza-cdc-as2b-lingue-e-culture-straniere/",
+   "url": "https://www.uspsi.it/03-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/03-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/26-10-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/25-08-26-assegnazioni-provvisorie-e-utilizzazioni-personale-ata-a-s-2026-27-pubblicazione-graduatorie-interprovinciali-definitive-con-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/assegnazioni-provvisorie-e-utilizzazioni-personale-ata-a-s-2026-27-pubblicazione-graduatorie-provinciali-definitive-con-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/page/3/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/02-11-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xvi-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/30-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xv-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/28-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xiv-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/23-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xii-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/20-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xi-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/16-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-x-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/page/2/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/page/3/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -122,17 +202,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/03-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspsi.it/26-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/28-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xiv-turno-di-nomina-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -147,7 +217,147 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/25-11-26-ic-papini-interpello-nazionale-preventivo-per-supplenze-fino-a-10-giorni-con-disponibilita-immediata-primaria-e-infanzia-posto-comune-sostegno-a-s-2026-2027/",
+   "url": "https://www.uspsi.it/27-11-26-iis-roncalli-interpello-nazionale-supplenza-cdc-as2b-lingue-e-culture-straniere/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/17-08-26-avviso-apertura-turno-convocazione-virtuale-scelta-sedi-graduatorie-per-soli-titoli-per-i-profili-professionali-del-personale-ata-dellex-area-a-e-b-a-s-2026-27-e-sedi-disponibili/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/search/graduatorie+provinciali+2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/06-08-26-decreto-di-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/27-07-26-decreto-di-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/indizione-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-a-s-2025-26-graduatorie-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/20-02-26-graduatorie-provinciali-e-di-istituto-per-le-supplenze-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/17-04-2025-procedura-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellex-area-a-e-b-del-personale-a-t-a-indizione-dei-concorsi-nellanno-scolastico-2024-202/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/20-08-26-gps-provincia-di-siena-2026-28-iii-pubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/31-07-26-gps-provincia-di-siena-2026-28-ii-pubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/30-07-26-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-personale-ata-ripubblicazione-graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/17-07-26-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-personale-ata-graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/pubblicazione-gps-2026-28-di-ogni-ordine-e-grado-della-provincia-di-siena-di-cui-allo-m-n-27-del-14-febbraio-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/02-07-26-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-personale-ata-graduatorie-provvisorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/22-06-26-scelta-delle-sedi-allegato-g-per-i-concorsi-dellanno-scolastico-2025-2026-in-relazione-alle-graduatorie-ata-24-mesi-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/19-01-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-88-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/11-06-26-gps-avviso-apertura-funzioni-scioglimento-riserva/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/30-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/21-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/14-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/search/bollettino+nomine+2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/13-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-ix-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/25-09-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-vi-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/22-09-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-v-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/18-09-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-iv-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/15-09-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-iii-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/09-09-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-ii-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/12-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxix-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/08-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxviii-turno/",
    "stato": 200,
    "tipo": "text/html"
   }

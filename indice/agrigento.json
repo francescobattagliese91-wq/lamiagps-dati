@@ -1,13 +1,603 @@
 {
  "provincia": "Agrigento",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://ag.usr.sicilia.it/download/2258/20838/20844/bollettino-terzo-turno-nomine-gps-a_s_2026_2027-1.pdf",
+   "numero": 44,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1844/17168/17171/bollettino-nomine-gps-nono-turno-a-s-2025_2026_.pdf",
+   "numero": 71,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1735/16370/16373/esiti-bollettino-sesto-turno-nomine-gps-a-s-2025-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1691/16079-1/16083/esiti-bollettino-quinto-turno-nomine-gps-a_s_2025_2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1658/15875/15878/bollettino-nomine-gps-ii-turno-a-s-2025_2026-2.pdf",
+   "numero": 78,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1565/15304/15307/bollettino_terzo-turno-nomine-gps-a_s_2025_2026.pdf",
+   "numero": 7,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1483/14747/14780/bollettino-nomine-gps-ii-turno-a-s-2025_2026.pdf",
+   "numero": 80,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20305/gps-1-fascia-infanzia-comune_sostegno-biennio-2026_28-2.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20307/gps-1-fascia-personale-educativo-biennio-2026_28-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Personale Educativo Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20309/gps-1-fascia-primaria-comune_sostegno_motoria-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Primaria Comune_Sostegno_Motoria Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20306/gps-2-fascia-infanzia-comune_sostegno-biennio-2026_28-2.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20308/gps-2-fascia-personale-educativo-biennio-2026_28-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Personale Educativo Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20310/gps-2-fascia-primaria-comune_sostegno_motoria_-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Primaria Comune_Sostegno_Motoria_ Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20312/gps-graduatorie-incrociate-1-fascia-secondaria-di-i-grado-2026_2028.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GPS Graduatorie Incrociate 1 Fascia Secondaria di I Grado 2026_2028",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20311/graduatorie-incrociate-1-fascia-secondaria-di-ii-grado-biennio-2026_28-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 1 Fascia Secondaria di II Grado Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20313/graduatorie-incrociate-2-fascia-secondaria-di-i-grado-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di I Grado",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20314/graduatorie-incrociate-2-fascia-secondaria-di-ii-grado-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di II Grado",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2206/20473/20475/primo-bollettino-rettificato-incarichi-gps.pdf",
+   "tipo": "rettifica",
+   "titolo": "PRIMO BOLLETTINO RETTIFICATO INCARICHI GPS",
+   "pagina": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-i-fascia-adee-sostegno-nella-scuola-primaria-correlate-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-i-fascia-adee-sostegno-nella-scuola-primaria-correlate-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19804/graduatorie-incrociate-2-fascia-secondaria-di-ii-grado.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di II Grado",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19802/graduatorie-incrociate-2-fascia-secondaria-di-i-grado.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di I Grado",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19800/graduatorie-incrociate-1-fascia-secondaria-di-ii-grado-biennio-2026_28.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 1 Fascia Secondaria di II Grado Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19801/gps-graduatorie-incrociate-1-secondaria-di-i-grado.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GPS Graduatorie Incrociate 1 Secondaria di I Grado",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19796/gps-2-fascia-primaria-comune_sostegno-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Primaria Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19798/gps-2-fascia-personale-educativo-biennio-2026_28.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Personale Educativo Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19795/gps-2-fascia-infanzia-comune_sostegno-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19799/gps-1-fascia-primaria-comune_sostegno-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Primaria Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19797/gps-1-fascia-personale-educativo-biennio-2026_28.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Personale Educativo Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2129/19788/19811/gps-1-fascia-infanzia-comune_sostegno-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-per-la-provincia-di-agrigento-valevoli-per-il-biennio-2026-2028-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-per-la-provincia-di-agrigento-valevoli-per-il-biennio-2026-2028-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-per-la-provincia-di-agrigento-valevoli-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-per-la-provincia-di-agrigento-valevoli-per-il-biennio-2026-2028/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-agrigento-valide-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-agrigento-valide-per-il-biennio-2026-2028/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ordinanza-ministeriale-n-27-del-16-febbraio-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-leg/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/ordinanza-ministeriale-n-27-del-16-febbraio-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-leg/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2025-2026/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2025-2026/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1380/14093/14099/graduatorie-gps-pdf.zip",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIE GPS-pdf",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2025-2026/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-in-autotutela-pubblicazione-delle-graduatorie-permanenti-definitive-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-in-autotutela-pubblicazione-delle-graduatorie-permanenti-definitive-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-permanenti-definitive-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dell/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-permanenti-definitive-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dell/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13475/graduatoria_provinciale_ss-2.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13472/graduatoria_provinciale_ss-1.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13470/graduatoria_provinciale_pp.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PP",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13473/graduatoria_provinciale_mm-2.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13471/graduatoria_provinciale_mm-1.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13465/graduatoria_provinciale_ee-2.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13468/graduatoria_provinciale_ee-1.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13466/graduatoria_provinciale_aa-2.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13467/graduatoria_provinciale_aa-1.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13469/graduatoria_incrociata_ssss_fsc2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13464/graduatoria_incrociata_ssss_fsc1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13463/graduatoria_incrociata_mmmm_fsc2-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13462/graduatoria_incrociata_mmmm_fsc1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13461/graduatoria_edu_mot_eeem_fsc2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1285/13458/13460/graduatoria_edu_mot_eeem_fsc1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-di-ii-fascia-e-dalle-correlate-graduatorie-di-istituto-per-il-biennio-2026-2028-classi-di-concorso-eeem-am48-e-as48/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-di-ii-fascia-e-dalle-correlate-graduatorie-di-istituto-per-il-biennio-2026-2028-classi-di-concorso-eeem-am48-e-as48/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-nella-scuola-di-istruzione-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-nella-scuola-di-istruzione-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-eeem-scienze-motorie-e-sportive-nella-scuola-primaria-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-eeem-scienze-motorie-e-sportive-nella-scuola-primaria-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/avviso-gps-provincia-di-agrigento-biennio-2026-2028-consultazione-tramite-visualizzazione-web/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/avviso-gps-provincia-di-agrigento-biennio-2026-2028-consultazione-tramite-visualizzazione-web/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/pubblicazione-dellordinanza-ministeriale-n-88-del-16-maggio-2024-apertura-funzioni-presentazione-istanza-gps/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-dellordinanza-ministeriale-n-88-del-16-maggio-2024-apertura-funzioni-presentazione-istanza-gps/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://ag.usr.sicilia.it/download/2198/20421/20424/bollettino-incarichi-a-t-d-da-gps_a_s_2026_2027.pdf",
    "numero": 24,
    "tipo": "altro-gps",
    "titolo": "Bollettino Incarichi a t.d. da GPS_A_S_2026_2027",
    "pagina": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2428/22104/22108/bollettino-decimo-turno-nomine-gps-a_s_2026_2027.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -26,16 +616,6 @@
    "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2428/22104/22108/bollettino-decimo-turno-nomine-gps-a_s_2026_2027.pdf",
-   "numero": 8,
-   "tipo": "bollettino",
-   "titolo": "Bollettino Decimo Turno Nomine GPS A_S_2026_2027",
    "pagina": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
@@ -122,6 +702,42 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2088/19320/19322/avviso-prot_15215-del-11-06-2026_gps-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso prot_15215. del 11-06-2026_GPS",
+   "pagina": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-06-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/1939/new-category-41/18016/om-gps_27_2026_avviso-errata-corrige_i-0004318-23-02-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026_Avviso Errata Corrige_(I).0004318.23-02-2026",
+   "pagina": "https://ag.usr.sicilia.it/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2025-02-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/concorso-per-titoli-di-cui-allart-554-del-decreto-legislativo-n-297-1994-e-dello-m-23-02-2009-n-21-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-l/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/concorso-per-titoli-di-cui-allart-554-del-decreto-legislativo-n-297-1994-e-dello-m-23-02-2009-n-21-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-l/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2009-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

@@ -1,7 +1,319 @@
 {
  "provincia": "Verona",
- "verificato": "2026-12-10T09:25:50.975Z",
+ "verificato": "2026-12-10T10:30:33.809Z",
  "bollettini": [
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/Bollettino-n.-4.pdf",
+   "dubbie": 0,
+   "data": "05/09/2025",
+   "nomine": 192,
+   "gruppi": 44,
+   "gps": [
+    [
+     "A008",
+     "F2",
+     1,
+     58,
+     48.5
+    ],
+    [
+     "A011",
+     "F2",
+     5,
+     197,
+     52.5
+    ],
+    [
+     "A013",
+     "F2",
+     1,
+     119,
+     37.5
+    ],
+    [
+     "A018",
+     "F2",
+     4,
+     204,
+     49.5
+    ],
+    [
+     "A019",
+     "F1",
+     1,
+     71,
+     57
+    ],
+    [
+     "A027",
+     "F2",
+     1,
+     197,
+     25.5
+    ],
+    [
+     "A031",
+     "F2",
+     3,
+     266,
+     49.5
+    ],
+    [
+     "A037",
+     "F2",
+     1,
+     197,
+     44
+    ],
+    [
+     "A041",
+     "F2",
+     7,
+     201,
+     19
+    ],
+    [
+     "A044",
+     "F2",
+     1,
+     7,
+     26
+    ],
+    [
+     "A045",
+     "F2",
+     5,
+     80,
+     58
+    ],
+    [
+     "A046",
+     "F2",
+     12,
+     859,
+     17
+    ],
+    [
+     "A047",
+     "F2",
+     1,
+     268,
+     61
+    ],
+    [
+     "A050",
+     "F1",
+     2,
+     63,
+     31
+    ],
+    [
+     "A050",
+     "F2",
+     9,
+     185,
+     65
+    ],
+    [
+     "A051",
+     "F2",
+     2,
+     83,
+     35
+    ],
+    [
+     "A063",
+     "F2",
+     1,
+     1,
+     39.5
+    ],
+    [
+     "AAAA",
+     "F1",
+     10,
+     1761,
+     12.5
+    ],
+    [
+     "ADMM",
+     "F2",
+     10,
+     2736,
+     41
+    ],
+    [
+     "ADSS",
+     "F1",
+     30,
+     567,
+     36
+    ],
+    [
+     "AJ55",
+     "F2",
+     1,
+     10,
+     81
+    ],
+    [
+     "AM12",
+     "F2",
+     2,
+     417,
+     50.5
+    ],
+    [
+     "AM2B",
+     "F2",
+     1,
+     213,
+     62.5
+    ],
+    [
+     "AS12",
+     "F2",
+     8,
+     320,
+     55.5
+    ],
+    [
+     "AS2A",
+     "F2",
+     1,
+     79,
+     33
+    ],
+    [
+     "AS2B",
+     "F2",
+     11,
+     309,
+     39.5
+    ],
+    [
+     "AS2C",
+     "F2",
+     5,
+     158,
+     37
+    ],
+    [
+     "AS2D",
+     "F2",
+     3,
+     184,
+     20
+    ],
+    [
+     "AS48",
+     "F2",
+     3,
+     159,
+     51.5
+    ],
+    [
+     "B003",
+     "F2",
+     1,
+     40,
+     60
+    ],
+    [
+     "B011",
+     "F1",
+     1,
+     8,
+     57.5
+    ],
+    [
+     "B015",
+     "F2",
+     3,
+     53,
+     34
+    ],
+    [
+     "B016",
+     "F2",
+     1,
+     71,
+     44.5
+    ],
+    [
+     "B017",
+     "F2",
+     2,
+     40,
+     44
+    ],
+    [
+     "B018",
+     "F2",
+     1,
+     18,
+     29
+    ],
+    [
+     "B019",
+     "F2",
+     2,
+     35,
+     52
+    ],
+    [
+     "B020",
+     "F2",
+     3,
+     21,
+     78.5
+    ],
+    [
+     "B021",
+     "F2",
+     2,
+     35,
+     36.5
+    ],
+    [
+     "B022",
+     "F2",
+     1,
+     9,
+     33.5
+    ],
+    [
+     "B023",
+     "F2",
+     1,
+     25,
+     41.5
+    ],
+    [
+     "BC02",
+     "F1",
+     1,
+     4,
+     48
+    ],
+    [
+     "EEEM",
+     "F2I",
+     13,
+     361,
+     33.5
+    ],
+    [
+     "PPPP",
+     "F2",
+     14,
+     422,
+     35
+    ]
+   ]
+  },
   {
    "numero": 11,
    "caricatoIl": null,
@@ -67,6 +379,71 @@
    ]
   }
  ],
- "graduatorie": [],
- "classiGraduatoria": 0
+ "graduatorie": [
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/I-grado-accantonamenti-Integrazione.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/I-grado-accantonamenti.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/II-grado-accantonamenti.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/RIPUBBLICAZIONE-GAE-INFANZIA-PRIVACY.zip",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIE_PROVINCIALI__27082026.zip",
+   "righe": 32967
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GPS-1.zip",
+   "righe": 32982
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/Graduatorie-provinciali-per-le-supplenze-GPS-Sostegno-1-fascia.zip",
+   "righe": 1668
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002011.26-05-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/I-GRADO_AM30.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/DisponibilitaResidue_AS2B.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/Restituzione-posti-classi-esaurite-20252026.zip",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/Restituzione-posti-classi-esaurite-2025_2026.zip",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0017486.08-09-2025.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0016567.28-08-2025.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0014474.22-07-2025.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0013833.11-07-2025.pdf",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 220
 }

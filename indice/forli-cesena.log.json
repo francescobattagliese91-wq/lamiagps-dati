@@ -1,8 +1,18 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://fc.istruzioneer.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -17,12 +27,52 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/2026/05/28/dispositivi-di-rettifiche-esclusioni-e-cancellazioni-su-richiesta-2026-2028/",
+   "url": "https://fc.istruzioneer.gov.it/2026/08/06/ata-graduatorie-provinciali-permanenti-definitive-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/2022/02/09/gps-dispositivi-di-rettifiche-ed-esclusioni/",
+   "url": "https://fc.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/07/17/ata-pubblicazione-graduatorie-provinciali-permanenti-provvisorie-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/08/08/ata-graduatorie-provinciali-permanenti-definitive-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/07/15/ata-pubblicazione-graduatorie-provinciali-permanenti-provvisorie-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/26/gps-provincia-di-forli-cesena-biennio-2026-2028-ripubblicazione-definitiva/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/27/interpello-supplenza-al-06-06-2026-c-d-c-a063-h-18-liceo-canova-forli/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/27/interpello-supplenza-al-05-06-2026-c-d-c-a066-h-18-ite-matteucci/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/24/interpello-supplenza-breve-infanzia-comune-i-c-1-giardino-dei-sogni/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -62,12 +112,342 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fc.istruzioneer.gov.it/2026/05/28/dispositivi-di-rettifiche-esclusioni-e-cancellazioni-su-richiesta-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2022/02/09/gps-dispositivi-di-rettifiche-ed-esclusioni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fc.istruzioneer.gov.it/2026/12/03/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-03-12-2026/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://fc.istruzioneer.gov.it/2026/12/03/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-03-12-2026/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/06/ata-graduatorie-provinciali-permanenti-definitive-2026-2027/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/06/ata-graduatorie-provinciali-permanenti-definitive-2026-2027/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/03/disponibilita-per-nomine-a-t-d-finalizzate-al-ruolo-1-fascia-gps-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/07/17/ata-pubblicazione-graduatorie-provinciali-permanenti-provvisorie-a-s-2026-2027/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/07/17/ata-pubblicazione-graduatorie-provinciali-permanenti-provvisorie-a-s-2026-2027/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/07/16/disponibilita-per-operazioni-di-nomina-in-ruolo-per-lanno-scolastico-2026-27-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/02/23/interpello-supplenza-breve-infanzia-comune-h-25-i-c-forlimpopoli/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/08/08/ata-graduatorie-provinciali-permanenti-definitive-2025-2026/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/08/08/ata-graduatorie-provinciali-permanenti-definitive-2025-2026/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/07/15/ata-pubblicazione-graduatorie-provinciali-permanenti-provvisorie-a-s-2025-2026/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/07/15/ata-pubblicazione-graduatorie-provinciali-permanenti-provvisorie-a-s-2025-2026/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/26/gps-provincia-di-forli-cesena-biennio-2026-2028-ripubblicazione-definitiva/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/08/26/gps-provincia-di-forli-cesena-biennio-2026-2028-ripubblicazione-definitiva/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/27/interpello-supplenza-al-06-06-2026-c-d-c-a063-h-18-liceo-canova-forli/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/27/interpello-supplenza-al-06-06-2026-c-d-c-a063-h-18-liceo-canova-forli/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/28/interpello-supplenza-n-3-primaria-comune-h-24-i-c-forlimpopoli/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/27/interpello-supplenza-al-05-06-2026-c-d-c-a066-h-18-ite-matteucci/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/27/interpello-supplenza-al-05-06-2026-c-d-c-a066-h-18-ite-matteucci/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/27/interpello-supplenza-c-d-c-as2c-h-18-i-s-l-da-vinci/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/24/interpello-supplenza-breve-infanzia-comune-i-c-1-giardino-dei-sogni/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/04/24/interpello-supplenza-breve-infanzia-comune-i-c-1-giardino-dei-sogni/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/11/30/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-30-11-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/10/26/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-26-10-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/10/15/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-15-10-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/12/18/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-18-12-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/12/12/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-12-12-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/11/27/gps-esaurite-graduatorie-distituto-a-s-2025-26-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/graduatorie-distituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/11/19/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-19-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/nomine-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/11/14/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-14-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/conferimenti-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/11/11/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-11-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/11/07/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-07-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/11/04/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-04-11-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/10/17/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-17-10-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/supplenze-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/10/14/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-14-10-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/08/30/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-30-08-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2024/12/18/supplenze-personale-docente-ed-educativo-a-s-2024-2025-18-turno-18-12-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2024/12/16/supplenze-personale-docente-ed-educativo-a-s-2024-2025-17-turno-16-12-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2024/12/06/supplenze-personale-docente-ed-educativo-a-s-2024-2025-16-turno-04-12-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2024/12/04/supplenze-personale-docente-ed-educativo-a-s-2024-2025-15-turno-04-12-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2024/11/27/supplenze-personale-docente-ed-educativo-a-s-2024-2025-14-turno-27-11-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/10/31/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-31-10-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/10/27/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-27-10-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/10/08/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-08-10-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/10/01/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-01-10-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/conferimento-contratti-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2025/09/25/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-25-09-25/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2024/10/07/supplenze-personale-docente-ed-educativo-a-s-2024-2025-5-turno-07-10-2024/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2023/11/16/supplenze-personale-docente-ed-educativo-a-s-2023-2024-18-turno-16-11-2023/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/supplenz/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2023/11/14/supplenze-personale-docente-ed-educativo-a-s-2023-2024-17-turno-14-11-2023/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2023/11/08/supplenze-personale-docente-ed-educativo-a-s-2023-2024-15-turno-8-11-2023/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/10/22/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-22-10-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

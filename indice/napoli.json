@@ -1,7 +1,65 @@
 {
  "provincia": "Napoli",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/3%C2%B0Bollettino_TotaleNomine_Ogni_Ordine_e_Grado_Na.pdf",
+   "numero": 3,
+   "tipo": "bollettino",
+   "titolo": "3°Bollettino_TotaleNomine_Ogni_Ordine_e_Grado_Na [893 KB]",
+   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-terzo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/09/2%C2%B0Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA-1.pdf",
+   "numero": 2,
+   "tipo": "bollettino",
+   "titolo": "2°Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA [1 MB]",
+   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-secondo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/08/1%C2%B0Bollettino_TotaleNomine_supplenze_202627_Ogni_ordine_e_grado_Na.pdf",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "1°Bollettino_TotaleNomine_supplenze_202627_Ogni_ordine_e_grado_Na [12 MB]",
+   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-primo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine_Continuita_sostegno_26_27_Na.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_Continuita_sostegno_26_27_Na [7 MB]",
+   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-continuita-didattica-su-posto-di-sostegno-adaa_adee_admm_adss-a-s-2026-2027/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/RETTIFICHE-GPS_III_BOLLETTINO.pdf",
+   "tipo": "rettifica",
+   "titolo": "RETTIFICHE GPS_III_BOLLETTINO [216 KB]",
+   "pagina": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-iii-bollettino/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/IV-RETTIFICHE-GPS_II_BOLLETTINO.pdf",
+   "tipo": "rettifica",
+   "titolo": "IV RETTIFICHE GPS_II_BOLLETTINO [211 KB]",
+   "pagina": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-nomine-a-tempo-determinato-a-s-2026-2027-ulteriori-rettifiche-ii-bollettino-2/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/09/DECRETO-1-RETTIFICHE-GPS_1-Pubblicazione.pdf",
    "tipo": "rettifica",
@@ -32,10 +90,11 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/Rettifica-nomina-GPS-MM.pdf",
-   "tipo": "rettifica",
-   "titolo": "Rettifica nomina GPS MM [247 KB]",
-   "pagina": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifica-ai-bollettini-di-nomina-2/",
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/4%C2%B0Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA.pdf",
+   "numero": 4,
+   "tipo": "bollettino",
+   "titolo": "4°Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA [1 MB]",
+   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-quarto-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
    "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -50,11 +109,10 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/4%C2%B0Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA.pdf",
-   "numero": 4,
-   "tipo": "bollettino",
-   "titolo": "4°Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA [1 MB]",
-   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-quarto-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/Rettifica-nomina-GPS-MM.pdf",
+   "tipo": "rettifica",
+   "titolo": "Rettifica nomina GPS MM [247 KB]",
+   "pagina": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifica-ai-bollettini-di-nomina-2/",
    "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -84,7 +142,8 @@
    "pagina": "https://www.uat-napoli.it/scuola-secondaria-di-primo-grado-nomine-a-tempo-determinato-a-s-2026-2027-rettifiche-bollettini/",
    "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
    "data": "2026-10-01",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   }
  ]
 }

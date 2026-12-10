@@ -1,7 +1,25 @@
 {
  "provincia": "Chieti",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2025/07/CHIETI-GPS-2025.zip",
+   "tipo": "altro-gps",
+   "titolo": "CHIETI GPS 2025 [3 MB]",
+   "pagina": "https://www.istruzionechietipescara.it/2025/07/16/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-della-scuola-primaria-della-scuola-dellinfanzia-della-scuola-secondaria-di-primo-e-di-secondo-grado-e-del-personale-educ-13/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2025/07/PESCARA-GPS-2025.zip",
+   "tipo": "altro-gps",
+   "titolo": "PESCARA GPS 2025 [2 MB]",
+   "pagina": "https://www.istruzionechietipescara.it/2025/07/16/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-della-scuola-primaria-della-scuola-dellinfanzia-della-scuola-secondaria-di-primo-e-di-secondo-grado-e-del-personale-educ-13/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/CHIETI-BOLLETTINO-TOTALE-NOMINE-2026-27-Rettificato.pdf",
    "sottotipo": "conferme-sostegno",
@@ -23,26 +41,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/GPS-2026-CHIETI.zip",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "GPS 2026 CHIETI [10 MB]",
-   "pagina": "https://www.istruzionechietipescara.it/2026/08/26/pubblicazione-gps-definitive-della-province-di-chieti-e-di-pescara-valevoli-per-il-biennio-2026-2027-2027-2028-posti-comuni-e-di-sostegno/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/GPS-2026-PESCARA.zip",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "GPS 2026 PESCARA [10 MB]",
-   "pagina": "https://www.istruzionechietipescara.it/2026/08/26/pubblicazione-gps-definitive-della-province-di-chieti-e-di-pescara-valevoli-per-il-biennio-2026-2027-2027-2028-posti-comuni-e-di-sostegno/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/07/Elenco-Scuole-Polo-GPS-CHIETI.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
@@ -58,6 +56,26 @@
    "tipo": "altro-gps",
    "titolo": "Elenco scuole Polo GPS - PESCARA [232 KB]",
    "pagina": "https://www.istruzionechietipescara.it/2026/07/17/pubblicazione-gps-provvisorie-della-provincia-di-pescara-valevoli-per-il-biennio-2026-2027-2027-2028-posti-comuni-e-di-sostegno/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/GPS-2026-CHIETI.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2026 CHIETI [10 MB]",
+   "pagina": "https://www.istruzionechietipescara.it/2026/08/26/pubblicazione-gps-definitive-della-province-di-chieti-e-di-pescara-valevoli-per-il-biennio-2026-2027-2027-2028-posti-comuni-e-di-sostegno/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/GPS-2026-PESCARA.zip",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2026 PESCARA [10 MB]",
+   "pagina": "https://www.istruzionechietipescara.it/2026/08/26/pubblicazione-gps-definitive-della-province-di-chieti-e-di-pescara-valevoli-per-il-biennio-2026-2027-2027-2028-posti-comuni-e-di-sostegno/",
    "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -119,6 +137,51 @@
    "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
    "data": "2026-07-17",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/04/Dispositivo-di-pubblicazione-graduatorie-provvisorie-prot.-AOOUSPCH-PE.0012819-del-24-04-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo di pubblicazione graduatorie provvisorie prot. AOOUSPCH-PE.0012819 del 24-04-2026 [202 KB]",
+   "pagina": "https://www.istruzionechietipescara.it/2026/04/24/graduatorie-provinciali-ad-esaurimento-provvisorie-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-3/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": "2026-04-24",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026_Avviso Errata Corrige_ A00DGPER 0004318 del 23-02-2026 [332 KB]",
+   "pagina": "https://www.istruzionechietipescara.it/2026/02/23/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2025/07/Dispositivo-pubblicazione-GPS-m_pi.AOOUSPCH-PE.REGISTRO-UFFICIALEU.0018252.16-07-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo pubblicazione GPS m_pi.AOOUSPCH-PE.REGISTRO UFFICIALE(U).0018252.16-07-2025 [262 KB]",
+   "pagina": "https://www.istruzionechietipescara.it/2025/07/16/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-della-scuola-primaria-della-scuola-dellinfanzia-della-scuola-secondaria-di-primo-e-di-secondo-grado-e-del-personale-educ-13/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": "2025-07-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2024/07/Dispositivo-di-pubblicazione-graduatorie-definitive-prot.-AOOUSPCH-PE-0017054-del-18-07-2024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo di pubblicazione graduatorie definitive prot. AOOUSPCH-PE 0017054 del 18-07-2024 [205 KB]",
+   "pagina": "https://www.istruzionechietipescara.it/2024/07/18/graduatorie-provinciali-ad-esaurimento-definitive-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-2/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": "2024-07-18",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2024/06/Dispositivo-di-pubblicazione-graduatorie-provvisorie-prot.-AOOUSPCH-PE.0012893-del-10-06-2024-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo di pubblicazione graduatorie provvisorie prot. AOOUSPCH-PE.0012893 del 10-06-2024 [203 KB]",
+   "pagina": "https://www.istruzionechietipescara.it/2024/06/10/graduatorie-provinciali-ad-esaurimento-provvisorie-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-2/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": "2024-06-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

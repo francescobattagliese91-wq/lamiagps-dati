@@ -1,7 +1,230 @@
 {
  "provincia": "Terni",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/GPS-Infanzia-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS &#8211; Infanzia (ZIP, 83 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/gps-2026-2027-pubblicazione-graduatorie-2/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/GPS-Primaria-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS &#8211; Primaria (ZIP, 107 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/gps-2026-2027-pubblicazione-graduatorie-2/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/GPS-I-Grado.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS -I Grado (ZIP, 264 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/gps-2026-2027-pubblicazione-graduatorie-2/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/GPS-II-Grado.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS &#8211; II Grado (ZIP, 780 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/gps-2026-2027-pubblicazione-graduatorie-2/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/GPS-Incrociate-I-e-II-Grado.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS- Incrociate I e II Grado (ZIP, 291 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/gps-2026-2027-pubblicazione-graduatorie-2/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/CS_P1_TR_Graduatoria-candidati-priva-dei-dati-sensibili.pdf",
+   "tipo": "altro-gps",
+   "titolo": "CS_P1_TR_Graduatoria candidati priva dei dati sensibili (PDF, 265 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/graduatorie-provinciali-definitive-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AA_P1_TR_Graduatoria-candidati-priva-dei-dati-sensibili.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AA_P1_TR_Graduatoria candidati priva dei dati sensibili (PDF, 222 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/graduatorie-provinciali-definitive-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AA_P2_TR_Graduatoria-candidati-priva-dei-dati-sensibili.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AA_P2_TR_Graduatoria candidati priva dei dati sensibili (PDF, 204 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/graduatorie-provinciali-definitive-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AT_P1_TR_Graduatoria-candidati-priva-dei-dati-sensibili.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT_P1_TR_Graduatoria candidati priva dei dati sensibili (PDF, 190 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/graduatorie-provinciali-definitive-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AT_P2_TR_Graduatoria-candidati-priva-dei-dati-sensibili.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT_P2_TR_Graduatoria candidati priva dei dati sensibili (PDF, 187 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/graduatorie-provinciali-definitive-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AA-P1-TR-Graduatoria-candidati-priva-dei-dati-sensibili-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AA-P1-TR-Graduatoria candidati priva dei dati sensibili (PDF, 24 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/graduatorie-provinciali-provvisorie-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AA-P2-TR-Graduatoria-candidati-priva-dei-dati-sensibili-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AA-P2-TR-Graduatoria candidati priva dei dati sensibili (PDF, 21 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/graduatorie-provinciali-provvisorie-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AT-P1-TR-Graduatoria-candidati-priva-dei-dati-sensibili-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT-P1-TR-Graduatoria candidati priva dei dati sensibili (PDF, 19 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/graduatorie-provinciali-provvisorie-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/AT-P2-TR-Graduatoria-candidati-priva-dei-dati-sensibili-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT-P2-TR-Graduatoria candidati priva dei dati sensibili (PDF, 19 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/graduatorie-provinciali-provvisorie-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/CS-P1-TR-Graduatoria-candidati-priva-dei-dati-sensibili-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "CS-P1-TR-Graduatoria candidati priva dei dati sensibili (PDF, 31 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/graduatorie-provinciali-provvisorie-posizioni-economiche-a-t-a/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/02/Procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto (PDF, 276 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/aggiornamento-gps-e-graduatorie-distituto/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/11/Bollettino_TotaleNomine06.11.25-2.xlsx",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine06.11.25 (XLSX, 11 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-10/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/10/Bollettino-totale-nomine-2.xlsx",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine (XLSX, 11 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-8/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/10/Bollettino-totale-nomine-1.xlsx",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine (XLSX, 20 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-7/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/10/Bollettino-totale-nomine.xlsx",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine (XLSX, 11 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-6/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/10/Bollettino_Nomine.xlsx",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Nomine (XLSX, 11 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-5/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/09/Bollettino_nomine-1.xlsx",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_nomine (XLSX, 12 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-4/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/09/Bollettino_nomine.xlsx",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_nomine (XLSX, 17 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-2/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/06/A045_Graduatoria-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "A045_Graduatoria (PDF, 380 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/rettifica-graduatoria-a045-umbria-ddg-2939-2025/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://istruzione.umbria.it/wp-content/uploads/2026/09/Bollettino-totale-nomine-2.xlsx",
    "numero": 9,
@@ -61,6 +284,61 @@
    "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
    "data": "2026-11-11",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/graduatorie-provinciali-20.07.2026-parte-1.zip",
+   "tipo": "graduatoria",
+   "titolo": "graduatorie provinciali 20.07.2026 parte 1 (ZIP, 1,9 MB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-perugia/gps-2026-2027-pubblicazione-graduatorie/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2026-07-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/graduatorie-provinciali-20.07.2026-parte-2.zip",
+   "tipo": "graduatoria",
+   "titolo": "graduatorie provinciali 20.07.2026 parte 2 (ZIP, 1,4 MB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-perugia/gps-2026-2027-pubblicazione-graduatorie/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2026-07-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/07/graduatorie-incrociate-20.07.2026.zip",
+   "tipo": "altro-gps",
+   "titolo": "graduatorie incrociate 20.07.2026 (ZIP, 1.008 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-perugia/gps-2026-2027-pubblicazione-graduatorie/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2026-07-20",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_prot.-n.-4318-del-23.02.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026_Avviso Errata Corrige_prot. n. 4318 del 23.02.2026 (PDF, 332 KB)",
+   "pagina": "https://istruzione.umbria.it/usr-umbria/aggiornamento-gps-e-graduatorie-distituto/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/10/D.D.-n.-885-del-30-10-2025.pdf",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine 30.10 (PDF, 343 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-9/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2025-10-30",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2025/09/Bollettino_nomine-19.09.2025.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_nomine 19.09.2025 (PDF, 24 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-terni/bollettino-nomine-a-t-d-personale-docente-a-s-2025-2026-3/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2025-09-19",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://ra.istruzioneer.gov.it/2026/09/15/gps-a-s-2026-27-esiti-del-terzo-turno-di-nomina/",
@@ -13,6 +13,16 @@
   },
   {
    "url": "https://ra.istruzioneer.gov.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -132,12 +142,27 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/2026/09/11/graduatoria-interpello-per-la-copertura-di-posti-posti-vacanti-e-o-disponibili-di-funz-di-e-q-ex-dsga-a-s-2026-27/",
+   "url": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/2026/08/14/graduatorie-definitive-assegnazioni-provvisorie-2026-27-personale-ata/",
+   "url": "https://ra.istruzioneer.gov.it/2026/07/16/graduatorie-provinciali-di-supplenza-2026-2028-pubblicazione-graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/category/gra-pro-supp/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/02/20/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-24-mesi-ata-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -157,17 +182,57 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/2026/07/16/graduatorie-provinciali-di-supplenza-2026-2028-pubblicazione-graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/category/gra-pro-supp/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://ra.istruzioneer.gov.it/2026/07/03/graduatorie-ata-d-m-75-01-ii-fascia-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/06/03/commissione-graduatorie-permanenti-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/02/23/gps-2026-2028-errata-corrige/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2025/08/08/graduatorie-definitive-24-mesi-ata-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2024/06/11/gps-2024-2026-avviso-proroga-termine-di-presentazione-delle-istanze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/tag/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/06/12/gps-avviso-apertura-funzioni-istanza-scioglimento-di-riserva/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/10/30/gps-a-s-2026-27-esiti-del-quattordicesimo-turno-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/09/09/gps-esiti-del-secondo-turno-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/09/11/graduatoria-interpello-per-la-copertura-di-posti-posti-vacanti-e-o-disponibili-di-funz-di-e-q-ex-dsga-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/08/14/graduatorie-definitive-assegnazioni-provvisorie-2026-27-personale-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -263,11 +328,6 @@
   },
   {
    "url": "https://ra.istruzioneer.gov.it/2026/10/06/gps-a-s-2026-27-esiti-del-settimo-turno-di-nomina/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/tag/gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -388,66 +448,6 @@
   },
   {
    "url": "https://ra.istruzioneer.gov.it/2026/03/24/gps-titolo-di-studio-conseguito-allestero-scioglimento-di-riserva/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/03/24/gps-titolo-di-studio-conseguito-allestero-scioglimento-di-riserva/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/03/24/gps-titolo-di-studio-conseguito-allestero-scioglimento-di-riserva/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/tag/gps-scioglimento-della-riserva/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/10/30/graduatorie-a-esaurimento-a-s-2026-27-cancellazione-candidati/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/10/30/graduatorie-a-esaurimento-a-s-2026-27-cancellazione-candidati/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/10/30/graduatorie-a-esaurimento-a-s-2026-27-cancellazione-candidati/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/10/30/graduatorie-a-esaurimento-a-s-2026-27-cancellazione-candidati/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/10/30/graduatorie-a-esaurimento-a-s-2026-27-cancellazione-candidati/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/10/30/gps-a-s-2026-27-esiti-del-quattordicesimo-turno-di-nomina/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/11/30/gps-a-s-2026-27-esiti-del-ventesimo-turno-di-nomina/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/11/30/gps-a-s-2026-27-esiti-del-ventesimo-turno-di-nomina/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/11/30/gps-a-s-2026-27-esiti-del-ventesimo-turno-di-nomina/?share=linkedin",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,7 +1,598 @@
 {
  "provincia": "Bari",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XXI_Firmato.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno XXI_Firmato",
+   "pagina": "https://www.uspbari.it/",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-Nomine-Turno-XVII_Firmato.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno XVII_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-Nomine-turno-XVI_Firmato.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine turno XVI",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-Nomine-turno-XV_Firmato.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine turno XV_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-nomine-turno-XIV_Firmato.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino nomine turno XIV",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-Nomine-Turno-XIII_Firmato.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno XIII_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-Nomine-turno-XII_Firmato.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine turno XII_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-Nomine-Turno-XI_Firmato.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno XI_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Bollettino-nomine-turno-X.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino nomine turno X",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/Bollettino-Nomine-Turno-VIII_Firmato.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno VIII_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/Bollettino-Nomine-turno-VI-2_Firmato.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine turno VI (2)_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Bollettino-Nomine-turno-III_Firmato.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine turno III_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Bollettino-Totale-Nomine-Turno-1_Firmato.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine Turno 1_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Bollettino-Totale-Nomine_Firmato.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine_Firmato",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/01/Bollettino-Nomine.pdf",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Bollettino-Nomine-3.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-turno-XXI_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XXI_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XXI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/AA_P1_BA_Graduatoria-definitiva.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AA_P1_BA_Graduatoria definitiva",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/AA_P2_BA_Graduatoria-definitiva.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AA_P2_BA_Graduatoria definitiva",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/AT_P1_BA_Graduatoria-definitiva.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT_P1_BA_Graduatoria definitiva",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/AT_P2_BA_Graduatoria-definitiva.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT_P2_BA_Graduatoria definitiva",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/CS_P1_BA_Graduatoria-definitiva.pdf",
+   "tipo": "altro-gps",
+   "titolo": "CS_P1_BA_Graduatoria definitiva",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/ALTRI-PROFILI_Graduatorie-definitive.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ALTRI PROFILI_Graduatorie definitive",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Bollettino-Nomine-2.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Bollettino-Nomine-1.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Bollettino-Nomine.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Bollettino-Nomine-6.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Bollettino-Nomine-5.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Bollettino-Nomine-4.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Bollettino-Nomine.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Bollettino-Nomine-4.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Bollettino-Nomine-3.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Bollettino-Nomine-2.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Bollettino-Nomine-Turno-VI.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Turno VI",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Bollettino-Nomine-1.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Bollettino-Nomine.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/09/III-TURNO-Bollettino_TotaleNomine-.pdf",
+   "tipo": "bollettino",
+   "titolo": "III TURNO Bollettino_TotaleNomine",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/09/I-TURNO-Bollettino_TotaleNomine_bis-da-pubblicare_Firmato.pdf",
+   "tipo": "bollettino",
+   "titolo": "I TURNO Bollettino_TotaleNomine_Firmato",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/08/Bollettino_TotaleNomine-continuit%C3%A0.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine continuità",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/08/Bollettino-Nomine-2_Firmato.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine _Firmato",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/08/Bollettino-Nomine-Bari-1_Firmato.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine Bari (1)_Firmato",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/08/Bollettino-Nomine-1_Firmato.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Nomine (1)_Firmato",
+   "pagina": "https://www.uspbari.it/usp/page/2?s=bollettino+nomine+2026",
+   "titoloPagina": "Ambito Territoriale per la provincia di Bari &#8211; Ufficio III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Disponibilit%C3%A0-turno-XVII_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XVII_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xvii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XVII",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Disponibilit%C3%A0-turno-XVI_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XVI",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xvi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell’A.T. di Bari per l’a. s. 2026/2027 – Turno XVI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Disponibilit%C3%A0-turno-XV_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XV_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XV",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Disponibilit%C3%A0-turno-XIV_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XIV",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xiv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell’A.T. di Bari per l’a. s. 2026/2027 – Turno XIV",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Disponibilit%C3%A0-turno-XIII_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XIII_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xiii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XIII",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Disponibilit%C3%A0-turno-XII_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XII_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XII",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Disponibilit%C3%A0-turno-XI_Firmato2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità turno XI_Firmato2",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/DISPONIBILITA-TUTTI-I-GRADI-5_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; TUTTI I GRADI (5)_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-x.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno X",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/PROSPETTO-POSTI-ORARIO-5_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PROSPETTO POSTI ORARIO (5)_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-x.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno X",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/DISPONIBILITA-TUTTI-I-GRADI-DI-ISTRUZIONE-TURNO-VIII_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; TUTTI I GRADI DI ISTRUZIONE TURNO VIII_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-viii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno VIII",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/DISPONIBILITA-TUTTI-I-GRADI-4_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; TUTTI I GRADI (4)_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-vi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno VI",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/DISPONIBILITA-TUTTI-I-GRADI_Firmato2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; TUTTI I GRADI_Firmato2",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/PROSPETTO-POSTI-ORARI_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PROSPETTO POSTI ORARI_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno III",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Disponibilit%C3%A0-tutti-i-gradi-di-istruzione-Turno-1_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità tutti i gradi di istruzione Turno 1_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-i.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno I",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Posti-Orario-di-ogni-ordine-e-grado-Turno-1_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti Orario di ogni ordine e grado Turno 1_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-i.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno I",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Contingente-Riservisti-caricati-nel-Turno-1_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Contingente Riservisti caricati nel Turno 1_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-i.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno I",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/DISPONIBILTA-TUTTI-I-GRADI-DI-ISTRUZIONE_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILTA&#8217; TUTTI I GRADI DI ISTRUZIONE_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-continuita-didattica-dei-docenti-a-tempo.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell’A.T. di Bari per l’a. s. 2026/2027 – Continuità didattica dei docenti a tempo determinato su posto di sostegno ex art 13 O.M. n. 27/2026.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Contingente-riserve_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Contingente riserve_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-continuita-didattica-dei-docenti-a-tempo.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell’A.T. di Bari per l’a. s. 2026/2027 – Continuità didattica dei docenti a tempo determinato su posto di sostegno ex art 13 O.M. n. 27/2026.",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/01/DISPONIBILITA%E2%80%99-TUTTI-I-GRADI-DI-ISTRUZIONE.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA’ TUTTI I GRADI DI ISTRUZIONE",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xviii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVIII",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%E2%80%99-TUTTI-I-GRADI-DI-ISTRUZIONE-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA’ TUTTI I GRADI DI ISTRUZIONE",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVII",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Bollettino-Nomine-Turno-II_Firmato-1.pdf",
    "numero": 9,
@@ -309,6 +900,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-38077-del-10-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 38077 del 10-12-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XXI",
+   "data": "2026-12-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-37882-del-09-12-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Nota AOOUSPBA n. 37882 del 09-12-2026",
@@ -334,6 +934,60 @@
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XVIII",
    "data": "2026-12-01",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Nota-AOOUSPBA-n.-36478-del-24-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 36478 del 24-11-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xvii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XVII",
+   "data": "2026-11-24",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0035988.18-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 35988 del 18/11/2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xvi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell’A.T. di Bari per l’a. s. 2026/2027 – Turno XVI",
+   "data": "2026-11-18",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Nota-AOOUSPBA-n.-35836-del-17-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 35836 del 17-11-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XV",
+   "data": "2026-11-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0035697.16-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 35697 del 16/11/2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xiv.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell’A.T. di Bari per l’a. s. 2026/2027 – Turno XIV",
+   "data": "2026-11-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Nota-AOOUSPBA-n.-35421-del-13-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 35421 del 13-11-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xiii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XIII",
+   "data": "2026-11-13",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Nota-AOOUSPBA-n.-35178-del-11-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 35178 del 11-11-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XII",
+   "data": "2026-11-11",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064966.11-11-2026.pdf",
@@ -370,6 +1024,15 @@
    "titoloPagina": "DDG PROT. N. 64980 DELL&#8217;11.11.2026 &#8211; D.D.G. n. 2939 del 09 ottobre 2025 &#8211; Concorso &#8211; CDC AM48 (ex A049) SCIENZE MOTORIE E SPORTIVE NELL&#8217;ISTRUZIONE SECONDARIA DI I GRADO &#8211; INTEGRAZIONE DELLA GRADUATORIA DI MERITO PER SURROGA &#8211; REGIONE PUGLIA.",
    "data": "2026-11-11",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Nota-AOOUSPBA-n.-34898-del-10-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 34898 del 10-11-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XI",
+   "data": "2026-11-10",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0064548.09-11-2026.pdf",
@@ -484,6 +1147,33 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/Nota-AOOUSPBA-n.-34466-del-05-11-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 34466 del 05-11-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-x.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno X",
+   "data": "2026-11-05",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/Nota-AOOUSPBA-n.-32580-del-22-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 32580 del 22-10-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-viii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno VIII",
+   "data": "2026-10-22",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/Nota-AOOUSPBA-n.-30863-del-07-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 30863 del 07-10-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-vi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno VI",
+   "data": "2026-10-07",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/10/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0030765.06-10-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOUSPBA.REGISTRO UFFICIALE(U).0030765.06-10-2026",
@@ -500,6 +1190,15 @@
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno IV",
    "data": "2026-09-24",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-28622-del-17-09-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 28622 del 17-09-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-iii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno III",
+   "data": "2026-09-17",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-27836-del-10-09-2026.pdf",
@@ -529,6 +1228,24 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Nota-AOOUSPBA-n.-25899-del-31-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 25899 del 31-08-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-i.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno I",
+   "data": "2026-08-31",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Nota-AOOUSPBA-n.-25571-del-26-08-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 25571 del 26-08-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-continuita-didattica-dei-docenti-a-tempo.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell’A.T. di Bari per l’a. s. 2026/2027 – Continuità didattica dei docenti a tempo determinato su posto di sostegno ex art 13 O.M. n. 27/2026.",
+   "data": "2026-08-26",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0021330.10-07-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Nota AOOUSPBA n. 21330 del 10/07/2026",
@@ -538,6 +1255,69 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/nota-AOOUSPBA.REGISTRO-UFFICIALE-n.18462-del-18-06-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "nota AOOUSPBA.REGISTRO UFFICIALE n.18462 del 18-06-2026",
+   "pagina": "https://www.uspbari.it/usp/procedura-selettiva-per-lattribuzione-delle-posizioni-economiche-finalizzate-alla-valorizzazione-professionale-del-personale-a-t-a-graduatorie-provinciali-definitive.html",
+   "titoloPagina": "Procedura selettiva per l’attribuzione delle posizioni economiche finalizzate alla valorizzazione professionale del personale A.T.A. – Graduatorie Provinciali Definitive.",
+   "data": "2026-06-18",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/05/m_pi.AOODRPU.REGISTRO-UFFICIALEE.0026926.30-04-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "PROT. AOODGPER nr. 11492 DEL 30.04.2026",
+   "pagina": "https://www.uspbari.it/usp/indizione-ai-sensi-dellarticolo-554-del-decreto-legislativo-n-2971994-e-dellordinanza-ministeriale-23-febbraio-2009-n-21-dei-concorsi-per-titoli-per-laggiornamento-e-2.html",
+   "titoloPagina": "INDIZIONE, AI SENSI DELL’ARTICOLO 554 DEL DECRETO LEGISLATIVO N. 297/1994 E DELL’ORDINANZA MINISTERIALE 23 FEBBRAIO 2009, N. 21, DEI CONCORSI PER TITOLI PER L’AGGIORNAMENTO E L’INTEGRAZIONE DELLE GRADUATORIE PER L’ACCESSO AI RUOLI PROVINCIALI DEI PROFILI PROFESSIONALI DELLE EX AREE A E B DEL PERSONA",
+   "data": "2026-04-30",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/02/R4-25-2-2026.zip",
+   "tipo": "graduatoria",
+   "titolo": "Allegati &#8220;A&#8221;",
+   "pagina": "https://www.uspbari.it/usp/ordinanza-ministeriale-n-27-del-16-febbraio-2026-recante-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter.html",
+   "titoloPagina": "Ordinanza Ministeriale n.27 del 16 febbraio 2026, recante “Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto di cui all’articolo 4, commi 6-bis e 6-ter, della legge 3 maggio 1999, n.124, e di conferimento delle relative supplenze per il personale docente ed educativo”",
+   "data": "2026-02-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/02/R5-25-2-2026.zip",
+   "tipo": "graduatoria",
+   "titolo": "Allegati &#8220;B-C-D&#8221;",
+   "pagina": "https://www.uspbari.it/usp/ordinanza-ministeriale-n-27-del-16-febbraio-2026-recante-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter.html",
+   "titoloPagina": "Ordinanza Ministeriale n.27 del 16 febbraio 2026, recante “Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto di cui all’articolo 4, commi 6-bis e 6-ter, della legge 3 maggio 1999, n.124, e di conferimento delle relative supplenze per il personale docente ed educativo”",
+   "data": "2026-02-25",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/02/R6-25-2-2026.zip",
+   "tipo": "graduatoria",
+   "titolo": "Nota AOOUSPBA n.5280 del 23/2/2026",
+   "pagina": "https://www.uspbari.it/usp/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio.html",
+   "titoloPagina": "Ordinanza ministeriale del 16 febbraio 2026, n.27, &#8220;Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto di cui all&#8217;articolo 4, commi 6- bis e 6-ter, della legge 3 maggio 1999, n.124, e di conferimento delle relative supplenze per il personale docente ed educa",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/02/R2-25-2-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Nota AOOUSPBA n.5155 del 23/2/2026",
+   "pagina": "https://www.uspbari.it/usp/ordinanza-ministeriale-n-27-del-16-febbraio-2026-recante-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter.html",
+   "titoloPagina": "Ordinanza Ministeriale n.27 del 16 febbraio 2026, recante “Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto di cui all’articolo 4, commi 6-bis e 6-ter, della legge 3 maggio 1999, n.124, e di conferimento delle relative supplenze per il personale docente ed educativo”",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/02/R3-25-2-2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Nota AOOGABMI n.27 del 16/2/2026",
+   "pagina": "https://www.uspbari.it/usp/ordinanza-ministeriale-n-27-del-16-febbraio-2026-recante-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter.html",
+   "titoloPagina": "Ordinanza Ministeriale n.27 del 16 febbraio 2026, recante “Procedure di aggiornamento e rinnovo delle graduatorie provinciali e di istituto di cui all’articolo 4, commi 6-bis e 6-ter, della legge 3 maggio 1999, n.124, e di conferimento delle relative supplenze per il personale docente ed educativo”",
+   "data": "2026-02-16",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/01/R4-12-1-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Nota della Regione Autonoma della Valle d&#8217;Aosta",
@@ -545,6 +1325,24 @@
    "titoloPagina": "Aggiornamento per la Regione Valle d’Aosta delle graduatorie ad esaurimento – anni scolastici 2026/2027 e 2027/2028",
    "data": "2026-01-12",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/01/Nota-AOOUSPBA-n.-24-del-02-01-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 24 del 02-01-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xviii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVIII",
+   "data": "2026-01-02",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Nota-AOOUSPBA-n.-35995-del-15-12-2025.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 35995 del 15-12-2025",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVII",
+   "data": "2025-12-15",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/04/D1-22-04-25.zip",
@@ -636,6 +1434,24 @@
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno II",
    "data": "2018-11-21",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/04/Nota-AOOUSPBA-prot.-n.-11770-del-21.04.2026.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Nota AOOUSPBA prot. n. 11770 del 21.04.2026",
+   "pagina": "https://www.uspbari.it/usp/avviso-di-pubblicazione-dei-bandi-di-concorso-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-a-t-a-ai-sensi-dell.html",
+   "titoloPagina": "Avviso di pubblicazione dei bandi di concorso per soli titoli per l’accesso ai ruoli provinciali, relativi ai profili professionali delle ex aree A e B del personale A.T.A., ai sensi dell’O.M. n. 21 del 23.02.2009 – Indizione dei concorsi nell’anno scolastico 2025/26. Graduatorie a.s. 2026/27 – nota",
+   "data": "2009-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/04/Allegati.zip",
+   "tipo": "graduatoria",
+   "titolo": "Allegati",
+   "pagina": "https://www.uspbari.it/usp/avviso-di-pubblicazione-dei-bandi-di-concorso-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-a-t-a-ai-sensi-dell.html",
+   "titoloPagina": "Avviso di pubblicazione dei bandi di concorso per soli titoli per l’accesso ai ruoli provinciali, relativi ai profili professionali delle ex aree A e B del personale A.T.A., ai sensi dell’O.M. n. 21 del 23.02.2009 – Indizione dei concorsi nell’anno scolastico 2025/26. Graduatorie a.s. 2026/27 – nota",
+   "data": "2009-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }

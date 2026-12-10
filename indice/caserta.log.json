@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://www.uat-caserta.it/2026/10/12/terzo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://www.uat-caserta.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -62,6 +72,121 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uat-caserta.it/category/personale-docente/graduatorie-provinciali-per-le-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/08/18/personale-ata-graduatorie-provvisorie-assegnazioni-prov-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/08/07/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-dellinfanzia-adaa-la-scuola-primaria-adee/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/07/03/avviso-aggiornamento-graduatorie-provinciali-per-le-supplenze-gps-per-il-biennio-2026-27-e-2027-28-visualizzazione-della-valutazione-dei-titoli/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/category/personale-ata/graduatorie-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/06/19/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/02/23/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/02/20/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2025/08/04/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-primaria-adee-e-secondaria-di-i-grado-admm-va/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2025/06/23/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2024/12/30/esclusione-dalle-graduatorie-provinciali-per-supplenza-della-provincia-di-caserta-valevoli-per-il-biennio-2024-2025-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/11/27/settimo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/11/18/sesto-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/11/09/quinto-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/10/21/quarto-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/09/21/secondo-bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/08/31/bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uat-caserta.it/personale-docente-ed-educativo/nomine-personale-docente-ed-educativo/?query-0-page=2",
    "stato": 200,
    "tipo": "text/html"
@@ -82,11 +207,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uat-caserta.it/2026/11/27/settimo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uat-caserta.it/2026/11/20/disponibilita-residue-e-non-assegnate-per-contratti-a-tempo-determinato-per-esaurimento-degli-aspiranti-nominabili-in-gae-e-gps-a-s-2026-27-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -97,17 +217,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uat-caserta.it/2026/11/18/sesto-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uat-caserta.it/2026/11/18/rettifica-degli-incarichi-a-tempo-determinato/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/11/09/quinto-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -123,11 +233,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/10/30/disponibilita-residue-e-non-assegnate-per-contratti-a-tempo-determinato-per-esaurimento-degli-aspiranti-nominabili-in-gae-e-gps-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/10/21/quarto-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -187,11 +292,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uat-caserta.it/2026/09/21/secondo-bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uat-caserta.it/2026/09/21/procedure-di-conferimento-degli-incarichi-a-tempo-determinato-da-gae-e-gps-per-la-s-2026-27-riscontro-omnia-a-reclami-diffide-istanze-di-accesso-agli-atti-e-richieste-di-chiarimento-perv/",
    "stato": 200,
    "tipo": "text/html"
@@ -223,11 +323,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/08/31/immissioni-in-ruolo-docenti-da-graduatorie-ad-esaurimento-a-s-2026-27-assegnazione-sede/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/08/31/bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -353,101 +448,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/04/10/pubblicazione-delle-graduatorie-ad-esaurimento-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2026-27-e-2027-28/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/01/12/modello-carta-intestata/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/01/08/decreto-ministeriale-n-247-del-10-dicembre-2025-aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-e/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2025/09/15/gae-e-gps-di-i-e-ii-fascia-del-personale-docente-ed-educativo-per-contratti-a-tempo-determinato-a-s-2025-26-esaurite/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2025/07/10/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-la-s-2025-26/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2025/06/16/d-m-n-12-del-28-gennaio-2025-procedure-di-scioglimento-delle-riserve-e-di-inserimento-dei-titoli-di-specializzazione-sul-sostegno-e-di-didattica-differenziata-degli-aspiranti-presenti-nell/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2025/02/24/d-m-n-12-del-28-01-2025-procedure-di-scioglimento-delle-riserve-e-di-inserimento-dei-titoli-di-specializzazione-sul-sostegno-e-di-didattica-differenziata-degli-aspiranti-presenti-nelle-graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2025/02/03/rettifica-decorrenza-inserimento-nelle-graduatorie-ad-esaurimento-per-la-classe-di-concorso-a046/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2025/01/22/rilevazione-dei-docenti-inseriti-nelle-graduatorie-ad-esaurimento-immessi-in-ruolo-nella-s-2023-24-e-confermati-in-ruolo-dalla-s-2024-25/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/09/19/personale-docente-ed-educativo-pubblicazione-graduatorie-distituto-di-prima-seconda-e-terza-fascia-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/09/04/rettifica-del-punteggio-nelle-graduatorie-ad-esaurimento-per-la-scuola-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/08/20/procedure-di-nomina-del-personale-docente-a-tempo-determinato-da-gae-e-gps-a-s-2024-25-ins-informatizzazione-nomine-supplenze-ritiro-dellistanza-ins-per-il-conferimento/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/08/06/rettifica-dellinserimento-nellelenco-gae-per-i-posti-di-sostegno-nella-scuola-dellinfanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/07/29/rettifica-del-punteggio-nelle-graduatorie-ad-esaurimento-per-la-scuola-dellinfanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/07/26/apertura-delle-funzioni-per-la-presentazione-delle-istanze-di-partecipazione-alle-procedure-di-attribuzione-dei-contratti-a-tempo-determinato-ai-sensi-dellarticolo-14-comma-1-lettera-c-bis/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/07/22/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/07/19/depennamento-dalle-graduatorie-ad-esaurimento-di-scuola-dellinfanzia-e-primaria-12/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/06/20/d-m-n-37-del-29-02-2024-recante-laggiornamento-delle-graduatorie-ad-esaurimento-per-il-personale-docente-ed-educativo-per-gli-anni-scolastici-2024-25-e-2025-26-avviso-apertura-funzioni-per/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/06/12/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/05/13/depennamento-dalle-graduatorie-ad-esaurimento-di-scuola-dellinfanzia-e-primaria-11/",
    "stato": 200,
    "tipo": "text/html"
   }

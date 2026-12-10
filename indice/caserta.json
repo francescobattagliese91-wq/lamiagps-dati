@@ -1,7 +1,877 @@
 {
  "provincia": "Caserta",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__28082026.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__28082026 [534 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__28082026.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__28082026 [37 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__28082026.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__28082026 [528 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__28082026.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__28082026 [113 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__28082026.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__28082026 [639 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__28082026.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__28082026 [653 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__28082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__28082026 [26 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__28082026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__28082026 [120 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__28082026.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__28082026 [891 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__28082026.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__28082026 [3 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__28082026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__28082026 [263 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__28082026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__28082026 [456 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__28082026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__28082026 [435 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__28082026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__28082026 [1 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien-2/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__07082026.xls",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADAA_TAB7__07082026 [102 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/07/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-dellinfanzia-adaa-la-scuola-primaria-adee/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__07082026.xls",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADEE_TAB7__07082026 [152 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/07/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-dellinfanzia-adaa-la-scuola-primaria-adee/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__07082026.xls",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADMM_TAB7__07082026 [229 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/07/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-dellinfanzia-adaa-la-scuola-primaria-adee/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__07082026.xls",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADSS_TAB7__07082026 [252 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/07/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-dellinfanzia-adaa-la-scuola-primaria-adee/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AA-1__24072026.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__24072026 [830 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AA-2__24072026.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__24072026 [50 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EE-1__24072026.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__24072026 [809 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EE-2__24072026.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__24072026 [121 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-1__24072026.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__24072026 [783 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-2__24072026.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__24072026 [1 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-1__24072026.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__24072026 [1 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-2__24072026.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__24072026 [5 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__24072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__24072026 [33 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__24072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__24072026 [173 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_MMMM_FSC1__24072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__24072026 [342 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_MMMM_FSC2__24072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__24072026 [844 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_SSSS_FSC1__24072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__24072026 [582 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/07/GRADUATORIA_INCROCIATA_SSSS_FSC2__24072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__24072026 [2 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/07/24/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-per-la-provincia-di-caserta-valevoli-per-il-bien/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/02/Allegato-B_Om-GPS-2026_28.zip",
+   "tipo": "altro-gps",
+   "titolo": "Allegato B_Om GPS 2026_28 [3 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/02/20/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/02/Allegato-C_Om-GPS-2026_28.zip",
+   "tipo": "altro-gps",
+   "titolo": "Allegato C_Om GPS 2026_28 [3 MB]",
+   "pagina": "https://www.uat-caserta.it/2026/02/20/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/02/Allegato-D_Om-GPS-2026_28.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato D_Om GPS 2026_28 [391 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/02/20/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/decreto-pubbl-gps2_-signed-PROTOCOLLATO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "decreto pubbl gps [401 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_AA-1__27082025.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__27082025 [785 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_AA-2__27082025.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__27082025 [46 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_EE-1__27082025.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__27082025 [756 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_EE-2__27082025.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__27082025 [48 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_MM-1__27082025.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__27082025 [565 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_MM-2__27082025.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__27082025 [1 MB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_SS-1__27082025.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__27082025 [884 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_SS-2__27082025.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__27082025 [4 MB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__27082025.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__27082025 [31 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__27082025.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__27082025 [158 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_INCROCIATA_MMMM_FSC1__27082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__27082025 [276 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_INCROCIATA_MMMM_FSC2__27082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__27082025 [858 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_INCROCIATA_SSSS_FSC1__27082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__27082025 [456 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_INCROCIATA_SSSS_FSC2__27082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__27082025 [2 MB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_EDU_MOT_EEEM_FSC1__27082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__27082025 [80 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_EDU_MOT_EEEM_FSC2__27082025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__27082025 [118 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/28/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-l/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/decreto-pubbl-gps-sostegno-003-PUBBLICATO.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "decreto pubbl gps sostegno [402 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/04/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-primaria-adee-e-secondaria-di-i-grado-admm-va/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__04082025-1.xls",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADEE_TAB7__04082025 [181 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/04/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-primaria-adee-e-secondaria-di-i-grado-admm-va/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__04082025.xls",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_ADMM_TAB7__04082025 [199 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/08/04/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-di-prima-fascia-del-personale-docente-relative-ai-posti-di-sostegno-per-la-scuola-primaria-adee-e-secondaria-di-i-grado-admm-va/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_AA-1__16072025.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__16072025 [785 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_AA-2__16072025.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__16072025 [46 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_EE-1__16072025.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__16072025 [756 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_EE-2__16072025.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__16072025 [48 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_MM-1__16072025.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__16072025 [566 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_MM-2__16072025.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__16072025 [1 MB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_SS-1__16072025.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__16072025 [885 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_SS-2__16072025.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__16072025 [4 MB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__16072025.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__16072025 [32 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__16072025.xls",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__16072025 [158 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_EDU_MOT_EEEM_FSC1__16072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__16072025 [80 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_EDU_MOT_EEEM_FSC2__16072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__16072025 [118 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_INCROCIATA_MMMM_FSC1__16072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__16072025 [276 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_INCROCIATA_MMMM_FSC2__16072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__16072025 [858 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_INCROCIATA_SSSS_FSC1__16072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__16072025 [457 KB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA_INCROCIATA_SSSS_FSC2__16072025.xls",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__16072025 [2 MB]",
+   "pagina": "https://www.uat-caserta.it/2025/07/17/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-la-s/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_EDU_MOT_EEEM_FSC1__09092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC1__09092024 [679 KB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_EDU_MOT_EEEM_FSC2__09092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_EDU_MOT_EEEM_FSC2__09092024 [2 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_INCROCIATA_MMMM_FSC1__09092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC1__09092024 [3 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_INCROCIATA_MMMM_FSC2__09092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_MMMM_FSC2__09092024 [14 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_INCROCIATA_SSSS_FSC1__09092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC1__09092024 [5 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_INCROCIATA_SSSS_FSC2__09092024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIA_INCROCIATA_SSSS_FSC2__09092024 [35 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_AA-1__09092024.pdf",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-1__09092024 [12 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_AA-2__09092024.pdf",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_AA-2__09092024 [467 KB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_EE-1__09092024.pdf",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-1__09092024 [11 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_EE-2__09092024.pdf",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_EE-2__09092024 [501 KB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_MM-1__09092024.pdf",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-1__09092024 [6 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_MM-2__09092024.pdf",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_MM-2__09092024 [20 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_PPPP_TAB9__09092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB9__09092024 [248 KB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_PPPP_TAB10__09092024.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_PPPP_TAB10__09092024 [2 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_SS-1__09092024.pdf",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-1__09092024 [10 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2024/09/GRADUATORIA_PROVINCIALE_SS-2__09092024.pdf",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIA_PROVINCIALE_SS-2__09092024 [77 MB]",
+   "pagina": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2026/10/Bollettino_TotaleNomine-20261012.pdf",
    "numero": 10,
@@ -52,15 +922,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/decreto-rettifiche-bollettini_PROTOCOLLATO.pdf",
-   "tipo": "decreto-bollettino",
-   "titolo": "decreto rettifiche bollettini_PROTOCOLLATO [339 KB]",
-   "pagina": "https://www.uat-caserta.it/2026/11/18/rettifica-degli-incarichi-a-tempo-determinato/",
-   "titoloPagina": "Ambito Territoriale di Caserta",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-20261109.pdf",
    "numero": 11,
    "tipo": "bollettino",
@@ -81,6 +942,44 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-20260921.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine 20260921 [124 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/09/21/secondo-bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/decreto-bollettino-1_PROTOCOLLATO.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "decreto bollettino 1 [430 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/31/bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine-20260831.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine 20260831 [347 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/08/31/bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/11/decreto-rettifiche-bollettini_PROTOCOLLATO.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "decreto rettifiche bollettini_PROTOCOLLATO [339 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/11/18/rettifica-degli-incarichi-a-tempo-determinato/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/decreto-rettifiche-bollettino-1-e-2_signed-PROTOCOLLATO.pdf",
    "tipo": "decreto-bollettino",
    "titolo": "decreto rettifiche bollettino 1 e 2 [419 KB]",
@@ -94,16 +993,6 @@
    "tipo": "altro-gps",
    "titolo": "nota GPS esaurite [298 KB]",
    "pagina": "https://www.uat-caserta.it/2026/09/24/disponibilita-residue-e-non-assegnate-per-contratti-a-tempo-determinato-a-s-2026-27/",
-   "titoloPagina": "Ambito Territoriale di Caserta",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/09/Bollettino_TotaleNomine-20260921.pdf",
-   "numero": 9,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine 20260921 [124 KB]",
-   "pagina": "https://www.uat-caserta.it/2026/09/21/secondo-bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -133,25 +1022,6 @@
    "tipo": "bollettino",
    "titolo": "Bollettino_TotaleNomine Rettifiche [247 KB]",
    "pagina": "https://www.uat-caserta.it/2026/09/11/rettifiche-alle-operazioni-di-conferimento-delle-supplenze-disposte-con-il-bollettino-pubblicato-con-provvedimento-prot-n-23090-del-31-08-2026/",
-   "titoloPagina": "Ambito Territoriale di Caserta",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/decreto-bollettino-1_PROTOCOLLATO.pdf",
-   "tipo": "decreto-bollettino",
-   "titolo": "decreto bollettino 1 [430 KB]",
-   "pagina": "https://www.uat-caserta.it/2026/08/31/bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
-   "titoloPagina": "Ambito Territoriale di Caserta",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine-20260831.pdf",
-   "numero": 8,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine 20260831 [347 KB]",
-   "pagina": "https://www.uat-caserta.it/2026/08/31/bollettino-totale-delle-nomine-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -299,7 +1169,8 @@
    "pagina": "https://www.uat-caserta.it/2025/07/10/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-la-s-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-PRIMARIA-PRIVACY.pdf",
@@ -308,7 +1179,8 @@
    "pagina": "https://www.uat-caserta.it/2025/07/10/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-la-s-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
@@ -317,7 +1189,8 @@
    "pagina": "https://www.uat-caserta.it/2025/07/10/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-la-s-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
@@ -326,7 +1199,8 @@
    "pagina": "https://www.uat-caserta.it/2025/07/10/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-la-s-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2025/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-PERS.-EDUCATIVO-PRIVACY.pdf",
@@ -335,7 +1209,8 @@
    "pagina": "https://www.uat-caserta.it/2025/07/10/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-la-s-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-PERS.-EDUCATIVO-PRIVACY.pdf",
@@ -344,7 +1219,8 @@
    "pagina": "https://www.uat-caserta.it/2024/07/22/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-INFANZIA-PRIVACY.pdf",
@@ -353,7 +1229,8 @@
    "pagina": "https://www.uat-caserta.it/2024/07/22/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-PRIMARIA-PRIVACY.pdf",
@@ -362,7 +1239,8 @@
    "pagina": "https://www.uat-caserta.it/2024/07/22/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
@@ -371,7 +1249,8 @@
    "pagina": "https://www.uat-caserta.it/2024/07/22/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/07/GRADUATORIA-DEF.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
@@ -380,7 +1259,8 @@
    "pagina": "https://www.uat-caserta.it/2024/07/22/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-definitive-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/06/GRADUATORIA-PROVV.-NOMINE-A-TEMPO-DETERMINATO-PERS.EDUCATIVO-PRIVACY.pdf",
@@ -389,7 +1269,8 @@
    "pagina": "https://www.uat-caserta.it/2024/06/12/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/06/GRADUATORIA-PROVV.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-INFANZIA-PRIVACY.pdf",
@@ -398,7 +1279,8 @@
    "pagina": "https://www.uat-caserta.it/2024/06/12/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/06/GRADUATORIA-PROVV.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-PRIMARIA-PRIVACY.pdf",
@@ -407,7 +1289,8 @@
    "pagina": "https://www.uat-caserta.it/2024/06/12/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/06/GRADUATORIA-PROVV.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-I-GRADO-PRIVACY.pdf",
@@ -416,7 +1299,8 @@
    "pagina": "https://www.uat-caserta.it/2024/06/12/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/06/GRADUATORIA-PROVV.-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-SEC.-II-GRADO-PRIVACY.pdf",
@@ -425,7 +1309,26 @@
    "pagina": "https://www.uat-caserta.it/2024/06/12/pubblicazione-delle-graduatorie-ad-esaurimento-provinciali-provvisorie-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-valide-per-il-biennio-2024-25-e-2025-26/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026_Avviso Errata Corrige_(I).0004318.23-02-2026 [332 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/02/23/ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "OM GPS_27_2026 Avviso Errata Corrige (I).0004318.23-02-2026 [332 KB]",
+   "pagina": "https://www.uat-caserta.it/2026/02/20/procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-relative/",
+   "titoloPagina": "Ambito Territoriale di Caserta",
+   "data": "2026-02-23",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uat-caserta.it/wp-content/uploads/2024/07/XX_DECRETO-rettifiche-graduatorie-2024_25_doc-Munno-V-0015177.29-07-2024.pdf",
@@ -434,7 +1337,8 @@
    "pagina": "https://www.uat-caserta.it/2024/07/29/rettifica-del-punteggio-nelle-graduatorie-ad-esaurimento-per-la-scuola-dellinfanzia/",
    "titoloPagina": "Ambito Territoriale di Caserta",
    "data": "2024-07-29",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   }
  ]
 }

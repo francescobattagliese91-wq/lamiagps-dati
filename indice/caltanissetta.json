@@ -1,7 +1,187 @@
 {
  "provincia": "Caltanissetta",
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "documenti": [
+  {
+   "url": "https://cl-en.usr.sicilia.it/ripubblicazione-graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-province-di-caltanissetta-ed-enna/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/2275/15374/15430/caltanissetta-gps-2026-2028.zip",
+   "tipo": "altro-gps",
+   "titolo": "CALTANISSETTA-GPS-2026-2028",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/2275/15374/15377/enna-gps-2026-2028.zip",
+   "tipo": "altro-gps",
+   "titolo": "ENNA GPS 2026-2028",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/province-di-caltanissetta-ed-enna-graduatorie-provinciali-definitive-dei-concorsi-per-soli-titoli-relativi-ai-profili-professionali-dellarea-degli-assistenti-e-dei-collaboratori-del/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/province-di-caltanissetta-ed-enna-graduatorie-provinciali-definitive-dei-concorsi-per-soli-titoli-relativi-ai-profili-professionali-dellarea-degli-assistenti-e-dei-collaboratori-del/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/province-di-caltanissetta-ed-enna-graduatorie-provinciali-provvisorie-dei-concorsi-per-soli-titoli-relativi-ai-profili-professionali-dellarea-degli-assistenti-e-dei-collaboratori-del-pe/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/province-di-caltanissetta-ed-enna-graduatorie-provinciali-provvisorie-dei-concorsi-per-soli-titoli-relativi-ai-profili-professionali-dellarea-degli-assistenti-e-dei-collaboratori-del-pe/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-province-di-caltanissetta-ed-enna/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/pubblicazione-graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/concorso-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale-3/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/concorso-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale-3/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/decreto-di-esclusione-aspiranti-in-possesso-del-titolo-estero-gps-biennio-2026-2028-province-di-caltanissetta-ed-enna/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/decreto-di-esclusione-aspiranti-in-possesso-del-titolo-estero-gps-biennio-2026-2028-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/immissioni-in-ruolo-da-graduatorie-ad-esaurimento-con-sedi-assegnate-anno-scolastico-2026-2027-province-di-caltanissetta-ed-enna/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/immissioni-in-ruolo-da-graduatorie-ad-esaurimento-con-sedi-assegnate-anno-scolastico-2026-2027-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/decreto-di-rettifica-del-punteggio-gae-graduatoria-aaaa-docente-andolina-vincenza-fatima/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/decreto-di-rettifica-del-punteggio-gae-graduatoria-aaaa-docente-andolina-vincenza-fatima/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/concorso-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/concorso-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/concorso-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/concorso-per-soli-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-delle-ex-aree-a-e-b-del-personale/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/1447/10810/10815/gps-i-e-ii-grado-caltanissetta.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS I e II GRADO CALTANISSETTA",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/1447/10810/10816/gps-i-e-ii-grado-enna.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS I E II GRADO ENNA",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/1447/10810/10817/gps-aaaa-eeee-pppp-eeem-adaa-adee-enna.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS-AAAA-EEEE-PPPP-EEEM-ADAA-ADEE ENNA",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/1447/10810/10814/gps-aaaa-eeee-pppp-eeem-adaa-adee-caltanissetta.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS-AAAA-EEEE-PPPP-EEEM-ADAA-ADEE CALTANISSETTA",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/1447/10810/10813/cl-en-_graduatorieesclusemancatosciogliemntoriserva_20250709.zip",
+   "tipo": "altro-gps",
+   "titolo": "CL EN _graduatorieEscluseMancatoSciogliemntoRiserva_20250709",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/1447/10810/10812/cl-en-graduatoriecancellateperpresenza-gae-stessa-provincia.zip",
+   "tipo": "altro-gps",
+   "titolo": "CL - EN GraduatorieCancellatePerPresenza GaE stessa Provincia",
+   "pagina": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-20262027-ii-turno/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",

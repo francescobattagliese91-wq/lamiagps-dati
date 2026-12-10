@@ -1,6 +1,6 @@
 {
  "provincia": "Bologna",
- "verificato": "2026-12-10T09:23:06.597Z",
+ "verificato": "2026-12-10T10:19:31.440Z",
  "bollettini": [
   {
    "numero": null,
@@ -107,6 +107,36 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/11/19/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-19-turno-a-s-2026-27/?download=38718",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/11/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-18-turno-a-s-2026-27/?download=38682",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/11/12/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-17-turno-a-s-2026-27/?download=38661",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/11/09/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-16-turno-a-s-2026-27/?download=38616",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/11/05/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-15-turno-a-s-2026-27/?download=38575",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/09/07/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-2-turno-a-s-2026-27/?download=37754",
    "vuoto": true
   },
@@ -121,8 +151,43 @@
    "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/?download=37637",
    "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/08/10/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adee-a-s-26-27/?download=37366",
+   "vuoto": true
   }
  ],
- "graduatorie": [],
+ "graduatorie": [
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/02/26/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?download=35721",
+   "righe": 0
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/02/26/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?download=35722",
+   "righe": 0
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/02/26/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?download=35720",
+   "righe": 0
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/02/26/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?download=35719",
+   "righe": 0
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2025/09/16/gps-2025-2026-graduatorie-esaurite-scuola-secondaria-di-ii-grado/?download=24966",
+   "righe": 0
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2025/09/12/gps-a-s-2025-2026-graduatorie-esaurite-adaa-aahn-adee-eeee/?download=24879",
+   "righe": 0
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2025/09/03/gps-a-s-2025-2026-eehn-differenziato-montessori-graduatorie-esaurite/?download=24690",
+   "righe": 0
+  }
+ ],
  "classiGraduatoria": 0
 }

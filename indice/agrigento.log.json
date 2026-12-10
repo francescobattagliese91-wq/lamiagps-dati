@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T09:14:48.270Z",
+ "aggiornato": "2026-12-10T10:06:18.348Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -8,6 +8,16 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -53,6 +63,111 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/notificazione-per-pubblici-proclami-disposta-con-ordinanza-16659-2026-dal-tribunale-amministrativo-regionale-per-il-lazio-sezione-quinta-quater-r-g-08850-2026-graduatorie-provinciali-per-le-supple/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-rettifiche-di-graduatorie-con-sede-assegnata-di-assegnazioni-provvisorie-provinciali-e-interprovinciali-inclusi-i-docenti-in-formazione-e-prova-riguard/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-decreto-di-pubblicazione-graduatorie-definitive-con-assegnazioni-sedi-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-interprovinciali-inclus/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuola-dell-infanzia-e-scuola-primaria-pubblicazione-graduatorie-provvisorie-interprovinciali-utilizzazioni-e-assegnazioni-provvisorie-a-s-2026-27-ivi-inclusa-quella-dei-docenti-in-formazione-e-prov/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-pubblicazione-graduatorie-definitive-con-assegnazione-sede-di-assegnazioni-provvisorie-provinciali-utilizzazioni-provinciali-ottimizzazioni-cattedre-e-el/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-pubblicazione-graduatorie-provvisorie-interprovinciali-di-utilizzazioni-assegnazioni-provvisorie-e-elenco-degli-esclusi-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuola-dell-infanzia-e-primaria-pubblicazione-graduatorie-provvisorie-provinciali-di-utilizzazioni-assegnazioni-provvisorie-e-elenco-degli-esclusi-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-pubblicazione-graduatorie-provvisorie-provinciali-di-utilizzazioni-assegnazioni-provvisorie-elenco-degli-esclusi-e-richieste-di-ottimizzazioni-ca/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2001-per-la-s-2026-2027-avviso-pubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/page/3/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/page/5/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino-decimo-turno-nomine-gps-a_s_2026_2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino-terzo-turno-nomine-gps-a_s_2026_2027-1/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino-nomine-gps-nono-turno-a-s-2025_2026_/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/esiti-bollettino-sesto-turno-nomine-gps-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/esiti-bollettino-quinto-turno-nomine-gps-a_s_2025_2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino-nomine-gps-ii-turno-a-s-2025_2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino_terzo-turno-nomine-gps-a_s_2025_2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/wpfd_file/bollettino-nomine-gps-ii-turno-a-s-2025_2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -119,6 +234,221 @@
   {
    "url": "https://ag.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche-a-s-2026-2027-cagliari/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/diponibilita-posti-supplenze-personale-docente-ed-educativo-della-provincia-di-perugia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/personale-ata-dispositivo-nomine-in-ruolo-a-s-2026-2027-assegnazione-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-decreto-di-pubblicazione-graduatorie-definitive-con-assegnazioni-sedi-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-interprovinciali-inclus/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-decreto-di-pubblicazione-graduatorie-definitive-con-assegnazioni-sedi-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-interprovinciali-inclus/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuola-secondaria-di-2-grado-decreto-di-rettifica-assegnazione-provvisoria-provinciale-c-d-c-a018-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/secondo-provvedimento-di-rettifica-ripartizione-posti-ore-di-sostegno-in-deroga-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-i-fascia-adee-sostegno-nella-scuola-primaria-correlate-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-rettifica-in-autotutela-del-punteggio-della-graduatoria-definitiva-24-mesi-ata-profilo-collaboratore-scolastico-cs/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/personale-ata-utilizzazioni-e-assegnazioni-provvisorie-per-la-s-2026-27-avviso-di-pubblicazione-graduatorie-provvisorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuola-primaria-seconda-rettifica-bollettino-esiti-mobilita-a-s-2026-27-pubblicato-con-decreto-prot-n-9573-del-29-05-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2001-per-la-s-2026-2027-avviso-pubblicazione/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2001-per-la-s-2026-2027-avviso-pubblicazione/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-nomina-presidente-esterno-commissione-degli-esami-di-idoneita-i-c-l-pirandello-di-lampedusa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-per-la-provincia-di-agrigento-valevoli-per-il-biennio-2026-2028-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-per-la-provincia-di-agrigento-valevoli-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-agrigento-valide-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ordinanza-ministeriale-n-27-del-16-febbraio-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-leg/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-in-autotutela-pubblicazione-delle-graduatorie-permanenti-definitive-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-permanenti-definitive-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dell/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/page/1/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/page/4/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuola-dellinfanzia-e-scuola-primaria-pubblicazione-delle-graduatorie-provvisorie-per-le-utilizzazioni-e-assegnazioni-provvisorie-interprovinciali-nonche-gli-elenchi-degli-esclusi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/scuola-dellinfanzia-e-scuola-primaria-pubblicazione-delle-graduatorie-provvisorie-per-le-utilizzazioni-e-assegnazioni-provvisorie-provinciali-nonche-gli-elenchi-degli-esclusi-dei-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2001-per-la-s-2025-2026-avviso-pubblicazione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-supplenze-gps-i-fascia-admm-sostegno-nella-scuola-secondaria-di-primo-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/concorso-per-titoli-di-cui-allart-554-del-decreto-legislativo-n-297-1994-e-dello-m-23-02-2009-n-21-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-esclusione-dalle-graduatorie-provinciali-supplenze-gps-i-fascia-adss-admm-adaa-adee-e-correlate-graduatorie-di-istituto-valide-per-il-biennio-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-esclusione-dalle-graduatorie-provinciali-supplenze-gps-e-correlate-graduatorie-di-istituto-valide-per-il-biennio-2024-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-di-ii-fascia-e-dalle-correlate-graduatorie-di-istituto-per-il-biennio-2026-2028-classi-di-concorso-eeem-am48-e-as48/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-nella-scuola-di-istruzione-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-eeem-scienze-motorie-e-sportive-nella-scuola-primaria-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/avviso-gps-provincia-di-agrigento-biennio-2026-2028-consultazione-tramite-visualizzazione-web/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/personale-docente-gps-avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/pubblicazione-dellordinanza-ministeriale-n-88-del-16-maggio-2024-apertura-funzioni-presentazione-istanza-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-rettifica-nomine-a-t-d-conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]
