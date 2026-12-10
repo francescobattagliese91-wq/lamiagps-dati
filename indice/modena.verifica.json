@@ -1,6 +1,6 @@
 {
  "provincia": "Modena",
- "verificato": "2026-12-10T08:45:37.373Z",
+ "verificato": "2026-12-10T09:23:46.413Z",
  "bollettini": [
   {
    "numero": 8,
@@ -980,5 +980,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

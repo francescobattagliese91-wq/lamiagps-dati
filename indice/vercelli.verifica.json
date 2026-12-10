@@ -1,6 +1,6 @@
 {
  "provincia": "Vercelli",
- "verificato": "2026-12-10T08:49:42.092Z",
+ "verificato": "2026-12-10T09:25:50.972Z",
  "bollettini": [
   {
    "numero": null,
@@ -931,5 +931,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

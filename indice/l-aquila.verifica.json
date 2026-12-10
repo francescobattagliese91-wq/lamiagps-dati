@@ -1,6 +1,6 @@
 {
  "provincia": "L'Aquila",
- "verificato": "2026-12-10T08:45:24.275Z",
+ "verificato": "2026-12-10T09:23:40.738Z",
  "bollettini": [
   {
    "numero": null,
@@ -33,5 +33,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

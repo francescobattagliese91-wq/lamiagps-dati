@@ -1,6 +1,6 @@
 {
  "provincia": "Matera",
- "verificato": "2026-12-10T08:45:32.352Z",
+ "verificato": "2026-12-10T09:23:40.745Z",
  "bollettini": [
   {
    "numero": null,
@@ -739,60 +739,45 @@
  ],
  "graduatorie": [
   {
-   "grado": "AA",
-   "fascia": 1,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__11082026.pdf",
-   "byte": 388005,
-   "formato": "altro"
+   "righe": 675
   },
   {
-   "grado": "AA",
-   "fascia": 2,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__11082026.pdf",
-   "byte": 184188,
-   "formato": "altro"
+   "righe": 67
   },
   {
-   "grado": "EE",
-   "fascia": 1,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__11082026.pdf",
-   "byte": 365541,
-   "formato": "altro"
+   "righe": 608
   },
   {
-   "grado": "EE",
-   "fascia": 2,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__11082026.pdf",
-   "byte": 206184,
-   "formato": "altro"
+   "righe": 133
   },
   {
-   "grado": "MM",
-   "fascia": 1,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__11082026.pdf",
-   "byte": 336506,
-   "formato": "altro"
+   "righe": 517
   },
   {
-   "grado": "MM",
-   "fascia": 2,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__11082026.pdf",
-   "byte": 493882,
-   "formato": "altro"
+   "righe": 1003
   },
   {
-   "grado": "SS",
-   "fascia": 1,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__11082026.pdf",
+   "righe": 7
+  },
+  {
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__11082026.pdf",
+   "righe": 171
+  },
+  {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__11082026.pdf",
-   "byte": 486723,
-   "formato": "altro"
+   "righe": 960
   },
   {
-   "grado": "SS",
-   "fascia": 2,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__11082026.pdf",
-   "byte": 1603712,
-   "formato": "altro"
+   "righe": 4354
   }
- ]
+ ],
+ "classiGraduatoria": 171
 }

@@ -1,6 +1,6 @@
 {
  "provincia": "Livorno",
- "verificato": "2026-12-10T08:45:29.002Z",
+ "verificato": "2026-12-10T09:23:40.742Z",
  "bollettini": [
   {
    "numero": 1,
@@ -1033,5 +1033,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

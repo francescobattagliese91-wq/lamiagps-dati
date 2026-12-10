@@ -1,6 +1,6 @@
 {
  "provincia": "Vicenza",
- "verificato": "2026-12-10T08:49:46.244Z",
+ "verificato": "2026-12-10T09:25:50.976Z",
  "bollettini": [
   {
    "numero": null,
@@ -41,32 +41,9 @@
  ],
  "graduatorie": [
   {
-   "grado": "MM",
-   "fascia": 1,
-   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_MM-1__27082021-1.pdf",
-   "byte": 529952,
-   "formato": "altro"
-  },
-  {
-   "grado": "MM",
-   "fascia": 2,
-   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_MM-2__31082021.pdf",
-   "byte": 5853676,
-   "formato": "altro"
-  },
-  {
-   "grado": "SS",
-   "fascia": 1,
-   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_SS-1__27082021.pdf",
-   "byte": 816891,
-   "formato": "altro"
-  },
-  {
-   "grado": "SS",
-   "fascia": 2,
-   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2021/08/GRADUATORIA_PROVINCIALE_SS-2__31082021.pdf",
-   "byte": 16714446,
-   "formato": "altro"
+   "url": "https://vicenza.istruzioneveneto.gov.it/wp-content/uploads/2026/06/m_pi.AOOUSPVI.REGISTRO-UFFICIALEI.0006803.01-06-2026.pdf",
+   "righe": 0
   }
- ]
+ ],
+ "classiGraduatoria": 0
 }

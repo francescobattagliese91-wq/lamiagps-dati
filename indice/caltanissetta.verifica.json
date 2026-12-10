@@ -1,6 +1,6 @@
 {
  "provincia": "Caltanissetta",
- "verificato": "2026-12-10T08:45:00.174Z",
+ "verificato": "2026-12-10T09:23:18.187Z",
  "bollettini": [
   {
    "numero": 83,
@@ -21,5 +21,6 @@
    "errore": "Invalid PDF structure."
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

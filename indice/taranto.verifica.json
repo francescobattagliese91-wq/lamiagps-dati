@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "verificato": "2026-12-10T08:49:08.988Z",
+ "verificato": "2026-12-10T09:25:15.272Z",
  "bollettini": [
   {
    "numero": 9,
@@ -430,5 +430,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

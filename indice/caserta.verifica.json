@@ -1,6 +1,6 @@
 {
  "provincia": "Caserta",
- "verificato": "2026-12-10T08:45:02.239Z",
+ "verificato": "2026-12-10T09:23:19.827Z",
  "bollettini": [
   {
    "numero": 10,
@@ -87,5 +87,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

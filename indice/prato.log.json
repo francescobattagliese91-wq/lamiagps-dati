@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T08:33:24.534Z",
+ "aggiornato": "2026-12-10T09:14:48.270Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -23,11 +23,6 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-interpello-per-conferimento-incarico-e-supplenza-docente-scuola-primaria-posto-sostegno-adee-fino-al-30-06-2027-11-ore-sett-li-ics-mazzei-poggio-a-caiano/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-interpello-per-conferimento-incarico-e-supplenza-docente-scuola-infanzia-posto-sostegno-adaa-fino-al-30-06-2027-125-ore-sett-li-ics-mazzei-poggio-a-caiano/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -112,8 +107,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-interpello-per-conferimento-incarico-e-supplenza-docente-scuola-infanzia-posto-sostegno-adaa-fino-al-30-06-2027-125-ore-sett-li-ics-mazzei-poggio-a-caiano/wp-admin",
-   "stato": 404,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-interpello-per-conferimento-incarico-e-supplenza-docente-scuola-infanzia-posto-sostegno-adaa-fino-al-30-06-2027-125-ore-sett-li-ics-mazzei-poggio-a-caiano/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {

@@ -1,6 +1,6 @@
 {
  "provincia": "Napoli",
- "verificato": "2026-12-10T08:45:48.143Z",
+ "verificato": "2026-12-10T09:23:48.651Z",
  "bollettini": [
   {
    "numero": 6,
@@ -799,5 +799,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

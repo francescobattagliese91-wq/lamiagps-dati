@@ -1,6 +1,6 @@
 {
  "provincia": "Padova",
- "verificato": "2026-12-10T08:45:54.557Z",
+ "verificato": "2026-12-10T09:23:48.659Z",
  "bollettini": [
   {
    "numero": 8,
@@ -1025,5 +1025,23 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADAA_TAB7__14072026.pdf",
+   "righe": 52
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADEE_TAB7__14072026.pdf",
+   "righe": 131
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADMM_TAB7__14072026.pdf",
+   "righe": 265
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADSS_TAB7__14072026.pdf",
+   "righe": 647
+  }
+ ],
+ "classiGraduatoria": 4
 }

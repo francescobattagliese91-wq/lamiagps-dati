@@ -1,6 +1,6 @@
 {
  "provincia": "Frosinone",
- "verificato": "2026-12-10T08:45:21.367Z",
+ "verificato": "2026-12-10T09:23:40.735Z",
  "bollettini": [
   {
    "numero": 3,
@@ -923,5 +923,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

@@ -1,6 +1,6 @@
 {
  "provincia": "Avellino",
- "verificato": "2026-12-10T08:44:09.818Z",
+ "verificato": "2026-12-10T09:23:00.918Z",
  "bollettini": [
   {
    "numero": null,
@@ -381,5 +381,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

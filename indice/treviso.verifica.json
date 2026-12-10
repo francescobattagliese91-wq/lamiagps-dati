@@ -1,6 +1,6 @@
 {
  "provincia": "Treviso",
- "verificato": "2026-12-10T08:49:23.034Z",
+ "verificato": "2026-12-10T09:25:17.284Z",
  "bollettini": [
   {
    "numero": 8,
@@ -2769,116 +2769,253 @@
  ],
  "graduatorie": [
   {
-   "grado": "AA",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026.pdf",
+   "righe": 122
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEE_TAB2__21082026.pdf",
+   "righe": 148
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-1__18082026.pdf",
-   "byte": 509365,
-   "formato": "altro"
+   "righe": 952
   },
   {
-   "grado": "AA",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AA-2__18082026.pdf",
-   "byte": 233463,
-   "formato": "altro"
+   "righe": 183
   },
   {
-   "grado": "EE",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__18082026.pdf",
+   "righe": 29
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB8__18082026.pdf",
+   "righe": 61
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__18082026.pdf",
+   "righe": 136
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB8__18082026.pdf",
+   "righe": 146
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__18082026.pdf",
+   "righe": 342
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB8__18082026.pdf",
+   "righe": 99
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__18082026.pdf",
+   "righe": 702
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB8__18082026.pdf",
+   "righe": 42
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-1__18082026.pdf",
-   "byte": 600768,
-   "formato": "altro"
+   "righe": 1241
   },
   {
-   "grado": "EE",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EE-2__18082026.pdf",
-   "byte": 271521,
-   "formato": "altro"
+   "righe": 578
   },
   {
-   "grado": "MM",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB1__18082026.pdf",
+   "righe": 2
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB2__18082026.pdf",
+   "righe": 284
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1__18082026.pdf",
-   "byte": 612535,
-   "formato": "altro"
+   "righe": 1289
   },
   {
-   "grado": "MM",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2__18082026.pdf",
-   "byte": 498893,
-   "formato": "altro"
+   "righe": 2751
   },
   {
-   "grado": "SS",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__18082026.pdf",
+   "righe": 5
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__18082026.pdf",
+   "righe": 240
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1__18082026.pdf",
-   "byte": 443605,
-   "formato": "altro"
+   "righe": 2231
   },
   {
-   "grado": "SS",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2__18082026.pdf",
-   "byte": 1120747,
-   "formato": "altro"
+   "righe": 8884
   },
   {
-   "grado": "MM",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB1__03082026.pdf",
+   "righe": 923
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__03082026.pdf",
+   "righe": 122
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__03082026.pdf",
+   "righe": 29
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB8__03082026.pdf",
+   "righe": 61
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__03082026.pdf",
+   "righe": 136
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB8__03082026.pdf",
+   "righe": 146
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__03082026.pdf",
+   "righe": 342
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB8__03082026.pdf",
+   "righe": 99
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__03082026.pdf",
+   "righe": 702
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB8__03082026.pdf",
+   "righe": 42
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEE_TAB1__03082026.pdf",
+   "righe": 1103
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEE_TAB2__03082026.pdf",
+   "righe": 148
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB1__03082026.pdf",
+   "righe": 3
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB2__03082026.pdf",
+   "righe": 284
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-1-FASCIA__03082026.pdf",
-   "byte": 1478280,
-   "formato": "altro"
+   "righe": 1180
   },
   {
-   "grado": "MM",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_MM-2-FASCIA__03082026.pdf",
-   "byte": 2984739,
-   "formato": "altro"
+   "righe": 2515
   },
   {
-   "grado": "SS",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__03082026.pdf",
+   "righe": 5
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__03082026.pdf",
+   "righe": 240
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-1-FASCIA__03082026.pdf",
-   "byte": 2867769,
-   "formato": "altro"
+   "righe": 2347
   },
   {
-   "grado": "SS",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_SS-2-FASCIA__03082026.pdf",
-   "byte": 10814748,
-   "formato": "altro"
+   "righe": 9146
   },
   {
-   "grado": "MM",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AAAA_TAB1__14072026.pdf",
+   "righe": 1660
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_AAAA_TAB2__14072026.pdf",
+   "righe": 137
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADAA_TAB7__14072026.pdf",
+   "righe": 57
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADAA_TAB8__14072026.pdf",
+   "righe": 91
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADEE_TAB7__14072026.pdf",
+   "righe": 257
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADEE_TAB8__14072026.pdf",
+   "righe": 318
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADMM_TAB7__14072026.pdf",
+   "righe": 454
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADMM_TAB8__14072026.pdf",
+   "righe": 158
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADSS_TAB7__14072026.pdf",
+   "righe": 854
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_ADSS_TAB8__14072026.pdf",
+   "righe": 71
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEE_TAB1__14072026.pdf",
+   "righe": 1602
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEE_TAB2__14072026.pdf",
+   "righe": 166
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB1__14072026.pdf",
+   "righe": 3
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_EEEM_TAB2__14072026.pdf",
+   "righe": 284
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-1-FASCIA__14072026.pdf",
-   "byte": 1791621,
-   "formato": "altro"
+   "righe": 1446
   },
   {
-   "grado": "MM",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_MM-2-FASCIA__14072026.pdf",
-   "byte": 5826591,
-   "formato": "altro"
+   "righe": 4927
   },
   {
-   "grado": "SS",
-   "fascia": 1,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB9__14072026.pdf",
+   "righe": 7
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_PPPP_TAB10__14072026.pdf",
+   "righe": 396
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-1-FASCIA__14072026.pdf",
-   "byte": 3119653,
-   "formato": "altro"
+   "righe": 2553
   },
   {
-   "grado": "SS",
-   "fascia": 2,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIA_PROVINCIALE_SS-2-FASCIA__14072026.pdf",
-   "byte": 1959679,
-   "formato": "altro"
+   "righe": 16193
   }
- ]
+ ],
+ "classiGraduatoria": 225
 }

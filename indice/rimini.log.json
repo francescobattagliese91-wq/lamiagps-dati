@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T08:33:24.534Z",
+ "aggiornato": "2026-12-10T09:14:48.270Z",
  "pagine": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/09/10/turno-ii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
@@ -68,6 +68,11 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/tag/ctd-contratti-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -273,6 +278,16 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2025/12/01/xxi-turno-nomine-a-tempo-determinato-da-gae-gps-a-s-2025-26-docenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   },

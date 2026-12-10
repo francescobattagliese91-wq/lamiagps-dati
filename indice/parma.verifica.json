@@ -1,6 +1,6 @@
 {
  "provincia": "Parma",
- "verificato": "2026-12-10T08:46:09.305Z",
+ "verificato": "2026-12-10T09:23:50.576Z",
  "bollettini": [
   {
    "numero": 11,
@@ -95,60 +95,57 @@
  ],
  "graduatorie": [
   {
-   "grado": "AA",
-   "fascia": 1,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-AA-1-Fascia.pdf",
-   "byte": 279803,
-   "formato": "altro"
+   "righe": 655
   },
   {
-   "grado": "AA",
-   "fascia": 2,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-AA-2-Fascia.pdf",
-   "byte": 189003,
-   "formato": "altro"
+   "righe": 111
   },
   {
-   "grado": "EE",
-   "fascia": 1,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-1-Fascia.pdf",
-   "byte": 306282,
-   "formato": "altro"
+   "righe": 792
   },
   {
-   "grado": "EE",
-   "fascia": 2,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-2-Fascia.pdf",
-   "byte": 237314,
-   "formato": "altro"
+   "righe": 401
   },
   {
-   "grado": "MM",
-   "fascia": 1,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-MM-1-Fascia.pdf",
-   "byte": 364219,
-   "formato": "altro"
+   "righe": 1114
   },
   {
-   "grado": "MM",
-   "fascia": 2,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-MM-2-Fascia.pdf",
-   "byte": 484892,
-   "formato": "altro"
+   "righe": 1831
   },
   {
-   "grado": "SS",
-   "fascia": 1,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-SS-1-Fascia.pdf",
-   "byte": 2610295,
-   "formato": "altro"
+   "righe": 1852
   },
   {
-   "grado": "SS",
-   "fascia": 2,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-SS-2-Fascia.pdf",
-   "byte": 8044055,
-   "formato": "altro"
+   "righe": 6015
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-Ed.-Motoria-1-Fascia.pdf",
+   "righe": 8
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-EE-Ed.-Motoria-2-Fascia.pdf",
+   "righe": 197
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-PP-1-Fascia.pdf",
+   "righe": 3
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/GRADUATORIA-PROVINCIALE-PP-2-Fascia.pdf",
+   "righe": 314
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/08/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0007763.26-08-2026.pdf",
+   "righe": 0
   }
- ]
+ ],
+ "classiGraduatoria": 193
 }

@@ -1,6 +1,6 @@
 {
  "provincia": "Brindisi",
- "verificato": "2026-12-10T08:44:58.400Z",
+ "verificato": "2026-12-10T09:23:06.598Z",
  "bollettini": [
   {
    "numero": null,
@@ -15,5 +15,47 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52965",
+   "righe": 1903
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52966",
+   "righe": 141
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52967",
+   "righe": 1855
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52968",
+   "righe": 322
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52969",
+   "righe": 1476
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52970",
+   "righe": 2713
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52971",
+   "righe": 15
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52972",
+   "righe": 329
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52973",
+   "righe": 2639
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-graduatorie-per-le-supplenze-g-p-s-della-provincia-di-brindisi-ordinanza-ministeriale-n-27-del-16-febbraio-2026/?download=52974",
+   "righe": 11667
+  }
+ ],
+ "classiGraduatoria": 203
 }

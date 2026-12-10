@@ -1,6 +1,6 @@
 {
  "provincia": "Agrigento",
- "verificato": "2026-12-10T08:44:04.036Z",
+ "verificato": "2026-12-10T09:23:00.908Z",
  "bollettini": [
   {
    "numero": 24,
@@ -245,5 +245,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

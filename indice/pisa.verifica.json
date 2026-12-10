@@ -1,6 +1,6 @@
 {
  "provincia": "Pisa",
- "verificato": "2026-12-10T08:46:31.142Z",
+ "verificato": "2026-12-10T09:24:41.167Z",
  "bollettini": [
   {
    "numero": 9,
@@ -591,5 +591,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

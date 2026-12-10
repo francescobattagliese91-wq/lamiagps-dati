@@ -1,6 +1,6 @@
 {
  "provincia": "Barletta-Andria-Trani",
- "verificato": "2026-12-10T08:44:18.543Z",
+ "verificato": "2026-12-10T09:23:04.651Z",
  "bollettini": [
   {
    "numero": 9,
@@ -802,5 +802,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

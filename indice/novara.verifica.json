@@ -1,6 +1,6 @@
 {
  "provincia": "Novara",
- "verificato": "2026-12-10T08:45:51.210Z",
+ "verificato": "2026-12-10T09:23:48.655Z",
  "bollettini": [
   {
    "numero": 8,
@@ -961,5 +961,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

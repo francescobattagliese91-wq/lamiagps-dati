@@ -1,6 +1,6 @@
 {
  "provincia": "Forli'-Cesena",
- "verificato": "2026-12-10T08:45:20.376Z",
+ "verificato": "2026-12-10T09:23:39.230Z",
  "bollettini": [
   {
    "numero": 12,
@@ -9,5 +9,11 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "http://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/02/mpi.AOOCSAFO.REGISTRO-UFFICIALE-806-DEL-20-02-2026.pdf",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 0
 }

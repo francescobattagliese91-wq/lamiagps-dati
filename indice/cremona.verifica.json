@@ -1,6 +1,6 @@
 {
  "provincia": "Cremona",
- "verificato": "2026-12-10T08:45:08.105Z",
+ "verificato": "2026-12-10T09:23:19.833Z",
  "bollettini": [
   {
    "numero": 0,
@@ -777,5 +777,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

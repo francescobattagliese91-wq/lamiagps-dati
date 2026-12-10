@@ -1,6 +1,6 @@
 {
  "provincia": "Cuneo",
- "verificato": "2026-12-10T08:45:10.266Z",
+ "verificato": "2026-12-10T09:23:19.835Z",
  "bollettini": [
   {
    "numero": null,
@@ -949,5 +949,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

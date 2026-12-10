@@ -1,6 +1,6 @@
 {
  "provincia": "Teramo",
- "verificato": "2026-12-10T08:49:09.951Z",
+ "verificato": "2026-12-10T09:25:15.274Z",
  "bollettini": [
   {
    "numero": 12,
@@ -1518,5 +1518,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

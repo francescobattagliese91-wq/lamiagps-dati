@@ -1,6 +1,6 @@
 {
  "provincia": "Latina",
- "verificato": "2026-12-10T08:45:25.696Z",
+ "verificato": "2026-12-10T09:23:40.738Z",
  "bollettini": [
   {
    "numero": 10,
@@ -915,5 +915,6 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

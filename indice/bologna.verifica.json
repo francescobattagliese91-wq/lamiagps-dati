@@ -1,6 +1,6 @@
 {
  "provincia": "Bologna",
- "verificato": "2026-12-10T08:44:27.072Z",
+ "verificato": "2026-12-10T09:23:06.597Z",
  "bollettini": [
   {
    "numero": null,
@@ -123,5 +123,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

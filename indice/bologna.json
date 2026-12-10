@@ -1,6 +1,6 @@
 {
  "provincia": "Bologna",
- "aggiornato": "2026-12-10T08:33:24.534Z",
+ "aggiornato": "2026-12-10T09:14:48.270Z",
  "documenti": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/09/07/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-2-turno-a-s-2026-27/?download=37747",
@@ -26,24 +26,6 @@
    "titolo": "ReportDettDispScuola",
    "pagina": "https://bo.istruzioneer.gov.it/2026/12/09/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-24-turno-a-s-2026-27/",
    "titoloPagina": "Nomine GPS a T.D. ogni ordine e grado. Disponibilità 24° turno a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/?download=38900",
-   "tipo": "altro-gps",
-   "titolo": "Graduatorie esaurite AA",
-   "pagina": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/",
-   "titoloPagina": "Restituzione posti ADAA–ADEE per nomina da G.I. e Grad. prov esaurite",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/?download=38901",
-   "tipo": "altro-gps",
-   "titolo": "Graduatorie esaurite EE",
-   "pagina": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/",
-   "titoloPagina": "Restituzione posti ADAA–ADEE per nomina da G.I. e Grad. prov esaurite",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -82,6 +64,26 @@
    "titoloPagina": "Nomine GPS a T.D. ogni ordine e grado. Disponibilità 20° turno &#8211; a.s. 2026/27",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/?download=38900",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie esaurite AA",
+   "pagina": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/",
+   "titoloPagina": "Restituzione posti ADAA–ADEE per nomina da G.I. e Grad. prov esaurite",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/?download=38901",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie esaurite EE",
+   "pagina": "https://bo.istruzioneer.gov.it/2026/12/07/restituzione-posti-adaa-adee-per-nomina-da-g-i-e-grad-prov-esaurite-6/",
+   "titoloPagina": "Restituzione posti ADAA–ADEE per nomina da G.I. e Grad. prov esaurite",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/09/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-24-turno-a-s-2026-27/?download=38941",

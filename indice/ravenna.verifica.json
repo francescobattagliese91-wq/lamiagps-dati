@@ -1,6 +1,6 @@
 {
  "provincia": "Ravenna",
- "verificato": "2026-12-10T08:46:35.076Z",
+ "verificato": "2026-12-10T09:24:41.172Z",
  "bollettini": [
   {
    "numero": null,
@@ -525,5 +525,67 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_AAAA_I_FASCIA.xls",
+   "righe": 949
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_AAAA_II_FASCIA.xls",
+   "righe": 143
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_EEEE_I_FASCIA.xls",
+   "righe": 1072
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_EEEE_II_FASCIA.xls",
+   "righe": 381
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_MM_I_FASCIA.xls",
+   "righe": 983
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_MM_II_FASCIA.xls",
+   "righe": 2385
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_SS_I_FASCIA.xls",
+   "righe": 1807
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_SS_II_FASCIA.xls",
+   "righe": 7553
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_PPPP_I_FASCIA.xls",
+   "righe": 5
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_PPPP_II_FASCIA.xls",
+   "righe": 143
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_GUI_MM_I_FASCIA.xls",
+   "righe": 599
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_GUI_MM_II_FASCIA.xls",
+   "righe": 1656
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_GUI_SS_I_FASCIA.xls",
+   "righe": 860
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_GUI_SS_II_FASCIA.xls",
+   "righe": 3721
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/07/disp_5034-26_gp_pubblicazione.pdf",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 194
 }

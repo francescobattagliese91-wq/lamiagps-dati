@@ -1,6 +1,6 @@
 {
  "provincia": "Viterbo",
- "verificato": "2026-12-10T08:49:50.609Z",
+ "verificato": "2026-12-10T09:25:52.338Z",
  "bollettini": [
   {
    "numero": 26,
@@ -1760,5 +1760,11 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/2024/Graduatorie%20provinciali%20supplenze%20-%202024-2026.zip",
+   "righe": 23181
+  }
+ ],
+ "classiGraduatoria": 172
 }

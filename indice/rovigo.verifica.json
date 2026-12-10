@@ -1,6 +1,6 @@
 {
  "provincia": "Rovigo",
- "verificato": "2026-12-10T08:48:47.259Z",
+ "verificato": "2026-12-10T09:25:07.281Z",
  "bollettini": [
   {
    "numero": 11,
@@ -524,5 +524,11 @@
    ]
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/07/GRADUATORIE_PROVINCIALI-2026_ADAA-ADEE-ADMM-ADSS_TAB7__.zip",
+   "righe": 391
+  }
+ ],
+ "classiGraduatoria": 4
 }

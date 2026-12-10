@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T08:33:24.534Z",
+ "aggiornato": "2026-12-10T09:14:48.270Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://www.usptaranto.it/tag/rettifica/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -228,7 +228,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/07/31/nomine-in-ruolo-da-graduatorie-di-merito-del-concorso-2016/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -277,13 +277,88 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usptaranto.it/2017/08/30/rettifica-decreto-vitelli-daniela/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/24/assunzioni-a-tempo-indeterminato-del-personale-ata-per-la-s-201718-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/19/decreto-di-rettifica-trasferimenti-per-esecuzione-ordinanza-docenti-di-scuola-primaria-posti-di-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/19/decreto-rettifica-trasferimento-per-sentenza-ins-musillo-sandra/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/18/decreto-rettifica-trasferimenti-per-esecuzione-ordinanze-docenti-scuola-primaria-sostegno-e-comune/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/07/19/decreto-di-rettifica-al-ddg-16215-del-13072017-mutamento-dincarichi-dirigenziali-a-s-20172018/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/06/14/rettifica-mobilita-a-s-201718-sc-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/06/13/operazioni-di-attribuzione-degli-incarichi-dirigenziali-conferme-mutamenti-mobilita-interregionale-con-decorrenza-01092017-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/05/18/rettifica-mobilita/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/04/21/fondi-strutturali-europei-programma-operativo-nazionale-per-la-scuola-competenze-e-ambienti-per-lapprendimento-2014-2020-fondi-strutturali-europei/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/03/29/mobilita-scuola-primaria-dal-01092016-decreto-di-rettifica/",
+   "stato": 503,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/03/22/rettifiche-alla-mobilita-scuola-primaria-dal-01092016/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/03/17/piano-di-formazione-del-personale-docente-neoassunto-anno-scolastico-20162017-convocazione-incontro-propedeutico-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/03/14/rettifiche-alla-mobilita-dal-01092016-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/tag/rettifica/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usptaranto.it/2017/08/07/personale-docente-sc-sec-1-e-2-rapporto-di-lavoro-part-time-integrazioni-e-rettifiche/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2017/06/21/rettifiche-mobilita-scuola-infanzia-a-s-201718/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {

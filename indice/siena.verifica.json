@@ -1,6 +1,6 @@
 {
  "provincia": "Siena",
- "verificato": "2026-12-10T08:49:06.778Z",
+ "verificato": "2026-12-10T09:25:13.481Z",
  "bollettini": [
   {
    "numero": null,
@@ -9,5 +9,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }

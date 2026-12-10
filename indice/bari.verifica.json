@@ -1,6 +1,6 @@
 {
  "provincia": "Bari",
- "verificato": "2026-12-10T08:44:12.552Z",
+ "verificato": "2026-12-10T09:23:00.920Z",
  "bollettini": [
   {
    "numero": 9,
@@ -712,5 +712,35 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Graduatoria-Provinciale-CS-11.08.26-PUBBLICAZIONE.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-Provinciale-AA_DEF-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeAT_DEF-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeCO_DEF-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeCS_DEF-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeGA_DEF-1_Firmato.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/Graduatoria-ProvincialeOA_DEF-1.pdf",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 0
 }

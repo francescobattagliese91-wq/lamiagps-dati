@@ -1,6 +1,6 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-10T08:45:16.016Z",
+ "verificato": "2026-12-10T09:23:20.893Z",
  "bollettini": [
   {
    "numero": 12,
@@ -77,5 +77,51 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_2_Titoli_valutabili_infanzia_e_primaria_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_3_titoli_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_4_titoli_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_5_titoli_ITP_secondaria_di_I_e_II_grado_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_6_titoli_ITP_secondaria_di_I_e_II_grado_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_7_titoli_I_fascia_SOS_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_8_titoli_II_fascia_SOS_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_9_Titoli_valutabili_personale_educativo_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_10_Titoli_valutabili_personale_educativo_II_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/A_1_Titoli_valutabili_infanzia_e_primaria_I_fascia_per-firma-signed.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/m_pi.AOOGABMI.Registro-DecretiR.0000027.16-02-2026.pdf",
+   "righe": 0
+  }
+ ],
+ "classiGraduatoria": 0
 }

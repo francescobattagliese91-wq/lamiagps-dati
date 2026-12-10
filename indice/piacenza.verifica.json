@@ -1,6 +1,6 @@
 {
  "provincia": "Piacenza",
- "verificato": "2026-12-10T08:46:23.164Z",
+ "verificato": "2026-12-10T09:24:15.619Z",
  "bollettini": [
   {
    "numero": 8,
@@ -798,32 +798,85 @@
  ],
  "graduatorie": [
   {
-   "grado": "MM",
-   "fascia": 1,
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB1__24082026.pdf",
+   "righe": 421
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__24082026.pdf",
+   "righe": 88
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB8__24082026.pdf",
+   "righe": 20
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADAA_TAB7__24082026.pdf",
+   "righe": 18
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB8__24082026.pdf",
+   "righe": 82
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADEE_TAB7__24082026.pdf",
+   "righe": 68
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB7__24082026.pdf",
+   "righe": 138
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADMM_TAB8__24082026.pdf",
+   "righe": 47
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB7__24082026.pdf",
+   "righe": 267
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_ADSS_TAB8__24082026.pdf",
+   "righe": 39
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_EEEE_TAB1__24082026.pdf",
+   "righe": 401
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_EEEE_TAB2__24082026.pdf",
+   "righe": 97
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_EEEM_TAB2__24082026.pdf",
+   "righe": 100
+  },
+  {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_MM-1__24082026.pdf",
-   "byte": 895214,
-   "formato": "altro"
+   "righe": 643
   },
   {
-   "grado": "MM",
-   "fascia": 2,
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_MM-2__24082026.pdf",
-   "byte": 1485732,
-   "formato": "altro"
+   "righe": 1105
   },
   {
-   "grado": "SS",
-   "fascia": 1,
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB10__24082026.pdf",
+   "righe": 57
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_PPPP_TAB9__24082026.pdf",
+   "righe": 1
+  },
+  {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_SS-1__24082026.pdf",
-   "byte": 1455498,
-   "formato": "altro"
+   "righe": 1079
   },
   {
-   "grado": "SS",
-   "fascia": 2,
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_SS-2__24082026.pdf",
-   "byte": 4389667,
-   "formato": "altro"
+   "righe": 3383
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0005363.24-08-2026.pdf",
+   "righe": 0
   }
- ]
+ ],
+ "classiGraduatoria": 151
 }

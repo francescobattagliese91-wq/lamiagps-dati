@@ -1,6 +1,6 @@
 {
  "provincia": "Arezzo",
- "verificato": "2026-12-10T08:44:08.168Z",
+ "verificato": "2026-12-10T09:23:00.918Z",
  "bollettini": [
   {
    "numero": 2,
@@ -51,5 +51,6 @@
    "vuoto": true
   }
  ],
- "graduatorie": []
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }
