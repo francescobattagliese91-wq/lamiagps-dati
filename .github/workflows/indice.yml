@@ -31,8 +31,10 @@ jobs:
         run: |
           git config user.name "indice-bot"
           git config user.email "indice-bot@users.noreply.github.com"
+          cp -r indice /tmp/indice-nuovo
           git fetch origin main
-          git reset --soft origin/main
+          git reset -q --hard origin/main
+          rm -rf indice && cp -r /tmp/indice-nuovo indice
           git add indice
           git diff --cached --quiet || git commit -m "Indice aggiornato $(date -u +%F-%H%M)"
           git push origin HEAD:main
