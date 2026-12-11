@@ -1,7 +1,25 @@
 {
  "provincia": "Bologna",
- "verificato": "2026-12-11T08:32:40.865Z",
+ "verificato": "2026-12-11T15:15:43.256Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/12/11/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-25-turno-a-s-2026-27/?download=38968",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/12/11/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-25-turno-a-s-2026-27/?download=38974",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/12/11/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-25-turno-a-s-2026-27/?download=38967",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -36,12 +54,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/11/27/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-21-turno-a-s-2026-27/?download=38800",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://bo.istruzioneer.gov.it/2026/11/24/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-20-turno-a-s-2026-27/?download=38768",
    "vuoto": true
   },
   {
@@ -101,12 +113,6 @@
   {
    "numero": null,
    "caricatoIl": null,
-   "url": "https://bo.istruzioneer.gov.it/2026/11/24/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-20-turno-a-s-2026-27/?download=38773",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/11/19/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-19-turno-a-s-2026-27/?download=38718",
    "vuoto": true
   },
@@ -126,12 +132,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/11/09/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-16-turno-a-s-2026-27/?download=38616",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://bo.istruzioneer.gov.it/2026/11/05/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-15-turno-a-s-2026-27/?download=38575",
    "vuoto": true
   },
   {

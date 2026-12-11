@@ -1,6 +1,6 @@
 {
  "provincia": "Bari",
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "documenti": [
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%EF%BF%BD-turno-XXI_Firmato.pdf",
@@ -244,7 +244,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-x.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno X",
    "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/DISPONIBILITA-PER-OGNI-ORDINE-E-GRADO.pdf",
@@ -253,7 +254,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-ix.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno IX",
    "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/DISPONIBILITA-TUTTI-I-GRADI-DI-ISTRUZIONE-1.pdf",
@@ -262,7 +264,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-viii.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno VIII",
    "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XXI_Firmato.pdf",
@@ -1780,7 +1783,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-x.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno X",
    "data": "2025-11-06",
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Nota-AOOUSPBA-n.-31506-del-31-10-2025.pdf",
@@ -1789,7 +1793,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-ix.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno IX",
    "data": "2025-10-31",
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Nota-AOOUSPBA-n.-30925-del-27-10-2025.pdf",
@@ -1798,7 +1803,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-viii.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno VIII",
    "data": "2025-10-27",
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/07/Nota-AOOUSPBA-n.-18146-del-10-07-2025.pdf",

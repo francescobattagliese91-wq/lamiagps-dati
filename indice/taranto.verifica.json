@@ -1,29 +1,50 @@
 {
  "provincia": "Taranto",
- "verificato": "2026-12-11T08:42:35.654Z",
+ "verificato": "2026-12-11T15:16:17.498Z",
  "bollettini": [
   {
-   "numero": 11,
+   "numero": 1,
    "caricatoIl": null,
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/11/Bollettino-TURNO-8-supplenze-GPS-a.s.-2026-27.pdf",
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/01/Bollettino_TotaleNomine.pdf",
    "dubbie": 0,
    "data": null,
-   "nomine": 4,
-   "gruppi": 3,
+   "nomine": 6,
+   "gruppi": 6,
    "gps": [
     [
      "ADSS",
      "F1",
      1,
-     759,
-     86
+     704,
+     45.5
+    ],
+    [
+     "AM01",
+     "F1",
+     1,
+     65,
+     37
+    ],
+    [
+     "AM2B",
+     "F2",
+     1,
+     35,
+     119.5
+    ],
+    [
+     "AS48",
+     "F2",
+     1,
+     33,
+     83
     ],
     [
      "EEEE",
      "F1",
-     2,
-     1445,
-     29
+     1,
+     1868,
+     16
     ]
    ]
   },

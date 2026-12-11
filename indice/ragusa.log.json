@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -18,6 +18,11 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/category/personale-scuola/personale-docente/graduatorie-gae-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -184,6 +189,16 @@
   {
    "url": "https://rg.usr.sicilia.it/category/personale-scuola/personale-docente/graduatorie-gae-gps/page/7/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -433,21 +448,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/",
    "stato": 200,
    "tipo": "text/html"
   }

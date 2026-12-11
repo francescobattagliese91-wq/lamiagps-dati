@@ -1,6 +1,6 @@
 {
  "provincia": "Siena",
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "documenti": [
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/08/GPS-2026-28-III-PUBBLICAZIONE.zip",
@@ -76,6 +76,24 @@
    "titoloPagina": "28.08.26 Nomine a tempo determinato del personale docente a.s. 2026/2027 – GPS Turno 1",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007687.09-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0007687.09-12-2026",
+   "pagina": "https://www.uspsi.it/11-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "11.12.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-12-09",
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/12/Decreto-prot.-7687-del-9.12.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto prot. 7687 del 9.12.2026",
+   "pagina": "https://www.uspsi.it/11-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "11.12.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-12-09",
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007611.02-12-2026.pdf",

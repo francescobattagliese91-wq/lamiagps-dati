@@ -1,6 +1,6 @@
 {
  "provincia": "Catania",
- "verificato": "2026-12-11T08:33:49.117Z",
+ "verificato": "2026-12-11T15:15:52.438Z",
  "bollettini": [],
  "graduatorie": [
   {
@@ -33,10 +33,6 @@
   },
   {
    "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2024-2025-e-2025-2026-ripubblicazione/%7B%7Blinkdownload%7D%7D",
-   "errore": "HTTP 404"
-  },
-  {
-   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2024-2025-e-2025-2026/%7B%7Blinkdownload%7D%7D",
    "errore": "HTTP 404"
   }
  ],

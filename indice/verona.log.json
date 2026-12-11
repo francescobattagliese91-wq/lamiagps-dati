@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://verona.istruzioneveneto.gov.it/",
@@ -17,17 +17,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/11/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/11/disponibilita-per-supplenze-del-personale-docente-a-s-2026-27-13/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/11/25/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ed-educativo-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026-12/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/11/25/disponibilita-per-supplenze-del-personale-docente-a-s-2026-27-12/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/11/23/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esito-della-procedura-12/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -78,11 +83,6 @@
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/index.php/page/8/?s=graduatorie+provinciali+2026",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/11/20/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ed-educativo-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026-11/",
    "stato": 200,
    "tipo": "text/html"
   },

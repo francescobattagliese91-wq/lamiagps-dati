@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://www.usplatina.it/wp/2026/08/29/gps-decreto-di-pubblicazione-turno-1-nomine-a-tempo-determinato-a-s-2026-2027/",
@@ -57,12 +57,32 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usplatina.it/wp/2026/12/02/interpello-nazionale-supplenza-ic-c-pisacane-di-ponza/",
+   "url": "https://www.usplatina.it/wp/2026/12/11/gps-decreto-di-esclusione-albano-luca/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usplatina.it/wp/2026/12/02/interpello-nazionale-supplenza-temporanea-ic-v-fabiano-milani-scadenza-03-12-2026/",
+   "url": "https://www.usplatina.it/wp/category/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/12/11/gps-decreto-di-esclusione-patrascoiu-viorica-mihaela/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/12/11/gps-decreto-di-esclusione-zampi-maria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/12/11/gps-decreto-di-esclusione-rizzi-emanuela/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/12/11/gps-decreto-di-eslcusione-verderame-luigi/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -82,37 +102,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usplatina.it/wp/2026/11/23/gps-decreto-di-inclusione-a-pieno-titolo-baratta-pietro/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usplatina.it/wp/2026/11/23/gps-decreto-di-esclusione-andolfi-davide/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usplatina.it/wp/2026/11/16/gps-decreto-di-esclusione-colledanchise-masella-pasquale/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usplatina.it/wp/category/graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usplatina.it/wp/2026/11/16/gps-decreto-di-esclusione-valerio-giorgia/",
+   "url": "https://www.usplatina.it/wp/category/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usplatina.it/wp/2026/11/16/gps-decreto-di-nomine-a-tempo-determinato-turno-9-del-16-11-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usplatina.it/wp/category/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -163,6 +158,36 @@
   },
   {
    "url": "https://www.usplatina.it/wp/2026/08/31/personale-a-t-a-decreto-di-nomina-per-il-conferimento-degli-incarichi-a-tempo-indeterminato-a-s-2026-2027-ulteriore-surroga/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2025/12/03/attivita-motorie-e-sportive-per-la-s-2025-2026-progetto-scuola-attiva-kids-pubblicazione-elenco-graduato-rettificato-definitivo-candidati-tutor-sportivi-scolastici/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/11/16/gps-decreto-di-esclusione-colledanchise-masella-pasquale/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/11/16/gps-decreto-di-esclusione-valerio-giorgia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/11/06/gps-decreto-di-esclusione-abate-giuseppina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/2026/09/22/gps-decreto-di-esclusione-archilletti-andrea/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usplatina.it/wp/category/graduatorie/page/2/",
    "stato": 200,
    "tipo": "text/html"
   }

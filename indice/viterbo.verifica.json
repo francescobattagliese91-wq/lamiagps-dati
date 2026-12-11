@@ -1,6 +1,6 @@
 {
  "provincia": "Viterbo",
- "verificato": "2026-12-11T08:43:30.290Z",
+ "verificato": "2026-12-11T15:16:22.580Z",
  "bollettini": [
   {
    "numero": 26,
@@ -155,45 +155,6 @@
      1,
      59,
      68
-    ]
-   ]
-  },
-  {
-   "numero": 26,
-   "caricatoIl": null,
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_13_privacy.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 4,
-   "gruppi": 4,
-   "gps": [
-    [
-     "A051",
-     "F2",
-     1,
-     57,
-     68.5
-    ],
-    [
-     "A052",
-     "F2",
-     1,
-     56,
-     78
-    ],
-    [
-     "ADMM",
-     "F1",
-     1,
-     400,
-     59
-    ],
-    [
-     "AS48",
-     "F1",
-     1,
-     54,
-     73
     ]
    ]
   },

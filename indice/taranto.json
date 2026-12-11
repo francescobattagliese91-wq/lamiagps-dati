@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-11-supplenze-%E2%80%93-GPS-%E2%80%93-a.s.-2026-27-3.pdf",
@@ -20,7 +20,8 @@
    "pagina": "https://www.usptaranto.it/2026/11/04/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-7/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T15:02:09.065Z"
+   "trovatoIl": "2026-12-10T15:02:09.065Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2025/12/BOLLETTINO-TOTALE-NOMINE-TURNO-13-GPS-TUTTI-GLI-ORDINI-E-GRADI.pdf",
@@ -125,8 +126,7 @@
    "pagina": "https://www.usptaranto.it/2026/01/07/gps-decreto-di-pubblicazione-turno-xiv-ultimo-turno-tutti-gli-ordini-e-gradi-di-scuola/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisories_infanzia.zip",

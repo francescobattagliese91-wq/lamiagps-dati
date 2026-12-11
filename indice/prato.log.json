@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -32,12 +32,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/diritto-allo-studio-personale-docente-educativo-e-ata-anno-solare-2027-pubblicazione-graduatorie-definitive/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-di-interpello-supplenza-dal-15-12-2026-al-30-06-2027-posto-sostegno-scuola-primaria/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-scuola-primaria-sostegno-ic-nord/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -192,17 +187,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/diritto-allo-studio-personale-docente-educativo-e-ata-anno-solare-2027-pubblicazione-graduatorie-definitive/wp-admin",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-scuola-primaria-sostegno-ic-nord/wp-admin",
    "stato": 404,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-di-interpello-supplenza-dal-15-12-2026-al-30-06-2027-posto-sostegno-scuola-primaria/wp-admin",
-   "stato": 404,
-   "tipo": "text/html"
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/Modulo-presentazione-domanda-supplenza-1.docx",
+   "stato": 200,
+   "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-nazionale-i-c-convenevole-supplenza-n-11-ore-sostegno-scuola-primaria-fino-al-30-06-2027/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-scuola-infanzia-sostegno-ic-nord/",
    "stato": 200,
    "tipo": "text/html"
   },

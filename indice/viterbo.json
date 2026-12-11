@@ -1,7 +1,412 @@
 {
  "provincia": "Viterbo",
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "documenti": [
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2026/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202027.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2027.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/",
+   "titoloPagina": "USR LAZIO-AT di Viterbo",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2025/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio anno 2026.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2025/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2026.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2025/Diritto%20allo%20studio%202025_Rettifica%20graduatorie%20definitive%202025.zip",
+   "tipo": "rettifica",
+   "titolo": "Diritto allo studio 2025_Rettifica graduatorie definitive 2025.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2024/Diritto%20allo%20studio%202025_Graduatorie%20definitve.zip",
+   "tipo": "altro-gps",
+   "titolo": "Diritto allo studio 2025_Graduatorie definitve.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2024/Diritto%20allo%20studio%202025%20-%20graduatorie%20provvisorie.zip",
+   "tipo": "altro-gps",
+   "titolo": "Diritto allo studio 2025 - graduatorie provvisorie.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2024/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio_%202024_Rettifica%2012.01.24.pdf",
+   "tipo": "rettifica",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio_ 2024_Rettifica 12.01.24.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2023/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio_%202024.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio_ 2024.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2023/GRADUATORIE%20PROVVISORIE.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE PROVVISORIE.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2023/AT%20VT%20-%20Graduatoria%20DEFINITIVA%20Diritto%20allo%20Studio%20anno%202023_Rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "AT VT - Graduatoria DEFINITIVA Diritto allo Studio anno 2023_Rettifica.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2022/AT%20VT%20-%20Graduatoria%20DEFINITIVA%20Diritto%20allo%20Studio%20anno%202023.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria DEFINITIVA Diritto allo Studio anno 2023.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2022/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202023.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2023.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2022/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202022_II%20grado_10.02.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio anno 2022_II grado_10.02.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2022/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202022_08.02.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio anno 2022_08.02.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2022/AT%20VT%20-%20Graduatoria%20Definitiva%20Rettificata%20Diritto%20allo%20Studio%20anno%202022.pdf",
+   "tipo": "rettifica",
+   "titolo": "AT VT - Graduatoria Definitiva Rettificata Diritto allo Studio anno 2022.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2021/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio anno 2022.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2021/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202022.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2022.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2021/AT%20VT%20-%20Graduatoria%20DEFINITVA%20Diritto%20allo%20Studio%20anno%202021%20RETTIFICA.pdf",
+   "tipo": "rettifica",
+   "titolo": "AT VT - Graduatoria DEFINITVA Diritto allo Studio anno 2021 RETTIFICA.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2021/Graduatorie%20DEFINITVE%20Diritto%20allo%20Studio%20anno%202021_integrazione.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie DEFINITVE Diritto allo Studio anno 2021_integrazione.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Esamidistato/2020-21/Graduatoria%20DEFINITVA%20Diritto%20allo%20Studio%20anno%202021.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria DEFINITVA Diritto allo Studio anno 2021.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2020/INTEGRAZIONE%20GRADUATORIE%20PROVVISORIE%20DIRITTO%20ALLO%20STUDIO.zip",
+   "tipo": "altro-gps",
+   "titolo": "INTEGRAZIONE GRADUATORIE PROVVISORIE DIRITTO ALLO STUDIO.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2020/GRADUATORIE%20PROVVISORIE%20DIRITTO%20ALLO%20STUDIO%202021.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE PROVVISORIE DIRITTO ALLO STUDIO 2021.zip",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2019/AT%20VT%20-%20Pubblicazione%20GRADUATORIA%20DEFINITVA%20Diritto%20allo%20Studio%202020.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Pubblicazione GRADUATORIA DEFINITVA Diritto allo Studio 2020.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2019/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202020.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio anno 2020.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2019/AT%20VT%20-%20Pubblicazione%20GRADUATORIA%20PROVVISORIA%20Diritto%20allo%20Studio%202020.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Pubblicazione GRADUATORIA PROVVISORIA Diritto allo Studio 2020.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2019/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202020.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2020.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2018/AT-VT%20DECRETO%20pubblicazione%20graduatoria%20provvisoria%20diritto%20allo%20studio%202019.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AT-VT DECRETO pubblicazione graduatoria provvisoria diritto allo studio 2019.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2018/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202019.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2019.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2017/DECRETO%20pubblicazione%20graduatoria%20definitiva%20diritto%20allo%20studio%202018.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO pubblicazione graduatoria definitiva diritto allo studio 2018.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2017/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202018.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio anno 2018.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2017/DECRETO%20pubblicazione%20graduatoria%20provvisoria%20diritto%20allo%20studio%202018.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO pubblicazione graduatoria provvisoria diritto allo studio 2018.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2017/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202018.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2018.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2016/DECRETO%20pubblicazione%20graduatoria%20definitiva%20diritto%20allo%20studio%202017.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO pubblicazione graduatoria definitiva diritto allo studio 2017.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2016/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202017.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio anno 2017.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2016/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202017.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2017.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2015/Copia%20di%20AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20anno%202016.xls",
+   "tipo": "altro-gps",
+   "titolo": "Copia di AT VT - Graduatoria Definitiva Diritto allo Studio anno 2016.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2015/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202016.xls",
+   "tipo": "altro-gps",
+   "titolo": "AT VT - Graduatoria Provvisoria Diritto allo Studio anno 2016.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2015/DECRETO%20pubblicazione%20graduatoria%20definitiva%20diritto%20allo%20studio%202015%20post%20integrazione%20TFA.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DECRETO pubblicazione graduatoria definitiva diritto allo studio 2015 post integrazione TFA.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2015/Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20ATP%20VT%202015%20post%20integrazione%20TFA.xls",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria Definitiva Diritto allo Studio ATP VT 2015 post integrazione TFA.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2015/Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20ATP%20VT%202015%20post%20integrazione%20TFA.xls",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria Provvisoria Diritto allo Studio ATP VT 2015 post integrazione TFA.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20ATP%20VT%202015.xls",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria Definitiva Diritto allo Studio ATP VT 2015.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20ATP%20VT%202015.xls",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria Provvisoria Diritto allo Studio ATP VT 2015.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20ATP%20VT%202014%20ex%20Interpretazione%20autentica%20CCIR.xls",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria Definitiva Diritto allo Studio ATP VT 2014 ex Interpretazione autentica CCIR.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/Graduatoria%20Definitiva%20Diritto%20allo%20Studio%20ATP%20VT%202014.xls",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria Definitiva Diritto allo Studio ATP VT 2014.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20ATP%20VT%202014.xls",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria Provvisoria Diritto allo Studio ATP VT 2014.xls",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
   {
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_17_privacy.pdf",
    "numero": 26,
@@ -37,16 +442,6 @@
    "numero": 26,
    "tipo": "bollettino",
    "titolo": "Bollettino_TotaleNomine_14_privacy.pdf",
-   "pagina": "https://www.provveditoratostudiviterbo.it/",
-   "titoloPagina": "USR LAZIO-AT di Viterbo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_13_privacy.pdf",
-   "numero": 26,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine_13_privacy.pdf",
    "pagina": "https://www.provveditoratostudiviterbo.it/",
    "titoloPagina": "USR LAZIO-AT di Viterbo",
    "data": null,
@@ -2044,6 +2439,17 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_13_privacy.pdf",
+   "numero": 26,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_13_privacy.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/",
+   "titoloPagina": "USR LAZIO-AT di Viterbo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/2026/m_pi.AOOUSPVT.REGISTRO%20UFFICIALE(U).0003718.21-08-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOUSPVT.REGISTRO UFFICIALE(U).0003718.21-08-2026.pdf",
@@ -2339,6 +2745,15 @@
    "titoloPagina": "",
    "data": "2024-01-26",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2024/AT%20VT%20-%20Graduatoria%20Definitiva%20Diritto%20allo%20Studio_%202024_Rettifica%2019.01.2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "AT VT - Graduatoria Definitiva Diritto allo Studio_ 2024_Rettifica 19.01.2024.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "titoloPagina": "",
+   "data": "2024-01-19",
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
   },
   {
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/2023/m_pi.AOOUSPVT.REGISTRO%20UFFICIALE(U).0004250.29-08-2023.pdf",

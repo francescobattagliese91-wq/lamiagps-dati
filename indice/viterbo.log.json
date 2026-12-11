@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://www.provveditoratostudiviterbo.it/",
@@ -17,12 +17,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/DOC_disp.htm",
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.provveditoratostudiviterbo.it/ATA/ATTR_POS_ECON/2024/PosEco.htm",
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/DOC_disp.htm",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -50,6 +50,51 @@
    "url": "https://www.provveditoratostudiviterbo.it/ATA/TERZA_FASCIA/2024/ATA-terza_fascia2024-26.htm",
    "stato": 200,
    "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2015/DECRETO%20pubblicazione%20graduatoria%20definitiva%20diritto%20allo%20studio%202016.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2015/DECRETO%20pubblicazione%20graduatoria%20provvisoria%20diritto%20allo%20studio%202015%20post%20integrazione%20TFA.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20graduatoria%20definitiva%20diritto%20allo%20studio%202015.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20graduatoria%20provvisoria%20diritto%20allo%20studio%202015.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20graduatoria%20diritto%20allo%20studio%202014%20per%20Riassegnazione%20DEFINITIVA%20Ore%20Residue.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20graduatoria%20diritto%20allo%20studio%202014%20per%20Riassegnazione%20PROVVISORIA%20Ore%20Residue.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20nuova%20graduatoria%20definitiva%20diritto%20allo%20studio%202014%20ex%20Interpretazione%20autentica%20CCIR.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20graduatoria%20definitiva%20diritto%20allo%20studio_2014.doc",
+   "stato": 200,
+   "tipo": "application/msword"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20graduatoria%20provvisoria%20diritto%20allo%20studio%202014.doc",
+   "stato": 200,
+   "tipo": "application/msword"
   },
   {
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2023/DISPONIBILITA",

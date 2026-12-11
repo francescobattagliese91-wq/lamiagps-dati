@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://mo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -48,11 +48,6 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/2026/11/25/d-d-g-2939-2025-concorso-docenti-gm-as48-scorrimento/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/2026/11/18/ruolo-personale-docente-a-s-2026-27-nomine-giuridiche-4/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -287,11 +282,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://mo.istruzioneer.gov.it/tag/ruolo-personale-docente-a-s-2026-27-nomine-giuridiche/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://mo.istruzioneer.gov.it/2026/07/16/rettifica-disponibilita-per-immissioni-in-ruolo-docenti-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +438,16 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/tag/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adaa-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adee-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/06/15/gps-avviso-apertura-funzioni-istanza-scioglimento-della-riserva/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Matera",
- "verificato": "2026-12-11T08:35:14.410Z",
+ "verificato": "2026-12-11T15:16:00.799Z",
  "bollettini": [
   {
    "numero": 9,
@@ -841,45 +841,6 @@
    ]
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/11%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 5,
-   "gruppi": 4,
-   "gps": [
-    [
-     "ADAA",
-     "F1",
-     1,
-     30,
-     142
-    ],
-    [
-     "ADEE",
-     "F1",
-     2,
-     279,
-     16
-    ],
-    [
-     "ADMM",
-     "F1",
-     1,
-     92,
-     67
-    ],
-    [
-     "EEEE",
-     "F1",
-     1,
-     393,
-     17
-    ]
-   ]
-  },
-  {
    "numero": 10,
    "caricatoIl": null,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/10%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
@@ -922,6 +883,45 @@
      1,
      391,
      17.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/11%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     1,
+     30,
+     142
+    ],
+    [
+     "ADEE",
+     "F1",
+     2,
+     279,
+     16
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     92,
+     67
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     393,
+     17
     ]
    ]
   }

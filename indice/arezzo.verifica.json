@@ -1,7 +1,13 @@
 {
  "provincia": "Arezzo",
- "verificato": "2026-12-11T08:31:29.119Z",
+ "verificato": "2026-12-11T15:15:26.962Z",
  "bollettini": [
+  {
+   "numero": 27,
+   "caricatoIl": null,
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_14/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012640.11-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 2,
    "caricatoIl": null,

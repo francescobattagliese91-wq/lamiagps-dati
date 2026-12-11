@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://www.istruzionebrindisi.it/t-d-a-s-26-27-rettifiche-nomine-i-bollettino-docenti-di-ogni-ordine-e-grado/",
@@ -23,6 +23,16 @@
   },
   {
    "url": "https://www.istruzionebrindisi.it/t-d-a-s-26-27-pubblicazione-delle-disponibilita-residue-per-ogni-grado-e-ordine-di-scuola-ii-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/decreto-esclusione-gps-2026-28-cdc-adss-i-fascia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/category/gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -67,11 +77,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/category/gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebrindisi.it/xi-decreto-rettifica-posti-in-deroga-sostegno-novembre-2026_27/",
    "stato": 200,
    "tipo": "text/html"
@@ -108,16 +113,6 @@
   },
   {
    "url": "https://www.istruzionebrindisi.it/esclusione-gps-2026-28-cdc-a023-e-a026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/ottavo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/pubblicazione-delle-disponibilita-residue-per-ogni-grado-e-ordine-di-scuola-per-il-conferimento-di-incarichi-a-tempo-determinato-a-s-2026-27-viii-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -162,37 +157,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/interpello-2-supplenze-posto-sostegno-primaria-al-30-06-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/xii-decreto-di-rettifica-dicembre-2026-2027/trackback/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/trackback/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/pubblicazione-delle-disponibilita-residue-per-ogni-grado-e-ordine-di-scuola-per-il-conferimento-di-incarichi-a-tempo-determinato-a-s-2026-27-xii-turno/trackback/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/interpello-per-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-2026-27-18-ore/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/interpello-per-lindividuazione-e-il-reclutamento-di-personale-docente-per-il-conferimento-di-una-supplenza-scuola-dellinfanzia-aaaa/",
+   "url": "https://www.istruzionebrindisi.it/decreto-esclusione-gps-2026-28-cdc-adss-i-fascia/trackback/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.istruzionebrindisi.it/category/gps/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/ottavo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -292,7 +267,32 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/gps-personale-docente-ed-educativo-della-provincia-di-brindisi-biennio-2026-2028-provvedimento-di-parziale-annullamento-in-autotutela-e-rettifica-del-decreto-di-esclusione-prot-aoouspbr828/",
+   "url": "https://www.istruzionebrindisi.it/interpello-2-supplenze-posto-sostegno-primaria-al-30-06-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/xii-decreto-di-rettifica-dicembre-2026-2027/trackback/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/trackback/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-delle-disponibilita-residue-per-ogni-grado-e-ordine-di-scuola-per-il-conferimento-di-incarichi-a-tempo-determinato-a-s-2026-27-xii-turno/trackback/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/interpello-per-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-2026-27-18-ore/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/interpello-per-lindividuazione-e-il-reclutamento-di-personale-docente-per-il-conferimento-di-una-supplenza-scuola-dellinfanzia-aaaa/",
    "stato": 200,
    "tipo": "text/html"
   },

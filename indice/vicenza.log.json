@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/09/15/anno-scolastico-2026-2027-nomine-a-tempo-determinato-per-supplenze-di-ogni-ordine-e-grado-turno-n-2-del-15-09-2026/",
@@ -67,6 +67,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/11/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-n-16-del-11-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/11/avviso-xvi-turno-supplenze-personale-docente-quadro-generale-delle-disponibilita-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/decreto-di-esclusione-da-gps-candidata-ciaccio-claudia-cdc-am01-ii-fascia-as01-ii-fascia-gps-a009-ii-fascia-a016-ii-fascia-admm-i-fascia-adss-i-fascia-con-riserv-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -88,11 +98,6 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/avviso-xv-turno-supplenze-personale-docente-quadro-generale-delle-disponibilita-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/decreto-di-esclusione-da-gps-covino-maria-cdc-b016-ii-fascia-admm-i-fascia-adss-i-fascia-con-riserva/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -247,6 +252,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/decreto-di-esclusione-da-gps-covino-maria-cdc-b016-ii-fascia-admm-i-fascia-adss-i-fascia-con-riserva/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/convalida-del-punteggio-gps-assegnato-al-personale-docente-della-scuola-dellinfanzia-e-scuola-primaria-per-gli-anni-scolastici-2026-2027-e-2027-2028-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -322,11 +332,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/10/30/avviso-ix-turno-supplenze-personale-docente-quadro-generale-delle-disponibilita-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://vicenza.istruzioneveneto.gov.it/category/docenti-posti-disponibili-per-nomine/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -368,11 +373,6 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/10/30/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-del-30-10-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/10/26/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-del-26-10-2026/",
    "stato": 200,
    "tipo": "text/html"
   },

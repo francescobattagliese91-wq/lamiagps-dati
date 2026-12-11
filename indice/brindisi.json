@@ -1,7 +1,16 @@
 {
  "provincia": "Brindisi",
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionebrindisi.it/decreto-esclusione-gps-2026-28-cdc-adss-i-fascia/?download=54770",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPBR.REGISTRO UFFICIALE(U).0022645.11-12-2026",
+   "pagina": "https://www.istruzionebrindisi.it/",
+   "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
+   "data": "2026-12-11",
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
   {
    "url": "https://www.istruzionebrindisi.it/esaurimento-delle-graduatorie-provinciali-di-prima-e-seconda-fascia-profilo-a-a-a-t-e-c-s-anno-scolastico-2025-2026-posti-residui/?download=49831",
    "tipo": "graduatoria",
@@ -70,21 +79,21 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/ottavo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/?download=54441",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "bollettino ottavo turno",
-   "pagina": "https://www.istruzionebrindisi.it/",
-   "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.istruzionebrindisi.it/secondo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-brindisi-a-s-2026-2027/?download=53564",
    "sottotipo": "conferme-sostegno",
    "tipo": "bollettino",
    "titolo": "bollettino secondo turno",
    "pagina": "https://www.istruzionebrindisi.it/secondo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-brindisi-a-s-2026-2027/",
+   "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/ottavo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/?download=54441",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "bollettino ottavo turno",
+   "pagina": "https://www.istruzionebrindisi.it/ottavo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/",
    "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -326,7 +335,7 @@
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOOUSPBR.REGISTRO UFFICIALE(U).0020187.03-11-2026",
-   "pagina": "https://www.istruzionebrindisi.it/",
+   "pagina": "https://www.istruzionebrindisi.it/ottavo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/",
    "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
    "data": "2026-11-03",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -539,7 +548,8 @@
    "pagina": "https://www.istruzionebrindisi.it/gps-personale-docente-ed-educativo-della-provincia-di-brindisi-biennio-2026-2028-provvedimento-di-parziale-annullamento-in-autotutela-e-rettifica-del-decreto-di-esclusione-prot-aoouspbr828/",
    "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
    "data": "2026-05-29",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionebrindisi.it/comunicazione-relativa-allaggiornamento-delle-gps-e-scioglimento-delle-riserve-per-titolo-estero/?download=51809",

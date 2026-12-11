@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-11-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/",
@@ -33,6 +33,16 @@
   },
   {
    "url": "https://ct.usr.sicilia.it/disponibilita-di-ogni-ordine-e-grado-per-la-stipula-di-contratti-a-tempo-determinato-del-personale-docente-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/disponibilita-di-ogni-ordine-e-grado-per-la-stipula-di-contratti-a-tempo-determinato-del-personale-docente-a-s-2026-2027-2/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -114,6 +124,16 @@
   {
    "url": "https://ct.usr.sicilia.it/page/6/?s=graduatorie+provinciali+2026",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -428,16 +448,6 @@
   },
   {
    "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2024-2025-e-2025-2026-ripubblicazione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2024-2025-e-2025-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ct.usr.sicilia.it/gps-apertura-funzioni-presentazione-istanza-pubblicazione-dellordinanza-ministeriale-n-27-del-16-febbraio-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

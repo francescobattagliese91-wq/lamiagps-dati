@@ -1,7 +1,16 @@
 {
  "provincia": "Modena",
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "documenti": [
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/06/Avviso_GPS-scioglimento-riserve.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso_GPS scioglimento riserve",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/06/15/gps-avviso-apertura-funzioni-istanza-scioglimento-della-riserva/",
+   "titoloPagina": "GPS-Avviso apertura funzioni istanza scioglimento della riserva",
+   "data": null,
+   "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/02/Allegati-A-_-Tabelle-valutazione-titoli.zip",
    "tipo": "graduatoria",

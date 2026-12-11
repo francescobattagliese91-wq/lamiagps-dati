@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "pagine": [
   {
    "url": "https://padova.istruzioneveneto.gov.it/2026/08/28/conferimento-delle-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-i-turno-di-nomina/",
@@ -72,11 +72,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/11/16/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xix-turno-di-nomina/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://padova.istruzioneveneto.gov.it/category/ata-graduatorie-permanenti/",
    "stato": 200,
    "tipo": "text/html"
@@ -118,6 +113,11 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2024/09/06/ripubblicazione-graduatorie-provinciali-per-le-supplenze-2024-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/11/16/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xix-turno-di-nomina/",
    "stato": 200,
    "tipo": "text/html"
   },

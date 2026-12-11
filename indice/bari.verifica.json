@@ -1,6 +1,6 @@
 {
  "provincia": "Bari",
- "verificato": "2026-12-11T08:31:39.063Z",
+ "verificato": "2026-12-11T15:15:27.841Z",
  "bollettini": [
   {
    "numero": null,
@@ -150,24 +150,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/DISPONIBILITA-TUTTI-I-GRADI-DI-ISTRUZIONE-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/DISPONIBILTA-TUTTI-I-GRADI-DI-ISTRUZIONE.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/DISPONIBILITA-PER-OGNI-ORDINE-E-GRADO.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/DISPONIBILITA-TUTTI-I-GRADI-DI-ISTRUZIONE-1.pdf",
    "vuoto": true
   },
   {
@@ -4540,24 +4522,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Nota-AOOUSPBA-n.-32585-del-12-11-2025.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Nota-AOOUSPBA-n.-32079-del-06-11-2025.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Nota-AOOUSPBA-n.-31506-del-31-10-2025.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/Nota-AOOUSPBA-n.-30925-del-27-10-2025.pdf",
    "vuoto": true
   }
  ],

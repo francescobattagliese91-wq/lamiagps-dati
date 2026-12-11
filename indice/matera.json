@@ -1,6 +1,6 @@
 {
  "provincia": "Matera",
- "aggiornato": "2026-12-11T08:11:39.156Z",
+ "aggiornato": "2026-12-11T14:56:46.881Z",
  "documenti": [
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/9%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
@@ -68,20 +68,20 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/11%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
-   "tipo": "bollettino",
-   "titolo": "11°-Bollettino-nomine-a-tempo-determinato",
-   "pagina": "https://www.istruzionematera.it/decreto-xi-bollettino-nomine-a-t-d-2/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/10%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
    "numero": 10,
    "tipo": "bollettino",
    "titolo": "10°-Bollettino-nomine-a-tempo-determinato",
    "pagina": "https://www.istruzionematera.it/decreto-10-bollettino-nomine-a-t-d-2026-27/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/11%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
+   "tipo": "bollettino",
+   "titolo": "11°-Bollettino-nomine-a-tempo-determinato",
+   "pagina": "https://www.istruzionematera.it/decreto-xi-bollettino-nomine-a-t-d-2/",
    "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
