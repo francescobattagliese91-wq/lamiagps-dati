@@ -1,6 +1,6 @@
 {
  "provincia": "Matera",
- "verificato": "2026-12-11T07:09:02.756Z",
+ "verificato": "2026-12-11T08:35:14.410Z",
  "bollettini": [
   {
    "numero": 9,
@@ -845,7 +845,7 @@
    "caricatoIl": null,
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/11/11%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
    "dubbie": 0,
-   "data": "22/08/1980",
+   "data": null,
    "nomine": 5,
    "gruppi": 4,
    "gps": [

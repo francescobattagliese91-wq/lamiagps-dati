@@ -1,6 +1,6 @@
 {
  "provincia": "Teramo",
- "verificato": "2026-12-11T07:09:24.933Z",
+ "verificato": "2026-12-11T08:42:37.342Z",
  "bollettini": [
   {
    "numero": 12,
@@ -99,7 +99,7 @@
    "caricatoIl": null,
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Bollettino_TotaleNomine-DEFINITIVO-4.pdf",
    "dubbie": 0,
-   "data": "23/11/2021",
+   "data": null,
    "nomine": 17,
    "gruppi": 8,
    "gps": [
@@ -145,7 +145,7 @@
    "caricatoIl": null,
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/12/Bollettino_TotaleNomine-DEFINITIVO-16.pdf",
    "dubbie": 0,
-   "data": "02/12/2021",
+   "data": null,
    "nomine": 4,
    "gruppi": 4,
    "gps": [
@@ -177,7 +177,7 @@
    "caricatoIl": null,
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Bollettino_TotaleNomine-DEFINITIVO-2.pdf",
    "dubbie": 0,
-   "data": "15/11/2021",
+   "data": null,
    "nomine": 29,
    "gruppi": 4,
    "gps": [
@@ -774,7 +774,7 @@
    "caricatoIl": null,
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Bollettino_TotaleNomine-DEFINITIVO.pdf",
    "dubbie": 0,
-   "data": "08/11/2021",
+   "data": null,
    "nomine": 7,
    "gruppi": 6,
    "gps": [
@@ -826,7 +826,7 @@
    "caricatoIl": null,
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/Bollettino_TotaleNomine-1.pdf",
    "dubbie": 0,
-   "data": "28/09/2021",
+   "data": null,
    "nomine": 5,
    "gruppi": 4,
    "gps": [

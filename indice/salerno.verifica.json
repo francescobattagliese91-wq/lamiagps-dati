@@ -1,6 +1,6 @@
 {
  "provincia": "Salerno",
- "verificato": "2026-12-11T07:09:20.104Z",
+ "verificato": "2026-12-11T08:42:16.679Z",
  "bollettini": [
   {
    "numero": 1,
@@ -1938,7 +1938,7 @@
    "caricatoIl": "2026-10-23",
    "url": "https://www.mim.gov.it/documents/7673905/10323025/settimo+bollettino+privacy.pdf/1f125be7-82d9-2813-786c-77a6476eb4e9?version=1.0&t=1792751016110",
    "dubbie": 0,
-   "data": "27/02/1968",
+   "data": null,
    "nomine": 31,
    "gruppi": 6,
    "gps": [
@@ -2411,7 +2411,7 @@
    "caricatoIl": "2026-12-10",
    "url": "https://www.mim.gov.it/documents/7673905/10936887/bollettino+nomine+supplenze+num+13.pdf/3b0f8e41-08a0-998c-7ffc-3431abf90ac7?version=1.0&t=1796899864082",
    "dubbie": 0,
-   "data": "20/11/1984",
+   "data": null,
    "nomine": 9,
    "gruppi": 9,
    "gps": [

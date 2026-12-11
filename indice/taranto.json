@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-11T06:50:02.700Z",
+ "aggiornato": "2026-12-11T08:11:39.156Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-11-supplenze-%E2%80%93-GPS-%E2%80%93-a.s.-2026-27-3.pdf",
@@ -125,7 +125,8 @@
    "pagina": "https://www.usptaranto.it/2026/01/07/gps-decreto-di-pubblicazione-turno-xiv-ultimo-turno-tutti-gli-ordini-e-gradi-di-scuola/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisories_infanzia.zip",
@@ -213,10 +214,28 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
+   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
    "tipo": "altro-gps",
    "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
    "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-PROVVISORIE-SCUOLA-SECONDARIA-DI-1%C2%B0-GRADO.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE PROVVISORIE SCUOLA SECONDARIA DI 1° GRADO",
+   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -247,26 +266,6 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
-   "tipo": "altro-gps",
-   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
-   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-PROVVISORIE-SCUOLA-SECONDARIA-DI-1%C2%B0-GRADO.zip",
-   "tipo": "altro-gps",
-   "titolo": "GRADUATORIE PROVVISORIE SCUOLA SECONDARIA DI 1° GRADO",
-   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/06/ifile.zip",

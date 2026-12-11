@@ -1,7 +1,17 @@
 {
  "provincia": "Cosenza",
- "aggiornato": "2026-12-11T06:50:02.700Z",
+ "aggiornato": "2026-12-11T08:11:39.156Z",
  "documenti": [
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/Bollettino-Totale-Nomine-5.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine (5)",
+   "pagina": "https://www.istruzione.calabria.it/cosenza/aoouspcs18630-20261211/",
+   "titoloPagina": "INCARICHI TD 2026/2027 &#8211; Pubblicazione esiti NONO turno di nomina",
+   "data": null,
+   "trovatoIl": "2026-12-11T08:11:39.156Z"
+  },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/08/ELENCO-ESCLUSI-1.pdf",
    "tipo": "altro-gps",

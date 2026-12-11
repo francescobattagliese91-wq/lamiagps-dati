@@ -1,6 +1,6 @@
 {
  "provincia": "Viterbo",
- "verificato": "2026-12-11T07:09:29.300Z",
+ "verificato": "2026-12-11T08:43:30.290Z",
  "bollettini": [
   {
    "numero": 26,
@@ -274,7 +274,7 @@
    "caricatoIl": null,
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GPS/2024/Bollettino_MM_ADMM.pdf",
    "dubbie": 0,
-   "data": "21/08/2024",
+   "data": null,
    "nomine": 1,
    "gruppi": 1,
    "gps": [

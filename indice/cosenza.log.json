@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T06:50:02.700Z",
+ "aggiornato": "2026-12-11T08:11:39.156Z",
  "pagine": [
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs12781-20260829/",
@@ -23,6 +23,16 @@
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/category/grad/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs18630-20261211/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs18628-20261211/",
    "stato": 200,
    "tipo": "text/html"
   },

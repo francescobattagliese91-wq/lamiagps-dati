@@ -1,6 +1,6 @@
 {
  "provincia": "Napoli",
- "verificato": "2026-12-11T07:09:06.115Z",
+ "verificato": "2026-12-11T08:36:25.943Z",
  "bollettini": [
   {
    "numero": 3,
@@ -1790,7 +1790,7 @@
    "caricatoIl": null,
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/RETTIFICHE-GPS_III_BOLLETTINO.pdf",
    "dubbie": 0,
-   "data": "26/01/1982",
+   "data": null,
    "nomine": 15,
    "gruppi": 11,
    "gps": [

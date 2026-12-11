@@ -1,6 +1,6 @@
 {
  "provincia": "Trapani",
- "verificato": "2026-12-11T07:09:24.991Z",
+ "verificato": "2026-12-11T08:42:52.660Z",
  "bollettini": [
   {
    "numero": 85,
@@ -213,7 +213,7 @@
    "caricatoIl": null,
    "url": "https://tp.usr.sicilia.it/download/1560/12309/12312/bollettino_totalenomine-2.pdf",
    "dubbie": 761,
-   "data": "28/03/1979",
+   "data": null,
    "nomine": 910,
    "gruppi": 94,
    "gps": [

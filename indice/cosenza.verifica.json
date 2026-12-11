@@ -1,7 +1,81 @@
 {
  "provincia": "Cosenza",
- "verificato": "2026-12-11T07:08:58.848Z",
+ "verificato": "2026-12-11T08:33:55.455Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/Bollettino-Totale-Nomine-5.pdf",
+   "dubbie": 48,
+   "data": "11/12/2026",
+   "nomine": 55,
+   "gruppi": 10,
+   "gps": [
+    [
+     "A040",
+     "F1",
+     1,
+     39,
+     null
+    ],
+    [
+     "ADAA",
+     "F1",
+     5,
+     1183,
+     49.5
+    ],
+    [
+     "ADEE",
+     "F1",
+     26,
+     1106,
+     26.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     10,
+     469,
+     null
+    ],
+    [
+     "ADSS",
+     "F1",
+     8,
+     472,
+     null
+    ],
+    [
+     "AS2A",
+     "F2",
+     1,
+     12,
+     null
+    ],
+    [
+     "AS2B",
+     "F1",
+     1,
+     9,
+     77.5
+    ],
+    [
+     "AW55",
+     "F1",
+     1,
+     10,
+     null
+    ],
+    [
+     "B020",
+     "F1",
+     1,
+     640,
+     null
+    ]
+   ]
+  },
   {
    "numero": 8,
    "caricatoIl": null,

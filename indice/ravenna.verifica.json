@@ -1,6 +1,6 @@
 {
  "provincia": "Ravenna",
- "verificato": "2026-12-11T07:09:14.182Z",
+ "verificato": "2026-12-11T08:38:36.163Z",
  "bollettini": [
   {
    "numero": null,
@@ -732,7 +732,7 @@
    "caricatoIl": null,
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/7232-26_all_b.pdf",
    "dubbie": 0,
-   "data": "29/11/1973",
+   "data": null,
    "nomine": 2,
    "gruppi": 2,
    "gps": [

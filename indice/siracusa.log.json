@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T06:50:02.700Z",
+ "aggiornato": "2026-12-11T08:11:39.156Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -57,6 +57,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -73,11 +78,6 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-provvisorie-permessi-diritto-allo-studio-2027-personale-docente-e-ata/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-rettifica-individuazione-docenti-in-posizione-di-esonero-e-semiesonero/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -193,6 +193,16 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
