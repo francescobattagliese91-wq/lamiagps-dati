@@ -330,8 +330,11 @@
     r.cognome = celle[k] ? celle[k].t : ''; k++;
     r.nome = celle[k] ? celle[k].t : ''; k++;
     var date = celle.slice(k).filter(function (c) { return RE_DATA.test(c.t); });
-    r.nascita = date[0] ? date[0].t : '';
-    r.dataBollettino = date.length ? date[date.length - 1].t : '';
+    var vecchie = date.filter(function (c) { return +c.t.slice(6) < 2015; });
+    r.nascita = vecchie[0] ? vecchie[0].t : (date[0] ? date[0].t : '');
+    // data del bollettino: l'ultima data recente della riga (non la data di nascita)
+    var recenti = date.filter(function (c) { return +c.t.slice(6) >= 2025; });
+    r.dataBollettino = recenti.length ? recenti[recenti.length - 1].t : '';
     return r;
   }
 

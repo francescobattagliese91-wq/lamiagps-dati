@@ -47,7 +47,7 @@ for (const f of fs.readdirSync(path.join(RADICE, 'indice')).filter((x) => /^[a-z
   for (const d of boll) {
     const e = { numero: d.numero ?? null, caricatoIl: d.caricatoIl ?? null, url: d.url };
     try {
-      const b = await inCache(d.url, async () => { const x = await L.leggiBollettino(pdfjs, await scarica(d.url), nessuno); return { anonime: x.anonime, chiavi: x.chiavi, dataBollettino: x.dataBollettino, nomineLette: x.nomineLette, gruppi: x.gruppi }; });
+      const b = await inCache(d.url + '#d2', async () => { const x = await L.leggiBollettino(pdfjs, await scarica(d.url), nessuno); return { anonime: x.anonime, chiavi: x.chiavi, dataBollettino: x.dataBollettino, nomineLette: x.nomineLette, gruppi: x.gruppi }; });
       if (!b.anonime.length) { e.vuoto = true; esito.bollettini.push(e); continue; }
       const perClasse = {};
       b.anonime.forEach((r, i) => {
