@@ -1,7 +1,17 @@
 {
  "provincia": "Livorno",
- "aggiornato": "2026-12-11T14:56:46.881Z",
+ "aggiornato": "2026-12-11T20:37:27.162Z",
  "documenti": [
+  {
+   "url": "https://www.ustli.it/usp_livorno/attachments/article/3158/Bollettino_TotaleNomine.pdf",
+   "numero": 58,
+   "tipo": "bollettino",
+   "titolo": "livorno attachments article 3158 Bollettino TotaleNomine.pdf",
+   "pagina": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3158-nomine-da-gps-xxiii-turno",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana Ambito Territoriale Provinciale di Livorno Ufficio VIII Sito ufficiale",
+   "data": null,
+   "trovatoIl": "2026-12-11T20:37:27.162Z"
+  },
   {
    "url": "https://www.ustli.it/usp_livorno/attachments/article/3001/Bollettino_TotaleNomine.pdf",
    "numero": 1,
@@ -110,7 +120,8 @@
    "pagina": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3133-decreto-nomine-da-gps-xiii-turno",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana Ambito Territoriale Provinciale di Livorno Ufficio VIII Sito ufficiale",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.ustli.it/usp_livorno/attachments/article/3001/m_pi.AOOUSPLI.REGISTRO%20UFFICIALE(U).0004349.28-08-2026.pdf",

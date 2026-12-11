@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T14:56:46.881Z",
+ "aggiornato": "2026-12-11T20:37:27.162Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -53,11 +53,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-scuola-primaria-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-9/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -262,13 +257,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-9/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-9/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-9/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -449,6 +439,16 @@
   {
    "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]

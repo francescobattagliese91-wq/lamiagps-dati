@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T14:56:46.881Z",
+ "aggiornato": "2026-12-11T20:37:27.162Z",
  "pagine": [
   {
    "url": "https://www.istruzionebat.it/2026/09/01/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l/",
@@ -38,6 +38,11 @@
   },
   {
    "url": "https://www.istruzionebat.it/2026/09/01/utilizzazioni-e-assegnazioni-provvisorie-a-s-2026-27-ulteriore-rettifica-assegnazione-provvisoria-gammarrota-marialisa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/12/11/gps-decreto-di-esclusione-c-d-c-am2b-as2b-am2c-as2c-ii-fascia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -152,11 +157,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebat.it/2026/10/26/oggetto-gps-decreto-di-esclusione-c-d-c-a021-ii-fascia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebat.it/category/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -177,16 +177,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebat.it/2026/09/16/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/tag/graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebat.it/tag/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -203,6 +193,11 @@
   },
   {
    "url": "https://www.istruzionebat.it/tag/decreto-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/tag/graduatorie/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -258,6 +253,11 @@
   },
   {
    "url": "https://www.istruzionebat.it/2025/12/31/oggetto-individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bat-per-la-s-2025-2026-turno-ix/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/09/16/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-2/",
    "stato": 200,
    "tipo": "text/html"
   },

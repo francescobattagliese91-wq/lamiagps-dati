@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T14:56:46.881Z",
+ "aggiornato": "2026-12-11T20:37:27.162Z",
  "pagine": [
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-20262027-ii-turno/",
@@ -47,6 +47,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-xi-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://cl-en.usr.sicilia.it/vi-convocazione-personale-ata-calendario-operazioni-di-nomina-tempo-determinato-a-s-2026-2027-provincia-di-caltanissetta/",
    "stato": 200,
    "tipo": "text/html"
@@ -63,11 +68,6 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-ix-turno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-3/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -167,6 +167,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-xi-turno/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-xi-turno/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://cl-en.usr.sicilia.it/vi-convocazione-personale-ata-calendario-operazioni-di-nomina-tempo-determinato-a-s-2026-2027-provincia-di-caltanissetta/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -214,21 +224,6 @@
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-ix-turno/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-3/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-3/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/interpello-per-supplenze-su-classe-di-concorso-a040-denominazione-cdc-scienze-e-tecnologie-elettriche-ed-elettroniche/",
-   "stato": 200,
    "tipo": "text/html"
   },
   {

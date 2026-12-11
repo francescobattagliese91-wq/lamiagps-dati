@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T14:56:46.881Z",
+ "aggiornato": "2026-12-11T20:37:27.162Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -362,16 +362,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/06/08/nomina-funzionario-per-lo-sviluppo-sw-e-della-rete-per-lanalisi-statistica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +438,16 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/04/21/fondi-strutturali-europei-programma-operativo-nazionale-per-la-scuola-competenze-e-ambienti-per-lapprendimento-2014-2020-fondi-strutturali-europei/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/03/29/mobilita-scuola-primaria-dal-01092016-decreto-di-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/03/22/rettifiche-alla-mobilita-scuola-primaria-dal-01092016/",
    "stato": 200,
    "tipo": "text/html"
   }

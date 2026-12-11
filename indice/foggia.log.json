@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T14:56:46.881Z",
+ "aggiornato": "2026-12-11T20:37:27.162Z",
  "pagine": [
   {
    "url": "https://www.ustfoggia.it/2026/09/15/esiti-conferimento-incarichi-a-tempo-determinato-personale-docente-ed-educativo-secondo-turno-a-s-2026-2027/",
@@ -8,7 +8,7 @@
   },
   {
    "url": "https://www.ustfoggia.it/2026/10/05/conferimento-delle-supplenze-da-g-a-e-e-da-g-p-s-per-la-s-2026-2027-iv-turno/",
-   "stato": 403,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -48,6 +48,11 @@
   },
   {
    "url": "https://www.ustfoggia.it/category/ufficio-contenzioso-e-disciplinare/decreto-di-nomina-upd/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ustfoggia.it/2026/10/06/avviso-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-a-s-2026-2027-esiti-fase-1-assegnazione-provincia-ii-surroga-turno-quattro-scorrimenti/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.ustfoggia.it/2026/01/05/indicazioni-sulle-supplenze-temporanee-conferite-da-graduatorie-distituto/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustfoggia.it/2026/12/03/esclusione-dalle-graduatorie-provinciali-per-le-supplenze-g-p-s-3/",
    "stato": 200,
    "tipo": "text/html"
   }

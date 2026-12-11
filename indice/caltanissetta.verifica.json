@@ -1,7 +1,13 @@
 {
  "provincia": "Caltanissetta",
- "verificato": "2026-12-11T15:15:49.121Z",
+ "verificato": "2026-12-11T20:55:24.315Z",
  "bollettini": [
+  {
+   "numero": 9,
+   "caricatoIl": null,
+   "url": "https://cl-en.usr.sicilia.it/download/2537/16805/16809/bollettino-totale-nomine-caltanissetta-8.zip",
+   "errore": "Invalid PDF structure."
+  },
   {
    "numero": 83,
    "caricatoIl": null,
