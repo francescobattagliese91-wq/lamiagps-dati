@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10T20:38:23.116Z",
+ "aggiornato": "2026-12-11T06:50:02.700Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -73,7 +73,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/12/04/i-avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-lingua-straniera-francese-a-s-20262027/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -258,7 +258,8 @@
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-ad-esaurimento/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2026/08/25/decreto-rettifiche-e-convalide-punteggi-gps-scuola-dellinfanzia-e-i-ciclo-di-istruzione/",
@@ -277,7 +278,7 @@
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-distituto/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -362,7 +363,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -382,7 +383,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -392,7 +393,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -417,7 +418,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/07/31/nomine-in-ruolo-da-graduatorie-di-merito-del-concorso-2016/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -427,7 +428,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
