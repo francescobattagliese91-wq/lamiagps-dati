@@ -1,7 +1,19 @@
 {
  "provincia": "Teramo",
- "verificato": "2026-12-11T20:56:00.780Z",
+ "verificato": "2026-12-12T06:58:25.218Z",
  "bollettini": [
+  {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%EF%BF%BD-Didattica-a.s.-2026-2027-1.pdf",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Disponibilit%EF%BF%BD-dopo-Immissioni-in-Ruolo-per-le-GPS-Scuola-Secondaria-di-I-grado.pdf",
+   "errore": "HTTP 404"
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -488,59 +500,6 @@
    ]
   },
   {
-   "numero": 8,
-   "caricatoIl": null,
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%C3%A0-Didattica-a.s.-2026-2027-1.pdf",
-   "dubbie": 0,
-   "data": "27/08/2026",
-   "nomine": 656,
-   "gruppi": 8,
-   "gps": [
-    [
-     "ADAA",
-     "F1",
-     31,
-     209,
-     48
-    ],
-    [
-     "ADAA",
-     "F2",
-     1,
-     2,
-     117
-    ],
-    [
-     "ADEE",
-     "F1",
-     204,
-     494,
-     49
-    ],
-    [
-     "ADEE",
-     "F2",
-     22,
-     62,
-     57
-    ],
-    [
-     "ADMM",
-     "F1",
-     176,
-     467,
-     54
-    ],
-    [
-     "ADSS",
-     "F1",
-     201,
-     561,
-     55.5
-    ]
-   ]
-  },
-  {
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-disponibili-incarichi-AT-a.s.-2026.2027.pdf",
@@ -814,12 +773,6 @@
      23
     ]
    ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Disponibilit%C3%A0-dopo-Immissioni-in-Ruolo-per-le-GPS-Scuola-Secondaria-di-I-grado.pdf",
-   "vuoto": true
   },
   {
    "numero": 9,

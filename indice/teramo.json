@@ -1,7 +1,63 @@
 {
  "provincia": "Teramo",
- "aggiornato": "2026-12-11T20:37:27.162Z",
+ "aggiornato": "2026-12-12T06:41:20.068Z",
  "documenti": [
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%EF%BF%BD.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilit�",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/SECONDARIA-I%EF%BF%BD.pdf",
+   "tipo": "altro-gps",
+   "titolo": "SECONDARIA I�",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/SECONDARIA-II%EF%BF%BD.pdf",
+   "tipo": "altro-gps",
+   "titolo": "SECONDARIA II�",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%EF%BF%BD-Didattica-a.s.-2026-2027-1.pdf",
+   "numero": 8,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino DEFINITIVO &#8211; Continuit� Didattica a.s. 2026-2027",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%EF%BF%BD-Didattica-a.s.-2026-2027.xlsx",
+   "numero": 8,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino DEFINITIVO &#8211; Continuit� Didattica a.s. 2026-2027",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Disponibilit%EF%BF%BD-dopo-Immissioni-in-Ruolo-per-le-GPS-Scuola-Secondaria-di-I-grado.pdf",
+   "tipo": "altro-gps",
+   "titolo": "1� Grado &#8211; Disponibilit� dopo Immissioni in Ruolo per le GPS &#8211; A.S. 2021/2022",
+   "pagina": "https://www.csateramo.it/wpusp/archive/tag/nomine/page/4",
+   "titoloPagina": "Home » --> Home &gt; Archivio 'nomine' Archivi sito web",
+   "data": null,
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Bollettino-DEFINITIVO.pdf",
    "numero": 12,
@@ -42,15 +98,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Disponibilità",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-1.pdf",
    "numero": 11,
    "tipo": "altro-gps",
@@ -70,180 +117,9 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/n.-1-CONVALIDA-RETTIFICA.-Infanzia-Primaria-Pers.-Educ.-1.pdf",
-   "tipo": "rettifica",
-   "titolo": "n. 1 &#8211; CONVALIDA-RETTIFICA. Infanzia-Primaria-Pers. Educ.",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.2-del-30.11.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N.2 del 30.11.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.3-del-30.11.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N.3 del 30.11.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.4-del-05.12.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N.4 del 05.12.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.5-del-15.12.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N.5 del 15.12.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.6-del-09.01.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N.6 del 09.01.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.7-del-25.01.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N.7 del 25.01.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.8-del-30.01.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N.8 del 30.01.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-9-del-05.02.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N. 9 del 05.02.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-10-del-15.02.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N. 10 del 15.02.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-11-del-21.02.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N. 11 del 21.02.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-12-del-01.03.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo-1.pdf",
-   "tipo": "rettifica",
-   "titolo": "N. 12 del 01.03.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-13-del-02.03.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
-   "tipo": "rettifica",
-   "titolo": "N. 13 del 02.03.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-1-Scuola-Secondaria.pdf",
-   "tipo": "rettifica",
-   "titolo": "CONVALIDA-RETTIFICA 1 &#8211; Scuola Secondaria",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-2-Scuola-Secondaria.pdf",
-   "tipo": "rettifica",
-   "titolo": "CONVALIDA-RETTIFICA 2 &#8211; Scuola Secondaria",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-3-Scuola-Secondaria.pdf",
-   "tipo": "rettifica",
-   "titolo": "CONVALIDA-RETTIFICA 3 &#8211; Scuola Secondaria",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-4-Scuola-Secondaria.pdf",
-   "tipo": "rettifica",
-   "titolo": "CONVALIDA-RETTIFICA 4 &#8211; Scuola Secondaria",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-5-Scuola-Secondaria.pdf",
-   "tipo": "rettifica",
-   "titolo": "CONVALIDA-RETTIFICA 5 &#8211; Scuola Secondaria",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-6-Scuola-Secondaria.pdf",
-   "tipo": "rettifica",
-   "titolo": "CONVALIDA-RETTIFICA 6 &#8211; Scuola Secondaria",
-   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
-   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/11/Dispositivo-INCARICHI-A-TEMPO-DETERMINATO-13-processo-personale-Docente-a.s.-2021-22.pdf",
    "tipo": "altro-gps",
-   "titolo": "Docenti &#8211; Dispositivo pubblicazione esiti 13° processo INS &#8211; A.S. 2021/2022",
+   "titolo": "Docenti &#8211; Dispositivo pubblicazione esiti 13� processo INS &#8211; A.S. 2021/2022",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/graduatorie",
    "titoloPagina": "Home » --> Home &gt; Archivio 'graduatorie' Archivi sito web",
    "data": null,
@@ -290,7 +166,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2020/12/Avviso-convocazione-AOOUSPTE.REGISTRO-UFFICIALE.2020.0011649.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
-   "titolo": "1° Grado &#8211; AVVISO convocazione on-line per nomine a T.D. da GPS su posti di sostegno &#8211; AD00",
+   "titolo": "1� Grado &#8211; AVVISO convocazione on-line per nomine a T.D. da GPS su posti di sostegno &#8211; AD00",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/graduatorie-dop",
    "titoloPagina": "Home » --> Home &gt; Archivio 'graduatorie DOP' Archivi sito web",
    "data": null,
@@ -308,7 +184,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2015/05/GRAD.-PROVVISORIA-DOCENTI-TITOLARI-SU-D.O.P.-SC.-SEC.-II-GRADO-INTEGRAZIONE-.pdf",
    "tipo": "altro-gps",
-   "titolo": "Graduatoria provvisoria docenti DOP aggiornata (.pdf &#8211; 36,0KB)",
+   "titolo": "Graduatoria provvisoria docenti DOP� aggiornata (.pdf &#8211; 36,0KB)",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/graduatorie-dop",
    "titoloPagina": "Home » --> Home &gt; Archivio 'graduatorie DOP' Archivi sito web",
    "data": null,
@@ -441,24 +317,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/SECONDARIA-I%C2%B0.pdf",
-   "tipo": "altro-gps",
-   "titolo": "SECONDARIA I°",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/SECONDARIA-II%C2%B0.pdf",
-   "tipo": "altro-gps",
-   "titolo": "SECONDARIA II°",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Dispositivo-x-CONTINUITA-DIDATTICA-Rettifica-Integrazione.pdf",
    "tipo": "rettifica",
    "titolo": "Dispositivo x CONTINUITA&#8217; DIDATTICA &#8211; Rettifica-Integrazione",
@@ -472,26 +330,6 @@
    "tipo": "rettifica",
    "titolo": "Bolettino CONTINUITA&#8217; DIDATTICA &#8211; Rettifica-Integrazione",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%C3%A0-Didattica-a.s.-2026-2027-1.pdf",
-   "numero": 8,
-   "tipo": "altro-gps",
-   "titolo": "Bollettino DEFINITIVO &#8211; Continuità Didattica a.s. 2026-2027",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%C3%A0-Didattica-a.s.-2026-2027.xlsx",
-   "numero": 8,
-   "tipo": "altro-gps",
-   "titolo": "Bollettino DEFINITIVO &#8211; Continuità Didattica a.s. 2026-2027",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -761,7 +599,7 @@
   {
    "url": "https://www.csateramo.it/files/Elenco_prioritari_I_GRADO.pdf",
    "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 1° grado",
+   "titolo": "Elenchi scuola secondaria 1� grado",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
@@ -771,7 +609,7 @@
    "url": "https://www.csateramo.it/files/Elenco_prioritari_I_GRADO-SOSTEGNO.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 1° grado &#8211; sostegno",
+   "titolo": "Elenchi scuola secondaria 1� grado &#8211; sostegno",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
@@ -780,7 +618,7 @@
   {
    "url": "https://www.csateramo.it/files/Elenco_prioritari_II_GRADO.pdf",
    "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 2° grado",
+   "titolo": "Elenchi scuola secondaria 2� grado",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
@@ -790,7 +628,7 @@
    "url": "https://www.csateramo.it/files/Elenco_prioritari_II_GRADO-SOSTEGNO.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 2° grado &#8211; sostegno",
+   "titolo": "Elenchi scuola secondaria 2� grado &#8211; sostegno",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
@@ -844,7 +682,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2010/09/Grad_coda_Sup_2.zip",
    "tipo": "altro-gps",
-   "titolo": "Scuola secondaria I° e II° grado",
+   "titolo": "Scuola secondaria I� e II� grado",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
@@ -978,7 +816,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/PRIMARIA-4.zip",
    "tipo": "graduatoria",
-   "titolo": "Primaria &#8211; Pubblicazione graduatorie GPS &#8211; A.S. 2021/2022",
+   "titolo": "Primaria -�Pubblicazione graduatorie GPS &#8211; A.S. 2021/2022",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/graduatorie/page/2",
    "titoloPagina": "Home » --> Home &gt; Archivio 'graduatorie' Archivi sito web",
    "data": null,
@@ -987,7 +825,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/I-GRADO.zip",
    "tipo": "graduatoria",
-   "titolo": "1° Grado &#8211; Pubblicazione graduatorie GPS &#8211; A.S. 2021/2022",
+   "titolo": "1� Grado -�Pubblicazione graduatorie GPS &#8211; A.S. 2021/2022",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/graduatorie/page/2",
    "titoloPagina": "Home » --> Home &gt; Archivio 'graduatorie' Archivi sito web",
    "data": null,
@@ -996,7 +834,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/II-GRADO.zip",
    "tipo": "graduatoria",
-   "titolo": "2° Grado &#8211; Pubblicazione graduatorie GPS &#8211; A.S. 2021/2022",
+   "titolo": "2� Grado -�Pubblicazione graduatorie GPS &#8211; A.S. 2021/2022",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/graduatorie/page/2",
    "titoloPagina": "Home » --> Home &gt; Archivio 'graduatorie' Archivi sito web",
    "data": null,
@@ -1023,7 +861,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Turno-di-SURROGA-MANUALE-3bis-PRIMARIA-Rettifica.pdf",
    "tipo": "rettifica",
-   "titolo": "rimaria &#8211; Turno di surroga manuale 3 &#8211; posto comune da GaE- Ripubblicazione disponibilità e docenti individuati",
+   "titolo": "rimaria &#8211; Turno di surroga manuale 3 &#8211; posto comune da GaE- Ripubblicazione disponibilit� e docenti individuati",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/graduatorie/page/3",
    "titoloPagina": "Home » --> Home &gt; Archivio 'graduatorie' Archivi sito web",
    "data": null,
@@ -1213,18 +1051,9 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Disponibilit%C3%A0-dopo-Immissioni-in-Ruolo-per-le-GPS-Scuola-Secondaria-di-I-grado.pdf",
-   "tipo": "altro-gps",
-   "titolo": "1° Grado &#8211; Disponibilità dopo Immissioni in Ruolo per le GPS &#8211; A.S. 2021/2022",
-   "pagina": "https://www.csateramo.it/wpusp/archive/tag/nomine/page/4",
-   "titoloPagina": "Home » --> Home &gt; Archivio 'nomine' Archivi sito web",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Disponibilita-dopo-immissione-in-ruolo-per-fase-GPS-1-FASCIA-Infanzia-e-Primaria.zip",
    "tipo": "altro-gps",
-   "titolo": "Infanzia e Primaria &#8211; Disponibilità dopo immissioni in ruolo per avvio fase GPS 1^ fascia &#8211; A.S. 2021/2022",
+   "titolo": "Infanzia e Primaria &#8211; Disponibilit� dopo immissioni in ruolo per avvio fase GPS 1^ fascia &#8211; A.S. 2021/2022",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/nomine/page/4",
    "titoloPagina": "Home » --> Home &gt; Archivio 'nomine' Archivi sito web",
    "data": null,
@@ -1241,13 +1070,265 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Disponibilit%C3%A0-al-2.12.2026.pdf",
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0.pdf",
    "tipo": "altro-gps",
-   "titolo": "Disponibilità al 2.12.2026",
+   "titolo": "Disponibilità",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/n.-1-CONVALIDA-RETTIFICA.-Infanzia-Primaria-Pers.-Educ.-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1 &#8211; CONVALIDA-RETTIFICA. Infanzia-Primaria-Pers. Educ.",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.2-del-30.11.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N.2 del 30.11.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.3-del-30.11.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N.3 del 30.11.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.4-del-05.12.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N.4 del 05.12.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.5-del-15.12.23-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N.5 del 15.12.23 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.6-del-09.01.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N.6 del 09.01.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.7-del-25.01.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N.7 del 25.01.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.8-del-30.01.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N.8 del 30.01.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-9-del-05.02.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N. 9 del 05.02.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-10-del-15.02.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N. 10 del 15.02.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-11-del-21.02.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N. 11 del 21.02.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-12-del-01.03.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "N. 12 del 01.03.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/N.-13-del-02.03.24-CONVALIDA-RETTIFICA-Infanzia-Primaria-Pers.-Educativo.pdf",
+   "tipo": "rettifica",
+   "titolo": "N. 13 del 02.03.24 &#8211; CONVALIDA-RETTIFICA &#8211; Infanzia-Primaria-Pers. Educativo",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-1-Scuola-Secondaria.pdf",
+   "tipo": "rettifica",
+   "titolo": "CONVALIDA-RETTIFICA 1 &#8211; Scuola Secondaria",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-2-Scuola-Secondaria.pdf",
+   "tipo": "rettifica",
+   "titolo": "CONVALIDA-RETTIFICA 2 &#8211; Scuola Secondaria",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-3-Scuola-Secondaria.pdf",
+   "tipo": "rettifica",
+   "titolo": "CONVALIDA-RETTIFICA 3 &#8211; Scuola Secondaria",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-4-Scuola-Secondaria.pdf",
+   "tipo": "rettifica",
+   "titolo": "CONVALIDA-RETTIFICA 4 &#8211; Scuola Secondaria",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-5-Scuola-Secondaria.pdf",
+   "tipo": "rettifica",
+   "titolo": "CONVALIDA-RETTIFICA 5 &#8211; Scuola Secondaria",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/CONVALIDA-RETTIFICA-6-Scuola-Secondaria.pdf",
+   "tipo": "rettifica",
+   "titolo": "CONVALIDA-RETTIFICA 6 &#8211; Scuola Secondaria",
+   "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
+   "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/SECONDARIA-I%C2%B0.pdf",
+   "tipo": "altro-gps",
+   "titolo": "SECONDARIA I°",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/SECONDARIA-II%C2%B0.pdf",
+   "tipo": "altro-gps",
+   "titolo": "SECONDARIA II°",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%C3%A0-Didattica-a.s.-2026-2027-1.pdf",
+   "numero": 8,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino DEFINITIVO &#8211; Continuità Didattica a.s. 2026-2027",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bollettino-DEFINITIVO-Continuit%C3%A0-Didattica-a.s.-2026-2027.xlsx",
+   "numero": 8,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino DEFINITIVO &#8211; Continuità Didattica a.s. 2026-2027",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/08/Disponibilit%C3%A0-dopo-Immissioni-in-Ruolo-per-le-GPS-Scuola-Secondaria-di-I-grado.pdf",
+   "tipo": "altro-gps",
+   "titolo": "1° Grado &#8211; Disponibilità dopo Immissioni in Ruolo per le GPS &#8211; A.S. 2021/2022",
+   "pagina": "https://www.csateramo.it/wpusp/archive/tag/nomine/page/4",
+   "titoloPagina": "Home » --> Home &gt; Archivio 'nomine' Archivi sito web",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Disponibilit%EF%BF%BD-al-2.12.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilit� al 2.12.2026",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-12-02",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Dispositivo-pubblicazione-esiti-turno-INS-n.-14-del-02.12.2026.pdf",
@@ -1259,13 +1340,23 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0-al-27.11.2026.pdf",
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Disponibilit%C3%A0-al-2.12.2026.pdf",
    "tipo": "altro-gps",
-   "titolo": "Disponibilità al 27.11.2026",
+   "titolo": "Disponibilità al 2.12.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-12-02",
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%EF%BF%BD-al-27.11.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilit� al 27.11.2026",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-11-27",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-13-del-27.11.2026.pdf",
@@ -1275,6 +1366,16 @@
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-11-27",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0-al-27.11.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità al 27.11.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-11-27",
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-12-del-25.11.2026.pdf",
@@ -1323,13 +1424,13 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0-al-03.11.2026.xlsx",
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%EF%BF%BD-al-03.11.2026.xlsx",
    "tipo": "altro-gps",
-   "titolo": "Disponibilità al 03.11.2026",
+   "titolo": "Disponibilit� al 03.11.2026",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-11-03",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-9-del-03.11.2026.pdf",
@@ -1339,6 +1440,16 @@
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-11-03",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0-al-03.11.2026.xlsx",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità al 03.11.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-11-03",
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/10/Dispositivo-pubblicazione-esiti-turno-INS-n.-8-del-29.10.2026.pdf",
@@ -1368,13 +1479,13 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Disponibilit%C3%A0-al-29.9.2026.pdf",
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Disponibilit%EF%BF%BD-al-29.9.2026.pdf",
    "tipo": "altro-gps",
-   "titolo": "Disponibilità al 29.9.2026",
+   "titolo": "Disponibilit� al 29.9.2026",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-09-29",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Dispositivo-pubblicazione-esiti-turno-INS-n.-5-del-29.9.2026.pdf",
@@ -1384,6 +1495,16 @@
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-09-29",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Disponibilit%C3%A0-al-29.9.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità al 29.9.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-09-29",
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Dispositivo-pubblicazione-esiti-turno-INS-n.-3-del-16.9.2026.pdf",
@@ -1469,13 +1590,32 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/DISPONIBILITA-SEC.-I%EF%BF%BD-a.s.-2026-27-al-27.8.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA SEC. I� a.s. 2026-27 al 27.8.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-08-27",
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/DISPONIBILITA-SEC.-II%EF%BF%BD-a.s.-2026-27-al-27.8.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA SEC. II� a.s. 2026-27 al 27.8.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-08-27",
+   "trovatoIl": "2026-12-12T06:41:20.068Z"
+  },
+  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/DISPONIBILITA-SEC.-I%C2%B0-a.s.-2026-27-al-27.8.2026.pdf",
    "tipo": "altro-gps",
    "titolo": "DISPONIBILITA SEC. I° a.s. 2026-27 al 27.8.2026",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-08-27",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/DISPONIBILITA-SEC.-II%C2%B0-a.s.-2026-27-al-27.8.2026.pdf",
@@ -1484,7 +1624,8 @@
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-08-27",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0010499.25-08-2026.pdf",
@@ -1520,7 +1661,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2024-03-01",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0001513.16-02-2024.pdf",
@@ -1529,7 +1671,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2024-02-16",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0001515.16-02-2024.pdf",
@@ -1538,7 +1681,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2024-02-16",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0001517.16-02-2024.pdf",
@@ -1547,7 +1691,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2024-02-16",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0001449.14-02-2024.pdf",
@@ -1556,7 +1701,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2024-02-14",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0000521.19-01-2024.pdf",
@@ -1565,7 +1711,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2024-01-19",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0000137.08-01-2024.pdf",
@@ -1574,7 +1721,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2024-01-08",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0011959.22-12-2023.pdf",
@@ -1583,7 +1731,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2023-12-22",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0011113.21-11-2023.pdf",
@@ -1592,7 +1741,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2023-11-21",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0004170.04-05-2023.pdf",
@@ -1601,7 +1751,8 @@
    "pagina": "https://www.csateramo.it/wpusp/servizi-erogati/gps-a-s-20232024-convaliderettificheesclusioni-2",
    "titoloPagina": "GPS a.s. 2023/2024 – Convalide/Rettifiche/Esclusioni &laquo; APT Teramo",
    "data": "2023-05-04",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/12/perino-m_pi.AOOUSPTE.REGISTRO-UFFICIALEU.0011215.29-11-2021.pdf",
@@ -1615,7 +1766,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/DISPONIBILITA-INFANZIA-a.s.-2021-22-x-PUBBLICAZIONE-x-INCARICHI-ANNUALI-5-processo.pdf",
    "tipo": "altro-gps",
-   "titolo": "Infanzia &#8211; Disponibilità per avvio processo di nomine da GPS del 28/09/2021",
+   "titolo": "Infanzia &#8211; Disponibilit� per avvio processo di nomine da GPS del 28/09/2021",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/supplenze/page/3",
    "titoloPagina": "Home » --> Home &gt; Archivio 'supplenze' Archivi sito web",
    "data": "2021-09-28",
@@ -1624,7 +1775,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/Disponibilita_MEDIE-2021-22-dopo-la-quinta-informatizzazione.pdf",
    "tipo": "altro-gps",
-   "titolo": "1° Grado &#8211; Disponibilità per avvio processo di nomine da GPS del 28/09/2021",
+   "titolo": "1� Grado &#8211; Disponibilit� per avvio processo di nomine da GPS del 28/09/2021",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/supplenze/page/3",
    "titoloPagina": "Home » --> Home &gt; Archivio 'supplenze' Archivi sito web",
    "data": "2021-09-28",
@@ -1633,7 +1784,7 @@
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2021/09/DIDPONIBILITA_SUPERIORI-5-processo.pdf",
    "tipo": "altro-gps",
-   "titolo": "2° Grado &#8211; Disponibilità per avvio processo di nomine da GPS del 28/09/2021",
+   "titolo": "2� Grado�- Disponibilit� per avvio processo di nomine da GPS del 28/09/2021",
    "pagina": "https://www.csateramo.it/wpusp/archive/tag/supplenze/page/3",
    "titoloPagina": "Home » --> Home &gt; Archivio 'supplenze' Archivi sito web",
    "data": "2021-09-28",
