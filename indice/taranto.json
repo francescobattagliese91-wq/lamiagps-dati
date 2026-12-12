@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-12T06:41:20.068Z",
+ "aggiornato": "2026-12-12T14:37:00.209Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-11-supplenze-%E2%80%93-GPS-%E2%80%93-a.s.-2026-27-3.pdf",
@@ -20,7 +20,8 @@
    "pagina": "https://www.usptaranto.it/2026/11/04/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-7/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T15:02:09.065Z"
+   "trovatoIl": "2026-12-10T15:02:09.065Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2025/12/BOLLETTINO-TOTALE-NOMINE-TURNO-13-GPS-TUTTI-GLI-ORDINI-E-GRADI.pdf",
@@ -237,7 +238,8 @@
    "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-SCUOLA-INFANZIA-A.S.-201718.zip",
@@ -246,7 +248,8 @@
    "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-PER-LA-SCUOLA-SECONDARIA-DI-2%C2%B0.zip",
@@ -255,7 +258,8 @@
    "pagina": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisoriescuolainfanzia.zip",
@@ -264,7 +268,8 @@
    "pagina": "https://www.usptaranto.it/2017/08/11/graduatorie-provvisorie-scuola-infanzia/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/06/ifile.zip",
@@ -282,7 +287,8 @@
    "pagina": "https://www.usptaranto.it/2017/07/12/d-m-n-374-del-1-giugno-2017-aggiornamento-della-ii-e-iii-fascia-delle-graduatorie-di-circolo-e-d-istituto-del-personale-docente-ed-educativo-per-il-triennio-scolastico-20172020-costituzione-n/",
    "titoloPagina": "",
    "data": "2017-07-10",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   }
  ]
 }
