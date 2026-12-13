@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T20:31:23.781Z",
+ "aggiornato": "2026-12-13T07:15:13.283Z",
  "pagine": [
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs12781-20260829/",
@@ -58,7 +58,7 @@
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs17768-20261124/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -68,17 +68,17 @@
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs17651-20261123/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs17594-20261123/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs17568-20261120/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {

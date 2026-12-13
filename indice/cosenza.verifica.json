@@ -1,6 +1,6 @@
 {
  "provincia": "Cosenza",
- "verificato": "2026-12-12T20:50:57.346Z",
+ "verificato": "2026-12-13T07:33:36.392Z",
  "bollettini": [
   {
    "numero": 12,
@@ -921,87 +921,6 @@
      1,
      636,
      107
-    ]
-   ]
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/11/bollettino-nomine-settimo-turno.pdf",
-   "dubbie": 0,
-   "data": "20/11/2026",
-   "nomine": 27,
-   "gruppi": 13,
-   "gps": [
-    [
-     "A026",
-     "F1",
-     1,
-     20,
-     144
-    ],
-    [
-     "A040",
-     "F2",
-     2,
-     75,
-     35.5
-    ],
-    [
-     "AAAA",
-     "F1",
-     1,
-     840,
-     82.5
-    ],
-    [
-     "ADMM",
-     "F1",
-     5,
-     454,
-     106
-    ],
-    [
-     "ADSS",
-     "F1",
-     4,
-     462,
-     109
-    ],
-    [
-     "AM2B",
-     "F1",
-     1,
-     1,
-     231.5
-    ],
-    [
-     "AM30",
-     "F1",
-     1,
-     23,
-     129
-    ],
-    [
-     "AS2A",
-     "F2",
-     1,
-     27,
-     68.5
-    ],
-    [
-     "AW55",
-     "F2",
-     1,
-     11,
-     48.5
-    ],
-    [
-     "EEEE",
-     "F1",
-     3,
-     1523,
-     29
     ]
    ]
   }
