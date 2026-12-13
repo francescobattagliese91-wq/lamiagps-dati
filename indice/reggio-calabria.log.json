@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T07:15:13.283Z",
+ "aggiornato": "2026-12-13T14:34:08.438Z",
  "pagine": [
   {
    "url": "https://www.istruzioneatprc.it/aoousprc14671-20260829/",
@@ -43,7 +43,8 @@
   },
   {
    "url": "https://www.istruzioneatprc.it/aoousprc14784-20260831/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.istruzioneatprc.it/aoousprc17019-20261005/",
