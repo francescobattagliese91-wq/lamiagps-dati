@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T15:08:48.519Z",
+ "aggiornato": "2026-12-14T20:36:42.994Z",
  "pagine": [
   {
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3001-nomine-da-gps-primo-turno",
@@ -222,6 +222,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3159-nomine-da-gps-xxiv-turno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3158-nomine-da-gps-xxiii-turno",
    "stato": 200,
    "tipo": "text/html"
@@ -263,11 +268,6 @@
   },
   {
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3142-decreto-nomine-da-gps-xv-turno",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3137-decreto-nomine-da-gps-xiv-turno",
    "stato": 200,
    "tipo": "text/html"
   },

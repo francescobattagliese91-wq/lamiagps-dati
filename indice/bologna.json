@@ -1,7 +1,25 @@
 {
  "provincia": "Bologna",
- "aggiornato": "2026-12-14T15:08:48.519Z",
+ "aggiornato": "2026-12-14T20:36:42.994Z",
  "documenti": [
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/?download=38988",
+   "tipo": "altro-gps",
+   "titolo": "GraduatorieEsaurite_AA",
+   "pagina": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/",
+   "titoloPagina": "Restituzione posti ADEE per nomina da G.I. e Grad. prov esaurite",
+   "data": null,
+   "trovatoIl": "2026-12-14T20:36:42.994Z"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/?download=38991",
+   "tipo": "altro-gps",
+   "titolo": "GraduatorieEsaurite_EE",
+   "pagina": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/",
+   "titoloPagina": "Restituzione posti ADEE per nomina da G.I. e Grad. prov esaurite",
+   "data": null,
+   "trovatoIl": "2026-12-14T20:36:42.994Z"
+  },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/11/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-25-turno-a-s-2026-27/?download=38968",
    "tipo": "altro-gps",

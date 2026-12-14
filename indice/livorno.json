@@ -1,7 +1,17 @@
 {
  "provincia": "Livorno",
- "aggiornato": "2026-12-14T15:08:48.519Z",
+ "aggiornato": "2026-12-14T20:36:42.994Z",
  "documenti": [
+  {
+   "url": "https://www.ustli.it/usp_livorno/attachments/article/3159/Bollettino_TotaleNomine.pdf",
+   "numero": 59,
+   "tipo": "bollettino",
+   "titolo": "livorno attachments article 3159 Bollettino TotaleNomine.pdf",
+   "pagina": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3159-nomine-da-gps-xxiv-turno",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana Ambito Territoriale Provinciale di Livorno Ufficio VIII Sito ufficiale",
+   "data": null,
+   "trovatoIl": "2026-12-14T20:36:42.994Z"
+  },
   {
    "url": "https://www.ustli.it/usp_livorno/attachments/article/3158/Bollettino_TotaleNomine.pdf",
    "numero": 58,
@@ -110,7 +120,8 @@
    "pagina": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3137-decreto-nomine-da-gps-xiv-turno",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana Ambito Territoriale Provinciale di Livorno Ufficio VIII Sito ufficiale",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.ustli.it/usp_livorno/attachments/article/3133/Bollettino_TotaleNomine.pdf",

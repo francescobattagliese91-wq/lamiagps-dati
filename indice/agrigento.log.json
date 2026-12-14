@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T15:08:48.519Z",
+ "aggiornato": "2026-12-14T20:36:42.994Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -203,7 +203,8 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/%7B%7Bopenpdflink%7D%7D",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 404,
+   "tipo": "text/html"
   },
   {
    "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/%7B%7Bviewerlink%7D%7D",
