@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-13T20:25:52.974Z",
+ "aggiornato": "2026-12-14T07:15:46.778Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-11-supplenze-%E2%80%93-GPS-%E2%80%93-a.s.-2026-27-3.pdf",
@@ -213,6 +213,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
+   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
    "tipo": "altro-gps",
    "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
@@ -256,16 +265,6 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
-   "tipo": "altro-gps",
-   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
-   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/06/ifile.zip",

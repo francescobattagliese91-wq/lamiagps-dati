@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T20:25:52.974Z",
+ "aggiornato": "2026-12-14T07:15:46.778Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -373,7 +373,8 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/06/30/o-m-n-220-del-1242017-religione-cattolica-pubblicazione-graduatoria-provvisoria-201718/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2017/06/07/pubblicazione-graduatorie-dei-docenti-discipline-specifiche-dei-licei-musicali/",
@@ -382,7 +383,8 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
@@ -435,17 +437,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2017/08/30/rettifica-decreto-vitelli-daniela/",
+   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2017/08/24/assunzioni-a-tempo-indeterminato-del-personale-ata-per-la-s-201718-rettifica/",
+   "url": "https://www.usptaranto.it/2017/08/04/integrazione-calendario-nomine-in-ruolo-per-il-giorno-07082017-per-la-scuola-secondaria-di-2/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2017/08/19/decreto-di-rettifica-trasferimenti-per-esecuzione-ordinanza-docenti-di-scuola-primaria-posti-di-sostegno/",
+   "url": "https://www.usptaranto.it/2017/08/04/nomine-in-ruolo-da-fae-a-s-201718-scuola-secondaria-2-surroghe-nomine-in-ruolo-scuola-secondaria-1/",
    "stato": 200,
    "tipo": "text/html"
   }
