@@ -1,6 +1,6 @@
 {
  "provincia": "Siena",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/08/GPS-2026-28-III-PUBBLICAZIONE.zip",
@@ -309,7 +309,8 @@
    "pagina": "https://www.uspsi.it/21-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "21.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-10-15",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/10/Decreto-prot.-6426-del-15.10.2026.pdf",
@@ -318,7 +319,8 @@
    "pagina": "https://www.uspsi.it/21-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "21.10.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-10-15",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/10/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0006336.12-10-2026.pdf",

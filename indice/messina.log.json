@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ii-turno-di-nomine/",
@@ -174,6 +174,11 @@
   {
    "url": "https://me.usr.sicilia.it/diritto-allo-studio-pubblicazione-graduatorie-definitive-permessi-studio-2027/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/interpello-per-supplenza-fino-al-30-06-2027-classe-di-concorso-a027-matematica-e-fisica/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {

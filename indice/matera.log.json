@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://www.istruzionematera.it/1-bollettino-nomine-a-tempo-determinato-a-s-2026-27/",
@@ -57,6 +57,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-11/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionematera.it/decreto-12-bollettino-nomine-a-t-d-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -83,11 +88,6 @@
   },
   {
    "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-8/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/i-c-valsinni-tursi-interpello-per-il-conferimento-di-n-1-supplenza-breve-nella-scuola-primaria-posto-comune/",
    "stato": 200,
    "tipo": "text/html"
   },

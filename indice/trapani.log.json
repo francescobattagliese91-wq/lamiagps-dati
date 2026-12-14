@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
@@ -37,7 +37,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://tp.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-per-la-scuola-primaria-rettifica/",
+   "url": "https://tp.usr.sicilia.it/decreto-rettifica-o-f-sostegno-e-variazione-assegnazione-docente/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -182,13 +182,18 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://tp.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-per-la-scuola-primaria-rettifica/%7B%7Bopenpdflink%7D%7D",
+   "url": "https://tp.usr.sicilia.it/decreto-rettifica-o-f-sostegno-e-variazione-assegnazione-docente/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
   {
-   "url": "https://tp.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-per-la-scuola-primaria-rettifica/%7B%7Bviewerlink%7D%7D",
+   "url": "https://tp.usr.sicilia.it/decreto-rettifica-o-f-sostegno-e-variazione-assegnazione-docente/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/interpello-per-supplenza-fino-al-30-06-2027-classe-di-concorso-a027-matematica-e-fisica/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {

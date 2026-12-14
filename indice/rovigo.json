@@ -1,7 +1,53 @@
 {
  "provincia": "Rovigo",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XVI.prot_.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XVI.prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/bollettino-nomine-n-16-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine n.16 del 14/12/2026",
+   "data": "2026-12-14",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Disponibilita-restituite-XVI-Turno.pdf",
+   "tipo": "bollettino",
+   "titolo": "Disponibilità restituite XVI Turno",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/bollettino-nomine-n-16-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine n.16 del 14/12/2026",
+   "data": "2026-12-14",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/PostiOrario_EE-XVI-Turno.pdf",
+   "tipo": "bollettino",
+   "titolo": "PostiOrario_EE XVI Turno",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/bollettino-nomine-n-16-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine n.16 del 14/12/2026",
+   "data": "2026-12-14",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XVI-Turno-supplenze.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita XVI Turno supplenze",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/bollettino-nomine-n-16-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine n.16 del 14/12/2026",
+   "data": "2026-12-14",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-16-del-14.12.26.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 16 del 14.12.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/14/bollettino-nomine-n-16-del-14-12-2026/",
+   "titoloPagina": "Bollettino nomine n.16 del 14/12/2026",
+   "data": "2026-12-14",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/GPS-as-2025_2026_PRIVACY.zip",
    "tipo": "altro-gps",
@@ -198,7 +244,8 @@
    "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/09/29/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-5/",
    "titoloPagina": "Nomine t. determinato (supplenze) personale docente – a.s. 2025/26. Bollettino n. 5",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/Bollettino-totale-nomine-n.5-del-29.09.25-prot.pdf",
@@ -208,7 +255,8 @@
    "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/09/29/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-5/",
    "titoloPagina": "Nomine t. determinato (supplenze) personale docente – a.s. 2025/26. Bollettino n. 5",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/Bollettino-totale-nomine-turno-4-del-24.09.25.prot_.pdf",

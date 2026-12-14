@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://mo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -47,7 +47,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://mo.istruzioneer.gov.it/2026/11/25/d-d-g-2939-2025-concorso-docenti-gm-as48-scorrimento/",
+   "url": "https://mo.istruzioneer.gov.it/2026/12/14/ata-graduatoria-provvisoria-aventi-diritto-ai-permessi-studio-anno-solare-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -262,6 +262,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://mo.istruzioneer.gov.it/2026/11/25/d-d-g-2939-2025-concorso-docenti-gm-as48-scorrimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://mo.istruzioneer.gov.it/tag/d-d-g-2939-2025-concorso-docenti-gm-as48-scorrimento/",
    "stato": 200,
    "tipo": "text/html"
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/tag/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adee-a-s-26-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/2026/06/15/gps-avviso-apertura-funzioni-istanza-scioglimento-della-riserva/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Treviso",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
   {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomineTurno15.pdf",
@@ -554,33 +554,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disp.-11%C2%B0-turno-gps.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Primaria &#8211; disponibilità",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-11-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 11 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disp.-11%C2%B0-turno-gps.pdf",
-   "tipo": "altro-gps",
-   "titolo": "I grado &#8211; disponibilità",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-11-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 11 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita-1.pdf",
-   "tipo": "altro-gps",
-   "titolo": "II grado &#8211; disponibilità",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-11-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 11 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026.pdf",
    "tipo": "graduatoria",
    "titolo": "GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026",
@@ -685,6 +658,33 @@
    "titolo": "Bollettino_TotaleNomine turno 2",
    "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-2-a-s-2026-27/",
    "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 2 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disp.-11%C2%B0-turno-gps.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Primaria &#8211; disponibilità",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-11-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 11 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disp.-11%C2%B0-turno-gps.pdf",
+   "tipo": "altro-gps",
+   "titolo": "I grado &#8211; disponibilità",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-11-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 11 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "II grado &#8211; disponibilità",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-11-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 11 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },

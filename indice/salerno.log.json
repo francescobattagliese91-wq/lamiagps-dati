@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://www.uat-salerno.it/",
@@ -7,6 +7,11 @@
   },
   {
    "url": "https://www.mim.gov.it/web/miur-usr-campania/uat-salerno",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.mim.gov.it/web/miur-usr-campania/-/anno-solare-2027-graduatoria-provvisoria-aventi-diritto-ai-permessi-straordinari-retribuiti-per-lo-studio",
    "stato": 200,
    "tipo": "text/html"
   },

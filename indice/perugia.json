@@ -1,7 +1,17 @@
 {
  "provincia": "Perugia",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/27-Bollettino_TotaleNomine-14.12.2026.xlsx",
+   "numero": 27,
+   "tipo": "bollettino",
+   "titolo": "27_Bollettino_TotaleNomine 14.12.2026 (XLSX, 14 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-perugia/decreto-nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2026-12-14",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
   {
    "url": "https://istruzione.umbria.it/wp-content/uploads/2026/02/Procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto.pdf",
    "tipo": "graduatoria",
@@ -174,7 +184,8 @@
    "pagina": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-14/",
    "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
    "data": "2026-10-26",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://istruzione.umbria.it/wp-content/uploads/2026/08/02-Bollettino_TotaleNomine-28.08.2026-pubblicazione.xlsx",

@@ -1,7 +1,25 @@
 {
  "provincia": "Forli'-Cesena",
- "verificato": "2026-12-14T07:34:20.905Z",
+ "verificato": "2026-12-14T15:24:13.472Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/12/Bollettino-totale-nomine-del-14-dicembre-signed.pdf",
+   "dubbie": 0,
+   "data": "14/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     677,
+     45
+    ]
+   ]
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -131,16 +149,6 @@
      23.5
     ]
    ]
-  },
-  {
-   "numero": 10,
-   "caricatoIl": null,
-   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/10/Bollettino-totale-nomine-del-22-ottobre-2026-signed.pdf",
-   "dubbie": 1,
-   "data": null,
-   "nomine": 1,
-   "gruppi": 1,
-   "gps": []
   },
   {
    "numero": 10,

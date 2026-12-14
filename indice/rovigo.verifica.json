@@ -1,7 +1,49 @@
 {
  "provincia": "Rovigo",
- "verificato": "2026-12-14T07:34:38.996Z",
+ "verificato": "2026-12-14T15:25:33.873Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XVI.prot_.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Disponibilita-restituite-XVI-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/PostiOrario_EE-XVI-Turno.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XVI-Turno-supplenze.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-16-del-14.12.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     1,
+     476,
+     47.5
+    ]
+   ]
+  },
   {
    "numero": 11,
    "caricatoIl": null,
@@ -317,44 +359,6 @@
      1,
      59,
      14
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/Disponibilita-per-INS-Bollettino-n.5.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 9,
-   "caricatoIl": null,
-   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/09/Bollettino-totale-nomine-n.5-del-29.09.25-prot.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 4,
-   "gruppi": 3,
-   "gps": [
-    [
-     "A019",
-     "F2",
-     1,
-     14,
-     86
-    ],
-    [
-     "A050",
-     "F2",
-     2,
-     93,
-     44
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     168,
-     44
     ]
    ]
   },

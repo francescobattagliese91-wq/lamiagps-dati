@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://fc.istruzioneer.gov.it/",
@@ -18,6 +18,11 @@
   },
   {
    "url": "https://fc.istruzioneer.gov.it/pagine-tematiche/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/12/14/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-14-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -118,6 +123,21 @@
   },
   {
    "url": "https://fc.istruzioneer.gov.it/2022/02/09/gps-dispositivi-di-rettifiche-ed-esclusioni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/12/14/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-14-12-2026/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/12/14/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-14-12-2026/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine-a-t-d/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -292,11 +312,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine-a-t-d/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://fc.istruzioneer.gov.it/2025/11/27/gps-esaurite-graduatorie-distituto-a-s-2025-26-4/",
    "stato": 200,
    "tipo": "text/html"
@@ -433,21 +448,6 @@
   },
   {
    "url": "https://fc.istruzioneer.gov.it/tag/supplenz/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2023/11/14/supplenze-personale-docente-ed-educativo-a-s-2023-2024-17-turno-14-11-2023/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2023/11/08/supplenze-personale-docente-ed-educativo-a-s-2023-2024-15-turno-8-11-2023/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2026/10/22/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-22-10-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

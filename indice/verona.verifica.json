@@ -1,6 +1,6 @@
 {
  "provincia": "Verona",
- "verificato": "2026-12-14T07:34:50.549Z",
+ "verificato": "2026-12-14T15:25:44.137Z",
  "bollettini": [
   {
    "numero": 12,
@@ -357,24 +357,6 @@
      14,
      422,
      35
-    ]
-   ]
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino-del-25.11.2026.pdf",
-   "dubbie": 0,
-   "data": "25/11/2026",
-   "nomine": 1,
-   "gruppi": 1,
-   "gps": [
-    [
-     "AAAA",
-     "F1",
-     1,
-     27,
-     342
     ]
    ]
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-primo-bollettino-incarichi-docenti.html",
@@ -72,22 +72,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-cl-di-concorso-a032-e-a037.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-provvisorie-dei-richiedenti-la-fruizione-dei-permessi-per-il-diritto-allo-studio-per-lanno-solare-2027.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-adss.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-adss-gps.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-revoche-e-rettifiche-nomine-gps.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -208,6 +203,21 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/page/2?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-adss.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-adss-gps.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-revoche-e-rettifiche-nomine-gps.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -377,11 +387,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-classe-adaa-e-revoca-incarico.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/gps/page/2",
    "stato": 200,
    "tipo": "text/html"
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/tag/nomine-td/page/2",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-bollettino-della-continuita-didattica-posto-sostegno.html",
    "stato": 200,
    "tipo": "text/html"
   }

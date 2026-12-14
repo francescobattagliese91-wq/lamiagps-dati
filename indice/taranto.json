@@ -1,7 +1,27 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-12-supplenze-%E2%80%93-GPS-%E2%80%93-a.s.-2026-27-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino TURNO 12 supplenze – GPS – a.s. 2026-27",
+   "pagina": "https://www.usptaranto.it/2026/12/14/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-12-gps/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/disponibilit%C3%A0-I-ciclo-turno-XII-supplenze-da-GPS.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità I ciclo turno XII supplenze da GPS",
+   "pagina": "https://www.usptaranto.it/2026/12/14/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-12-gps/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-11-supplenze-%E2%80%93-GPS-%E2%80%93-a.s.-2026-27-3.pdf",
    "sottotipo": "conferme-sostegno",
@@ -30,7 +50,8 @@
    "pagina": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:32:33.037Z"
+   "trovatoIl": "2026-12-10T10:32:33.037Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/07/GPS-INFANZIA-E-I-CICLO-PED.zip",
@@ -75,7 +96,8 @@
    "pagina": "https://www.usptaranto.it/2024/08/09/gps-gdi-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferiment/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/11/Bollettino-TURNO-9-supplenze-GPS-a.s.-2026-27.pdf",
@@ -85,7 +107,8 @@
    "pagina": "https://www.usptaranto.it/2026/11/12/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-9-gps-signed/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/08/bollettino-turno-1-supplenze-GPS-GAE.pdf",
@@ -95,7 +118,8 @@
    "pagina": "https://www.usptaranto.it/2026/08/31/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-1-turno-gps-gae/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/bollettino-totale-nomine-TURNO-III.pdf",
@@ -105,7 +129,8 @@
    "pagina": "https://www.usptaranto.it/2025/09/18/gps-terzo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/TURNO-1-Bollettino-nomine-supplenze.pdf",
@@ -115,7 +140,8 @@
    "pagina": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/01/Bollettino_TotaleNomine.pdf",
@@ -125,7 +151,8 @@
    "pagina": "https://www.usptaranto.it/2026/01/07/gps-decreto-di-pubblicazione-turno-xiv-ultimo-turno-tutti-gli-ordini-e-gradi-di-scuola/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisories_infanzia.zip",
@@ -134,7 +161,8 @@
    "pagina": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T09:14:48.270Z"
+   "trovatoIl": "2026-12-10T09:14:48.270Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/09/bollettino-turno-2-supplenze-GPS-GAE.pdf",
@@ -194,43 +222,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2018/11/Concorso-docenti-DDG85-2018-graduatoria-definitiva-signed.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "Concorso docenti DDG85-2018 graduatoria definitiva-signed",
-   "pagina": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/grad.R.C.definitiva.signed.zip",
-   "tipo": "altro-gps",
-   "titolo": "Graduatoria R.C. definitiva",
-   "pagina": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
-   "tipo": "altro-gps",
-   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
-   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
-   "tipo": "altro-gps",
-   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
-   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-PROVVISORIE-SCUOLA-SECONDARIA-DI-1%C2%B0-GRADO.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE PROVVISORIE SCUOLA SECONDARIA DI 1° GRADO",
@@ -249,13 +240,55 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2018/11/Concorso-docenti-DDG85-2018-graduatoria-definitiva-signed.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Concorso docenti DDG85-2018 graduatoria definitiva-signed",
+   "pagina": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/grad.R.C.definitiva.signed.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria R.C. definitiva",
+   "pagina": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
+   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
+   "tipo": "altro-gps",
+   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
+   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-PER-LA-SCUOLA-SECONDARIA-DI-2%C2%B0.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE DEFINITIVE PER LA SCUOLA SECONDARIA DI 2° GRADO",
    "pagina": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisoriescuolainfanzia.zip",
@@ -264,7 +297,8 @@
    "pagina": "https://www.usptaranto.it/2017/08/11/graduatorie-provvisorie-scuola-infanzia/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/06/ifile.zip",
@@ -273,7 +307,8 @@
    "pagina": "https://www.usptaranto.it/2017/06/07/pubblicazione-graduatorie-dei-docenti-discipline-specifiche-dei-licei-musicali/",
    "titoloPagina": "",
    "data": "2017-09-01",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/MIUR.AOOUSPTA.REGISTRO_UFFICIALEU.0005940.10-07-2017.pdf",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -22,6 +22,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-11/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-11/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/",
    "stato": 200,
    "tipo": "text/html"
@@ -33,26 +43,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-10/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-10/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/personale-ata-decreto-di-cancellazione-dalle-graduatorie-di-terza-fascia-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-scuola-primaria-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -187,6 +177,26 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-11/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-11/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-11/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-11/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -217,47 +227,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-10/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-10/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/personale-ata-decreto-di-cancellazione-dalle-graduatorie-di-terza-fascia-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/personale-ata-decreto-di-cancellazione-dalle-graduatorie-di-terza-fascia-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-scuola-primaria-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-scuola-primaria-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-9/",
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-10/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -323,6 +293,11 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/procedura-immissioni-in-ruolo-insegnanti-di-religione-cattolica-diocesi-di-ragusa-a-s-2026-27-rettifica-assegnazione-sede/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -449,6 +424,31 @@
   {
    "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/pubblicazione-graduatoria-provvisoria-interpello-per-il-conferimento-di-incarico-di-sostituzione-fino-al-31-08-2026-per-lo-svolgimento-di-funzioni-di-d-s-g-a-presso-li-c-l-strenta/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/decreto-pubblicazione-graduatoria-definitiva-dsga_interpello_ic-tongiorgi_m_pi-aoousppi-registro-ufficialeu-0003413-22-04-2026-pdf-graduatoria-definitiva-dsga-da-interpello-ic-tongiorgi/",
+   "stato": 200,
    "tipo": "text/html"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -32,7 +32,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-scuola-primaria-sostegno-ic-nord/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-nazionale-i-c-convenevole-supplenza-n-24-ore-area-comune-scuola-primaria-fino-al-23-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -187,17 +187,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-scuola-primaria-sostegno-ic-nord/wp-admin",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-nazionale-i-c-convenevole-supplenza-n-24-ore-area-comune-scuola-primaria-fino-al-23-12-2026/wp-admin",
    "stato": 404,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/Modulo-presentazione-domanda-supplenza-1.docx",
-   "stato": 200,
-   "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-scuola-infanzia-sostegno-ic-nord/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-adee-scuola-primaria-posto-sostegno-ic-lippi/",
    "stato": 200,
    "tipo": "text/html"
   },

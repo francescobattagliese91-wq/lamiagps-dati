@@ -1,7 +1,25 @@
 {
  "provincia": "Piacenza",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/12/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0009655.11-12-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0009655.11-12-2026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/12/14/decreto-di-rettifica-ed-esclusione-gps/",
+   "titoloPagina": "Decreto di rettifica ed esclusione GPS",
+   "data": "2026-12-11",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
+  {
+   "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/12/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0009663.11-12-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "m_pi.AOOUSPPC.REGISTRO UFFICIALE(U).0009663.11-12-2026",
+   "pagina": "https://pc.istruzioneer.gov.it/2026/12/14/decreto-di-rettifica-ed-esclusione-gps/",
+   "titoloPagina": "Decreto di rettifica ed esclusione GPS",
+   "data": "2026-12-11",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/08/GRADUATORIA_PROVINCIALE_AA-1__04082026.pdf",
    "grado": "AA",
@@ -1034,7 +1052,8 @@
    "pagina": "https://pc.istruzioneer.gov.it/2026/10/26/decreti-di-convalida-rettifica-gps/",
    "titoloPagina": "Decreti di convalida/rettifica GPS",
    "data": "2026-10-26",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/10/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0007733.26-10-2026.pdf",
@@ -1043,7 +1062,8 @@
    "pagina": "https://pc.istruzioneer.gov.it/2026/10/26/decreti-di-convalida-rettifica-gps/",
    "titoloPagina": "Decreti di convalida/rettifica GPS",
    "data": "2026-10-26",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/10/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0007743.26-10-2026.pdf",
@@ -1052,7 +1072,8 @@
    "pagina": "https://pc.istruzioneer.gov.it/2026/10/26/decreti-di-convalida-rettifica-gps/",
    "titoloPagina": "Decreti di convalida/rettifica GPS",
    "data": "2026-10-26",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2026/09/m_pi.AOOUSPPC.REGISTRO-UFFICIALEU.0006418.16-09-2026.pdf",
@@ -1520,7 +1541,8 @@
    "pagina": "https://pc.istruzioneer.gov.it/2025/10/29/decreto-esclusione-gps-16/",
    "titoloPagina": "Decreto Esclusione GPS",
    "data": "2025-10-27",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pc.istruzioneer.gov.it/wp-content/uploads/sites/9/2025/07/m_pi.AOOUSPPC.REGISTRO-UFFICIALEI.0004643.17-07-2025.pdf",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-20262027-ii-turno/",
@@ -133,8 +133,7 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/rettifica-bando-procedura-per-la-selezione-di-n-1-unita-di-personale-docente-da-destinare-ai-progetti-di-rilevanza-territoriale-per-lanno-scolastico-2026-2027-presso-lusr-sicilia-ufficio-v-amb/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://cl-en.usr.sicilia.it/rettifica-sede-assegnata-scuola-primaria-sostegno-docente-marchi-germana-provincia-di-caltanissetta/",

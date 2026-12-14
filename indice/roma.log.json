@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://www.atpromaistruzione.it/atp/2026/08/i-turno-di-nomine-a-tempo-determinato-personale-docente-e-educativo-a-s-2026-2027/",
@@ -132,6 +132,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.atpromaistruzione.it/atp/2026/12/specchietto-riassuntivo-xiv-turno-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.atpromaistruzione.it/atp/2026/12/disponibilita-provvisorie-xiv-turno-di-conferimento-incarichi-a-tempo-determinato/",
    "stato": 200,
    "tipo": "text/html"
@@ -173,11 +178,6 @@
   },
   {
    "url": "https://www.atpromaistruzione.it/atp/2026/11/pubblicazione-disponibilita-definitive-x-turno-di-conferimento-incarichi-a-tempo-determinato/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.atpromaistruzione.it/atp/2026/11/disponibilita-provvisorie-x-turno-di-conferimento-incarichi-a-tempo-determinato/",
    "stato": 200,
    "tipo": "text/html"
   },

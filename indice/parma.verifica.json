@@ -1,7 +1,67 @@
 {
  "provincia": "Parma",
- "verificato": "2026-12-14T07:34:29.068Z",
+ "verificato": "2026-12-14T15:24:21.215Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/Bollettino_Totale-Nomine-1.pdf",
+   "dubbie": 0,
+   "data": "14/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A065",
+     "F2",
+     1,
+     5,
+     89
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/ReportDettDispScuola-1.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/Bollettino_Totale-Nomine.pdf",
+   "dubbie": 0,
+   "data": "14/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A065",
+     "F2",
+     1,
+     4,
+     98
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/ReportDettDispScuola.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0012099.14-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0012079.14-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 11,
    "caricatoIl": null,
@@ -24,30 +84,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/ReportDettDispScuola-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Bollettino_TotaleNomine.pdf",
-   "dubbie": 0,
-   "data": "09/11/2026",
-   "nomine": 1,
-   "gruppi": 1,
-   "gps": [
-    [
-     "AC55",
-     "F1",
-     1,
-     113,
-     132
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/ReportDettDispScuola-1.pdf",
    "vuoto": true
   },
   {
@@ -265,30 +301,6 @@
      95
     ]
    ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0010998.11-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponibilita-turno-del-11-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-11-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0010883.09-11-2026.pdf",
-   "vuoto": true
   }
  ],
  "graduatorie": [

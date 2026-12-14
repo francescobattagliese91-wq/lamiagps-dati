@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
@@ -90,16 +90,6 @@
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xviii.html",
    "stato": 200,
    "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspbari.it/usp/interpello-per-supplenza-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-a-s-20262027-iiss-da-vinci-majorana-mola-di-bari-3.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/11/1_Allegato-A_MODULO-PER-LA-PRESENTAZIONE-DELLE-DOMANDE-DI-SUPPLENZA.doc",
-   "stato": 200,
-   "tipo": "application/msword"
   },
   {
    "url": "https://www.uspbari.it/usp/page/2?s=graduatorie+provinciali+2026",
@@ -448,6 +438,16 @@
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xi.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-x.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-ix.html",
    "stato": 200,
    "tipo": "text/html"
   }

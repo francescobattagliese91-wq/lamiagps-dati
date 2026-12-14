@@ -1,6 +1,6 @@
 {
  "provincia": "Treviso",
- "verificato": "2026-12-14T07:34:50.538Z",
+ "verificato": "2026-12-14T15:25:44.125Z",
  "bollettini": [
   {
    "numero": 12,
@@ -1251,24 +1251,6 @@
    ]
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disp.-11%C2%B0-turno-gps.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disp.-11%C2%B0-turno-gps.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita-1.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 11,
    "caricatoIl": null,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-10.pdf",
@@ -2388,6 +2370,24 @@
      68
     ]
    ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-disp.-11%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-disp.-11%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/II-grado-disponibilita-1.pdf",
+   "vuoto": true
   },
   {
    "numero": null,

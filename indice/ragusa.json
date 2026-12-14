@@ -1,6 +1,6 @@
 {
  "provincia": "Ragusa",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
   {
    "url": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/%7B%7Blinkdownload%7D%7D",
@@ -9,8 +9,7 @@
    "pagina": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T15:02:09.065Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T15:02:09.065Z"
   },
   {
    "url": "https://rg.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-biennio-2026-27-e-2027-28-provincia-di-ragusa-ripubblicazione/%7B%7Blinkdownload%7D%7D",
@@ -184,15 +183,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/%7B%7Blinkdownload%7D%7D",
-   "tipo": "rettifica",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://rg.usr.sicilia.it/notifica-per-pubblici-proclami-relativa-al-procedimento-proposto-da-selvagio-emanuela-cministero-istruzione-e-merito-gps-c-d-c-a001-oggi-am01-a002-a003-a005-a006-a007-a009/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -265,6 +255,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-4/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-3/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -290,6 +289,15 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-08-31",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/pubblicazione-graduatoria-provvisoria-interpello-per-il-conferimento-di-incarico-di-sostituzione-fino-al-31-08-2026-per-lo-svolgimento-di-funzioni-di-d-s-g-a-presso-li-c-l-strenta/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/pubblicazione-graduatoria-provvisoria-interpello-per-il-conferimento-di-incarico-di-sostituzione-fino-al-31-08-2026-per-lo-svolgimento-di-funzioni-di-d-s-g-a-presso-li-c-l-strenta/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-08-31",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
   },
   {
    "url": "https://rg.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Blinkdownload%7D%7D",

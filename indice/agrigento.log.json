@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -53,6 +53,11 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/esiti-delle-operazioni-di-incarico-a-tempo-determinato-a-t-a-del-27-11-2026-convocazione-in-presenza/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-cancellazione-neoimmessi-in-ruolo-dalla-graduatoria-di-1-fascia-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -198,8 +203,7 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-scuola-secondaria-di-ii-grado-admm-sostegno-scuola-secondaria-di-i-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-20/%7B%7Bviewerlink%7D%7D",
@@ -233,6 +237,21 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/interpello-nazionale-supplenza-per-n-24-24-ore-adee-sostegno-scuola-primaria-aviglianopz/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-cancellazione-neoimmessi-in-ruolo-dalla-graduatoria-di-1-fascia-ata/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-cancellazione-neoimmessi-in-ruolo-dalla-graduatoria-di-1-fascia-ata/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/interpello-per-supplenza-fino-al-30-06-2027-classe-di-concorso-a027-matematica-e-fisica-isernia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -428,26 +447,6 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/decreto-esclusione-dalle-graduatorie-provinciali-supplenze-gps-e-correlate-graduatorie-di-istituto-valide-per-il-biennio-2024-2026-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-di-ii-fascia-e-dalle-correlate-graduatorie-di-istituto-per-il-biennio-2026-2028-classi-di-concorso-eeem-am48-e-as48/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-adss-sostegno-nella-scuola-di-istruzione-secondaria-di-ii-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalla-gps-i-fascia-eeem-scienze-motorie-e-sportive-nella-scuola-primaria-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2026-2028/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/avviso-gps-provincia-di-agrigento-biennio-2026-2028-consultazione-tramite-visualizzazione-web/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Catania",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
   {
    "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2026-2028/%7B%7Blinkdownload%7D%7D",
@@ -214,19 +214,19 @@
    "nonPiuVisto": true
   },
   {
-   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/%7B%7Blinkdownload%7D%7D",
-   "tipo": "graduatoria",
+   "url": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/",
+   "pagina": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/%7B%7Blinkdownload%7D%7D",
-   "tipo": "altro-gps",
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/",
+   "pagina": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"

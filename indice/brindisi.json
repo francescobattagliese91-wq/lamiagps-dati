@@ -1,7 +1,27 @@
 {
  "provincia": "Brindisi",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionebrindisi.it/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/?download=54782",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "XIII bollettino",
+   "pagina": "https://www.istruzionebrindisi.it/",
+   "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
+   "data": null,
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/?download=54781",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPBR.REGISTRO UFFICIALE(U).0022704.14-12-2026",
+   "pagina": "https://www.istruzionebrindisi.it/",
+   "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
+   "data": "2026-12-14",
+   "trovatoIl": "2026-12-14T15:08:48.519Z"
+  },
   {
    "url": "https://www.istruzionebrindisi.it/decreto-esclusione-gps-2026-28-cdc-adss-i-fascia/?download=54770",
    "tipo": "altro-gps",

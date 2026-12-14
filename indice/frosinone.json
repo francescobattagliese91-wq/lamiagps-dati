@@ -1,6 +1,6 @@
 {
  "provincia": "Frosinone",
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "documenti": [
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/07/GPS-POSTO-COMUNE-E-SOSTEGNO-OGNI-ORDINE-E-GRADO-EEEM-F1-F2.zip",
@@ -199,7 +199,8 @@
    "pagina": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-bollettino-della-continuita-didattica-posto-sostegno.html",
    "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/m_pi.AOOUSPFR.Registro-dei-decretiR.0000879.09-12-2026-decreto-di-esclusione-GPS-ADSS.pdf",

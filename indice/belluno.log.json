@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T07:15:46.778Z",
+ "aggiornato": "2026-12-14T15:08:48.519Z",
  "pagine": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -58,6 +58,16 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/procedura-per-il-conferimento-degli-incarichi-di-elevata-qualificazione-di-direttore-dei-servizi-generali-e-amministrativi-d-s-g-a-su-posti-vacanti-ai-sensi-dellart-14-comma-1del-contratto-co/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xv-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-15-turno-di-nomine-a-tempo-determinato-personale-docente-da-g-p-s/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -438,16 +448,6 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/assunzioni-per-la-stipula-di-contratto-di-lavoro-a-tempo-determinato-a-s-2026-2027-personale-ata-profili-di-assistente-amministrativo-assistente-tecnico-cuoco-guardarobiere-infermiere-col/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "http://belluno.istruzioneveneto.gov.it/graduatorie%20New/",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esito-della-procedura-2/",
    "stato": 200,
    "tipo": "text/html"
   }
