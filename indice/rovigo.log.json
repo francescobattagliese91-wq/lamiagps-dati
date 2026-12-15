@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/2026/08/29/conferimento-delle-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-i-turno-di-nomina/",
@@ -78,6 +78,26 @@
   },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/2026/11/30/bollettino-nomine-supplenze-n-12-del-30-11-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/2026/12/15/interpello-supplenze-brevi-eeee-posto-comune-primaria-ic-rovigo-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/2026/12/15/interpello-supplenze-brevi-infanzia-comune-ic-rovigo-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/2026/12/15/interpello-supplenze-brevi-adee-primaria-sostegno-ic-rovigo-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/2026/12/15/interpello-supplenze-brevi-infanzia-sostegno-ic-rovigo-3-2/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -428,26 +448,6 @@
   },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/2025/10/29/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-10/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/2025/10/23/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-9/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/2025/10/16/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-8/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/2025/10/13/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-6-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rovigo.istruzioneveneto.gov.it/2025/10/02/nomine-t-determinato-supplenze-personale-docente-a-s-2025-26-bollettino-n-6/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -22,6 +22,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-11/",
    "stato": 200,
    "tipo": "text/html"
@@ -38,11 +43,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/conferimento-supplenza-fuori-graduatoria-classe-di-concorso-aa55-arpa-a-s-2026-2027-scadenza-09-12-2026-ore-1200/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-10/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -177,6 +177,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-5/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-5/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-11/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -217,17 +227,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-10/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-10/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-10/",
+   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-10/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -333,11 +333,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -449,6 +444,11 @@
   {
    "url": "https://rg.usr.sicilia.it/decreto-pubblicazione-graduatoria-definitiva-dsga_interpello_ic-tongiorgi_m_pi-aoousppi-registro-ufficialeu-0003413-22-04-2026-pdf-graduatoria-definitiva-dsga-da-interpello-ic-tongiorgi/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]

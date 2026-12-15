@@ -1,6 +1,6 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-15T07:09:36.894Z",
+ "verificato": "2026-12-15T15:14:47.320Z",
  "bollettini": [
   {
    "numero": null,
@@ -790,7 +790,7 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2024/12/16/esiti-nomine-a-tempo-determinato-da-gae-gps-a-s-2024-25-personale-docente-14/?download=14078",
-   "errore": "Invalid PDF structure."
+   "errore": "fetch failed"
   },
   {
    "numero": null,
@@ -1174,7 +1174,7 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2025/09/11/iii-turno-nomine-a-tempo-determinato-da-gae-gps-a-s-2025-26-docenti/?download=16135",
-   "errore": "Invalid PDF structure."
+   "errore": "fetch failed"
   },
   {
    "numero": null,

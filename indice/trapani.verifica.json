@@ -1,7 +1,64 @@
 {
  "provincia": "Trapani",
- "verificato": "2026-12-15T07:09:45.428Z",
+ "verificato": "2026-12-15T15:15:12.898Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-ottavo-bollettino-nomine-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": 1,
+   "caricatoIl": null,
+   "url": "https://tp.usr.sicilia.it/download/3237/18094/18096/01-bollettino-nomine-n-8-del-15-12-2026.pdf",
+   "dubbie": 0,
+   "data": "15/12/2026",
+   "nomine": 9,
+   "gruppi": 6,
+   "gps": [
+    [
+     "A013",
+     "F1",
+     1,
+     13,
+     92
+    ],
+    [
+     "ADSS",
+     "F1",
+     4,
+     458,
+     122
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     139,
+     118
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     294,
+     133
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
   {
    "numero": 85,
    "caricatoIl": null,
@@ -1182,100 +1239,6 @@
      158
     ]
    ]
-  },
-  {
-   "numero": 6,
-   "caricatoIl": null,
-   "url": "https://tp.usr.sicilia.it/download/3196/17805/17807/01-bollettino-6-nomine-t-d-privacy.pdf",
-   "dubbie": 0,
-   "data": "10/11/2026",
-   "nomine": 17,
-   "gruppi": 12,
-   "gps": [
-    [
-     "A018",
-     "F1",
-     1,
-     118,
-     98
-    ],
-    [
-     "A034",
-     "F1",
-     1,
-     8,
-     82
-    ],
-    [
-     "A040",
-     "F2",
-     1,
-     8,
-     74
-    ],
-    [
-     "A041",
-     "F1",
-     1,
-     14,
-     86
-    ],
-    [
-     "A045",
-     "F1",
-     1,
-     59,
-     100
-    ],
-    [
-     "A050",
-     "F1",
-     1,
-     26,
-     133
-    ],
-    [
-     "ADEE",
-     "F1",
-     1,
-     557,
-     94
-    ],
-    [
-     "ADMM",
-     "F1",
-     3,
-     433,
-     122
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     440,
-     125
-    ],
-    [
-     "AM12",
-     "F1",
-     3,
-     89,
-     135
-    ],
-    [
-     "EEEE",
-     "F1",
-     2,
-     268,
-     137.5
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://tp.usr.sicilia.it/disponibilita-per-sesto-bollettino-nomine-docenti-a-tempo-determinato-a-s-26-27/%7B%7Blinkdownload%7D%7D",
-   "errore": "HTTP 404"
   },
   {
    "numero": null,

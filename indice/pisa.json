@@ -1,7 +1,26 @@
 {
  "provincia": "Pisa",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
+  {
+   "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-30.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine (30) [215 KB]",
+   "pagina": "https://www.usp-pi.it/incarichi-a-tempo-determinato-dodicesimo-turno-nomine-da-gps-a-s-2026-27/",
+   "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
+  {
+   "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/disponibilita-XII-TURNO-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "disponibilita XII TURNO GPS [107 KB]",
+   "pagina": "https://www.usp-pi.it/incarichi-a-tempo-determinato-dodicesimo-turno-nomine-da-gps-a-s-2026-27/",
+   "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
   {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/07/Bollettino_TotaleNomine.pdf",
    "sottotipo": "conferme-sostegno",
@@ -108,7 +127,8 @@
    "pagina": "https://www.usp-pi.it/diritto-allo-studio-anno-solare-2027-decreto-e-graduatorie-definitive/",
    "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
    "data": "2026-12-10",
-   "trovatoIl": "2026-12-10T10:32:33.037Z"
+   "trovatoIl": "2026-12-10T10:32:33.037Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/11/Diritto-allo-studio-anno-solare-2027-decreto-e-graduatorie-provvisorie-m_pi.AOOUSPPI.REGISTRO-UFFICIALEU.0009804.30-11-2026.pdf",

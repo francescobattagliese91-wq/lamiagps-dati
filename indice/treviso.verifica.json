@@ -1,7 +1,25 @@
 {
  "provincia": "Treviso",
- "verificato": "2026-12-15T07:09:49.127Z",
+ "verificato": "2026-12-15T15:15:18.148Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Infanzia-disp.-16%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/I-grado-disp.-16%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/II-grado-disponibilita-2.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,

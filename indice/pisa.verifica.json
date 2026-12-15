@@ -1,7 +1,80 @@
 {
  "provincia": "Pisa",
- "verificato": "2026-12-15T07:09:32.802Z",
+ "verificato": "2026-12-15T15:14:42.508Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-30.pdf",
+   "dubbie": 0,
+   "data": "15/12/2026",
+   "nomine": 96,
+   "gruppi": 8,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     27,
+     933,
+     10
+    ],
+    [
+     "ADAA",
+     "F2",
+     3,
+     953,
+     52
+    ],
+    [
+     "ADEE",
+     "F1",
+     25,
+     631,
+     10
+    ],
+    [
+     "ADEE",
+     "F2",
+     11,
+     736,
+     8.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     14,
+     430,
+     39
+    ],
+    [
+     "ADMM",
+     "F2",
+     2,
+     1891,
+     25
+    ],
+    [
+     "ADSS",
+     "F1",
+     13,
+     608,
+     14.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     534,
+     88
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/disponibilita-XII-TURNO-GPS.pdf",
+   "vuoto": true
+  },
   {
    "numero": 1,
    "caricatoIl": null,

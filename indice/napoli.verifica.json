@@ -1,7 +1,151 @@
 {
  "provincia": "Napoli",
- "verificato": "2026-12-15T07:09:29.096Z",
+ "verificato": "2026-12-15T15:14:38.169Z",
  "bollettini": [
+  {
+   "numero": 7,
+   "caricatoIl": null,
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/12/7%C2%B0Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA.pdf",
+   "dubbie": 1,
+   "data": null,
+   "nomine": 228,
+   "gruppi": 23,
+   "gps": [
+    [
+     "A026",
+     "F1",
+     1,
+     97,
+     130
+    ],
+    [
+     "A028",
+     "F1",
+     2,
+     375,
+     133
+    ],
+    [
+     "A031",
+     "F1",
+     1,
+     87,
+     105
+    ],
+    [
+     "A034",
+     "F1",
+     1,
+     58,
+     92
+    ],
+    [
+     "A041",
+     "F1",
+     1,
+     104,
+     95
+    ],
+    [
+     "A042",
+     "F2",
+     1,
+     23,
+     102
+    ],
+    [
+     "A046",
+     "F1",
+     3,
+     841,
+     122
+    ],
+    [
+     "A054",
+     "F1",
+     1,
+     74,
+     106
+    ],
+    [
+     "ADAA",
+     "F1",
+     1,
+     15,
+     67.5
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     4799,
+     8
+    ],
+    [
+     "ADEE",
+     "F2",
+     1,
+     141,
+     97.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     9,
+     4416,
+     87.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     15,
+     4231,
+     122
+    ],
+    [
+     "AM01",
+     "F1",
+     1,
+     296,
+     117
+    ],
+    [
+     "AM30",
+     "F1",
+     2,
+     301,
+     81
+    ],
+    [
+     "AM48",
+     "F1",
+     1,
+     334,
+     123.5
+    ],
+    [
+     "AS2A",
+     "F1",
+     1,
+     184,
+     93
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     100,
+     169
+    ],
+    [
+     "EEEE",
+     "F1",
+     9,
+     11005,
+     11
+    ]
+   ]
+  },
   {
    "numero": 3,
    "caricatoIl": null,
@@ -1872,12 +2016,6 @@
      280
     ]
    ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/IV-RETTIFICHE-GPS_II_BOLLETTINO.pdf",
-   "vuoto": true
   },
   {
    "numero": 6,

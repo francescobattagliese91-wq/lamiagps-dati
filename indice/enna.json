@@ -1,7 +1,16 @@
 {
  "provincia": "Enna",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
+  {
+   "url": "https://cl-en.usr.sicilia.it/pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-anno-solare-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-anno-solare-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-xi-turno/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",

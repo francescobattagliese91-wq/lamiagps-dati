@@ -1,7 +1,16 @@
 {
  "provincia": "Ragusa",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-5/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-5/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
   {
    "url": "https://rg.usr.sicilia.it/graduatorie-ad-esaurimento-definitive-personale-docente-ed-educativo-per-il-biennio-2026-2027-e-2027-2028-provincia-di-ragusa/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
@@ -156,15 +165,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/%7B%7Blinkdownload%7D%7D",
-   "tipo": "altro-gps",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -181,6 +181,16 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rg.usr.sicilia.it/notifica-per-pubblici-proclami-relativa-al-procedimento-proposto-da-selvagio-emanuela-cministero-istruzione-e-merito-gps-c-d-c-a001-oggi-am01-a002-a003-a005-a006-a007-a009/%7B%7Blinkdownload%7D%7D",

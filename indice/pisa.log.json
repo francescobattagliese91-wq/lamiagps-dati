@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-primo-turno-nomine-da-gps-a-s-2026-27/",
@@ -47,7 +47,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usp-pi.it/diritto-allo-studio-anno-solare-2027-decreto-e-graduatorie-definitive/",
+   "url": "https://www.usp-pi.it/interpello-per-supplenza-breve-di-18-ore-classe-di-concorso-b011-sezione-graziani-della-casa-di-reclusione-itcgniccolini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-dodicesimo-turno-nomine-da-gps-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },

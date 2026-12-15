@@ -1,7 +1,35 @@
 {
  "provincia": "Teramo",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Bollettino-DEFINITIVO-1.pdf",
+   "numero": 12,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino DEFINITIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/DISPONIBILITA-al-15.12.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; al 15.12.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-12-15",
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Dispositivo-pubblicazione-esiti-turno-INS-n.-15-del-15.12.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo pubblicazione esiti turno INS n. 15 del 15.12.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-12-15",
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%EF%BF%BD.pdf",
    "tipo": "altro-gps",
@@ -95,25 +123,6 @@
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-3.pdf",
-   "numero": 11,
-   "tipo": "altro-gps",
-   "titolo": "Bollettino DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Disponibilità",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-1.pdf",
    "numero": 11,
    "tipo": "altro-gps",
    "titolo": "Bollettino DEFINITIVO",
@@ -397,6 +406,25 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Disponibilit%C3%A0.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO-1.pdf",
+   "numero": 11,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino DEFINITIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Bollettino-DEFINITIVO.pdf",
    "numero": 11,
    "tipo": "altro-gps",
@@ -450,7 +478,7 @@
    "numero": 9,
    "tipo": "altro-gps",
    "titolo": "Bollettino DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -524,7 +552,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Dispositivo-x-CONTINUITA-DIDATTICA-Rettifica-Integrazione.pdf",
    "tipo": "rettifica",
    "titolo": "Dispositivo x CONTINUITA&#8217; DIDATTICA &#8211; Rettifica-Integrazione",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -533,7 +561,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Bolettino-CONTINUITA-DIDATTICA-Rettifica-Integrazione.pdf",
    "tipo": "rettifica",
    "titolo": "Bolettino CONTINUITA&#8217; DIDATTICA &#8211; Rettifica-Integrazione",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -616,7 +644,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Dispositivo-AGGREGAZIONE-ORE.pdf",
    "tipo": "altro-gps",
    "titolo": "Dispositivo AGGREGAZIONE ORE",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -625,7 +653,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/INFANZIA-Aggregazione-posti-orari.pdf",
    "tipo": "altro-gps",
    "titolo": "INFANZIA &#8211; Aggregazione posti orari",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -634,7 +662,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/PRIMARIA-Aggregazione-posti-orari.pdf",
    "tipo": "altro-gps",
    "titolo": "PRIMARIA &#8211; Aggregazione posti orari",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -643,7 +671,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-Orario_MM_.pdf",
    "tipo": "altro-gps",
    "titolo": "Posti Orario_MM_",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -652,7 +680,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-Orario_SS_.pdf",
    "tipo": "altro-gps",
    "titolo": "Posti Orario_SS_",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -661,7 +689,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Dispositivo-AGGREGAZIONE-ORE-Rett..pdf",
    "tipo": "altro-gps",
    "titolo": "Dispositivo AGGREGAZIONE ORE &#8211; Rett.",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -670,7 +698,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/PRIMARIA-Aggregazione-posti-orari-RETTIFICA.pdf",
    "tipo": "rettifica",
    "titolo": "PRIMARIA &#8211; Aggregazione posti orari &#8211; RETTIFICA",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -679,7 +707,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/PostiOrario_SS_RETTIFICATI.pdf",
    "tipo": "rettifica",
    "titolo": "PostiOrario_SS_RETTIFICATI",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -706,60 +734,6 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/POSTI-DISPONIBILI-PROFILO-COLLABORATORE-SCOLASTICO.pdf",
    "tipo": "altro-gps",
    "titolo": "POSTI DISPONIBILI PROFILO COLLABORATORE SCOLASTICO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Pubblicazione-GPS-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Pubblicazione GPS 2",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/INFANZIA-1.zip",
-   "tipo": "altro-gps",
-   "titolo": "INFANZIA",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/PRIMARIA-1.zip",
-   "tipo": "altro-gps",
-   "titolo": "PRIMARIA",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/GPS-MM.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS MM",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/GPS-SS.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS SS",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/PPPP-2.zip",
-   "tipo": "altro-gps",
-   "titolo": "PPPP 2",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
@@ -937,7 +911,7 @@
    "numero": 1,
    "tipo": "bollettino",
    "titolo": "Bollettino_TotaleNomine &#8211; DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/5",
    "titoloPagina": "Archivio categoria: Nomine",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -974,16 +948,6 @@
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-2.pdf",
-   "numero": 12,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine &#8211; DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/5",
-   "titoloPagina": "Archivio categoria: Nomine",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-1.pdf",
    "numero": 12,
    "tipo": "bollettino",
    "titolo": "Bollettino_TotaleNomine &#8211; DEFINITIVO",
@@ -1303,6 +1267,77 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Pubblicazione-GPS-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Pubblicazione GPS 2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/INFANZIA-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "INFANZIA",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/PRIMARIA-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "PRIMARIA",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/GPS-MM.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS MM",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/GPS-SS.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS SS",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/PPPP-2.zip",
+   "tipo": "altro-gps",
+   "titolo": "PPPP 2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-1.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine &#8211; DEFINITIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/5",
+   "titoloPagina": "Archivio categoria: Nomine",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Disponibilit%C3%A0-al-2.12.2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Disponibilità al 2.12.2026",
@@ -1399,7 +1434,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/11/Dispositivo-pubblicazione-esiti-turno-INS-n.-10-del-9.11.2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Dispositivo pubblicazione esiti turno INS n. 10 del 9.11.2026",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-11-09",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -1491,7 +1526,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Dispositivo-pubblicazione-esiti-turno-INS-n.-3-del-16.9.2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Dispositivo pubblicazione esiti turno INS n. 3 del 16.9.2026",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-09-16",
    "trovatoIl": "2026-12-10T08:33:24.534Z"

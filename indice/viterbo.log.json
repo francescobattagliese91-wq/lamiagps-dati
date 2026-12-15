@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://www.provveditoratostudiviterbo.it/",
@@ -17,12 +17,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/DOC_disp.htm",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/DOC_disp.htm",
+   "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/DirittoStudio.htm",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -49,6 +49,16 @@
   {
    "url": "https://www.provveditoratostudiviterbo.it/ATA/TERZA_FASCIA/2024/ATA-terza_fascia2024-26.htm",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2023/DISPONIBILITA",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/2022-23/DISPONIBILITA",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -95,16 +105,6 @@
    "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2014/DECRETO%20pubblicazione%20graduatoria%20provvisoria%20diritto%20allo%20studio%202014.doc",
    "stato": 200,
    "tipo": "application/msword"
-  },
-  {
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2023/DISPONIBILITA",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/DISPONIBILITA/2022-23/DISPONIBILITA",
-   "stato": 404,
-   "tipo": "text/html"
   },
   {
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/GRADUATORIE/2019-2022/DISPONIBILITA",

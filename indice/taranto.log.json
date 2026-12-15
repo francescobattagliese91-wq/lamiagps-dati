@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -52,6 +52,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usptaranto.it/2026/12/15/interpello-nazionale-supplenza-docente-fino-al-300627-classe-di-concorso-a043-scienze-e-tecnologie-nautiche-12h/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usptaranto.it/2026/12/14/interpello-per-supplenza-fino-al-30062027-classe-di-concorso-a027-matematica-e-fisica/",
    "stato": 200,
    "tipo": "text/html"
@@ -82,7 +87,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2026/12/10/decreto-rettifiche-e-convalide_10-dicembre/",
+   "url": "https://www.usptaranto.it/2026/12/15/rettifica-elenco-aspirantial-beneficio-permessi-studio/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -93,6 +98,11 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/12/14/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-12-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/10/decreto-rettifiche-e-convalide_10-dicembre/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -108,11 +118,6 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/12/04/pubblicazione-posti-disponibili-x-turno-supplenze-da-gps-infanzia-e-i-ciclo/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/30/viii-decreto-rettifiche-e-convalide-punteggi-scuola-secondaria-di-ii-grado-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -263,6 +268,11 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/01/07/gps-decreto-di-pubblicazione-turno-xiv-ultimo-turno-tutti-gli-ordini-e-gradi-di-scuola/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/11/30/viii-decreto-rettifiche-e-convalide-punteggi-scuola-secondaria-di-ii-grado-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -438,16 +448,6 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/06/08/nomina-funzionario-per-lo-sviluppo-sw-e-della-rete-per-lanalisi-statistica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
    "stato": 200,
    "tipo": "text/html"
   }

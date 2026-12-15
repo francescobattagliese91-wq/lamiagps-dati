@@ -1,6 +1,6 @@
 {
  "provincia": "Potenza",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
   {
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/10/4_Bollettino-PRIVACY.pdf",
@@ -47,15 +47,6 @@
    "numero": 7,
    "tipo": "bollettino",
    "titolo": "7_Bollettino &#8211; PRIVACY",
-   "pagina": "https://www.istruzionepotenza.it/",
-   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/12/All.-3-Graduatoria-concorso-D.D.-18972024-%E2%80%93-Regione-Basilicata.pdf",
-   "tipo": "altro-gps",
-   "titolo": "All. 3 &#8211; Graduatoria concorso D.D. 18972024 – Regione Basilicata",
    "pagina": "https://www.istruzionepotenza.it/",
    "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
    "data": null,
@@ -188,6 +179,16 @@
    "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/12/All.-3-Graduatoria-concorso-D.D.-18972024-%E2%80%93-Regione-Basilicata.pdf",
+   "tipo": "altro-gps",
+   "titolo": "All. 3 &#8211; Graduatoria concorso D.D. 18972024 – Regione Basilicata",
+   "pagina": "https://www.istruzionepotenza.it/",
+   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   }
  ]
 }

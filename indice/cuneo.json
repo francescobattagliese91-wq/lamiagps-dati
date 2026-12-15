@@ -1,7 +1,16 @@
 {
  "provincia": "Cuneo",
- "aggiornato": "2026-12-13T20:25:52.974Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/12/AVVISO-Nomine-GPS-FASE-29.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AVVISO Nomine GPS - FASE 29 [348 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/cuneo/nomine-gps-fase-29-3/",
+   "titoloPagina": "AT Cuneo - Educazione Fisica",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
   {
    "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2025/08/DECRETO-RIPUBBLICAZIONE-GPS-2025-II_Firmato.pdf",
    "tipo": "altro-gps",
@@ -653,7 +662,8 @@
    "pagina": "https://www.istruzionepiemonte.it/cuneo/nomine-gps-fase-20-5/",
    "titoloPagina": "AT Cuneo - Educazione Fisica",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/11/Bollettino_TotaleNomineFASE20.xlsx",
@@ -663,7 +673,8 @@
    "pagina": "https://www.istruzionepiemonte.it/cuneo/nomine-gps-fase-20-5/",
    "titoloPagina": "AT Cuneo - Educazione Fisica",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/12/m_pi.AOOUSPCN.REGISTRO-UFFICIALEU.0015349.02-12-2026.pdf",

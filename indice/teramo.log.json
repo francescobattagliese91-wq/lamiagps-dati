@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://www.csateramo.it/wpusp/archive/dispositivo-pubblicazione-esiti-turno-ins-n-1-del-28082026",
@@ -77,6 +77,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-gps-del-15122026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-da-gps-a-s-20262027-turno-n-14-del-2122026",
    "stato": 200,
    "tipo": "text/html"
@@ -88,11 +93,6 @@
   },
   {
    "url": "https://www.csateramo.it/wpusp/archive/dispositivo-pubblicazione-nomine-da-gps-del-25112026",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-da-gps-a-s-20262027-turno-n-10-del-08112026",
    "stato": 200,
    "tipo": "text/html"
   },

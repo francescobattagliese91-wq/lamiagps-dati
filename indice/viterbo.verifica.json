@@ -1,7 +1,25 @@
 {
  "provincia": "Viterbo",
- "verificato": "2026-12-15T07:09:49.245Z",
+ "verificato": "2026-12-15T15:15:19.347Z",
  "bollettini": [
+  {
+   "numero": 26,
+   "caricatoIl": null,
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_18_privacy.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "A011",
+     "F1",
+     1,
+     21,
+     104
+    ]
+   ]
+  },
   {
    "numero": 26,
    "caricatoIl": null,
@@ -130,31 +148,6 @@
      1,
      67,
      61
-    ]
-   ]
-  },
-  {
-   "numero": 26,
-   "caricatoIl": null,
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_14_privacy.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "A051",
-     "F2",
-     1,
-     58,
-     68
-    ],
-    [
-     "AS48",
-     "F1",
-     1,
-     59,
-     68
     ]
    ]
   },

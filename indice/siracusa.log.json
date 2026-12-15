@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -57,22 +57,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-2027-personale-docente-e-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-35/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -137,6 +132,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-35/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-34/",
    "stato": 200,
    "tipo": "text/html"
@@ -153,11 +158,6 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/interpello-per-supplenza-su-classe-di-concorso-am2b-lingue-e-culture-straniere-nellistruzione-secondaria-di-i-grado-inglese-corsi-per-adulti/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/interpello-per-il-conferimento-di-n-1-supplenza-breve-nella-scuola-primaria-posto-comune/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -187,6 +187,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-2027-personale-docente-e-ata/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-2027-personale-docente-e-ata/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -203,26 +213,6 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-2/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-35/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-35/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },

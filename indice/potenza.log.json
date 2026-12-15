@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://www.istruzionepotenza.it/",
@@ -22,17 +22,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepotenza.it/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-202627/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepotenza.it/category/reclutamento/supplenze/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.istruzionepotenza.it/7-decreto-di-conferimento-delle-nomine-a-t-d/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-7/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -128,6 +128,11 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/category/graduatorie/gae/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-7/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/dispositivo-di-pubblicazione-degli-esclusi-gps-per-il-biennio-202627-e-202728-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/decreto-di-pubblicazione-delle-gps-valevoli-per-il-biennio-2026-2028-per-la-provincia-di-potenza/",
    "stato": 200,
    "tipo": "text/html"
   }

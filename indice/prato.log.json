@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -33,6 +33,11 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-nazionale-i-c-convenevole-supplenza-n-24-ore-area-comune-scuola-primaria-fino-al-23-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-adee-scuola-primaria-posto-sostegno-ic-lippi/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -192,8 +197,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-adee-scuola-primaria-posto-sostegno-ic-lippi/",
-   "stato": 200,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-adee-scuola-primaria-posto-sostegno-ic-lippi/wp-admin",
+   "stato": 404,
    "tipo": "text/html"
   },
   {

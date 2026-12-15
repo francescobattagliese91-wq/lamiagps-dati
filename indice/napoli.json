@@ -1,7 +1,17 @@
 {
  "provincia": "Napoli",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
+  {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/12/7%C2%B0Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA.pdf",
+   "numero": 7,
+   "tipo": "bollettino",
+   "titolo": "7°Bollettino_Tot_Nomine_Ogni_ord_e_grado_NA [352 KB]",
+   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-7-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-napoli-e-provincia/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
   {
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/3%C2%B0Bollettino_TotaleNomine_Ogni_Ordine_e_Grado_Na.pdf",
    "numero": 3,
@@ -33,16 +43,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine_Continuita_sostegno_26_27_Na.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine_Continuita_sostegno_26_27_Na [7 MB]",
-   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-continuita-didattica-su-posto-di-sostegno-adaa_adee_admm_adss-a-s-2026-2027/",
-   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/RETTIFICHE-GPS_III_BOLLETTINO.pdf",
    "tipo": "rettifica",
    "titolo": "RETTIFICHE GPS_III_BOLLETTINO [216 KB]",
@@ -52,13 +52,25 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine_Continuita_sostegno_26_27_Na.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_Continuita_sostegno_26_27_Na [7 MB]",
+   "pagina": "https://www.uat-napoli.it/graduatorie-provinciali-di-supplenza-continuita-didattica-su-posto-di-sostegno-adaa_adee_admm_adss-a-s-2026-2027/",
+   "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/IV-RETTIFICHE-GPS_II_BOLLETTINO.pdf",
    "tipo": "rettifica",
    "titolo": "IV RETTIFICHE GPS_II_BOLLETTINO [211 KB]",
    "pagina": "https://www.uat-napoli.it/scuola-secondaria-di-secondo-grado-nomine-a-tempo-determinato-a-s-2026-2027-ulteriori-rettifiche-ii-bollettino-2/",
    "titoloPagina": "UFFICIO VI &#8211; Ambito Territoriale di Napoli",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/09/DECRETO-1-RETTIFICHE-GPS_1-Pubblicazione.pdf",

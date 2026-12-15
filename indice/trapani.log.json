@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
@@ -33,6 +33,21 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/riscontro-collettivo-alle-istanze-di-accesso-agli-atti-per-bollettino-1-del-31-08-2026-relativo-alle-operazioni-di-conferimento-delle-supplenze-gae-gps-anno-scolastico-202/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-ottavo-bollettino-nomine-docenti-a-tempo-determinato-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -97,6 +112,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/wpfd_file/01-bollettino-nomine-n-8-del-15-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-7-nomine-t-d-docenti-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -142,16 +162,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-6-bollettino-nomine-docenti-a-tempo-determinato-a-s-26-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/disponibilita-per-sesto-bollettino-nomine-docenti-a-tempo-determinato-a-s-26-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://tp.usr.sicilia.it/chiarimenti-in-merito-alle-operazioni-di-conferimento-delle-supplenze-gae-gps-a-s-2026-27-e-funzionamento-dellalgoritmo-e-riscontro-collettivo-dei-reclami-e-richieste-di-accesso/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -178,6 +188,41 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-rettifiche-bollettino-n-2-scuola-secondaria-di-ii-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-ottavo-bollettino-nomine-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-ottavo-bollettino-nomine-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040/",
    "stato": 200,
    "tipo": "text/html"
   },

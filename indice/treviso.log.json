@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "pagine": [
   {
    "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -63,6 +63,11 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/tag/nomine-in-ruolo-2024-2025/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-16-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -367,7 +372,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/nomine-a-tempo-determinato/page/37/",
+   "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/nomine-a-tempo-determinato/page/38/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-2-turno-1/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/decreto-ministeriale-n-247-del-10-dicembre-2025-aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-e/",
    "stato": 200,
    "tipo": "text/html"
   }

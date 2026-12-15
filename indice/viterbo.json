@@ -1,7 +1,17 @@
 {
  "provincia": "Viterbo",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T15:00:23.049Z",
  "documenti": [
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_18_privacy.pdf",
+   "numero": 26,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_18_privacy.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/",
+   "titoloPagina": "USR LAZIO-AT di Viterbo",
+   "data": null,
+   "trovatoIl": "2026-12-15T15:00:23.049Z"
+  },
   {
    "url": "https://www.provveditoratostudiviterbo.it/Diritto_allo_studio/2026/AT%20VT%20-%20Graduatoria%20Provvisoria%20Diritto%20allo%20Studio%20anno%202027.pdf",
    "tipo": "altro-gps",
@@ -432,16 +442,6 @@
    "numero": 26,
    "tipo": "bollettino",
    "titolo": "Bollettino_TotaleNomine_15_privacy.pdf",
-   "pagina": "https://www.provveditoratostudiviterbo.it/",
-   "titoloPagina": "USR LAZIO-AT di Viterbo",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_14_privacy.pdf",
-   "numero": 26,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine_14_privacy.pdf",
    "pagina": "https://www.provveditoratostudiviterbo.it/",
    "titoloPagina": "USR LAZIO-AT di Viterbo",
    "data": null,
@@ -2437,6 +2437,17 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_14_privacy.pdf",
+   "numero": 26,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_14_privacy.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/",
+   "titoloPagina": "USR LAZIO-AT di Viterbo",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_13_privacy.pdf",
