@@ -1,6 +1,6 @@
 {
  "provincia": "Ragusa",
- "aggiornato": "2026-12-15T15:00:23.049Z",
+ "aggiornato": "2026-12-15T20:34:26.062Z",
  "documenti": [
   {
    "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-5/%7B%7Blinkdownload%7D%7D",
@@ -289,7 +289,8 @@
    "pagina": "https://rg.usr.sicilia.it/conferimento-supplenza-fuori-graduatoria-classe-di-concorso-aa55-arpa-a-s-2026-2027-scadenza-09-12-2026-ore-1200/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-12-09",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rg.usr.sicilia.it/download/1605/10843/10845/disponibilita-gps-di-i-e-ii-grado-del-31-08-2026.xlsx",

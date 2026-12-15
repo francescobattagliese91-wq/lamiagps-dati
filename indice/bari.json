@@ -1,6 +1,6 @@
 {
  "provincia": "Bari",
- "aggiornato": "2026-12-15T15:00:23.049Z",
+ "aggiornato": "2026-12-15T20:34:26.062Z",
  "documenti": [
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XXII_Firmato.pdf",
@@ -198,6 +198,69 @@
    "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/04/ELENCO-SCUOLE-POLO_Firmato.pdf",
+   "tipo": "graduatoria",
+   "titolo": "ELENCO SCUOLE POLO_Firmato",
+   "pagina": "https://www.uspbari.it/usp/valutazione-dei-titoli-dichiarati-per-le-graduatorie-provinciali-per-le-supplenze-di-competenza-conferimento-delega-alle-istituzioni-scolastiche-2.html",
+   "titoloPagina": "Valutazione dei titoli dichiarati per le graduatorie provinciali per le supplenze di competenza &#8211; conferimento delega alle istituzioni scolastiche",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Allegato-A-esiti-fase-1-surroga-turno-4-scorrimenti.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato A &#8211; esiti fase 1 surroga turno 4 &#8211; scorrimenti",
+   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-surroga-turno-4.html",
+   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; SURROGA TURNO 4 � SCORRIMENTI",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/2026_27_Guida_Informatizzazione-Nomine-In-Ruolo-Espressione-preferenze-sede-3.pdf",
+   "tipo": "altro-gps",
+   "titolo": "2026_27_Guida_Informatizzazione Nomine In Ruolo-Espressione preferenze sede",
+   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-surroga-turno-4.html",
+   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; SURROGA TURNO 4 � SCORRIMENTI",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Allegato-A-esiti-fase-1-turno-4-scorrimenti.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Allegato A &#8211; esiti fase 1 turno 4 &#8211; scorrimenti",
+   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-turno-quattro-scorrimen.html",
+   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; TURNO QUATTRO &#8211; SCORRIMENTI.",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/2026_27_Guida_Informatizzazione-Nomine-In-Ruolo-Espressione-preferenze-sede-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "2026_27_Guida_Informatizzazione Nomine In Ruolo-Espressione preferenze sede",
+   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-turno-quattro-scorrimen.html",
+   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; TURNO QUATTRO &#8211; SCORRIMENTI.",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA� TUTTI I GRADI DI ISTRUZIONE",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVII",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA� TUTTI I GRADI DI ISTRUZIONE",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvi.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVI",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE.pdf",
    "tipo": "altro-gps",
    "titolo": "DISPONIBILITA� TUTTI I GRADI DI ISTRUZIONE",
@@ -212,6 +275,15 @@
    "titolo": "DISPONIBILITA&#8217; TUTTI I GRADI DI ISTRUZIONE",
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xiv.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell�A.T. di Bari per l�a. s. 2025/2026 � Turno XIV",
+   "data": null,
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Disponibilit%EF%BF%BD-tutti-i-gradi-di-istruzione-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilit� tutti i gradi di istruzione",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xiii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XIII",
    "data": null,
    "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
@@ -243,91 +315,11 @@
    "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/04/ELENCO-SCUOLE-POLO_Firmato.pdf",
-   "tipo": "graduatoria",
-   "titolo": "ELENCO SCUOLE POLO_Firmato",
-   "pagina": "https://www.uspbari.it/usp/valutazione-dei-titoli-dichiarati-per-le-graduatorie-provinciali-per-le-supplenze-di-competenza-conferimento-delega-alle-istituzioni-scolastiche-2.html",
-   "titoloPagina": "Valutazione dei titoli dichiarati per le graduatorie provinciali per le supplenze di competenza &#8211; conferimento delega alle istituzioni scolastiche",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Allegato-A-esiti-fase-1-surroga-turno-4-scorrimenti.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Allegato A &#8211; esiti fase 1 surroga turno 4 &#8211; scorrimenti",
-   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-surroga-turno-4.html",
-   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; SURROGA TURNO 4 – SCORRIMENTI",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/2026_27_Guida_Informatizzazione-Nomine-In-Ruolo-Espressione-preferenze-sede-3.pdf",
-   "tipo": "altro-gps",
-   "titolo": "2026_27_Guida_Informatizzazione Nomine In Ruolo-Espressione preferenze sede",
-   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-surroga-turno-4.html",
-   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; SURROGA TURNO 4 – SCORRIMENTI",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Allegato-A-esiti-fase-1-turno-4-scorrimenti.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Allegato A &#8211; esiti fase 1 turno 4 &#8211; scorrimenti",
-   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-turno-quattro-scorrimen.html",
-   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; TURNO QUATTRO &#8211; SCORRIMENTI.",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/2026_27_Guida_Informatizzazione-Nomine-In-Ruolo-Espressione-preferenze-sede-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "2026_27_Guida_Informatizzazione Nomine In Ruolo-Espressione preferenze sede",
-   "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-turno-quattro-scorrimen.html",
-   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; TURNO QUATTRO &#8211; SCORRIMENTI.",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/10/DISPONIBILITA-PER-OGNI-ORDINE-E-GRADO.pdf",
    "tipo": "altro-gps",
    "titolo": "DISPONIBILITA&#8217; PER OGNI ORDINE E GRADO",
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-ix.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno IX",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "DISPONIBILITA� TUTTI I GRADI DI ISTRUZIONE",
-   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvii.html",
-   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVII",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE-1.pdf",
-   "tipo": "altro-gps",
-   "titolo": "DISPONIBILITA� TUTTI I GRADI DI ISTRUZIONE",
-   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvi.html",
-   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVI",
-   "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Disponibilit%EF%BF%BD-tutti-i-gradi-di-istruzione-1.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Disponibilit� tutti i gradi di istruzione",
-   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xiii.html",
-   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XIII",
    "data": null,
    "trovatoIl": "2026-12-10T20:38:23.116Z",
    "nonPiuVisto": true
@@ -1597,8 +1589,7 @@
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-rettifica-as2b-foggia.html",
    "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA SEDE &#8211; ESITI FASE 2 &#8211; RETTIFICA AS2B &#8211; FOGGIA.",
    "data": "2026-09-10",
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-27679-del-09-09-2026-1.pdf",
@@ -1625,8 +1616,7 @@
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-v-surroga-turno-uno.html",
    "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; V SURROGA TURNO UNO",
    "data": "2026-08-31",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Nota-AOOUSPBA-n.-25571-del-26-08-2026.pdf",
@@ -1642,10 +1632,9 @@
    "tipo": "altro-gps",
    "titolo": "m_pi.AOODRPU.REGISTRO UFFICIALE(U).0049551.26-08-2026",
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-surroga-turno-4.html",
-   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; SURROGA TURNO 4 – SCORRIMENTI",
+   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; SURROGA TURNO 4 � SCORRIMENTI",
    "data": "2026-08-26",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0049409.25-08-2026.pdf",
@@ -1654,8 +1643,7 @@
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-turno-quattro-rettifica.html",
    "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA SEDE &#8211; ESITI FASE 2 &#8211; TURNO QUATTRO- RETTIFICA",
    "data": "2026-08-25",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0048720.18-08-2026.pdf",
@@ -1664,8 +1652,7 @@
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-turno-quattro-scorrimenti.html",
    "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA SEDE &#8211; ESITI FASE 2 &#8211; TURNO QUATTRO- SCORRIMENTI",
    "data": "2026-08-18",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0048273.17-08-2026.pdf",
@@ -1674,8 +1661,7 @@
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-turno-quattro-scorrimen.html",
    "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; ESITI FASE 1 &#8211; TURNO QUATTRO &#8211; SCORRIMENTI.",
    "data": "2026-08-17",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0048156.14-08-2026.pdf",
@@ -1684,18 +1670,16 @@
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-convocazione-fase-1-turno-quattro-re.html",
    "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA PROVINCIA &#8211; CONVOCAZIONE FASE 1 &#8211; TURNO QUATTRO &#8211; RETTIFICA AVVISO PROT. 48118 DEL 13 AGOSTO 2026",
    "data": "2026-08-14",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0047027.06-08-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "m_pi.AOODRPU.REGISTRO UFFICIALE(U).0047027.06-08-2026",
    "pagina": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-turno-tre-scorriment.html",
-   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA SEDE &#8211; ESITI FASE 2 &#8211; TURNO TRE – SCORRIMENTI",
+   "titoloPagina": "AVVISO OPERAZIONI DI ASSUNZIONE IN RUOLO PER L&#8217;A.S. 2026/2027 ASSUNZIONI A TEMPO INDETERMINATO DA GRADUATORIE DI MERITO AL FINE DELLA SCELTA DELLA SEDE &#8211; ESITI FASE 2 &#8211; TURNO TRE � SCORRIMENTI",
    "data": "2026-08-06",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/07/m_pi.AOOUSPBA.REGISTRO-UFFICIALEU.0021330.10-07-2026.pdf",
@@ -1711,10 +1695,9 @@
    "tipo": "graduatoria",
    "titolo": "nota AOOUSPBA.REGISTRO UFFICIALE n.18462 del 18-06-2026",
    "pagina": "https://www.uspbari.it/usp/procedura-selettiva-per-lattribuzione-delle-posizioni-economiche-finalizzate-alla-valorizzazione-professionale-del-personale-a-t-a-graduatorie-provinciali-definitive.html",
-   "titoloPagina": "Procedura selettiva per l’attribuzione delle posizioni economiche finalizzate alla valorizzazione professionale del personale A.T.A. – Graduatorie Provinciali Definitive.",
+   "titoloPagina": "Procedura selettiva per l�attribuzione delle posizioni economiche finalizzate alla valorizzazione professionale del personale A.T.A. � Graduatorie Provinciali Definitive.",
    "data": "2026-06-18",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/05/m_pi.AOODRPU.REGISTRO-UFFICIALEE.0026926.30-04-2026.pdf",
@@ -1732,8 +1715,7 @@
    "pagina": "https://www.uspbari.it/usp/valutazione-dei-titoli-dichiarati-per-le-graduatorie-provinciali-per-le-supplenze-di-competenza-conferimento-delega-alle-istituzioni-scolastiche-2.html",
    "titoloPagina": "Valutazione dei titoli dichiarati per le graduatorie provinciali per le supplenze di competenza &#8211; conferimento delega alle istituzioni scolastiche",
    "data": "2026-04-13",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/02/R4-25-2-2026.zip",
@@ -1805,8 +1787,7 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvii.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVII",
    "data": "2025-12-15",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Nota-AOOUSPBA-n.-35646-del-11-12-2025.pdf",
@@ -1815,8 +1796,7 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvi.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XVI",
    "data": "2025-12-11",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Nota-AOOUSPBA-n.-35170-del-05-12-2025.pdf",
@@ -1843,8 +1823,7 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xiii.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XIII",
    "data": "2025-11-24",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Nota-AOOUSPBA-n.-33054-del-17-11-2025.pdf",
@@ -1900,8 +1879,7 @@
    "pagina": "https://www.uspbari.it/usp/gps-esclusioni-dagli-elenchi-aggiuntivi-per-mancato-scioglimento-della-riserva.html",
    "titoloPagina": "GPS &#8211; Esclusioni dagli elenchi aggiuntivi per mancato scioglimento della riserva",
    "data": "2025-07-10",
-   "trovatoIl": "2026-12-10T20:38:23.116Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T20:38:23.116Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/04/D1-22-04-25.zip",
@@ -1966,8 +1944,7 @@
    "pagina": "https://www.uspbari.it/usp/avvio-del-procedimento-di-depennamento-dalle-graduatorie-ad-esaurimento-gae-per-mancanza-del-titolo-di-accesso-2.html",
    "titoloPagina": "Avvio del procedimento di depennamento dalle Graduatorie ad Esaurimento (GAE) per mancanza del titolo di accesso",
    "data": "2023-07-22",
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2023/07/G11-21-07-23.pdf",
@@ -1976,8 +1953,7 @@
    "pagina": "https://www.uspbari.it/usp/avvio-del-procedimento-di-depennamento-dalle-graduatorie-ad-esaurimento-gae-per-mancanza-del-titolo-di-accesso.html",
    "titoloPagina": "Avvio del procedimento di depennamento dalle Graduatorie ad Esaurimento (GAE) per mancanza del titolo di accesso",
    "data": "2023-07-21",
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2020/11/G1-25-11-20.pdf",

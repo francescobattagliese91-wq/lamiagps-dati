@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T15:00:23.049Z",
+ "aggiornato": "2026-12-15T20:34:26.062Z",
  "pagine": [
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
@@ -313,91 +313,113 @@
   },
   {
    "url": "https://www.uspbari.it/usp/avvio-del-procedimento-di-depennamento-dalle-graduatorie-ad-esaurimento-gae-per-mancanza-del-titolo-di-accesso-2.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avvio-del-procedimento-di-depennamento-dalle-graduatorie-ad-esaurimento-gae-per-mancanza-del-titolo-di-accesso.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-rettifica-as2b-foggia.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/interpello-per-n-due-supplenze-su-classe-di-concorso-adee-sostegno-eh-scuola-primaria-i-c-papa-giovanni-xxiii-capozzi-galilei-valenzano-2.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/?s=graduatorie+provinciali+2026",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/procedura-selettiva-per-lattribuzione-delle-posizioni-economiche-finalizzate-alla-valorizzazione-professionale-del-personale-a-t-a-graduatorie-provinciali-definitive.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/valutazione-dei-titoli-dichiarati-per-le-graduatorie-provinciali-per-le-supplenze-di-competenza-conferimento-delega-alle-istituzioni-scolastiche-2.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-v-surroga-turno-uno.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-surroga-turno-4.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-turno-quattro-rettifica.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-convocazione-fase-1-turno-quattro-re.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-esiti-fase-1-turno-quattro-scorrimen.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-turno-tre-scorriment.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/interpello-per-nomina-su-posto-di-sostegno-nella-scuola-infanzia-classe-di-concorso-adaa-i-c-nicola-zingarelli-dal-06052026-presumibilmente-per-giorni-15-a-s-20252026-plesso-a-frank-bari.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/decreto-dirigenziale-posti-in-deroga-sostegno_-rettifica-27-agosto.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/personale-ata-esito-turno-convocazioni-del-28-agosto-riepilogo-assegnazione-sede-supplenze-annuali-ata-a-s-20256-profilo-collaboratore-scolastico.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/gps-esclusioni-dagli-elenchi-aggiuntivi-per-mancato-scioglimento-della-riserva.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/personale-ata-esito-turno-convocazioni-riepilogo-assegnazione-sede-supplenze-annuali-ata-a-s-202627-profili-assistente-amministrativo-assistente-tecnico-guardarobiere-op-aziende-agrarie-cu.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-sede-esiti-fase-2-turno-quattro-scorrimenti.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/?s=bollettino+nomine+2026",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvii.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xvi.html",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xv.html",
@@ -411,7 +433,8 @@
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xiii.html",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xii.html",

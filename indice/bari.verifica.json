@@ -1,6 +1,6 @@
 {
  "provincia": "Bari",
- "verificato": "2026-12-15T15:14:09.206Z",
+ "verificato": "2026-12-15T20:51:22.695Z",
  "bollettini": [
   {
    "numero": 12,
@@ -133,6 +133,42 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Allegato-A-esiti-fase-1-surroga-turno-4-scorrimenti.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/2026_27_Guida_Informatizzazione-Nomine-In-Ruolo-Espressione-preferenze-sede-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Allegato-A-esiti-fase-1-turno-4-scorrimenti.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/2026_27_Guida_Informatizzazione-Nomine-In-Ruolo-Espressione-preferenze-sede-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE-2.pdf",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE-1.pdf",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA%EF%BF%BD-TUTTI-I-GRADI-DI-ISTRUZIONE.pdf",
    "errore": "HTTP 404"
   },
@@ -141,6 +177,12 @@
    "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/DISPONIBILITA-TUTTI-I-GRADI-DI-ISTRUZIONE.pdf",
    "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Disponibilit%EF%BF%BD-tutti-i-gradi-di-istruzione-1.pdf",
+   "errore": "HTTP 404"
   },
   {
    "numero": null,
@@ -4421,6 +4463,12 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0052610.10-09-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/09/Nota-AOOUSPBA-n.-27679-del-09-09-2026-1.pdf",
    "vuoto": true
   },
@@ -4433,13 +4481,67 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0050301.31-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/Nota-AOOUSPBA-n.-25571-del-26-08-2026.pdf",
    "vuoto": true
   },
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0049551.26-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0049409.25-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0048720.18-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0048273.17-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0048156.14-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/08/m_pi.AOODRPU.REGISTRO-UFFICIALEU.0047027.06-08-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/01/Nota-AOOUSPBA-n.-24-del-02-01-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Nota-AOOUSPBA-n.-35995-del-15-12-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Nota-AOOUSPBA-n.-35646-del-11-12-2025.pdf",
    "vuoto": true
   },
   {
@@ -4452,6 +4554,12 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/12/Nota-AOOUSPBA-n.-34607-del-01-12-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Nota-AOOUSPBA-n.-33830-del-24-11-2025.pdf",
    "vuoto": true
   },
   {
@@ -4474,6 +4582,14 @@
   }
  ],
  "graduatorie": [
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/06/nota-AOOUSPBA.REGISTRO-UFFICIALE-n.18462-del-18-06-2026.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/04/Nota-AOOUSPBA-n.-10825-del-13-04-2026.pdf",
+   "righe": 0
+  },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/02/R4-25-2-2026.zip",
    "righe": 0

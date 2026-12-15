@@ -1,7 +1,25 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-15T06:53:48.774Z",
+ "aggiornato": "2026-12-15T20:34:26.062Z",
  "documenti": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-15-baracca_infanzia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Interpello",
+   "pagina": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
+   "titoloPagina": "Conferimento supplenze per esaurimento Graduatorie di Istituto",
+   "data": null,
+   "trovatoIl": "2026-12-15T20:34:26.062Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-1_icricci_adee.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Interpello",
+   "pagina": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
+   "titoloPagina": "Conferimento supplenze per esaurimento Graduatorie di Istituto",
+   "data": null,
+   "trovatoIl": "2026-12-15T20:34:26.062Z"
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/08/5581-26_GRADUATORIA_PROVINCIALE_AA-1__03082026.xlsx",
    "grado": "AA",

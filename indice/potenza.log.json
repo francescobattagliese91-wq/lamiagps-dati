@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T15:00:23.049Z",
+ "aggiornato": "2026-12-15T20:34:26.062Z",
  "pagine": [
   {
    "url": "https://www.istruzionepotenza.it/",
@@ -22,7 +22,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepotenza.it/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-202627/",
+   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-20262027-turno-8/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -32,7 +32,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepotenza.it/7-decreto-di-conferimento-delle-nomine-a-t-d/",
+   "url": "https://www.istruzionepotenza.it/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-202627/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -83,6 +83,11 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/gps-graduatorie-provinciali-per-le-supplenze-esaurite-a-s-20252026-scuola-secondaria-di-ii-grado-c-d-c-a041/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/7-decreto-di-conferimento-delle-nomine-a-t-d/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -138,11 +143,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-6/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-5/",
    "stato": 200,
    "tipo": "text/html"
   },

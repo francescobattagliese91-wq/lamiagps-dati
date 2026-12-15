@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T15:00:23.049Z",
+ "aggiornato": "2026-12-15T20:34:26.062Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -52,6 +52,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usptaranto.it/2026/12/15/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-202627/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usptaranto.it/2026/12/15/interpello-nazionale-supplenza-docente-fino-al-300627-classe-di-concorso-a043-scienze-e-tecnologie-nautiche-12h/",
    "stato": 200,
    "tipo": "text/html"
@@ -78,11 +83,6 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/12/11/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-272026-e-a-tempo-determinato-su-posto-di-sostegno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/11/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-in-lingua-straniera-francese-a-s-20262027-2-avviso/",
    "stato": 200,
    "tipo": "text/html"
   },
