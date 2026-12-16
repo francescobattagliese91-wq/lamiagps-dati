@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T20:34:26.062Z",
+ "aggiornato": "2026-12-16T05:52:42.604Z",
  "pagine": [
   {
    "url": "https://www.usp-rieti.it/2026/08/28/personale-docente-ed-educativo-pubblicazione-bollettino-1-ins-conferimento-incarichi-a-tempo-determinato-a-s-2026-27/",
@@ -8,17 +8,17 @@
   },
   {
    "url": "https://www.usp-rieti.it/",
-   "stato": 502,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usp-rieti.it/?s=graduatorie+provinciali+2026",
-   "stato": 502,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usp-rieti.it/?s=bollettino+nomine+2026",
-   "stato": 502,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -33,6 +33,56 @@
   },
   {
    "url": "https://www.usp-rieti.it/2026/08/31/decreto-nomina-in-ruolo-per-surroga-profilo-assistente-amministrativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/12/11/graduatorie-provvisorie-diritto-allo-studio-personale-docente-educativo-ed-ata-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/20/personale-docente-conferimento-incarichi-a-tempo-determinato-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/20/disponibilita-ins-nomine-t-d-a-s-26-27-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/10/personale-docente-conferimento-incarichi-t-d-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/09/disponibilita-ins-nomine-t-d-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/08/26/ripubblicazione-graduatorie-provinciali-per-le-supplenze-gps-definitive-della-provincia-di-rieti-posto-comune-e-sostegno-personale-docente-e-personale-educativo-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/category/docenti/graduatorie-docenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/07/15/gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2025/07/16/graduatorie-provinciali-per-le-supplenze-definitive-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2025/08/07/graduatorie-provvisorie-utilizzazioni_assegnazioni-provvisorie-a-s-25-26/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -148,6 +198,71 @@
   },
   {
    "url": "https://www.usp-rieti.it/2026/09/01/avviso-conferimento-incarichi-a-tempo-determinato-personale-a-t-a-a-s-2026-2027-scelta-delle-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/12/02/i-i-s-jucci-supplenza-a011-discipline-letterarie-e-latino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/20/i-i-s-savoia-supplenza-breve-a026-matematica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/24/i-c-alda-merini-supplenza-breve-infanzia-posto-comune-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/20/i-c-angelo-maria-ricci-supplenza-am56-violino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/11/10/i-c-forum-novum-supplenza-breve-primaria-posto-comune-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/08/27/personale-docente-nomine-a-tempo-determinato-posti-orario-e-disponibilita-sedi-ins-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/08/21/aggiornamento-gps-personale-docente-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/08/11/graduatorie-definitive-utilizzazioni-e-assegnazioni-provvisorie-a-s-26-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/06/12/avviso-apertura-funzioni-per-la-presentazione-telematica-delle-istanze-di-scioglimento-della-riserva-ai-fini-dellinclusione-a-pieno-titolo-nella-i-fascia-delle-gps-e-di-conferma-del-servizio/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/05/05/graduatorie-ad-esaurimento-definitive-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/04/15/graduatorie-ad-esaurimento-avviso-apertura-funzioni-istanze-inserimento-i-fascia-gdi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/category/docenti/graduatorie-docenti/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2025/08/05/nomine-gps-i-fascia-sostegno-finalizzate-al-ruolo-a-s-2025-26/",
    "stato": 200,
    "tipo": "text/html"
   }
