@@ -1,7 +1,25 @@
 {
  "provincia": "Rimini",
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "documenti": [
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21908",
+   "tipo": "altro-gps",
+   "titolo": "ntnrrt78p42c573n",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XV–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21907",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPRN.REGISTRO UFFICIALE(U).0008822.15-12-2026",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XV–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": "2026-12-15",
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
   {
    "url": "http://rn.istruzioneer.gov.it/wp-content/uploads/sites/5/2026/08/Dispositivo-di-pubblicazione-GPS-2026-signed.pdf",
    "tipo": "altro-gps",
@@ -927,7 +945,8 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/07/31/gps-2026-reinserimenti-docenti-ex-reclami-accolti/",
    "titoloPagina": "GPS 2026 &#8211; REINSERIMENTI DOCENTI EX RECLAMI ACCOLTI",
    "data": "2026-07-30",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/07/31/gps-2026-reinserimenti-docenti-ex-reclami-accolti/?download=20435",
@@ -936,7 +955,8 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/07/31/gps-2026-reinserimenti-docenti-ex-reclami-accolti/",
    "titoloPagina": "GPS 2026 &#8211; REINSERIMENTI DOCENTI EX RECLAMI ACCOLTI",
    "data": "2026-07-30",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/01/08/docenti-ultimi-nominati-da-gae-gps-a-s-2025-2026-aggiornato-al-08-01-2026/?download=17734",

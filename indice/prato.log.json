@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -28,6 +28,11 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -189,6 +194,11 @@
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/page/2/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/wp-admin",
+   "stato": 404,
    "tipo": "text/html"
   },
   {

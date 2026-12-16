@@ -1,7 +1,44 @@
 {
  "provincia": "Modena",
- "verificato": "2026-12-16T06:10:43.100Z",
+ "verificato": "2026-12-16T14:25:48.119Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-2.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A053",
+     "F2",
+     1,
+     19,
+     54
+    ],
+    [
+     "AS01",
+     "F1",
+     1,
+     86,
+     39
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0020781.16-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,

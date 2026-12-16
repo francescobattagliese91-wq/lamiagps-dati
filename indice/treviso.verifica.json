@@ -1,7 +1,59 @@
 {
  "provincia": "Treviso",
- "verificato": "2026-12-16T06:11:04.319Z",
+ "verificato": "2026-12-16T14:26:21.845Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-Totale-Nomine-Turno16.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 16,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A011",
+     "F1",
+     1,
+     56,
+     40
+    ],
+    [
+     "ADMM",
+     "F2",
+     8,
+     1455,
+     79
+    ],
+    [
+     "ADSS",
+     "F1",
+     5,
+     590,
+     95
+    ],
+    [
+     "ADSS",
+     "F2",
+     1,
+     33,
+     84
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     46,
+     134
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005864.16-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,

@@ -1,7 +1,35 @@
 {
  "provincia": "Modena",
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "documenti": [
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-2.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-16-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 16° TURNO",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ReportDettDispScuola",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-16-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 16° TURNO",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0020781.16-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOCSAMO.REGISTRO UFFICIALE(U).0020781.16-12-2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-16-turno/",
+   "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS a.s. 2026/27 – 16° TURNO",
+   "data": "2026-12-16",
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/06/Avviso_GPS-scioglimento-riserve.pdf",
    "tipo": "altro-gps",

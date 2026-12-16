@@ -1,7 +1,13 @@
 {
  "provincia": "Cuneo",
- "verificato": "2026-12-16T06:10:32.498Z",
+ "verificato": "2026-12-16T14:25:34.940Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/12/AVVISO-Nomine-GPS-FASE-30.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -946,12 +952,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/11/AVVISO-Nomine-GPS-FASE-22.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.istruzionepiemonte.it/cuneo/wp-content/uploads/sites/5/2026/11/AVVISO-Nomine-GPS-FASE-21.pdf",
    "vuoto": true
   },
   {

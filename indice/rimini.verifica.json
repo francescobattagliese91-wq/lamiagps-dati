@@ -1,7 +1,19 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-16T06:10:50.735Z",
+ "verificato": "2026-12-16T14:26:03.478Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21908",
+   "errore": "Invalid PDF structure."
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21907",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,

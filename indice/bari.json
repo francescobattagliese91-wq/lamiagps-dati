@@ -1,7 +1,35 @@
 {
  "provincia": "Bari",
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "documenti": [
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Turno-XXIII_Firmato.pdf",
+   "numero": 12,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino Turno XXIII_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxiii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XXIII",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-Turno-XXIII_Firmato.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità Turno XXIII_Firmato",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxiii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XXIII",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-38707-del-16-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Nota AOOUSPBA n. 38707 del 16-12-2026",
+   "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxiii.html",
+   "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2026/2027 &#8211; Turno XXIII",
+   "data": "2026-12-16",
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XXII_Firmato.pdf",
    "numero": 12,

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-primo-turno/",
@@ -33,6 +33,11 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/novara/personale-ata-avviso-nomine-congiunte-da-gi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-quattordicesimo-turno-4/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -73,11 +78,6 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-sesto-turno-3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-quinto-turno-3/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -192,11 +192,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepiemonte.it/novara/disponibilita-di-ogni-ordine-e-grado-settimo-turno-di-nomina/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionepiemonte.it/novara/tag/nomine/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -232,6 +227,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepiemonte.it/novara/disponibilita-di-ogni-ordine-e-grado-settimo-turno-di-nomina/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepiemonte.it/novara/immissioni-in-ruolo-personale-docente-a-s-2026-2027-procedura-di-ii-scorrimento_-nomine-giuridiche-espressione-preferenze-provincia-classe-di-concorso/",
    "stato": 200,
    "tipo": "text/html"
@@ -242,7 +242,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepiemonte.it/novara/disponibilita-di-ogni-ordine-e-grado-quinto-turno-di-nomina/",
+   "url": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-quinto-turno-3/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -273,6 +273,11 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/novara/page/3/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/novara/procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-candidati-inseriti-nelle-graduatorie-provinciali-supplenze-gps-terzo-turno-a-s-2025/",
    "stato": 200,
    "tipo": "text/html"
   },

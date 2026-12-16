@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
@@ -42,6 +42,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxiii.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xxii.html",
    "stato": 200,
    "tipo": "text/html"
@@ -78,16 +83,6 @@
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xix.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspbari.it/usp/decreto-di-annullamento-in-autotutela-della-procedura-di-interpello-prot-n-20624-del-01122026-per-il-conferimento-di-supplenza-su-classe-di-concorso-classe-di-concorso-adee-sostegno-scuola-primar.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspbari.it/usp/interpello-per-supplenza-su-classe-di-concorso-adee-sostegno-scuola-primaria-con-titolo-abilitante-istituto-comprensivo-emma-castelnuovo-di-casamassima-ba.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -328,6 +323,11 @@
   },
   {
    "url": "https://www.uspbari.it/usp/interpello-per-n-due-supplenze-su-classe-di-concorso-adee-sostegno-eh-scuola-primaria-i-c-papa-giovanni-xxiii-capozzi-galilei-valenzano-2.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/decreto-di-annullamento-in-autotutela-della-procedura-di-interpello-prot-n-20624-del-01122026-per-il-conferimento-di-supplenza-su-classe-di-concorso-classe-di-concorso-adee-sostegno-scuola-primar.html",
    "stato": 200,
    "tipo": "text/html"
   },

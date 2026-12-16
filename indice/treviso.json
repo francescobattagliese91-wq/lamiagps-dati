@@ -1,7 +1,26 @@
 {
  "provincia": "Treviso",
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "documenti": [
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-Totale-Nomine-Turno16.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine -Turno16",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-16-a-s-2026-27/",
+   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 16 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005864.16-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOODRVE.REGISTRO DECRETI(R).0005864.16-12-2026",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-16-a-s-2026-27/",
+   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 16 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": "2026-12-16",
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Infanzia-disp.-16%C2%B0-turno-gps.pdf",
    "tipo": "altro-gps",
@@ -571,16 +590,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-11.pdf",
-   "numero": 11,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine turno 11",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-11-a-s-2026-27/",
-   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 11 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026.pdf",
    "tipo": "graduatoria",
    "titolo": "GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026",
@@ -595,6 +604,16 @@
    "titolo": "GRADUATORIA_PROVINCIALE_EEEE_TAB2__21082026",
    "pagina": "https://treviso.istruzioneveneto.gov.it/graduatorie-provinciali-per-le-supplenze-a-s-2026-2028/",
    "titoloPagina": "GRADUATORIE PROVINCIALI PER LE SUPPLENZE A.S. 2026-2028 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-turno-11.pdf",
+   "numero": 11,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine turno 11",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-11-a-s-2026-27/",
+   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 11 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },

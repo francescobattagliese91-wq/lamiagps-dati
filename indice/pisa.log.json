@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-primo-turno-nomine-da-gps-a-s-2026-27/",
@@ -43,6 +43,11 @@
   },
   {
    "url": "https://www.usp-pi.it/immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-surroghe-nomine-su-provincia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/invio-link-interpello-supplenza-scuola-dellinfanzia-miro-25-h-posto-comune-dal-17-12-2026-al-18-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },

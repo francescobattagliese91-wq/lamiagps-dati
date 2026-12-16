@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://re.istruzioneer.gov.it/",
@@ -17,12 +17,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://re.istruzioneer.gov.it/2026/12/10/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventitreesima-fase/",
+   "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-venticinquesima-fase/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://re.istruzioneer.gov.it/2026/12/02/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiduesima-fase/",
+   "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiquattresima-fase/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/2026/12/10/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventitreesima-fase/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -137,22 +142,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://re.istruzioneer.gov.it/2026/12/15/interpelli-per-nomine-aaaa-c-o-istituto-comprensivo-pertini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://re.istruzioneer.gov.it/2026/12/10/interpello-per-nomine-admm-c-o-istituto-comprensivo-pertini/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://re.istruzioneer.gov.it/2026/12/11/interpello-per-nomine-eeee-c-o-istituto-comprensivo-m-e-lepido-4/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://re.istruzioneer.gov.it/2026/12/02/interpello-per-nomine-aaaa-c-o-istituto-comprensivo-villa-minozzo-4/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://re.istruzioneer.gov.it/2026/12/03/interpello-per-nomine-eeee-c-o-istituto-comprensivo-novellara-2/",
    "stato": 200,
    "tipo": "text/html"
   },

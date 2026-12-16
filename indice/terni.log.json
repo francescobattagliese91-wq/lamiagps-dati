@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-2/",
@@ -28,6 +28,11 @@
   },
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/disponibilita-nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-11/",
    "stato": 200,
    "tipo": "text/html"
   },

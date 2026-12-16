@@ -1,7 +1,58 @@
 {
  "provincia": "Bari",
- "verificato": "2026-12-16T06:10:09.091Z",
+ "verificato": "2026-12-16T14:25:12.960Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Turno-XXIII_Firmato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 5,
+   "gruppi": 5,
+   "gps": [
+    [
+     "AM2D",
+     "F2",
+     1,
+     39,
+     86
+    ],
+    [
+     "AN56",
+     "F1",
+     1,
+     2,
+     164
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     72,
+     145
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     1876,
+     80
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%C3%A0-Turno-XXIII_Firmato.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Nota-AOOUSPBA-n.-38707-del-16-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,

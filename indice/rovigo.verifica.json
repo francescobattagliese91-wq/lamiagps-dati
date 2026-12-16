@@ -1,6 +1,6 @@
 {
  "provincia": "Rovigo",
- "verificato": "2026-12-16T06:10:54.830Z",
+ "verificato": "2026-12-16T14:26:10.590Z",
  "bollettini": [
   {
    "numero": null,
@@ -173,6 +173,51 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/10/Disponibilita-per-Bollettino-n.10-del-29.10.25.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/10/Bollettino-totale-nomine-turno-9-del-23.10.25.prot_.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 21,
+   "gruppi": 5,
+   "gps": [
+    [
+     "A028",
+     "F2",
+     1,
+     114,
+     27.5
+    ],
+    [
+     "A050",
+     "F2",
+     1,
+     141,
+     27.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     10,
+     205,
+     37
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     46,
+     20
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/10/Disponibilita-per-Bollettino-n.9-del-23.10.25.pdf",
    "vuoto": true
   },
   {

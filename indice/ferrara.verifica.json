@@ -1,24 +1,36 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-16T06:10:36.314Z",
+ "verificato": "2026-12-16T14:25:40.241Z",
  "bollettini": [
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-19-TURNO-GPS.pdf",
-   "errore": "HTTP 404"
-  },
   {
    "numero": 12,
    "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/bollettino-nomine-19-TURNO-GPS.pdf",
-   "errore": "HTTP 404"
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/bollettino-Disp.-nomine-19.pdf",
+   "dubbie": 0,
+   "data": "15/12/2026",
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     2,
+     353,
+     56
+    ]
+   ]
   },
   {
    "numero": null,
    "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-19-TURNO-GPS_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0011922.15-12-2026.pdf",
-   "errore": "HTTP 404"
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-Disp.-nomine-19.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-19.0011922.15-12-2026.pdf",
+   "vuoto": true
   },
   {
    "numero": null,

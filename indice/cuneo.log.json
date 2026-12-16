@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://www.istruzionepiemonte.it/cuneo/nomine-gps-fase-5-5/",
@@ -77,6 +77,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepiemonte.it/cuneo/avviso-nomine-gps-fase-30/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepiemonte.it/cuneo/nomine-gps-fase-29-3/",
    "stato": 200,
    "tipo": "text/html"
@@ -113,11 +118,6 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/cuneo/nomine-gps-fase-22-5/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepiemonte.it/cuneo/nomine-gps-fase-21-5/",
    "stato": 200,
    "tipo": "text/html"
   },

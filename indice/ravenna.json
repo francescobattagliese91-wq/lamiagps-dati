@@ -1,7 +1,70 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "documenti": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-16-ic-pascoli-ADEE.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Interpello",
+   "pagina": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
+   "titoloPagina": "Conferimento supplenze per esaurimento Graduatorie di Istituto",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8947-26_gps_esclusione.pdf",
+   "tipo": "altro-gps",
+   "titolo": "NS/8947-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-esclusione-gps-2026-28/",
+   "titoloPagina": "Dispositivi di esclusione GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8940-26_gps_esclusione.pdf",
+   "tipo": "altro-gps",
+   "titolo": "NS/8940-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-esclusione-gps-2026-28/",
+   "titoloPagina": "Dispositivi di esclusione GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8959-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8959-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8958-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8958-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8951-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8951-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8942-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8942-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-15-baracca_infanzia.pdf",
    "tipo": "altro-gps",

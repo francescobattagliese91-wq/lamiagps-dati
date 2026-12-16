@@ -1,7 +1,16 @@
 {
  "provincia": "Messina",
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "documenti": [
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-rideterminazione-punteggio-pagano-gian-marco/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-rideterminazione-punteggio-pagano-gian-marco/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-16T14:07:23.534Z"
+  },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-2028-vicario-rita/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",

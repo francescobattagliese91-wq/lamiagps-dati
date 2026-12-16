@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T05:52:42.604Z",
+ "aggiornato": "2026-12-16T14:07:23.534Z",
  "pagine": [
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-20262027-ii-turno/",
@@ -78,11 +78,6 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/pubblicazione-graduatorie-provvisorie-permessi-diritto-allo-studio-anno-solare-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-ix-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -262,13 +257,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-ix-turno/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-ix-turno/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
+   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-ix-turno/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -448,6 +438,16 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/scelta-delle-sedi-allegato-g-per-i-concorsi-dellanno-scolastico-2025-2026-in-relazione-alle-graduatorie-a-s-2026-2027_ata-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/graduatorie-ata-24-mesi-per-la-s-2026-27-pubblicazione-bandi-per-titoli-usr-per-la-sicilia/",
    "stato": 200,
    "tipo": "text/html"
   }
