@@ -1,7 +1,31 @@
 {
  "provincia": "Frosinone",
- "verificato": "2026-12-16T14:25:44.997Z",
+ "verificato": "2026-12-16T20:07:59.533Z",
  "bollettini": [
+  {
+   "numero": 16,
+   "caricatoIl": null,
+   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/16%C2%B0-bollettino-Gps-del-16.12.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "AM56",
+     "F1",
+     1,
+     494,
+     106.5
+    ]
+   ]
+  },
+  {
+   "numero": 16,
+   "caricatoIl": null,
+   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/disponinilita-16%C2%B0-bollettino-Gps-del-16.12.26.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -347,136 +371,6 @@
      1,
      99,
      57
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2025/09/ALL-1-rettifiche-integrazione-revoche-primo-boll-nomine-gps-2025-2026.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 33,
-   "gruppi": 18,
-   "gps": [
-    [
-     "A011",
-     "F1",
-     1,
-     12,
-     79
-    ],
-    [
-     "A018",
-     "F1",
-     1,
-     46,
-     89
-    ],
-    [
-     "A019",
-     "F1",
-     1,
-     10,
-     160.5
-    ],
-    [
-     "A045",
-     "F1",
-     1,
-     66,
-     75.5
-    ],
-    [
-     "A051",
-     "F2",
-     1,
-     17,
-     46
-    ],
-    [
-     "A054",
-     "F2",
-     1,
-     87,
-     57
-    ],
-    [
-     "A059",
-     "F2",
-     1,
-     9,
-     91
-    ],
-    [
-     "AAAA",
-     "F1",
-     1,
-     414,
-     89
-    ],
-    [
-     "ADAA",
-     "F1",
-     3,
-     260,
-     60
-    ],
-    [
-     "ADSS",
-     "F1",
-     12,
-     679,
-     35
-    ],
-    [
-     "ADSS",
-     "F2",
-     1,
-     337,
-     79
-    ],
-    [
-     "AM12",
-     "F1",
-     1,
-     11,
-     173
-    ],
-    [
-     "AS12",
-     "F1",
-     1,
-     120,
-     53
-    ],
-    [
-     "AS2B",
-     "F1",
-     2,
-     121,
-     81
-    ],
-    [
-     "AS2D",
-     "F1",
-     1,
-     3,
-     35.5
-    ],
-    [
-     "B017",
-     "F2",
-     1,
-     1,
-     145.5
-    ],
-    [
-     "EEEE",
-     "F1",
-     2,
-     336,
-     106.5
     ]
    ]
   },
@@ -1411,31 +1305,6 @@
      1,
      12,
      78.5
-    ]
-   ]
-  },
-  {
-   "numero": 8,
-   "caricatoIl": null,
-   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/10/all.-8%C2%B0-bollettino-GPS-14-10-2026.pdf",
-   "dubbie": 1,
-   "data": null,
-   "nomine": 3,
-   "gruppi": 3,
-   "gps": [
-    [
-     "A038",
-     "F2",
-     1,
-     38,
-     26.5
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     249,
-     127.5
     ]
    ]
   },

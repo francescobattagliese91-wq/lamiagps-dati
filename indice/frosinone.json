@@ -1,7 +1,27 @@
 {
  "provincia": "Frosinone",
- "aggiornato": "2026-12-16T14:07:23.534Z",
+ "aggiornato": "2026-12-16T19:49:48.678Z",
  "documenti": [
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/16%C2%B0-bollettino-Gps-del-16.12.26.pdf",
+   "numero": 16,
+   "tipo": "altro-gps",
+   "titolo": "16° bollettino Gps del 16.12.26",
+   "pagina": "https://www.uspistruzione.fr.it/wp2/16-bollettino-generale-di-nomine-gps.html",
+   "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/disponinilita-16%C2%B0-bollettino-Gps-del-16.12.26.pdf",
+   "numero": 16,
+   "tipo": "altro-gps",
+   "titolo": "disponinilità 16° bollettino Gps del 16.12.26",
+   "pagina": "https://www.uspistruzione.fr.it/wp2/disponibilita-16-bollettino-di-nomine-gps-del-16-12-2026.html",
+   "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/07/GPS-POSTO-COMUNE-E-SOSTEGNO-OGNI-ORDINE-E-GRADO-EEEM-F1-F2.zip",
    "sottotipo": "conferme-sostegno",
@@ -66,7 +86,8 @@
    "pagina": "https://www.uspistruzione.fr.it/wp2/decreto-rettifiche-primo-bollettino-generale-di-nomine-gps-a-s-2025-2026.html",
    "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/08/ALL.-3-Bollettino-1_TotaleNomine-gps-2026.27.pdf",
@@ -199,8 +220,7 @@
    "pagina": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-bollettino-della-continuita-didattica-posto-sostegno.html",
    "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/m_pi.AOOUSPFR.Registro-dei-decretiR.0000879.09-12-2026-decreto-di-esclusione-GPS-ADSS.pdf",
@@ -258,7 +278,8 @@
    "pagina": "https://www.uspistruzione.fr.it/wp2/decreto-di-reinserimento-gps-adaa.html",
    "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
    "data": "2026-11-09",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/11/m_pi.AOOUSPFR.Registro-dei-decretiR.0000733.03-11-2026-nomine-11-bollettino-GPS-del-03-11-2026.pdf",
@@ -318,7 +339,8 @@
    "pagina": "https://www.uspistruzione.fr.it/wp2/ottavo-bollettino-di-nomina-gps-del-14-10-2026.html",
    "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
    "data": "2026-10-14",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/10/ALL.-risultati-7%C2%B0-bollettino-GPS-del-12-10-2026.pdf",

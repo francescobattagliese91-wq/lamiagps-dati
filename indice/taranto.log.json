@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T14:07:23.534Z",
+ "aggiornato": "2026-12-16T19:49:48.678Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -52,6 +52,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usptaranto.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-aaaa-scuola-infanzia-posto-comune/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usptaranto.it/2026/12/15/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-202627/",
    "stato": 200,
    "tipo": "text/html"
@@ -82,7 +87,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2026/12/11/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-272026-e-a-tempo-determinato-su-posto-di-sostegno/",
+   "url": "https://www.usptaranto.it/2026/12/16/scuole-di-ogni-ordine-e-grado-gps-turno-13-decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/16/scuola-secondaria-di-ii-grado-gps-ix-decreto-rettifiche-e-convalide-punteggi/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -348,16 +358,6 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/11/06/decreto-rettifiche-convalide-gps_05-novembre/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/04/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-7/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/04/pubblicazione-posti-disponibili-viii-turno-supplenze-da-gps-infanzia-e-i-ciclo/",
    "stato": 200,
    "tipo": "text/html"
   },

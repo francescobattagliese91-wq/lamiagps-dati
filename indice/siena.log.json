@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T14:07:23.534Z",
+ "aggiornato": "2026-12-16T19:49:48.678Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -32,22 +32,27 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/16-12-26-ic-2-poggibonsi-interpello-nazionale-supplenza-su-cdc-adee-posto-sostegno-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/16-12-26-ic-tozzi-interpello-nazionale-supplenza-su-cdc-adaa-posto-comune-sostegno-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/16-12-26-ic-2-a-di-cambio-interpello-nazionale-supplenza-cdc-adee-sostegno-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/16-12-26-ic-a-salvetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.uspsi.it/14-12-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xix-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/14-12-26-ic-cetona-interpello-nazionale-supplenza-cdc-aaaa-posto-comune-scuola-infanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/14-12-26-ic-tozzi-interpello-nazionale-supplenza-cdc-adee-posto-comune-sostegno-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -137,22 +142,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/14-12-26-ic-cetona-interpello-nazionale-supplenza-cdc-aaaa-posto-comune-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/14-12-26-ic-tozzi-interpello-nazionale-supplenza-cdc-adee-posto-comune-sostegno-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/14-12-26-i-c-f-tozzi-interpello-nazionale-supplenza-cdc-adaa-sostegno-scuola-infanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/14-12-26-ic-a-salvetti-interpello-nazionale-per-tre-supplenze-su-cdc-adaa-posto-sostegno-scuola-infanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/14-12-2026-ic-salvetti-interpello-nazionale-per-supplenze-cdc-adee-sostegno-scuola-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/14-12-26-ic-cecco-angiolieri-interpello-nazionale-supplenze-cdc-eeee-e-su-adee-posto-comune-e-di-sostegno-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -237,11 +237,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/wp-content/uploads/2026/12/Allegato_A_avviso_per_supplenza-1.docx",
-   "stato": 200,
-   "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-  },
-  {
    "url": "https://www.uspsi.it/26-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "stato": 200,
    "tipo": "text/html"
@@ -257,9 +252,19 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/12/Allegato_A_avviso_per_supplenza-1.docx",
+   "stato": 200,
+   "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  },
+  {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/Allegato_A_avviso_per_supplenza.docx",
    "stato": 200,
    "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  },
+  {
+   "url": "https://www.uspsi.it/14-12-26-ic-a-salvetti-interpello-nazionale-per-tre-supplenze-su-cdc-adaa-posto-sostegno-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.uspsi.it/17-08-26-avviso-apertura-turno-convocazione-virtuale-scelta-sedi-graduatorie-per-soli-titoli-per-i-profili-professionali-del-personale-ata-dellex-area-a-e-b-a-s-2026-27-e-sedi-disponibili/",

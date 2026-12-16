@@ -1,11 +1,89 @@
 {
  "provincia": "Verona",
- "verificato": "2026-12-16T14:26:23.488Z",
+ "verificato": "2026-12-16T20:08:30.083Z",
  "bollettini": [
   {
    "numero": 12,
    "caricatoIl": null,
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/bollettino-del-16.12.2026.pdf",
+   "dubbie": 0,
+   "data": "16/12/2026",
+   "nomine": 25,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     14,
+     1970,
+     52.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     10,
+     816,
+     36
+    ],
+    [
+     "B017",
+     "F2",
+     1,
+     20,
+     60.5
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-del-11.12.2026.pdf",
+   "dubbie": 0,
+   "data": "11/12/2026",
+   "nomine": 44,
+   "gruppi": 5,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     2,
+     977,
+     33
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     805,
+     10
+    ],
+    [
+     "ADMM",
+     "F1",
+     1,
+     111,
+     146
+    ],
+    [
+     "ADMM",
+     "F2",
+     27,
+     1939,
+     54
+    ],
+    [
+     "ADSS",
+     "F1",
+     13,
+     887,
+     10
+    ]
+   ]
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-del-11.12.2026-1.pdf",
    "dubbie": 0,
    "data": "11/12/2026",
    "nomine": 44,

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T14:07:23.534Z",
+ "aggiornato": "2026-12-16T19:49:48.678Z",
  "pagine": [
   {
    "url": "https://www.istruzionebat.it/2026/09/01/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l/",
@@ -38,6 +38,11 @@
   },
   {
    "url": "https://www.istruzionebat.it/2026/09/01/utilizzazioni-e-assegnazioni-provvisorie-a-s-2026-27-ulteriore-rettifica-assegnazione-provvisoria-gammarrota-marialisa/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/2026/12/16/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-di-barletta-andria-trani-per-l-11/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -112,11 +117,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebat.it/2026/09/30/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempodeterminato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-dibarletta-andria-trani-per-l/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebat.it/page/2/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -152,11 +152,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebat.it/2026/10/26/oggetto-gps-decreto-di-esclusione-c-d-c-a021-ii-fascia-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebat.it/category/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -172,11 +167,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebat.it/tag/bollettino-turno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebat.it/tag/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -188,6 +178,11 @@
   },
   {
    "url": "https://www.istruzionebat.it/tag/bollettino/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebat.it/tag/bollettino-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -252,6 +247,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionebat.it/2026/09/30/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempodeterminato-da-graduatorie-provinciali-di-supplenza-gps-dellambito-territoriale-dibarletta-andria-trani-per-l/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionebat.it/2025/12/31/oggetto-individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bat-per-la-s-2025-2026-turno-ix/",
    "stato": 200,
    "tipo": "text/html"
@@ -303,11 +303,6 @@
   },
   {
    "url": "https://www.istruzionebat.it/2026/08/20/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scu/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebat.it/2026/08/19/avvio-del-procedimento-amministrativo-finalizzato-allesclusione-dalla-i-e-ii-fascia-delle-graduatorie-provinciali-per-le-supplenze-gps-per-mancanza-del-requisito-previsto-dallart-7-comma-4-le/",
    "stato": 200,
    "tipo": "text/html"
   },

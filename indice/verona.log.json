@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T14:07:23.534Z",
+ "aggiornato": "2026-12-16T19:49:48.678Z",
  "pagine": [
   {
    "url": "https://verona.istruzioneveneto.gov.it/",
@@ -13,6 +13,21 @@
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-23/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/disponibilita-per-supplenze-del-personale-docente-a-s-2026-27-14/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -73,6 +88,11 @@
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/index.php/page/8/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -248,6 +268,11 @@
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/index.php/page/5/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/index.php/2026/02/09/decreti-di-cancellazione-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-7/",
    "stato": 200,
    "tipo": "text/html"
   },

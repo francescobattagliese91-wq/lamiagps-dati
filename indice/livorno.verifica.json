@@ -1,7 +1,25 @@
 {
  "provincia": "Livorno",
- "verificato": "2026-12-16T14:25:45.004Z",
+ "verificato": "2026-12-16T20:08:00.821Z",
  "bollettini": [
+  {
+   "numero": 60,
+   "caricatoIl": null,
+   "url": "https://www.ustli.it/usp_livorno/attachments/article/3160/Bollettino_TotaleNomine.pdf",
+   "dubbie": 0,
+   "data": "16/12/2026",
+   "nomine": 3,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     3,
+     497,
+     70.5
+    ]
+   ]
+  },
   {
    "numero": 59,
    "caricatoIl": null,
@@ -998,31 +1016,6 @@
      1,
      619,
      32
-    ]
-   ]
-  },
-  {
-   "numero": 42,
-   "caricatoIl": null,
-   "url": "https://www.ustli.it/usp_livorno/attachments/article/3142/Bollettino_TotaleNomine.pdf",
-   "dubbie": 0,
-   "data": "26/10/2026",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "AAAA",
-     "F1",
-     1,
-     614,
-     34
-    ],
-    [
-     "AM12",
-     "F1",
-     1,
-     124,
-     69
     ]
    ]
   },

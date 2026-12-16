@@ -1,7 +1,188 @@
 {
  "provincia": "Verona",
- "aggiornato": "2026-12-16T14:07:23.534Z",
+ "aggiornato": "2026-12-16T19:49:48.678Z",
  "documenti": [
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/DECRETO-3316-con-ALLEGATO-A.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3316",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/04/DECRETO-ESCLUSIONE-GPS-MANCANZA-TITOLO-ACCESSO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 8019",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/04/DECRETO-CANCELLAZIONE-SU-RICHIESTA-INTERESSATO-DA-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 8018",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/DECRETO-3464-con-ALLEGATO-A.zip",
+   "tipo": "rettifica",
+   "titolo": "3464",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/DECRETO-DI-ESCLUSIONE-PER-RUOLO-NELLA-MEDESIMA-CDC-ALLEGATO-A-PARTE-3.zip",
+   "tipo": "rettifica",
+   "titolo": "n. 3213",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/DECRETO-DI-ESCLUSIONE-PER-RUOLO-NELLA-MEDESIMA-CDC-1.zip",
+   "tipo": "rettifica",
+   "titolo": "n. 3197",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/DECRETO-DI-ESCLUSIONE-PER-RUOLO-NELLA-MEDESIMA-CDC.zip",
+   "tipo": "rettifica",
+   "titolo": "n. 3180",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/Prot.-n-3750.pdf",
+   "tipo": "rettifica",
+   "titolo": "3570",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/Prot.-n-3418.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3418",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/Prot.-n.-3419.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3419",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/prot.-n-3405.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3405",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/2925.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2925",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/2924.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2924",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/2843.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2843",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/2840.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2840",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/2834.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2834",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/2833.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2833",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/2831.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2831",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": null,
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005869.16-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "n. 5869",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-23/",
+   "titoloPagina": "Decreto di cancellazione da GPS e da GI del personale docente ed educativo",
+   "data": "2026-12-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/bollettino-del-16.12.2026.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "bollettino",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/16/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026-2/",
+   "titoloPagina": "Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente, ai sensi dell’art. 2 comma 6 della O.M. nr. 27/2026",
+   "data": "2026-12-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-del-11.12.2026.pdf",
    "numero": 12,
@@ -11,6 +192,16 @@
    "titoloPagina": "Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente, ai sensi dell’art. 2 comma 6 della O.M. nr. 27/2026",
    "data": "2026-12-11",
    "trovatoIl": "2026-12-11T14:56:46.881Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-del-11.12.2026-1.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/12/11/conferimento-delle-supplenze-annuali-e-fino-al-termine-delle-attivita-didattiche-del-personale-docente-ai-sensi-dellart-2-comma-6-della-o-m-nr-27-2026/",
+   "titoloPagina": "Conferimento delle supplenze annuali e fino al termine delle attività didattiche del personale docente, ai sensi dell’art. 2 comma 6 della O.M. nr. 27/2026",
+   "data": "2026-12-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/I-grado-accantonamenti-Integrazione.pdf",
@@ -119,6 +310,87 @@
    "nonPiuVisto": true
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005216.17-11-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5216",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-11-17",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/decreto-5127-del-16-11-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5127",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-11-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005084.12-11-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5084",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-11-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0004898.05-11-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4898",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-11-05",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0004880.04-11-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4880",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004388.06-10-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4388",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-10-06",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004387.06-10-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4387",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-10-06",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0004234.29-09-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4234",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-09-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0004176.25-09-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4176",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-09-25",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0015475.28-08-2026.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
@@ -127,6 +399,24 @@
    "titoloPagina": "Ripubblicazione GPS 2026-2028 -posti comuni e di sostegno – docenti di ogni ordine e grado di istruzione",
    "data": "2026-08-28",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003532.25-08-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3532",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-08-25",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003531.25-08-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3531",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-08-25",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0014331.10-08-2026.pdf",
@@ -147,6 +437,15 @@
    "titoloPagina": "Contratti a tempo determinato per l’a.s. 2026/2027 su posti di sostegno personale docente scuola primaria – GPS di I fascia – Procedura Straordinaria in attuazione dell’articolo 18-bis, comma 5, così come modificato dall’articolo 4, comma 1-quinquies, del decreto-legge 9 settembre 2025, n. 127, conv",
    "data": "2026-08-10",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003157.05-08-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3157",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-08-05",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0013687.03-08-2026.pdf",
@@ -178,18 +477,45 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2904-del-21.07.2026.pdf",
-   "tipo": "altro-gps",
-   "titolo": "n. 2904",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/21/decreti-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-7/",
-   "titoloPagina": "Decreti di esclusione da GPS e da GI del personale docente ed educativo",
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003063.31-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3063",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-31",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003062.31-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3062",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-31",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003061.31-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3061",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-31",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2905-del-21.07.2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "2905",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-07-21",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2905-del-21.07.2026.pdf",
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2904-del-21.07.2026.pdf",
    "tipo": "altro-gps",
-   "titolo": "n. 2905",
+   "titolo": "n. 2904",
    "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/21/decreti-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-7/",
    "titoloPagina": "Decreti di esclusione da GPS e da GI del personale docente ed educativo",
    "data": "2026-07-21",
@@ -205,22 +531,76 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2835-del-17.07.2026.pdf",
-   "tipo": "altro-gps",
-   "titolo": "2835",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/17/decreti-di-cancellazione-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-9/",
-   "titoloPagina": "Decreti di cancellazione/esclusione da GPS e da GI del personale docente ed educativo",
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2836-del-17.07.2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "2904",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-07-17",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2836-del-17.07.2026.pdf",
-   "tipo": "altro-gps",
-   "titolo": "2836",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/07/17/decreti-di-cancellazione-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-9/",
-   "titoloPagina": "Decreti di cancellazione/esclusione da GPS e da GI del personale docente ed educativo",
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/decreto-2835-del-17.07.2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "2835",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-07-17",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002754.14-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2754",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002753.14-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2753",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002723.10-07-2026.zip",
+   "tipo": "rettifica",
+   "titolo": "n. 2723",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002721.10-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2721",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002720.10-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2720",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002528.01-07-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2528",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-07-01",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002011.26-05-2026.pdf",
@@ -233,57 +613,147 @@
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002010.26-05-2026.pdf",
-   "tipo": "altro-gps",
+   "tipo": "rettifica",
    "titolo": "n. 2010",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/05/26/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-33/",
-   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-05-26",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0001876.15-05-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1876",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-05-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001676.30-04-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1676",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-04-30",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001557.21-04-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "1557",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-04-21",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001364.03-04-2026.pdf",
-   "tipo": "altro-gps",
+   "tipo": "rettifica",
    "titolo": "n. 1364",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/04/03/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-29/",
-   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-04-03",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000695.12-02-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 695",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-02-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000629.09-02-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 629",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-02-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000628.09-02-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 628",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2026-02-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000530.29-01-2026.pdf",
-   "tipo": "altro-gps",
+   "tipo": "rettifica",
    "titolo": "n. 530",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/29/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-18/",
-   "titoloPagina": "Decreto di cancellazione da GPS e da GI del personale docente ed educativo",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-01-29",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000382.22-01-2026.pdf",
-   "tipo": "altro-gps",
+   "tipo": "rettifica",
    "titolo": "n. 382",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/22/decreto-di-cancellazione-da-gps-e-da-gi-del-personale-docente-ed-educativo-17/",
-   "titoloPagina": "Decreto di cancellazione da GPS e da GI del personale docente ed educativo",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-01-22",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000095.14-01-2026.pdf",
-   "tipo": "altro-gps",
-   "titolo": "prot. nr. 95",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/14/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-27/",
-   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "tipo": "rettifica",
+   "titolo": "n. 95",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-01-14",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2026/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000008.07-01-2026.pdf",
-   "tipo": "altro-gps",
-   "titolo": "prot. nr. 8",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2026/01/07/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-26/",
-   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "tipo": "rettifica",
+   "titolo": "n. 8",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2026-01-07",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0006056.19-12-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 6056",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-12-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005988.15-12-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5988",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-12-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005784.03-12-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5784",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-12-03",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005683.27-11-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5683",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-11-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0022782.27-11-2025.pdf",
@@ -322,6 +792,24 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005513.18-11-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5513",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-11-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005512.18-11-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5512",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-11-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0021924.14-11-2025.pdf",
    "tipo": "graduatoria",
    "titolo": "Nota prot. n. 21924/2025",
@@ -338,6 +826,15 @@
    "titoloPagina": "Turno di nomine del 14.11.2025 – Supplenze annuali e fino al termine delle attività didattiche personale docente della SCUOLA SECONDARIA DI PRIMO GRADO E SECONDO GRADO per gli aspiranti inclusi nelle GRADUATORIE PROVINCIALI SUPPLENZE (GPS) di I (prima) e II (seconda) fascia della provincia di Verona",
    "data": "2025-11-14",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005374.07-11-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5374",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-11-07",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/11/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0021600.11-11-2025.pdf",
@@ -358,20 +855,38 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0005010.21-10-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 5010",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-10-21",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0005009.21-10-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 5009",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-10-21",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004732.07-10-2025.pdf",
-   "tipo": "altro-gps",
-   "titolo": "prot. nr. 4732",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/10/07/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-21/",
-   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 4732",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2025-10-07",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0004440.26-09-2025.pdf",
-   "tipo": "altro-gps",
-   "titolo": "n. 4440",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/09/26/decreto-di-riammissione-nelle-gps-e-gi/",
-   "titoloPagina": "Decreto di riammissione nelle GPS e GI",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 4440",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2025-09-26",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
@@ -385,6 +900,15 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003993.02-09-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3993",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-09-02",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0016567.28-08-2025.pdf",
    "tipo": "graduatoria",
    "titolo": "prot. nr. 16567",
@@ -394,13 +918,67 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003888.26-08-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3888",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-08-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003801.19-08-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3801",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-08-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003778.14-08-2025.pdf",
-   "tipo": "altro-gps",
-   "titolo": "n. 3778",
-   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/2025/08/14/decreto-di-esclusione-da-gps-e-da-gi-del-personale-docente-ed-educativo-18/",
-   "titoloPagina": "Decreto di esclusione da GPS e da GI del personale docente ed educativo",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3778",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
    "data": "2025-08-14",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003573.31-07-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3573",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-31",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003469.30-07-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3469",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-30",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003468.30-07-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3468",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-30",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003352.25-07-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3352",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-25",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   },
   {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0014474.22-07-2025.pdf",
@@ -412,6 +990,33 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003276.21-07-2025-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3276",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-21",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003267.18-07-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3267",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0013969.14-07-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 13969",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
    "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0013833.11-07-2025.pdf",
    "tipo": "graduatoria",
    "titolo": "prot. nr. 13833",
@@ -419,6 +1024,1653 @@
    "titoloPagina": "Pubblicazione Graduatorie provinciali ad esaurimento DEFINITIVE del personale docente dell’ordine Infanzia -Primaria- Secondaria II GRADO– Personale Educativo a.s. 2025/2026",
    "data": "2025-07-11",
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002840.02-07-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2840",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-07-02",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002257.28-05-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2257",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-05-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002255.28-05-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2255",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-05-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001123.09-04-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1123",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-04-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001122.09-04-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1122",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-04-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0000715.11-03-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 715",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-03-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0000714.11-03-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 714",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-03-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000517.14-02-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 517",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-02-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000494.12-02-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 494",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-02-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000291.31-01-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 291",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-01-31",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000211.27-01-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 211",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-01-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000210.27-01-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 210",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-01-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000077.16-01-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 77",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-01-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2025/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000024.09-01-2025.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 24",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2025-01-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005451.12-12-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5451",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-12-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005132.28-11-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5132",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-11-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0004829.12-11-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4829",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-11-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0004752.07-11-2024-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 4752",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-11-07",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0004123.18-10-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "4123",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-10-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003914.27-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "3914",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003872.26-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "3872",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003824.24-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "3824",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-24",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003822.24-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "3822",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-24",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003740.18-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "3740",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003604.05-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "3604",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-05",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003602.05-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3602",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-05",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0003463.04-09-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3463",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-09-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003348.29-08-2024-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3348",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003347.29-08-2024-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3347",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003349.29-08-2024-1.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3349",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003334.28-08-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3334",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003244.19-08-2024.zip",
+   "tipo": "rettifica",
+   "titolo": "n. 3244",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003243.19-08-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3243",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003179.09-08-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3179",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0003178.09-08-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3178",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-08-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0002683.15-07-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2683",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-07-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002536.28-06-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2536",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-06-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002504.26-06-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2504",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-06-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002503.26-06-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2503",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-06-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002502.26-06-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2502",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-06-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002464.21-06-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2464",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-06-21",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/06/m_pi.AOODRVE.REGISTRO-DECRETIR.0002405.18-06-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2405",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-06-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002209.24-05-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 2209",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-05-24",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002041.08-05-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2041",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-05-08",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001946.26-04-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1946",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-04-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001913.18-04-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1913",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-04-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001882.16-04-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1882",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-04-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001860.12-04-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1860",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-04-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001859.12-04-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1859",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-04-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0001680.15-03-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1680",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-03-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0001647.11-03-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1647",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-03-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0001634.08-03-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1634",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-03-08",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0001625.08-03-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1625",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-03-08",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0001498.04-03-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1498",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-03-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0001427.26-02-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1427",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-02-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0001426.26-02-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1426",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-02-26",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0001363.15-02-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 1363",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-02-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000697.30-01-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 697",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-01-30",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2024/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000626.18-01-2024.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 626",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2024-01-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0006106.28-12-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 6106",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-12-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005971.15-12-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5971",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-12-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/12/m_pi.AOODRVE.REGISTRO-DECRETIR.0005970.15-12-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5970",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-12-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005728.24-11-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5728",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-11-24",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005727.24-11-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5727",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-11-24",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005679.17-11-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5679",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-11-17",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005623.10-11-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5623",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-11-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005622.10-11-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 5622",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-11-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005577.03-11-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5577",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-11-03",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/11/m_pi.AOODRVE.REGISTRO-DECRETIR.0005568.02-11-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5568",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-11-02",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0005398.20-10-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5398",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-10-20",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0005341.13-10-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5341",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-10-13",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/10/m_pi.AOODRVE.REGISTRO-DECRETIR.0005340.13-10-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5340",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-10-13",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0005197.29-09-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5197",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-09-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0005198.29-09-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 5198",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-09-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0005123.22-09-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "5123",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-09-22",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0005124.22-09-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "5124",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-09-22",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0005071.15-09-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "5071",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-09-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/09/m_pi.AOODRVE.REGISTRO-DECRETIR.0005070.15-09-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "5070",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-09-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0004678.29-08-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4678",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-08-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0004679.29-08-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4679",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-08-29",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0004500.24-08-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4500",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-08-24",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0011909.22-08-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "11909",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-08-22",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/08/m_pi.AOOUSPVR.REGISTRO-UFFICIALEU.0011907.22-08-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "11907",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-08-22",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0004247.28-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4247",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0004246.28-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4246",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0004245.28-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4245",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0004208.27-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4208",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0004206.27-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "4206",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003983.18-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "3983",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003982.18-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "3982",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003942.14-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "3942",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003941.14-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "3941",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003940.14-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "3940",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/07/m_pi.AOODRVE.REGISTRO-DECRETIR.0003909.13-07-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "3909",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-07-13",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0003245.25-05-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "3245",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-05-25",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002637.19-05-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "2637",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-05-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002636.19-05-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "2636",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-05-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002026.11-05-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "2026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-05-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/05/m_pi.AOODRVE.REGISTRO-DECRETIR.0002025.11-05-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "2025",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-05-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001849.20-04-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "1849",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-04-20",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0001257.13-04-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "1257",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-04-13",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0000914.06-04-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "914",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-04-06",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0000645.31-03-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "645",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-03-31",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0000644.31-03-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "644",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-03-31",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0000593.27-03-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "593",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-03-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0000550.20-03-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "550",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-03-20",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0000551.20-03-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "551",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-03-20",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0000549.20-03-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "549",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-03-20",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/03/m_pi.AOODRVE.REGISTRO-DECRETIR.0000496.10-03-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "496",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-03-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000417.28-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "417",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000416.28-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "416",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000366.17-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "366",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-17",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000364.17-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "364",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-17",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000361.17-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "361",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-17",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000362.17-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "362",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-17",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000321.09-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "321",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/02/m_pi.AOODRVE.REGISTRO-DECRETIR.0000320.09-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "320",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-09",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "http://lnx.istruzioneverona.it/wp-content/uploads/2020/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000273.01-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "273",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-01",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "http://lnx.istruzioneverona.it/wp-content/uploads/2020/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000272.01-02-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "272",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-02-01",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "http://lnx.istruzioneverona.it/wp-content/uploads/2020/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000239.27-01-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "239",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-01-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "http://lnx.istruzioneverona.it/wp-content/uploads/2020/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000238.27-01-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "238",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-01-27",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "http://lnx.istruzioneverona.it/wp-content/uploads/2020/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000175.18-01-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "175",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-01-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0000127.16-01-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 127",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-01-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "http://lnx.istruzioneverona.it/wp-content/uploads/2020/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000123.13-01-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 123",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-01-13",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "http://lnx.istruzioneverona.it/wp-content/uploads/2020/08/m_pi.AOODRVE.REGISTRO-DECRETIR.0000085.10-01-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "85",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-01-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/01/m_pi.AOODRVE.REGISTRO-DECRETIR.0000084.10-01-2023.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 84",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2023-01-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0004817.19-12-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "4817",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-12-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0004816.19-12-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "4816",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-12-19",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0004746.14-12-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "4746",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-12-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0004026.01-12-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "4026",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-12-01",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003984.28-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3984",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003983.28-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3983",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-28",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003929.18-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3929",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003928.18-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3928",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-18",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003873.14-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3873",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-14",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003790.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3790",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003785.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3785",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003788.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3788",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003791.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3791",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003784.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3784",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003786.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3786",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003787.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3787",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003789.04-11-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3789",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-11-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003566.12-10-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3566",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-10-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003567.12-10-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3567",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-10-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003568.12-10-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3568",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-10-12",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003517.07-10-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3517",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-10-07",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003482.05-10-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3482",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-10-05",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003484.05-10-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3484",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-10-05",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003485.05-10-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "3485",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-10-05",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003439.30-09-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "n. 3439",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-09-30",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003360.23-09-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3360",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-09-23",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003359.23-09-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3359",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-09-23",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003356.23-09-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3356",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-09-23",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003308.20-09-20222.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3308",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-09-20",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003307.20-09-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3307",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-09-20",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0003268.15-09-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 3268",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-09-15",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002963.25-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2963",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-25",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002962.25-08-2022-1.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2962",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-25",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/DECRETOR.0002943.24-08-20223.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2943",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-24",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/DECRETIR.0002842.16-08-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2842",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/DECRETOR.0002841.16-08-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2841",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/DECRETOR.0002836.16-08-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2836",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/DECRETOR.0002835.16-08-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2835",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-16",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002818.11-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2818",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002817.11-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2817",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002816.11-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2816",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002815.11-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2815",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-11",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002800.10-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2800",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002799.10-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2799",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002798.10-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2798",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002797.10-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2797",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002796.10-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2796",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002795.10-08-2022.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2795",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-10",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002731.04-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2731",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-04",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002687.03-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2687",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-03",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002686.03-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2686",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-03",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002685.03-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2685",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-03",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002684.03-08-20221.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2684",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-03",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/DECRETO-0002659.02-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2659",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-02",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002660.02-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2660",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-02",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODRVE.REGISTRO-DECRETIR.0002661.02-08-2022.zip",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2661",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-08-02",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
+  },
+  {
+   "url": "https://verona.istruzioneveneto.gov.it/wp-content/uploads/2023/04/CAPOTORTO-DAVIDE-m_pi.AOODRVE.REGISTRO-DECRETIR.0002105.21-06-20221.pdf",
+   "tipo": "rettifica",
+   "titolo": "prot. n. 2105",
+   "pagina": "https://verona.istruzioneveneto.gov.it/index.php/amministrazione/settore-vi-reclutamento-personale-docente-organici-personale-docente-di-ogni-ordine-e-grado/reclutamento/gps-graduatorie-provinciali-supplenze/gps-decreti-rettifica-esclusione/",
+   "titoloPagina": "GPS &#8211; Decreti rettifica/esclusione",
+   "data": "2022-06-21",
+   "trovatoIl": "2026-12-16T19:49:48.678Z"
   }
  ]
 }
