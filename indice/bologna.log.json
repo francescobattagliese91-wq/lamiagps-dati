@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T17:52:25.472Z",
+ "aggiornato": "2026-12-17T19:52:58.939Z",
  "pagine": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -408,7 +408,8 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/10/graduatorie-provinciali-definitive-personale-ata-valide-per-la-s-2026-27/?share=telegram",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/10/graduatorie-provinciali-definitive-personale-ata-valide-per-la-s-2026-27/?share=jetpack-whatsapp",
