@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T14:00:47.675Z",
+ "aggiornato": "2026-12-17T14:21:50.779Z",
  "pagine": [
   {
    "url": "https://www.uat-caserta.it/2026/10/12/terzo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
@@ -67,6 +67,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uat-caserta.it/2026/12/17/liberatoria-per-esaurimento-graduatorie-permanenti-provinciali-a-s-2026-27-profilo-assistente-amministrativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uat-caserta.it/2026/12/17/individuazione-dei-destinatari-di-contratto-a-tempo-determinato-a-s-2026-27-profilo-collaboratore-scolastico/",
    "stato": 200,
    "tipo": "text/html"
@@ -78,6 +83,11 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/12/17/rettifica-limitatamente-allanno-scolastico-2026-27-delle-dotazioni-organiche-di-sostegno-in-deroga-e-dellincarico-a-tempo-determinato-per-adee/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/category/personale-ata/graduatorie-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -108,11 +118,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/07/03/avviso-aggiornamento-graduatorie-provinciali-per-le-supplenze-gps-per-il-biennio-2026-27-e-2027-28-visualizzazione-della-valutazione-dei-titoli/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/category/personale-ata/graduatorie-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -153,11 +158,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2024/12/30/esclusione-dalle-graduatorie-provinciali-per-supplenza-della-provincia-di-caserta-valevoli-per-il-biennio-2024-2025-2025-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2024/09/10/pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-delle-scuole-di-ogni-ordine-e-grado-e-del-personale-educativo-della-provincia-di-caserta-valevoli-per-il-bienn/",
    "stato": 200,
    "tipo": "text/html"
   },

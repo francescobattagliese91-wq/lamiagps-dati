@@ -1,7 +1,16 @@
 {
  "provincia": "Cosenza",
- "aggiornato": "2026-12-17T14:00:47.675Z",
+ "aggiornato": "2026-12-17T14:21:50.779Z",
  "documenti": [
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0018951.17-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPCS.REGISTRO UFFICIALE(U).0018951.17-12-2026",
+   "pagina": "https://www.istruzione.calabria.it/cosenza/aoouspcs16340-20261030-2-2-2/",
+   "titoloPagina": "GPS 2026/2028 – PUBBLICAZIONE DECRETO ESCLUSIONE CDC b016",
+   "data": "2026-12-17",
+   "trovatoIl": "2026-12-17T14:21:50.779Z"
+  },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/Bollettino-Totale-Nomine-5.pdf",
    "numero": 12,

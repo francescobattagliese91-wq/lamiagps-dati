@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T14:00:47.675Z",
+ "aggiornato": "2026-12-17T14:21:50.779Z",
  "pagine": [
   {
    "url": "https://fc.istruzioneer.gov.it/",
@@ -18,6 +18,11 @@
   },
   {
    "url": "https://fc.istruzioneer.gov.it/pagine-tematiche/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/12/17/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-17-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -92,6 +97,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fc.istruzioneer.gov.it/tag/esiti-supplenze/",
    "stato": 200,
    "tipo": "text/html"
@@ -127,17 +137,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fc.istruzioneer.gov.it/2026/12/17/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-17-12-2026/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/12/17/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-17-12-2026/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fc.istruzioneer.gov.it/2026/12/14/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-14-12-2026/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://fc.istruzioneer.gov.it/2026/12/14/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-14-12-2026/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/tag/esiti-nomine-a-t-d/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -407,47 +422,32 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/2025/10/31/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-31-10-2025/",
+   "url": "https://fc.istruzioneer.gov.it/2026/11/23/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-23-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/2025/10/27/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-27-10-2025/",
+   "url": "https://fc.istruzioneer.gov.it/2026/11/19/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-19-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/2025/10/08/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-08-10-2025/",
+   "url": "https://fc.istruzioneer.gov.it/2026/11/12/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-12-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/2025/10/01/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-01-10-2025/",
+   "url": "https://fc.istruzioneer.gov.it/2026/11/09/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-09-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/tag/conferimento-contratti-a-tempo-determinato/",
+   "url": "https://fc.istruzioneer.gov.it/2026/11/06/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-06-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fc.istruzioneer.gov.it/2025/09/25/supplenze-personale-docente-ed-educativo-a-s-2025-2026-turno-25-09-25/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2024/10/07/supplenze-personale-docente-ed-educativo-a-s-2024-2025-5-turno-07-10-2024/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2023/11/16/supplenze-personale-docente-ed-educativo-a-s-2023-2024-18-turno-16-11-2023/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/tag/supplenz/",
+   "url": "https://fc.istruzioneer.gov.it/2026/11/03/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-03-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

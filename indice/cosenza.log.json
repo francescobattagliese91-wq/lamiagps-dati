@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T14:00:47.675Z",
+ "aggiornato": "2026-12-17T14:21:50.779Z",
  "pagine": [
   {
    "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs12781-20260829/",
@@ -23,6 +23,11 @@
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/category/grad/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs16340-20261030-2-2-2/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -82,11 +87,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs16720-20261106-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzione.calabria.it/cosenza/personale-ata-graduatorie-permanenti-provinciali-personale-ata-a-s-2026-2027-rettificate/",
    "stato": 200,
    "tipo": "text/html"
@@ -103,6 +103,11 @@
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/ic-terranova-da-sibari-avviso-finalizzato-al-reclutamento-di-docenti-forniti-di-specializzazione-per-la-classe-di-concorso-adaa-sostegno-scuola-infanzia-supplenza-breve/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/aoouspcs16720-20261106-2/",
    "stato": 200,
    "tipo": "text/html"
   },
