@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T14:21:50.779Z",
+ "aggiornato": "2026-12-17T14:45:55.910Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -22,6 +22,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-12/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-12/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/nomina-commissario-straordinario-cpia-ragusa-3/",
    "stato": 200,
    "tipo": "text/html"
@@ -38,11 +48,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-11/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -177,6 +182,26 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-12/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-12/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-12/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-12/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/nomina-commissario-straordinario-cpia-ragusa-3/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -213,16 +238,6 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/disponibilita-sopravvenute-per-incarichi-annuali-e-o-al-30-giugno-personale-docente-a-s-2026-27-11/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/graduatorie-provvisorie-permessi-straordinari-retribuiti-per-il-diritto-allo-studio-anno-2027-personale-docente-e-ata/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
@@ -434,21 +449,6 @@
   {
    "url": "https://rg.usr.sicilia.it/pubblicazione-graduatoria-provvisoria-interpello-per-il-conferimento-di-incarico-di-sostituzione-fino-al-31-08-2026-per-lo-svolgimento-di-funzioni-di-d-s-g-a-presso-li-c-l-strenta/",
    "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/decreto-pubblicazione-graduatoria-definitiva-dsga_interpello_ic-tongiorgi_m_pi-aoousppi-registro-ufficialeu-0003413-22-04-2026-pdf-graduatoria-definitiva-dsga-da-interpello-ic-tongiorgi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/gps-graduatorie-provinciali-per-le-supplenze-per-il-biennio-relativo-agli-anni-scolastici-2026-2027-e-2027-2028-decreto-di-individuazione-delle-scuole-polo-delegate-alla-valutazion/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
    "tipo": "text/html"
   }
  ]
