@@ -1,10 +1,9 @@
 {
- "aggiornato": "2026-12-17T19:52:58.939Z",
+ "aggiornato": "2026-12-17T21:54:05.595Z",
  "pagine": [
   {
    "url": "https://www.istruzionechietipescara.it/2026/08/28/bollettino-n-1-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://www.istruzionechietipescara.it/2026/10/01/bollettino-n-4-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
@@ -62,12 +61,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/08/28/nomine-a-tempo-determinato-da-gps-continuita-didattica-per-docenti-su-posto-di-sostegno-a-s-2026-2027/",
+   "url": "https://www.istruzionechietipescara.it/2026/10/01/interpello-nazionale-per-supplenza-cdc-aahn-metodo-montessori-scuola-infanzia-istituto-comprensivo-pescara-1/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/08/31/avviso-nomine-a-tempo-determinato-da-gps-a-s-2026-27-riscontro-a-reclami-chiarimenti-sulla-continuita-didattica-e-sulla-procedura-di-assegnazione-delle-supplenze/",
+   "url": "https://www.istruzionechietipescara.it/2026/10/05/interpello-nazionale-per-supplenze-classi-di-concorso-ae55-fagotto-af55-fisarmonica-e-al55-tromba-i-i-s-delfico-montauti-di-teramo/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -83,16 +82,6 @@
   },
   {
    "url": "https://www.istruzionechietipescara.it/2026/12/02/interpello-per-supplenza-classe-di-concorso-a027-matematica-e-fisica-istituto-di-istruzione-superiore-f-palizzi-e-mattei-di-vasto-ch/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/10/01/interpello-nazionale-per-supplenza-cdc-aahn-metodo-montessori-scuola-infanzia-istituto-comprensivo-pescara-1/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/10/05/interpello-nazionale-per-supplenze-classi-di-concorso-ae55-fagotto-af55-fisarmonica-e-al55-tromba-i-i-s-delfico-montauti-di-teramo/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -318,11 +307,6 @@
   },
   {
    "url": "https://www.istruzionechietipescara.it/category/nomine-a-tempo-determinato/page/59/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/08/28/personale-ata-nomine-a-tempo-determinato-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },

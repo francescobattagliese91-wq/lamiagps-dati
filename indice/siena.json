@@ -1,6 +1,6 @@
 {
  "provincia": "Siena",
- "aggiornato": "2026-12-17T19:52:58.939Z",
+ "aggiornato": "2026-12-17T21:54:05.595Z",
  "documenti": [
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/08/GPS-2026-28-III-PUBBLICAZIONE.zip",
@@ -75,7 +75,8 @@
    "pagina": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
    "titoloPagina": "28.08.26 Nomine a tempo determinato del personale docente a.s. 2026/2027 – GPS Turno 1",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007687.09-12-2026.pdf",
@@ -385,7 +386,8 @@
    "pagina": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
    "titoloPagina": "28.08.26 Nomine a tempo determinato del personale docente a.s. 2026/2027 – GPS Turno 1",
    "data": "2026-08-28",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/08/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0005175.20-08-2026.pdf",
