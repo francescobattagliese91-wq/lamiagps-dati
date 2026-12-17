@@ -1,7 +1,13 @@
 {
  "provincia": "Caserta",
- "verificato": "2026-12-17T06:10:39.153Z",
+ "verificato": "2026-12-17T14:20:40.781Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.uat-caserta.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-20261217.pdf",
+   "vuoto": true
+  },
   {
    "numero": 10,
    "caricatoIl": null,

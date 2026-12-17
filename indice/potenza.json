@@ -1,7 +1,17 @@
 {
  "provincia": "Potenza",
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/12/8_Bollettino-PRIVACY.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "8_Bollettino &#8211; PRIVACY",
+   "pagina": "https://www.istruzionepotenza.it/",
+   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
   {
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/10/4_Bollettino-PRIVACY.pdf",
    "numero": 4,
@@ -40,7 +50,8 @@
    "pagina": "https://www.istruzionepotenza.it/41010-2/",
    "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di Potenza",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionepotenza.it/wp-content/uploads/2026/12/7_Bollettino-PRIVACY.pdf",

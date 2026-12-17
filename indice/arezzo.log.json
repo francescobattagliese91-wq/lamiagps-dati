@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2082-pubblicazione-bollettino-turno-1-gps-a-s-2026-2027",
@@ -232,6 +232,11 @@
    "tipo": "application/rss+xml"
   },
   {
+   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2216-incarichi-a-tempo-determinato-personale-docente-e-educativo-quindicesimo-turno-nomine-da-gps-a-s-2026-27",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2215-incarichi-a-tempo-determinato-personale-docente-e-educativo-quattordicesimo-turno-nomine-da-gps-a-s-2026-27",
    "stato": 200,
    "tipo": "text/html"
@@ -248,11 +253,6 @@
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2209-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-41",
    "stato": 200,
    "tipo": "text/html"
   },

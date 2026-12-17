@@ -1,7 +1,35 @@
 {
  "provincia": "Rovigo",
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "documenti": [
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XVII-prot.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto approvazione nomine turno XVII-prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/17/bollettino-nomine-n-17-del-17-12-2026/",
+   "titoloPagina": "Bollettino nomine n.17 del 17/12/2026",
+   "data": "2026-12-17",
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XVII-Turno-supplenze.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilita XVII Turno supplenze",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/17/bollettino-nomine-n-17-del-17-12-2026/",
+   "titoloPagina": "Bollettino nomine n.17 del 17/12/2026",
+   "data": "2026-12-17",
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-17-del-17.12.26.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine turno 17 del 17.12.26",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/12/17/bollettino-nomine-n-17-del-17-12-2026/",
+   "titoloPagina": "Bollettino nomine n.17 del 17/12/2026",
+   "data": "2026-12-17",
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
   {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XVI.prot_.pdf",
    "tipo": "decreto-bollettino",
@@ -58,16 +86,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine_prot.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine_prot",
-   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/03/nomine-per-il-sostegno-finalizzate-al-ruolo-online-il-bollettino-e-le-istruzioni-operative/",
-   "titoloPagina": "Nomine per il sostegno finalizzate al ruolo: online il bollettino e le istruzioni operative",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2025/08/GPS-definitive-as-2025_2026_PRIVACY.zip",
    "tipo": "altro-gps",
    "titolo": "GPS definitive as 2025_2026_PRIVACY",
@@ -82,6 +100,16 @@
    "titolo": "Decreto esclusione GPS prot 3207 del 16_07_2025",
    "pagina": "https://rovigo.istruzioneveneto.gov.it/2025/08/20/graduatorie-provinciali-supplenze-gps-provincia-rovigo-i-fascia-2/",
    "titoloPagina": "Graduatorie Provinciali Supplenze (GPS) provincia Rovigo",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine_prot.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_prot",
+   "pagina": "https://rovigo.istruzioneveneto.gov.it/2026/08/03/nomine-per-il-sostegno-finalizzate-al-ruolo-online-il-bollettino-e-le-istruzioni-operative/",
+   "titoloPagina": "Nomine per il sostegno finalizzate al ruolo: online il bollettino e le istruzioni operative",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },

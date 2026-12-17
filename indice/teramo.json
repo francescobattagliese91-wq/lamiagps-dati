@@ -1,7 +1,53 @@
 {
  "provincia": "Teramo",
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "documenti": [
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Bollettino-DEFINITIVO-2.pdf",
+   "numero": 12,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino DEFINITIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2020/08/elencoaspirantidagraduatoria-primaria-infanzia-gm.xlsx",
+   "tipo": "altro-gps",
+   "titolo": "Elenco Aspiranti da Graduatoria primaria infanzia GM",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/51",
+   "titoloPagina": "Archivio categoria: Nomine",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2020/08/elencoaspirantidagraduatoria-gm-primo-secondo-grado.xlsx",
+   "tipo": "altro-gps",
+   "titolo": "Elenco Aspiranti da Graduatoria� 1� e 2� Grado GM",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/51",
+   "titoloPagina": "Archivio categoria: Nomine",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/DISPONIBILITA-al-17.12.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#8217; al 17.12.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-12-17",
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Dispositivo-pubblicazione-esiti-turno-INS-n.-16-del-17.12.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo pubblicazione esiti turno INS n. 16 del 17.12.2026",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": "2026-12-17",
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Bollettino-DEFINITIVO-1.pdf",
    "numero": 12,
@@ -282,7 +328,7 @@
    "numero": 9,
    "tipo": "altro-gps",
    "titolo": "Bollettino DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -384,7 +430,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-disponibili-incarichi-AT-a.s.-2026.2027.pdf",
    "tipo": "altro-gps",
    "titolo": "Posti disponibili incarichi AT a.s. 2026.2027",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -393,7 +439,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-disponibili-incarichi-AA-a.s.-2026.2027.pdf",
    "tipo": "altro-gps",
    "titolo": "Posti disponibili incarichi AA a.s. 2026.2027",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -402,7 +448,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/Posti-disponibili-incarichi-altri-profili-a.s.2026.2027.pdf",
    "tipo": "altro-gps",
    "titolo": "Posti disponibili incarichi altri profili a.s.2026.2027",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -411,7 +457,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/posti-disponibili-incarichi-CS-a.s.-2026.2027.pdf",
    "tipo": "altro-gps",
    "titolo": "posti disponibili incarichi CS a.s. 2026.2027",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/4",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -489,148 +535,10 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/POSTI-DISPONIBILI-PROFILO-ASSISTENTE-AMMINISTRATIVO.pdf",
-   "tipo": "altro-gps",
-   "titolo": "POSTI DISPONIBILI PROFILO ASSISTENTE AMMINISTRATIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/POSTI-DISPONIBILI-PROFILO-ASSISTENTE-TECNICO.pdf",
-   "tipo": "altro-gps",
-   "titolo": "POSTI DISPONIBILI PROFILO ASSISTENTE TECNICO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/POSTI-DISPONIBILI-PROFILO-COLLABORATORE-SCOLASTICO.pdf",
-   "tipo": "altro-gps",
-   "titolo": "POSTI DISPONIBILI PROFILO COLLABORATORE SCOLASTICO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/avviso_pubblicazione.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Avviso di pubblicazione",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/elenchi_prioritari_infanzia.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola Infanzia",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/elenchi_prioritari_primaria.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola primaria",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/elenchi_prioritari_primaria_sostegno.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola primaria &#8211; sostegno",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/elenchi_prioritari_primaria_lingua.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola primaria &#8211; lingua",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/elenchi_prioritari_pers_educativo.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi personale educativo",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/Elenco_prioritari_I_GRADO.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 1� grado",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/Elenco_prioritari_I_GRADO-SOSTEGNO.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 1� grado &#8211; sostegno",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/Elenco_prioritari_II_GRADO.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 2� grado",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/files/Elenco_prioritari_II_GRADO-SOSTEGNO.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "Elenchi scuola secondaria 2� grado &#8211; sostegno",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/archive/category/graduatorie/files/ErrataCorrige8330.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Errata corrige 8330/1",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/archive/category/graduatorie/files/RettificaGrad_definitiveIIgrado.pdf",
-   "tipo": "rettifica",
-   "titolo": "Decreto n. 8330",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
-   "titoloPagina": "Archivio categoria: graduatorie",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2010/09/Decreto8260_20100901.pdf",
    "tipo": "altro-gps",
    "titolo": "decreto n. 8260",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/121",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -639,7 +547,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2010/09/Elenco_Infanzia_Coda.zip",
    "tipo": "altro-gps",
    "titolo": "Scuola infanzia",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/121",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -648,7 +556,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2010/09/grad_Primaria_coda.zip",
    "tipo": "altro-gps",
    "titolo": "Scuola primaria",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/121",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -657,7 +565,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2010/09/Grad_coda_Sup_2.zip",
    "tipo": "altro-gps",
    "titolo": "Scuola secondaria I� e II� grado",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/121",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -667,7 +575,7 @@
    "numero": 10,
    "tipo": "bollettino",
    "titolo": "Bollettino DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/3",
    "titoloPagina": "Archivio categoria: Nomine",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -714,16 +622,6 @@
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-3.pdf",
-   "numero": 12,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine &#8211; DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/5",
-   "titoloPagina": "Archivio categoria: Nomine",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-2.pdf",
    "numero": 12,
    "tipo": "bollettino",
    "titolo": "Bollettino_TotaleNomine &#8211; DEFINITIVO",
@@ -1032,6 +930,170 @@
    "titoloPagina": "Home » --> Home &gt; Archivio 'supplenze' Archivi sito web",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/POSTI-DISPONIBILI-PROFILO-ASSISTENTE-AMMINISTRATIVO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "POSTI DISPONIBILI PROFILO ASSISTENTE AMMINISTRATIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/POSTI-DISPONIBILI-PROFILO-ASSISTENTE-TECNICO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "POSTI DISPONIBILI PROFILO ASSISTENTE TECNICO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/POSTI-DISPONIBILI-PROFILO-COLLABORATORE-SCOLASTICO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "POSTI DISPONIBILI PROFILO COLLABORATORE SCOLASTICO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/5",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/avviso_pubblicazione.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Avviso di pubblicazione",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/elenchi_prioritari_infanzia.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola Infanzia",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/elenchi_prioritari_primaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola primaria",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/elenchi_prioritari_primaria_sostegno.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola primaria &#8211; sostegno",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/elenchi_prioritari_primaria_lingua.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola primaria &#8211; lingua",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/elenchi_prioritari_pers_educativo.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi personale educativo",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/Elenco_prioritari_I_GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola secondaria 1� grado",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/Elenco_prioritari_I_GRADO-SOSTEGNO.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola secondaria 1� grado &#8211; sostegno",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/Elenco_prioritari_II_GRADO.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola secondaria 2� grado",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/files/Elenco_prioritari_II_GRADO-SOSTEGNO.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Elenchi scuola secondaria 2� grado &#8211; sostegno",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/archive/category/graduatorie/files/ErrataCorrige8330.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Errata corrige 8330/1",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/archive/category/graduatorie/files/RettificaGrad_definitiveIIgrado.pdf",
+   "tipo": "rettifica",
+   "titolo": "Decreto n. 8330",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/120",
+   "titoloPagina": "Archivio categoria: graduatorie",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-2.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine &#8211; DEFINITIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/5",
+   "titoloPagina": "Archivio categoria: Nomine",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2023/10/n.-1-CONVALIDA-RETTIFICA.-Infanzia-Primaria-Pers.-Educ.-1.pdf",
@@ -1517,7 +1579,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Disponibilit%EF%BF%BD-al-29.9.2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Disponibilit� al 29.9.2026",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-09-29",
    "trovatoIl": "2026-12-12T06:41:20.068Z"
@@ -1526,7 +1588,7 @@
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/09/Dispositivo-pubblicazione-esiti-turno-INS-n.-5-del-29.9.2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Dispositivo pubblicazione esiti turno INS n. 5 del 29.9.2026",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/2",
+   "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-09-29",
    "trovatoIl": "2026-12-10T08:33:24.534Z"

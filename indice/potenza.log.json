@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://www.istruzionepotenza.it/",
@@ -22,12 +22,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-20262027-turno-8/",
+   "url": "https://www.istruzionepotenza.it/8-decreto-di-conferimento-delle-nomine-a-t-d/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.istruzionepotenza.it/category/reclutamento/supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-20262027-turno-8/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -113,11 +118,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/2-decreto-di-conferimento-delle-nomine-a-t-d/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/41010-2/",
    "stato": 200,
    "tipo": "text/html"
   },

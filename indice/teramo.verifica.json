@@ -1,7 +1,31 @@
 {
  "provincia": "Teramo",
- "verificato": "2026-12-17T06:11:07.435Z",
+ "verificato": "2026-12-17T14:21:24.878Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Bollettino-DEFINITIVO-2.pdf",
+   "dubbie": 0,
+   "data": "17/12/2026",
+   "nomine": 2,
+   "gruppi": 1,
+   "gps": [
+    [
+     "EEEE",
+     "F1",
+     2,
+     569,
+     93.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Dispositivo-pubblicazione-esiti-turno-INS-n.-16-del-17.12.2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -661,38 +685,6 @@
      1,
      889,
      20
-    ]
-   ]
-  },
-  {
-   "numero": 12,
-   "caricatoIl": null,
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2025/12/Bollettino_TotaleNomine-DEFINITIVO-2.pdf",
-   "dubbie": 0,
-   "data": "09/12/2025",
-   "nomine": 3,
-   "gruppi": 3,
-   "gps": [
-    [
-     "AAAA",
-     "F1",
-     1,
-     600,
-     73
-    ],
-    [
-     "ADEE",
-     "F1",
-     1,
-     836,
-     10
-    ],
-    [
-     "ADMM",
-     "F1",
-     1,
-     104,
-     103
     ]
    ]
   },

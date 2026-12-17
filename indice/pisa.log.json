@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-primo-turno-nomine-da-gps-a-s-2026-27/",
@@ -43,6 +43,11 @@
   },
   {
    "url": "https://www.usp-pi.it/immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-surroghe-nomine-su-provincia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-pi.it/personale-ata-decreto-di-pubblicazione-della-graduatoria-provvisoria-per-la-copertura-del-posto-nel-profilo-di-d-s-g-a-dal-23-12-2026-al-23-05-2027-presso-listituto-comprensivo-leonardo-da-vinci/",
    "stato": 200,
    "tipo": "text/html"
   },

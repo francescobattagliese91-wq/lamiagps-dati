@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "verificato": "2026-12-17T06:11:07.433Z",
+ "verificato": "2026-12-17T14:21:24.876Z",
  "bollettini": [
   {
    "numero": 9,
@@ -422,12 +422,6 @@
      52
     ]
    ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-X-turno-supplenze-GPS-infanzia-e-I-ciclo.pdf",
-   "vuoto": true
   }
  ],
  "graduatorie": [],

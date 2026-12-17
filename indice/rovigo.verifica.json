@@ -1,7 +1,37 @@
 {
  "provincia": "Rovigo",
- "verificato": "2026-12-17T06:11:03.516Z",
+ "verificato": "2026-12-17T14:21:16.773Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-nomine-turno-XVII-prot.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-XVII-Turno-supplenze.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://rovigo.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-turno-17-del-17.12.26.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F2",
+     1,
+     490,
+     43.5
+    ]
+   ]
+  },
   {
    "numero": null,
    "caricatoIl": null,

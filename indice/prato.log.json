@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -32,17 +32,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-comune-infanzia-e-primaria-i-c-marco-polo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-sostegno-infanzia-e-primaria-i-c-marco-polo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-nazionale-i-c-convenevole-supplenza-n-24-ore-area-comune-scuola-primaria-fino-al-23-12-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-adee-scuola-primaria-posto-sostegno-ic-lippi/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -197,17 +197,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-comune-infanzia-e-primaria-i-c-marco-polo/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-sostegno-infanzia-e-primaria-i-c-marco-polo/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/wp-admin",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-nazionale-i-c-convenevole-supplenza-n-24-ore-area-comune-scuola-primaria-fino-al-23-12-2026/wp-admin",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-per-supplenza-su-adee-scuola-primaria-posto-sostegno-ic-lippi/wp-admin",
    "stato": 404,
    "tipo": "text/html"
   },

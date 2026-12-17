@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -48,6 +48,11 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo-studio/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -233,6 +238,21 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/esiti-delle-operazioni-di-incarico-a-tempo-determinato-a-t-a-del-27-11-2026-convocazione-in-presenza/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo-studio/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo-studio/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040-scienze-e-tecnologie-elettriche-melfi-pz-ed-elettroniche-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -428,26 +448,6 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-supplenze-gps-i-fascia-admm-sostegno-nella-scuola-secondaria-di-primo-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2024-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/concorso-per-titoli-di-cui-allart-554-del-decreto-legislativo-n-297-1994-e-dello-m-23-02-2009-n-21-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-l/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-esclusione-dalle-graduatorie-provinciali-supplenze-gps-i-fascia-adss-admm-adaa-adee-e-correlate-graduatorie-di-istituto-valide-per-il-biennio-2024-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-esclusione-dalle-graduatorie-provinciali-supplenze-gps-e-correlate-graduatorie-di-istituto-valide-per-il-biennio-2024-2026-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-di-ii-fascia-e-dalle-correlate-graduatorie-di-istituto-per-il-biennio-2026-2028-classi-di-concorso-eeem-am48-e-as48/",
    "stato": 200,
    "tipo": "text/html"
   }

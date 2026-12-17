@@ -1,7 +1,37 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-17T06:10:57.750Z",
+ "verificato": "2026-12-17T14:21:03.741Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21919",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21920",
+   "dubbie": 0,
+   "data": "17/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "EEEE",
+     "F2",
+     1,
+     1,
+     117
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21918",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -785,24 +815,6 @@
      88
     ]
    ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2024/12/16/esiti-nomine-a-tempo-determinato-da-gae-gps-a-s-2024-25-personale-docente-14/?download=14076",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2024/12/16/esiti-nomine-a-tempo-determinato-da-gae-gps-a-s-2024-25-personale-docente-14/?download=14077",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2024/12/16/esiti-nomine-a-tempo-determinato-da-gae-gps-a-s-2024-25-personale-docente-14/?download=14078",
-   "errore": "Invalid PDF structure."
   },
   {
    "numero": null,

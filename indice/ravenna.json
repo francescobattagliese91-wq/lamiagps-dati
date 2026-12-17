@@ -1,7 +1,43 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "documenti": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8965-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8965-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8963-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8963-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8962-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8962-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8960-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/8960-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-16-ic-pascoli-ADEE.pdf",
    "tipo": "altro-gps",

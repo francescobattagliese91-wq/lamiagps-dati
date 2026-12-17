@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/09/10/turno-ii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
@@ -78,6 +78,11 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/tag/ctd-contratti-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -182,6 +187,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rn.istruzioneer.gov.it/tag/supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rn.istruzioneer.gov.it/2026/11/09/turno-x-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "stato": 200,
    "tipo": "text/html"
@@ -198,11 +208,6 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/01/08/xxvii-turno-nomine-a-tempo-determinato-da-gae-gps-a-s-2025-26-docenti/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/tag/supplenze/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -243,11 +248,6 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2025/10/20/ix-turno-nomine-a-tempo-determinato-da-gae-gps-a-s-2025-26-docenti/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2024/12/16/esiti-nomine-a-tempo-determinato-da-gae-gps-a-s-2024-25-personale-docente-14/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -367,6 +367,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
@@ -438,16 +448,6 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2024/08/28/graduatorie-definitive-assegnazioni-prov-ed-interprov-utilizzazioni-2024-25/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2020/08/19/graduatorie-definitive-utilizzazioni-ass-provv-a-s-2020-2021-1-e-2-gr/",
    "stato": 200,
    "tipo": "text/html"
   }

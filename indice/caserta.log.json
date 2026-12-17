@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://www.uat-caserta.it/2026/10/12/terzo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
@@ -67,12 +67,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uat-caserta.it/2026/12/10/assunzioni-a-tempo-determinato-personale-a-t-a-a-s-2026-2027-invito-alla-stipula-del-contratto-individuale-di-lavoro-a-tempo-determinato-per-i-profili-professionali-di-collaboratore-scolastico-e-ass/",
+   "url": "https://www.uat-caserta.it/2026/12/17/individuazione-dei-destinatari-di-contratto-a-tempo-determinato-a-s-2026-27-profilo-collaboratore-scolastico/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uat-caserta.it/2026/12/07/ottavo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "url": "https://www.uat-caserta.it/2026/12/17/nono-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/12/17/rettifica-limitatamente-allanno-scolastico-2026-27-delle-dotazioni-organiche-di-sostegno-in-deroga-e-dellincarico-a-tempo-determinato-per-adee/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -158,6 +163,11 @@
   },
   {
    "url": "https://www.uat-caserta.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/12/07/ottavo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -383,16 +393,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/08/07/immissioni-in-ruolo-docenti-dalle-graduatorie-ad-esaurimento-a-s-2026-27-assegnazione-sede/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/08/06/avviso-reclutamento-del-personale-docente-su-posto-di-sostegno-conferimento-di-contratti-a-tempo-determinato-finalizzati-al-reclutamento-a-tempo-indeterminato-mini-call-veloce/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/08/03/anno-scolastico-2026-2027-istruzioni-e-indicazioni-operative-in-materia-di-supplenze-al-personale-docente-educativo-ed-a-t-a-termine-per-la-presentazione-delle-istanze-relative-a/",
    "stato": 200,
    "tipo": "text/html"
   },

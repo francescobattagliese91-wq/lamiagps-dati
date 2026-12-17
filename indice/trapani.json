@@ -1,7 +1,44 @@
 {
  "provincia": "Trapani",
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "documenti": [
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-9-di-nomina-docenti-a-t-d-a-s-2026-27/%7B%7Blinkdownload%7D%7D",
+   "tipo": "decreto-bollettino",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-9-di-nomina-docenti-a-t-d-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/download/3241/18112/18115/01-bollettino-n-9-privacy.pdf",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "01.Bollettino n 9 privacy",
+   "pagina": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-9-di-nomina-docenti-a-t-d-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/%7B%7Blinkdownload%7D%7D",
+   "tipo": "bollettino",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-12-17",
+   "trovatoIl": "2026-12-17T14:00:47.675Z"
+  },
   {
    "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-ottavo-bollettino-nomine-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
    "tipo": "bollettino",
@@ -672,25 +709,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://tp.usr.sicilia.it/decreto-rettifica-punteggio-gps/%7B%7Blinkdownload%7D%7D",
-   "tipo": "rettifica",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://tp.usr.sicilia.it/decreto-rettifica-punteggio-gps/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-sostegno/%7B%7Blinkdownload%7D%7D",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://tp.usr.sicilia.it/decreto-depennamento-gps-sostegno/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://tp.usr.sicilia.it/decreto-di-rettifica-bollettino-1-a-s-2026-27-secondaria-di-i-grado/%7B%7Blinkdownload%7D%7D",
    "tipo": "decreto-bollettino",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -707,6 +725,27 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-rettifica-punteggio-gps/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/decreto-rettifica-punteggio-gps/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-sostegno/%7B%7Blinkdownload%7D%7D",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/decreto-depennamento-gps-sostegno/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-6-bollettino-nomine-docenti-a-tempo-determinato-a-s-26-27/%7B%7Blinkdownload%7D%7D",

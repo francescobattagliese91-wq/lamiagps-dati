@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T05:53:34.753Z",
+ "aggiornato": "2026-12-17T14:00:47.675Z",
  "pagine": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -62,6 +62,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xvi-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-16-turno-di-nomine-a-tempo-determinato-personale-docente-da-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xv-turno/",
    "stato": 200,
    "tipo": "text/html"
@@ -78,16 +88,6 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/disponibilita-per-il-14-turno-di-nomine-a-tempo-determinato-personale-docente-da-g-p-s/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xiii-turno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-13-turno-di-nomine-a-tempo-determinato-personale-docente-da-g-p-s/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -402,6 +402,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-13-turno-di-nomine-a-tempo-determinato-personale-docente-da-g-p-s/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-1-5/",
    "stato": 200,
    "tipo": "text/html"
@@ -433,11 +438,6 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-6-turno-di-nomine-a-tempo-determinato-personale-docente-ed-educativo-da-g-p-s/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-5-turno-di-nomine-a-tempo-determinato-personale-docente-ed-educativo-da-g-p-s/",
    "stato": 200,
    "tipo": "text/html"
   },

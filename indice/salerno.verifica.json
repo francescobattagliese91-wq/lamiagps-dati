@@ -1,6 +1,6 @@
 {
  "provincia": "Salerno",
- "verificato": "2026-12-17T06:11:03.519Z",
+ "verificato": "2026-12-17T14:21:18.484Z",
  "bollettini": [
   {
    "numero": 1,
@@ -2484,6 +2484,114 @@
    "numero": 13,
    "caricatoIl": "2026-12-10",
    "url": "https://www.mim.gov.it/documents/7673905/10936887/decreto+13%C2%B0+bollettino-signed.pdf/9c99c231-f518-434a-8063-69be7c1c2ffc?version=1.0&t=1796899893246",
+   "vuoto": true
+  },
+  {
+   "numero": 14,
+   "caricatoIl": "2026-12-17",
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/BOLLETTINO+PRIVACY.pdf/0adb9fab-ec49-84c8-6c8f-6ea276369d14?version=1.0&t=1797515266105",
+   "dubbie": 0,
+   "data": "17/12/2026",
+   "nomine": 122,
+   "gruppi": 14,
+   "gps": [
+    [
+     "A038",
+     "F2",
+     1,
+     26,
+     40.5
+    ],
+    [
+     "A040",
+     "F1",
+     1,
+     20,
+     42
+    ],
+    [
+     "ADAA",
+     "F1",
+     29,
+     1804,
+     36
+    ],
+    [
+     "ADEE",
+     "F1",
+     46,
+     1164,
+     34.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     15,
+     766,
+     100
+    ],
+    [
+     "ADSS",
+     "F1",
+     20,
+     857,
+     107
+    ],
+    [
+     "AJ56",
+     "F1",
+     2,
+     31,
+     120
+    ],
+    [
+     "AM2B",
+     "F1",
+     1,
+     41,
+     157
+    ],
+    [
+     "AM55",
+     "F2",
+     1,
+     9,
+     96
+    ],
+    [
+     "AS12",
+     "F1",
+     1,
+     91,
+     147.5
+    ],
+    [
+     "AS48",
+     "F1",
+     1,
+     91,
+     125
+    ],
+    [
+     "EEEE",
+     "F1",
+     2,
+     2014,
+     44.5
+    ],
+    [
+     "EEEM",
+     "F2",
+     1,
+     112,
+     68
+    ]
+   ]
+  },
+  {
+   "numero": 14,
+   "caricatoIl": "2026-12-17",
+   "url": "https://www.mim.gov.it/documents/7673905/10936887/DECRETO+PUBBLICAZIONE+14%C2%B0+BOLLETTINO+PROT.0032337.17-12-2026.pdf/ddc05fcc-8ba7-5747-41e1-bc8202fb4cee?version=1.0&t=1797515229083",
    "vuoto": true
   }
  ],

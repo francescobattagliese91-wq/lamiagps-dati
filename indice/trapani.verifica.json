@@ -1,7 +1,52 @@
 {
  "provincia": "Trapani",
- "verificato": "2026-12-17T06:11:08.951Z",
+ "verificato": "2026-12-17T14:21:27.799Z",
  "bollettini": [
+  {
+   "numero": 1,
+   "caricatoIl": null,
+   "url": "https://tp.usr.sicilia.it/download/3241/18112/18115/01-bollettino-n-9-privacy.pdf",
+   "dubbie": 0,
+   "data": "17/12/2026",
+   "nomine": 5,
+   "gruppi": 4,
+   "gps": [
+    [
+     "A013",
+     "F1",
+     1,
+     16,
+     65.5
+    ],
+    [
+     "ADSS",
+     "F1",
+     2,
+     463,
+     121
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     141,
+     118
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     299,
+     132
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
   {
    "numero": null,
    "caricatoIl": null,
