@@ -1,6 +1,6 @@
 {
  "provincia": "Enna",
- "verificato": "2026-12-17T15:00:29.250Z",
+ "verificato": "2026-12-17T16:10:02.822Z",
  "bollettini": [
   {
    "numero": 10,
@@ -32,7 +32,7 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-del-personale-docente-ed-educativo-di-ogni-ordine-e-grado-biennio-2024-2026-per-le-province-di-caltanissetta-ed-enna/%7B%7Blinkdownload%7D%7D",
-   "errore": "HTTP 502"
+   "errore": "HTTP 404"
   }
  ],
  "classiGraduatoria": 0

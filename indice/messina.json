@@ -1,7 +1,16 @@
 {
  "provincia": "Messina",
- "aggiornato": "2026-12-17T14:45:55.910Z",
+ "aggiornato": "2026-12-17T15:56:56.981Z",
  "documenti": [
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-convalida-e-rideterminazione-punteggi-castorina-valeria/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-convalida-e-rideterminazione-punteggi-castorina-valeria/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-17T15:56:56.981Z"
+  },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-rideterminazione-punteggio-pagano-gian-marco/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
@@ -607,7 +616,8 @@
    "pagina": "https://me.usr.sicilia.it/personale-docente-gps-riscontro-generalizzato-reclami-gps/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-2028-merlo-roberta/%7B%7Blinkdownload%7D%7D",

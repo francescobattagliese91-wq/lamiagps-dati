@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T14:45:55.910Z",
+ "aggiornato": "2026-12-17T15:56:56.981Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -62,11 +62,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://sr.usr.sicilia.it/decreto-di-nomina-del-nuovo-u-c-p-d/",
    "stato": 200,
    "tipo": "text/html"
@@ -123,6 +118,11 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -193,16 +193,6 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-2027-personale-docente-e-ata/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/emanazione-avviso-di-interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
