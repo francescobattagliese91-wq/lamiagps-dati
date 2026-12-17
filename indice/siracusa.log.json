@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T15:56:56.981Z",
+ "aggiornato": "2026-12-17T17:52:25.472Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -53,6 +53,11 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/personale-ata-provvedimento-nomina-dsga-facente-funzione-rizza-insolera/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -183,6 +188,16 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/personale-ata-provvedimento-nomina-dsga-facente-funzione-rizza-insolera/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/personale-ata-provvedimento-nomina-dsga-facente-funzione-rizza-insolera/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
