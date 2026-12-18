@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -32,6 +32,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/18-12-26-ic-a-lorenzetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/17-12-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
    "stato": 200,
    "tipo": "text/html"
@@ -43,11 +48,6 @@
   },
   {
    "url": "https://www.uspsi.it/16-12-26-ic-2-poggibonsi-interpello-nazionale-supplenza-su-cdc-adee-posto-sostegno-scuola-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/16-12-26-ic-tozzi-interpello-nazionale-supplenza-su-cdc-adaa-posto-comune-sostegno-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -142,17 +142,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/16-12-26-ic-tozzi-interpello-nazionale-supplenza-su-cdc-adaa-posto-comune-sostegno-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/16-12-26-ic-2-a-di-cambio-interpello-nazionale-supplenza-cdc-adee-sostegno-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.uspsi.it/16-12-26-ic-a-salvetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/14-12-26-ic-cetona-interpello-nazionale-supplenza-cdc-aaaa-posto-comune-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -242,7 +242,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/14-12-26-ic-tozzi-interpello-nazionale-supplenza-cdc-adee-posto-comune-sostegno-scuola-primaria/",
+   "url": "https://www.uspsi.it/14-12-26-ic-cetona-interpello-nazionale-supplenza-cdc-aaaa-posto-comune-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },

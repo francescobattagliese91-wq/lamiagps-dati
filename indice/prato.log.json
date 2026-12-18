@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -32,17 +32,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/line-errata-corrige-rettifica-parziale-del-decreto-prot-n-8802-del-26-11-2026-per-il-docente-gori-samuele/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-comune-infanzia-e-primaria-i-c-marco-polo/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-sostegno-infanzia-e-primaria-i-c-marco-polo/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -132,13 +137,13 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-urgente-annullamento-xix-turno-di-nomina/",
-   "stato": 200,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/wp-admin",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/wp-admin",
-   "stato": 404,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-urgente-annullamento-xix-turno-di-nomina/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -182,18 +187,18 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-e-di-convalida-delle-g-p-s-a-s-2026-2027-5/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-e-di-convalida-gps-a-s-2026-2027-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/page/2/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/line-errata-corrige-rettifica-parziale-del-decreto-prot-n-8802-del-26-11-2026-per-il-docente-gori-samuele/wp-admin",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -207,8 +212,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/wp-admin",
-   "stato": 404,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {

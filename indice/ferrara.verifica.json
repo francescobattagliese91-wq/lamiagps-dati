@@ -1,7 +1,37 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-18T10:17:30.394Z",
+ "verificato": "2026-12-18T12:09:38.226Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-20-TURNO-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino_TotaleNomine-20-TURNO-GPS.pdf",
+   "dubbie": 0,
+   "data": "18/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     1,
+     356,
+     55
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomie-da-GPS-AS2026-27_TURNO-20_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0012062.18-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -256,80 +286,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/disponibilita-11-turno.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-SCUOLE-X-TURNO-DI-NOMINA.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Copia-di-BOLLETTINO-NOMINE-X-TURNO-DI-NOMINA.pdf",
-   "dubbie": 0,
-   "data": "23/10/2026",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "A020",
-     "F2",
-     1,
-     79,
-     24
-    ],
-    [
-     "AAAA",
-     "F1",
-     1,
-     368,
-     47
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/dispositivo-di-nomina-X-turno-di-nomina-prot.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-SCUOLE-X-TURNO-DI-NOMINA.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Copia-di-BOLLETTINO-NOMINE-X-TURNO-DI-NOMINA.pdf",
-   "dubbie": 0,
-   "data": "23/10/2026",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "A020",
-     "F2",
-     1,
-     79,
-     24
-    ],
-    [
-     "AAAA",
-     "F1",
-     1,
-     368,
-     47
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/dispositivo-di-nomina-X-turno-di-nomina-prot.pdf",
    "vuoto": true
   },
   {

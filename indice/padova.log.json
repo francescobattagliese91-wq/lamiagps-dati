@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "pagine": [
   {
    "url": "https://padova.istruzioneveneto.gov.it/2026/08/28/conferimento-delle-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-i-turno-di-nomina/",
@@ -43,6 +43,11 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/category/graduatorie-provinciali-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/12/18/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xxiv-turno-di-nomina/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -227,11 +232,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/08/04/utilizzazioni-e-assegnazioni-provvisorie-personale-docente-a-s-2026-27-graduatorie-e-assegnazione-sedi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://padova.istruzioneveneto.gov.it/page/2/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -382,11 +382,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/2025/12/05/xxii-turno-conferimento-incarichi-a-tempo-determinato-supplenze-al-personale-docente-a-s-2025-26-bollettino-n-22/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://padova.istruzioneveneto.gov.it/category/graduatorie-provinciali-gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +443,11 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2021/06/17/avviso-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2021/04/22/indizione-dei-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-dellarea-a-e-b-del-personale-ata-indizione-dei-concorsi-nellanno-scol/",
    "stato": 200,
    "tipo": "text/html"
   }

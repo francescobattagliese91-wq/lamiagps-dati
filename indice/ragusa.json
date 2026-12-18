@@ -1,7 +1,16 @@
 {
  "provincia": "Ragusa",
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "documenti": [
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-6/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-6/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-18T11:56:45.489Z"
+  },
   {
    "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-5/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",
@@ -156,15 +165,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/%7B%7Blinkdownload%7D%7D",
-   "tipo": "altro-gps",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://rg.usr.sicilia.it/mobilita-annuale-del-personale-docente-di-ogni-ordine-e-grado-della-provincia-di-ragusa-per-la-s-2026-27-pubblicazione-graduatorie-provvisorie/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -181,6 +181,16 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione/%7B%7Blinkdownload%7D%7D",
@@ -308,7 +318,8 @@
    "pagina": "https://rg.usr.sicilia.it/pubblicazione-graduatoria-provvisoria-interpello-per-il-conferimento-di-incarico-di-sostituzione-fino-al-31-08-2026-per-lo-svolgimento-di-funzioni-di-d-s-g-a-presso-li-c-l-strenta/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-08-31",
-   "trovatoIl": "2026-12-14T15:08:48.519Z"
+   "trovatoIl": "2026-12-14T15:08:48.519Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rg.usr.sicilia.it/o-m-n-27-del-16-02-2026-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-e-di-conferimento-delle-relative-supplenze-per-il-personale-docente-ed-educativo/%7B%7Blinkdownload%7D%7D",

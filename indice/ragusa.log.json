@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "pagine": [
   {
    "url": "https://rg.usr.sicilia.it/",
@@ -18,6 +18,11 @@
   },
   {
    "url": "https://rg.usr.sicilia.it/category/personale-scuola/personale-docente/graduatorie-gae-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-6/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -182,6 +187,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-6/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rg.usr.sicilia.it/gps-decreto-di-rettifica-6/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rg.usr.sicilia.it/conferimento-incarichi-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-27-12/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -342,11 +357,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://rg.usr.sicilia.it/gps-decreto-di-esclusione-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://rg.usr.sicilia.it/category/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -439,16 +449,6 @@
   {
    "url": "https://rg.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/pubblicazione-bandi-di-concorso-per-soli-titoli-ai-sensi-dellart-554-del-d-l-vo-16-04-1994-n-297-per-linclusione-e-laggiornamento-del-punteggio-nelle-graduatorie-provi/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rg.usr.sicilia.it/pubblicazione-graduatoria-provvisoria-interpello-per-il-conferimento-di-incarico-di-sostituzione-fino-al-31-08-2026-per-lo-svolgimento-di-funzioni-di-d-s-g-a-presso-li-c-l-strenta/",
-   "stato": 200,
    "tipo": "text/html"
   }
  ]

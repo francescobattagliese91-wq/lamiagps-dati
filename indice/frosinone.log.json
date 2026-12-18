@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "pagine": [
   {
    "url": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-primo-bollettino-incarichi-docenti.html",
@@ -72,6 +72,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspistruzione.fr.it/wp2/16-bollettino-generale-di-nomine-gps.html",
    "stato": 200,
    "tipo": "text/html"
@@ -88,11 +93,6 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-cl-di-concorso-a032-e-a037.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-provvisorie-dei-richiedenti-la-fruizione-dei-permessi-per-il-diritto-allo-studio-per-lanno-solare-2027.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -207,7 +207,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspistruzione.fr.it/wp2/category/graduatorie/interpello-nazionale",
+   "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-provvisorie-dei-richiedenti-la-fruizione-dei-permessi-per-il-diritto-allo-studio-per-lanno-solare-2027.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -223,11 +223,6 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-revoche-e-rettifiche-nomine-gps.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-aaaa.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -363,6 +358,11 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-aggiuntive-di-sostegno.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-aaaa.html",
    "stato": 200,
    "tipo": "text/html"
   },

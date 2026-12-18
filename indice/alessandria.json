@@ -1,7 +1,26 @@
 {
  "provincia": "Alessandria",
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/12/AL-Decreto-XXII-Turno-GPS_signed.pdf",
+   "tipo": "altro-gps",
+   "titolo": "AL - Decreto XXII Turno GPS_signed [391 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-22-supplenze-alessandria/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Alessandria Asti",
+   "data": null,
+   "trovatoIl": "2026-12-18T11:56:45.489Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/12/Bollettino_TotaleNomine-5.xlsx",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine [11 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-22-supplenze-alessandria/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Alessandria Asti",
+   "data": null,
+   "trovatoIl": "2026-12-18T11:56:45.489Z"
+  },
   {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/12/AL-Decreto-XXI-Turno-GPS-signed.pdf",
    "tipo": "altro-gps",
@@ -271,15 +290,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-3.xlsx",
-   "tipo": "bollettino",
-   "titolo": "Definitivo_Bollettino_TotaleNomine [13 KB]",
-   "pagina": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-16-supplenze-asti/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Alessandria Asti",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/08/Bollettino_TotaleNomine-2.xlsx",
    "numero": 8,
    "tipo": "bollettino",
@@ -288,6 +298,16 @@
    "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Alessandria Asti",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-3.xlsx",
+   "tipo": "bollettino",
+   "titolo": "Definitivo_Bollettino_TotaleNomine [13 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-16-supplenze-asti/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Alessandria Asti",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/wp-content/uploads/sites/3/2026/11/Definitivo_Bollettino_TotaleNomine-2.xlsx",

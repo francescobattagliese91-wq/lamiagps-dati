@@ -1,6 +1,6 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "documenti": [
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_8965-26_gps_rettifica.pdf",
@@ -8531,15 +8531,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007779.30-10-2026.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Dispositivo prot. 7779 del 30/10/2026",
-   "pagina": "https://ra.istruzioneer.gov.it/2026/10/30/graduatorie-a-esaurimento-a-s-2026-27-cancellazione-candidati/",
-   "titoloPagina": "Graduatorie a esaurimento a.s. 2026/27: Cancellazione candidati",
-   "data": "2026-10-30",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007787.30-10-2026.pdf",
    "tipo": "altro-gps",
    "titolo": "Dispositivo di nomina",
@@ -8547,6 +8538,16 @@
    "titoloPagina": "GPS a.s. 2026/27: Esiti del quattordicesimo turno di nomina",
    "data": "2026-10-30",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/10/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007779.30-10-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Dispositivo prot. 7779 del 30/10/2026",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/10/30/graduatorie-a-esaurimento-a-s-2026-27-cancellazione-candidati/",
+   "titoloPagina": "Graduatorie a esaurimento a.s. 2026/27: Cancellazione candidati",
+   "data": "2026-10-30",
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/09/m_pi.AOOCSARA.REGISTRO-UFFICIALEU.0007012.29-09-2026.pdf",

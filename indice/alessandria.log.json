@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "pagine": [
   {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-1-supplenze-alessandria/",
@@ -82,6 +82,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-22-supplenze-alessandria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-21-supplenze-alessandria/",
    "stato": 200,
    "tipo": "text/html"
@@ -113,11 +118,6 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-17-supplenze-asti/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepiemonte.it/alessandria-asti/nomine-gps-bollettino-n-16-supplenze-asti/",
    "stato": 200,
    "tipo": "text/html"
   },

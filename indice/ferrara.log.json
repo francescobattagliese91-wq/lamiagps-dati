@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -18,6 +18,16 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/02/23/graduatorie-provinciali-e-di-istituto-per-supplenze-biennio-2026-27-e-2027-28/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -237,11 +247,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://fe.istruzioneer.gov.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -283,6 +288,56 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/02/23/interpello-per-supplenza-su-classe-di-concorso-as2b-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-inglese/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -393,61 +448,6 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-supplenza-su-classe-di-concorso-aaaa-infanzia-posto-comune-49/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-18/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/10/interpello-per-una-supplenza-su-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-nelle-scuole-secondarie-di-secondo-grado-8/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,7 +1,35 @@
 {
  "provincia": "Ferrara",
- "aggiornato": "2026-12-18T10:03:22.999Z",
+ "aggiornato": "2026-12-18T11:56:45.489Z",
  "documenti": [
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-20-TURNO-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilita 20 TURNO GPS",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 20",
+   "data": null,
+   "trovatoIl": "2026-12-18T11:56:45.489Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino_TotaleNomine-20-TURNO-GPS.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine 20 TURNO GPS",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 20",
+   "data": null,
+   "trovatoIl": "2026-12-18T11:56:45.489Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomie-da-GPS-AS2026-27_TURNO-20_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0012062.18-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disp. nomie da GPS AS2026-27_TURNO 20_m_pi.AOOUSPFE.REGISTRO UFFICIALE(U).0012062.18-12-2026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/",
+   "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 20",
+   "data": "2026-12-18",
+   "trovatoIl": "2026-12-18T11:56:45.489Z"
+  },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/bollettino-Disp.-nomine-19.pdf",
    "numero": 12,
@@ -566,7 +594,8 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
    "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Copia-di-BOLLETTINO-NOMINE-X-TURNO-DI-NOMINA.pdf",
@@ -575,7 +604,8 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
    "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/dispositivo-di-nomina-X-turno-di-nomina-prot.pdf",
@@ -584,7 +614,8 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
    "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/DISPONIBILITA-SCUOLE-X-TURNO-DI-NOMINA.pdf",
@@ -593,7 +624,8 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
    "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Copia-di-BOLLETTINO-NOMINE-X-TURNO-DI-NOMINA.pdf",
@@ -602,7 +634,8 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
    "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/dispositivo-di-nomina-X-turno-di-nomina-prot.pdf",
@@ -611,7 +644,8 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/10/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-10/",
    "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 10",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/BOLLETTINO-IX-TURNO-DI-NOMINA.pdf",

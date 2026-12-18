@@ -1,7 +1,44 @@
 {
  "provincia": "Padova",
- "verificato": "2026-12-18T10:17:34.293Z",
+ "verificato": "2026-12-18T12:09:44.657Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-e-pubblicazione-Bollettino-XXIV-Turno-supplenze-18.12.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponiblita-al-18.12.2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-XXIV-turno-GPS-18.12.2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADSS",
+     "F1",
+     1,
+     484,
+     47
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     212,
+     88
+    ]
+   ]
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -494,30 +531,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-2.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 12,
-   "caricatoIl": null,
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-22-Conferimento-incarichi-di-supplenza-personale-docente-a.s.-2025-26.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 1,
-   "gruppi": 1,
-   "gps": [
-    [
-     "AM30",
-     "F2",
-     1,
-     295,
-     30
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-1.pdf",
    "vuoto": true
   },
   {
