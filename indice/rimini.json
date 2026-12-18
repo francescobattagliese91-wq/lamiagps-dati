@@ -1,7 +1,25 @@
 {
  "provincia": "Rimini",
- "aggiornato": "2026-12-18T11:56:45.489Z",
+ "aggiornato": "2026-12-18T14:06:23.608Z",
  "documenti": [
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21967",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità al 18 dicembre-signed",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XVIII–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": null,
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21968",
+   "tipo": "bollettino",
+   "titolo": "secondo bollettino nomine 18 dicembre-signed",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XVIII–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": null,
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
+  },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xvii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21930",
    "tipo": "altro-gps",
@@ -19,6 +37,15 @@
    "titoloPagina": "Turno XVII–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": null,
    "trovatoIl": "2026-12-18T10:03:22.999Z"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21966",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPRN.REGISTRO UFFICIALE(U).0008919.18-12-2026",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XVIII–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": "2026-12-18",
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xvii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21928",
@@ -299,24 +326,6 @@
    "titolo": "bollettino nomine 30 novembre-signed",
    "pagina": "https://rn.istruzioneer.gov.it/2026/11/30/turno-xiii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "titoloPagina": "Turno XIII – Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21806",
-   "tipo": "altro-gps",
-   "titolo": "disponibilità al 23 novembre-signed",
-   "pagina": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
-   "titoloPagina": "Turno XII – Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21807",
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine-signed",
-   "pagina": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
-   "titoloPagina": "Turno XII – Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -668,6 +677,24 @@
    "titolo": "Bollettino_TotaleNomine",
    "pagina": "https://rn.istruzioneer.gov.it/2025/09/11/iii-turno-nomine-a-tempo-determinato-da-gae-gps-a-s-2025-26-docenti/",
    "titoloPagina": "III turno-Nomine a tempo determinato da GAE/GPS–A.S. 2025/26–Docenti",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21806",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità al 23 novembre-signed",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XII – Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21807",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine-signed",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XII – Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },

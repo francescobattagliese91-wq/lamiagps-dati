@@ -1,7 +1,19 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-18T12:09:53.053Z",
+ "verificato": "2026-12-18T14:24:38.773Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21967",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21968",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -25,6 +37,12 @@
      76
     ]
    ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21966",
+   "vuoto": true
   },
   {
    "numero": null,
@@ -357,44 +375,6 @@
    "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2026/11/30/turno-xiii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21849",
    "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21806",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21807",
-   "dubbie": 1,
-   "data": "23/11/2026",
-   "nomine": 4,
-   "gruppi": 3,
-   "gps": [
-    [
-     "ADMM",
-     "F1",
-     2,
-     482,
-     49
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     43.5,
-     null
-    ],
-    [
-     "EEEE",
-     "F1",
-     1,
-     710,
-     33
-    ]
-   ]
   },
   {
    "numero": null,
@@ -1198,6 +1178,44 @@
    "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2025/09/11/iii-turno-nomine-a-tempo-determinato-da-gae-gps-a-s-2025-26-docenti/?download=16135",
    "errore": "Invalid PDF structure."
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21806",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/11/23/turno-xii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21807",
+   "dubbie": 1,
+   "data": "23/11/2026",
+   "nomine": 4,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     2,
+     482,
+     49
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     43.5,
+     null
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     710,
+     33
+    ]
+   ]
   },
   {
    "numero": null,

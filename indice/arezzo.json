@@ -1,7 +1,25 @@
 {
  "provincia": "Arezzo",
- "aggiornato": "2026-12-18T11:56:45.489Z",
+ "aggiornato": "2026-12-18T14:06:23.608Z",
  "documenti": [
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/DECRETI_GPS_26-08/ZACCHEI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012892.18-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ZACCHEI_m_pi.AOOUSPAR.REGISTRO UFFICIALE(U).0012892.18-12-2026",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2217-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-43",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": "2026-12-18",
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/DECRETI_GPS_26-08/ACQUISTI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012891.18-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ACQUISTI_m_pi.AOOUSPAR.REGISTRO UFFICIALE(U).0012891.18-12-2026",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2217-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-43",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": "2026-12-18",
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
+  },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/CENTRODI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012876.18-12-2026.pdf",
    "tipo": "altro-gps",
@@ -9,7 +27,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-18",
-   "trovatoIl": "2026-12-18T11:56:45.489Z"
+   "trovatoIl": "2026-12-18T11:56:45.489Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_15/Disponibilit%C3%A0_bollettino_15.xlsx",
@@ -48,7 +67,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-17",
-   "trovatoIl": "2026-12-17T14:00:47.675Z"
+   "trovatoIl": "2026-12-17T14:00:47.675Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/BRAVI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012838.17-12-2026.pdf",
@@ -57,7 +77,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-17",
-   "trovatoIl": "2026-12-17T14:00:47.675Z"
+   "trovatoIl": "2026-12-17T14:00:47.675Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/FIORENZONI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012839.17-12-2026.pdf",
@@ -66,7 +87,17 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-17",
-   "trovatoIl": "2026-12-17T14:00:47.675Z"
+   "trovatoIl": "2026-12-17T14:00:47.675Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/DECRETI_GPS_26-08/GLOBALE_9_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012775.16-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GLOBALE 9_m_pi.AOOUSPAR.REGISTRO UFFICIALE(U).0012775.16-12-2026",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2217-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-43",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": "2026-12-16",
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/IZZO_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012796.16-12-2026.pdf",
@@ -75,7 +106,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-16",
-   "trovatoIl": "2026-12-16T14:07:23.534Z"
+   "trovatoIl": "2026-12-16T14:07:23.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/CRISTOFANI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012807.16-12-2026.pdf",
@@ -84,7 +116,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-16",
-   "trovatoIl": "2026-12-16T14:07:23.534Z"
+   "trovatoIl": "2026-12-16T14:07:23.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/BERTINI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012720.15-12-2026.pdf",
@@ -93,7 +126,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-15",
-   "trovatoIl": "2026-12-15T15:00:23.049Z"
+   "trovatoIl": "2026-12-15T15:00:23.049Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/BROCCHI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012756.15-12-2026.pdf",
@@ -102,7 +136,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-15",
-   "trovatoIl": "2026-12-15T20:34:26.062Z"
+   "trovatoIl": "2026-12-15T20:34:26.062Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_14/Bollettino_14.xlsx",
@@ -260,7 +295,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-10",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/TRONCELLITO_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012554.09-12-2026.pdf",
@@ -269,7 +305,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-09",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_13/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012501.04-12-2026.pdf",
@@ -288,7 +325,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-03",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/VIGNOLI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012403.03-12-2026.pdf",
@@ -297,7 +335,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-03",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/MIGLIACCI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012440.03-12-2026.pdf",
@@ -306,7 +345,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-03",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/PASARO_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012441.03-12-2026.pdf",
@@ -315,7 +355,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2211-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-42",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-03",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/DECRETI_GPS_26-08/MEONI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012314.01-12-2026.pdf",

@@ -1,7 +1,37 @@
 {
  "provincia": "Modena",
- "verificato": "2026-12-18T12:09:44.629Z",
+ "verificato": "2026-12-18T14:24:24.707Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-3.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "AS01",
+     "F1",
+     1,
+     89,
+     37
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/ReportDettDispScuola-3.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0020891.18-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -291,12 +321,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/11/disponibilita-gps-12-nov.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 8,
-   "caricatoIl": null,
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_TotaleNomine-ADAA-ADEE-2.pdf",
    "vuoto": true
   },
   {
@@ -1286,12 +1310,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0014146.31-08-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/m_pi.AOOCSAMO.REGISTRO-UFFICIALEU.0013038.04-08-2026-1.pdf",
    "vuoto": true
   },
   {

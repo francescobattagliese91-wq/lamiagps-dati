@@ -1,7 +1,16 @@
 {
  "provincia": "Prato",
- "aggiornato": "2026-12-18T11:56:45.489Z",
+ "aggiornato": "2026-12-18T14:06:23.608Z",
  "documenti": [
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/disponibilita-19-turno-di-nomina-da-gps-a.s.-2026-27-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità 19 turno di nomina da gps a.s. 2026-27.",
+   "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/",
+   "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
+   "data": null,
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
+  },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/disponibilita-19-turno-di-nomina-da-gps-a.s.-2026-27.pdf",
    "tipo": "altro-gps",
@@ -9,7 +18,8 @@
    "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/",
    "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
    "data": null,
-   "trovatoIl": "2026-12-18T11:56:45.489Z"
+   "trovatoIl": "2026-12-18T11:56:45.489Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/07/Graduatoria_Provinciale_AA_I_fascia.pdf",

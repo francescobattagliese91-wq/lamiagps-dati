@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T11:56:45.489Z",
+ "aggiornato": "2026-12-18T14:06:23.608Z",
  "pagine": [
   {
    "url": "https://mo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -43,6 +43,11 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/tag/bollettino-gps-5-turno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-17-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -228,6 +233,11 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/page/2/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/tag/17-bollettino-nomine-gps-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -438,16 +448,6 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/2026/08/04/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adaa-adee-a-s-26-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/tag/esiti-nomine-a-t-d-finalizzate-al-ruolo-da-1-fascia-gps-adaa-a-s-26-27/",
    "stato": 200,
    "tipo": "text/html"
   }

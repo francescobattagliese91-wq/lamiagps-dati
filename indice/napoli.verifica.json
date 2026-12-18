@@ -1,6 +1,6 @@
 {
  "provincia": "Napoli",
- "verificato": "2026-12-18T12:09:44.636Z",
+ "verificato": "2026-12-18T14:24:28.826Z",
  "bollettini": [
   {
    "numero": 7,
@@ -2773,6 +2773,12 @@
   {
    "numero": null,
    "caricatoIl": null,
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/Rettifica-nomina-GPS-MM.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/m_pi.AOOUSPNA.REGISTRO-UFFICIALEU.0028346.10-11-2026_Rett_bollettino_4_gps_sc_sec_II_gr_.pdf",
    "vuoto": true
   },
@@ -2781,6 +2787,31 @@
    "caricatoIl": null,
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/m_pi.AOOUSPNA.REGISTRO-UFFICIALEU.0027855.03-11-2026_nota_bollettino_gps.pdf",
    "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/10/Rettifiche-nomine-GPS-MM-25564.01-10-2026.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 3,
+   "gruppi": 2,
+   "gps": [
+    [
+     "A028",
+     "F1",
+     1,
+     309,
+     138
+    ],
+    [
+     "ADMM",
+     "F1",
+     2,
+     4817,
+     72.5
+    ]
+   ]
   }
  ],
  "graduatorie": [],

@@ -1,7 +1,17 @@
 {
  "provincia": "Viterbo",
- "aggiornato": "2026-12-18T11:56:45.489Z",
+ "aggiornato": "2026-12-18T14:06:23.608Z",
  "documenti": [
+  {
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_19_privacy.pdf",
+   "numero": 26,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_19_privacy.pdf",
+   "pagina": "https://www.provveditoratostudiviterbo.it/",
+   "titoloPagina": "USR LAZIO-AT di Viterbo",
+   "data": null,
+   "trovatoIl": "2026-12-18T14:06:23.608Z"
+  },
   {
    "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_18_privacy.pdf",
    "numero": 26,
