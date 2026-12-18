@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T05:57:19.541Z",
+ "aggiornato": "2026-12-18T08:18:20.158Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
@@ -33,6 +33,11 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/riscontro-collettivo-alle-istanze-di-accesso-agli-atti-per-bollettino-1-del-31-08-2026-relativo-alle-operazioni-di-conferimento-delle-supplenze-gae-gps-anno-scolastico-202/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -192,6 +197,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-9-di-nomina-docenti-a-t-d-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -203,8 +218,7 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/%7B%7Bviewerlink%7D%7D",
@@ -433,21 +447,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/avviso-disponibilita-posti-per-la-stipula-dei-contratti-a-tempo-determinato-personale-docente-bollettino-5-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/disponibilita-per-3-bollettino-per-la-stipula-di-contratti-a-t-d-28-09-2026/",
    "stato": 200,
    "tipo": "text/html"
   }
