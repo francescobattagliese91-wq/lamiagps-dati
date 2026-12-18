@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-18T14:06:23.608Z",
+ "aggiornato": "2026-12-18T15:54:35.554Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-infanzia-e-I-ciclo-turno-XIII-supplenze-GPS.pdf",
@@ -254,24 +254,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
-   "tipo": "altro-gps",
-   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
-   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-PROVVISORIE-SCUOLA-SECONDARIA-DI-1%C2%B0-GRADO.zip",
-   "tipo": "altro-gps",
-   "titolo": "GRADUATORIE PROVVISORIE SCUOLA SECONDARIA DI 1° GRADO",
-   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-SCUOLA-INFANZIA-A.S.-201718.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE DEFINITIVE SCUOLA INFANZIA A.S. 201718",
@@ -297,6 +279,26 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
+   "tipo": "altro-gps",
+   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
+   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-PROVVISORIE-SCUOLA-SECONDARIA-DI-1%C2%B0-GRADO.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE PROVVISORIE SCUOLA SECONDARIA DI 1° GRADO",
+   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-X-turno-supplenze-GPS-infanzia-e-I-ciclo.pdf",

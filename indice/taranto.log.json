@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T14:06:23.608Z",
+ "aggiornato": "2026-12-18T15:54:35.554Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://www.usptaranto.it/tag/rettifiche/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -358,7 +358,7 @@
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/2/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -403,12 +403,12 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -433,7 +433,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/07/31/nomine-in-ruolo-da-graduatorie-di-merito-del-concorso-2016/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
