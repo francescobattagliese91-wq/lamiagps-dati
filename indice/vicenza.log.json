@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T15:54:35.554Z",
+ "aggiornato": "2026-12-18T17:49:39.165Z",
  "pagine": [
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/09/15/anno-scolastico-2026-2027-nomine-a-tempo-determinato-per-supplenze-di-ogni-ordine-e-grado-turno-n-2-del-15-09-2026/",
@@ -67,6 +67,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/18/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-n-18-del-18-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/18/avviso-xviii-turno-supplenze-personale-docente-quadro-generale-delle-disponibilita-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/15/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-n-17-del-15-12-2026/",
    "stato": 200,
    "tipo": "text/html"
@@ -87,16 +97,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/decreto-di-esclusione-da-gps-candidata-ciaccio-claudia-cdc-am01-ii-fascia-as01-ii-fascia-gps-a009-ii-fascia-a016-ii-fascia-admm-i-fascia-adss-i-fascia-con-riserv-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://vicenza.istruzioneveneto.gov.it/category/Nomine/",
    "stato": 200,
    "tipo": "text/html"
@@ -113,6 +113,11 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/category/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/category/gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -247,6 +252,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/decreto-di-esclusione-da-gps-candidata-ciaccio-claudia-cdc-am01-ii-fascia-as01-ii-fascia-gps-a009-ii-fascia-a016-ii-fascia-admm-i-fascia-adss-i-fascia-con-riserv-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/04/decreto-di-esclusione-da-gps-covino-maria-cdc-b016-ii-fascia-admm-i-fascia-adss-i-fascia-con-riserva/",
    "stato": 200,
    "tipo": "text/html"
@@ -322,11 +332,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/11/10/avviso-xi-turno-supplenze-personale-docente-quadro-generale-delle-disponibilita-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://vicenza.istruzioneveneto.gov.it/category/docenti-posti-disponibili-per-nomine/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -363,11 +368,6 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/11/10/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-n-11-del-10-11-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/11/04/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-del-04-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   },

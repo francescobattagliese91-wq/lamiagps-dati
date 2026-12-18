@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T15:54:35.554Z",
+ "aggiornato": "2026-12-18T17:49:39.165Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -32,6 +32,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xix-turno-di-nomina-gps-a-s-2026-27-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -43,11 +48,6 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-comune-infanzia-e-primaria-i-c-marco-polo/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-sostegno-infanzia-e-primaria-i-c-marco-polo/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -182,13 +182,13 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-e-di-convalida-gps-a-s-2026-2027-3/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/page/2/",
-   "stato": 200,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xix-turno-di-nomina-gps-a-s-2026-27-2/wp-admin",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -207,12 +207,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-sostegno-infanzia-e-primaria-i-c-marco-polo/wp-admin",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-n-1-supplenza-scuola-primaria-posto-sostegno-n-111-ore-settimanali-fino-al-22-12-2026-ic-puddu/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-sostegno-infanzia-e-primaria-i-c-marco-polo/",
    "stato": 200,
    "tipo": "text/html"
   },
