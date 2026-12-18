@@ -1,6 +1,6 @@
 {
  "provincia": "Chieti",
- "aggiornato": "2026-12-17T21:54:05.595Z",
+ "aggiornato": "2026-12-18T05:57:19.541Z",
  "documenti": [
   {
    "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2025/07/CHIETI-GPS-2025.zip",
@@ -19,6 +19,26 @@
    "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/CHIETI-BOLLETTINO-TOTALE-NOMINE-2026-27-Rettificato.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "CHIETI BOLLETTINO TOTALE NOMINE CONFERMA SU SOSTEGNO 2026 27 -Rettificato [1 MB]",
+   "pagina": "https://www.istruzionechietipescara.it/2026/08/28/nomine-a-tempo-determinato-da-gps-continuita-didattica-per-docenti-su-posto-di-sostegno-a-s-2026-2027/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/PESCARA-BOLLETTINO-TOTALE-NOMINE-CONFERMA-SU-SOSTEGNO-26-27-Rettificato.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "PESCARA BOLLETTINO TOTALE NOMINE CONFERMA SU SOSTEGNO 26 27- Rettificato [893 KB]",
+   "pagina": "https://www.istruzionechietipescara.it/2026/08/28/nomine-a-tempo-determinato-da-gps-continuita-didattica-per-docenti-su-posto-di-sostegno-a-s-2026-2027/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/07/Elenco-Scuole-Polo-GPS-CHIETI.pdf",
@@ -77,28 +97,6 @@
    "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/CHIETI-BOLLETTINO-TOTALE-NOMINE-2026-27-Rettificato.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "CHIETI BOLLETTINO TOTALE NOMINE CONFERMA SU SOSTEGNO 2026 27 -Rettificato [1 MB]",
-   "pagina": "https://www.istruzionechietipescara.it/2026/08/28/nomine-a-tempo-determinato-da-gps-continuita-didattica-per-docenti-su-posto-di-sostegno-a-s-2026-2027/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/PESCARA-BOLLETTINO-TOTALE-NOMINE-CONFERMA-SU-SOSTEGNO-26-27-Rettificato.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "PESCARA BOLLETTINO TOTALE NOMINE CONFERMA SU SOSTEGNO 26 27- Rettificato [893 KB]",
-   "pagina": "https://www.istruzionechietipescara.it/2026/08/28/nomine-a-tempo-determinato-da-gps-continuita-didattica-per-docenti-su-posto-di-sostegno-a-s-2026-2027/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito Territoriale di Chieti e di Pescara www.istruzionechietipescara.it",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionechietipescara.it/wp-content/uploads/2026/08/GPS-PESCARA-12-08-2026.zip",

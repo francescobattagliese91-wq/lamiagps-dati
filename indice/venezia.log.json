@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T21:54:05.595Z",
+ "aggiornato": "2026-12-18T05:57:19.541Z",
  "pagine": [
   {
    "url": "https://venezia.istruzioneveneto.gov.it/",
@@ -33,16 +33,6 @@
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://venezia.istruzioneveneto.gov.it/20261210_34728/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://venezia.istruzioneveneto.gov.it/20261210_34724/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -88,11 +78,6 @@
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/20250812_32258/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://venezia.istruzioneveneto.gov.it/20261207_34720/",
    "stato": 200,
    "tipo": "text/html"
   },
