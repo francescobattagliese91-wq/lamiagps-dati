@@ -1,6 +1,6 @@
 {
  "provincia": "Napoli",
- "verificato": "2026-12-18T08:32:53.896Z",
+ "verificato": "2026-12-18T10:17:34.270Z",
  "bollettini": [
   {
    "numero": 7,
@@ -2768,12 +2768,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/RETTIFICHE-GPS_IV_BOLLETTINO.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uat-napoli.it/wp-content/uploads/2026/11/Rettifica-nomina-GPS-MM.pdf",
    "vuoto": true
   },
   {

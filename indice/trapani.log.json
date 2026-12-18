@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T08:18:20.158Z",
+ "aggiornato": "2026-12-18T10:03:22.999Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
@@ -218,7 +218,8 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/%7B%7Bopenpdflink%7D%7D",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 404,
+   "tipo": "text/html"
   },
   {
    "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/%7B%7Bviewerlink%7D%7D",
