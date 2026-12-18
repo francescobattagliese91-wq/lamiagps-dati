@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T19:57:18.072Z",
+ "aggiornato": "2026-12-18T21:52:57.258Z",
  "pagine": [
   {
    "url": "https://ra.istruzioneer.gov.it/2026/09/15/gps-a-s-2026-27-esiti-del-terzo-turno-di-nomina/",
@@ -78,8 +78,7 @@
   },
   {
    "url": "https://ra.istruzioneer.gov.it/2026/09/29/gps-a-s-2026-27-esiti-del-sesto-turno-di-nomina/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://ra.istruzioneer.gov.it/2026/09/29/gps-a-s-2026-27-esiti-del-sesto-turno-di-nomina/?share=jetpack-whatsapp",

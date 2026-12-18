@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T19:57:18.072Z",
+ "aggiornato": "2026-12-18T21:52:57.258Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -18,7 +18,7 @@
   },
   {
    "url": "https://www.usptaranto.it/?s=graduatorie+provinciali+2026",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -152,6 +152,86 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usptaranto.it/search/graduatorie+provinciali+2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/13/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-sec-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/04/pubblicazione-delle-graduatorie-provvisorie-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-se-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/07/15/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/07/02/13787_personale-ata_concorso-per-titoli-24-mesi-a-s-2025_2026-per-le-graduatorie-2026_2027_avviso-di-pubblicazione-delle-graduatorie-provvisorie-permanenti-provinciali-e-decreto-di-esclusione-dei-can/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/08/29/decreto-pubblicazione-gps-tutti-gli-ordini-e-gradi-di-scuola/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/08/07/pubblicazione-delle-graduatorie-provvisorie-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-se-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2024/08/09/gps-gdi-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferiment/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/27/prot-n-49723-del-26082026-avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-convocazi-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/26/v-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/26/iv-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/21/iii-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/20/esclusioni-docenti-titolo-estero-dalle-graduatorie-provinciali-per-le-supplenze-mancato-inoltro-domanda-di-riconoscimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usptaranto.it/search/bollettino+nomine+2026/",
    "stato": 200,
    "tipo": "text/html"
@@ -222,13 +302,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.usptaranto.it/2026/01/08/decreto-ministeriale-n-247-del-10-dicembre-2025-aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-e/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -358,7 +433,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/07/31/nomine-in-ruolo-da-graduatorie-di-merito-del-concorso-2016/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -373,81 +448,6 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/06/08/nomina-funzionario-per-lo-sviluppo-sw-e-della-rete-per-lanalisi-statistica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/04/integrazione-calendario-nomine-in-ruolo-per-il-giorno-07082017-per-la-scuola-secondaria-di-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/04/nomine-in-ruolo-da-fae-a-s-201718-scuola-secondaria-2-surroghe-nomine-in-ruolo-scuola-secondaria-1/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/03/convocazione-docenti-nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-2-grado-sostegno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/03/nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-di-1-e-2-grado-2/",
-   "stato": 503,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/02/nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-di-1-e-2-grado/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/30/rettifica-decreto-vitelli-daniela/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/24/assunzioni-a-tempo-indeterminato-del-personale-ata-per-la-s-201718-rettifica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/19/decreto-di-rettifica-trasferimenti-per-esecuzione-ordinanza-docenti-di-scuola-primaria-posti-di-sostegno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/19/decreto-rettifica-trasferimento-per-sentenza-ins-musillo-sandra/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/18/decreto-rettifica-trasferimenti-per-esecuzione-ordinanze-docenti-scuola-primaria-sostegno-e-comune/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/07/19/decreto-di-rettifica-al-ddg-16215-del-13072017-mutamento-dincarichi-dirigenziali-a-s-20172018/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/06/14/rettifica-mobilita-a-s-201718-sc-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/06/13/operazioni-di-attribuzione-degli-incarichi-dirigenziali-conferme-mutamenti-mobilita-interregionale-con-decorrenza-01092017-rettifica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/05/18/rettifica-mobilita/",
    "stato": 200,
    "tipo": "text/html"
   }
