@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T21:52:57.258Z",
+ "aggiornato": "2026-12-19T05:52:54.761Z",
  "pagine": [
   {
    "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -423,8 +423,7 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-della-scuola-secondaria-di-i-e-ii-grado-esiti-fase-2-turno-15-e-16-graduatorie-p/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/argomenti/graduatorie-personale-docente/page/2/",

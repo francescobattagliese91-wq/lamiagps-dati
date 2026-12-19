@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T21:52:57.258Z",
+ "aggiornato": "2026-12-19T05:52:54.761Z",
  "pagine": [
   {
    "url": "https://padova.istruzioneveneto.gov.it/2026/08/28/conferimento-delle-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-i-turno-di-nomina/",
@@ -418,13 +418,12 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2024/05/10/indizione-dei-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-del-personale-ata-indizione-dei-concorsi-nellanno-scolasti/",
-   "stato": 200,
+   "stato": 500,
    "tipo": "text/html"
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2023/06/23/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-permanenti-personale-ata-24-mesi-scelta-delle-sedi-allegato-g/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2022/08/09/assunzioni-a-tempo-indeterminato-personale-ata-dalle-graduatorie-permamenti-provinciali-avviso-2/",

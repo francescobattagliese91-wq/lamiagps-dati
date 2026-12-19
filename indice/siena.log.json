@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T21:52:57.258Z",
+ "aggiornato": "2026-12-19T05:52:54.761Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -378,8 +378,7 @@
   },
   {
    "url": "https://www.uspsi.it/09-09-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-ii-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://www.uspsi.it/12-01-26-nomine-a-tempo-determinato-da-gps-a-s-2025-26-xxix-turno/",

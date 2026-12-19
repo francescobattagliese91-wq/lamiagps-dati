@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T21:52:57.258Z",
+ "aggiornato": "2026-12-19T05:52:54.761Z",
  "pagine": [
   {
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps/3001-nomine-da-gps-primo-turno",
@@ -288,8 +288,7 @@
   },
   {
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=40&Itemid=546",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://www.ustli.it/usp_livorno/index.php/docenti/gps?start=50&Itemid=546",
