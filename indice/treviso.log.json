@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T07:58:34.943Z",
+ "aggiornato": "2026-12-19T09:53:46.084Z",
  "pagine": [
   {
    "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -123,16 +123,17 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esito-della-procedura-11/",
-   "stato": 500,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-avvio-fase-1-11/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-utilizzazioni-ed-assegnazioni-provvisorie-personale-ata-a-s-2026-27-pubblicazione-graduatorie-definitive-interprovinciali-e-sedi-assegnate/",
-   "stato": 500,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -152,7 +153,8 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-utilizzazioni-ed-assegnazioni-provvisorie-personale-ata-a-s-2026-27-pubblicazione-graduatorie-definitive-provinciali-e-sedi-assegnate/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/argomenti/reclutamento/graduatorie-dm-75/",

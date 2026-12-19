@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T07:58:34.943Z",
+ "aggiornato": "2026-12-19T09:53:46.084Z",
  "pagine": [
   {
    "url": "https://padova.istruzioneveneto.gov.it/2026/08/28/conferimento-delle-supplenze-al-personale-docente-ed-educativo-per-la-s-2026-27-bollettino-i-turno-di-nomina/",
@@ -28,7 +28,8 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/category/docenti-graduatorie-provinciali-per-le-supplenze-gps/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2026/08/28/assegnazioni-supplenze-su-posti-di-sostegno-per-la-tutela-della-continuita-didattica-a-s-2026-27/",
@@ -311,6 +312,21 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/09/15/3a-restituzione-posti-per-esaurimento-aspiranti-in-gps-allesito-del-iii-turno-di-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/09/11/2a-restituzione-posti-per-esaurimento-aspiranti-in-gps-allesito-del-ii-turno-di-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/2026/07/31/avviso-relativo-alle-supplenze-finalizzate-al-ruolo-su-posti-di-sostegno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://padova.istruzioneveneto.gov.it/2026/07/20/supplenze-2026-27-avviso-apertura-delle-funzioni-per-la-presentazione-delle-istanze-di-partecipazione-alle-procedure-di-attribuzione-dei-contratti-a-tempo-determinato-ai-sensi-dellarticolo-5/",
    "stato": 200,
    "tipo": "text/html"
@@ -327,6 +343,21 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2026/04/29/avviso-gps-2026-28-procedura-straordinaria-di-cui-allart-18-bis-comma-5-del-decreto-legislativo-13-aprile-2017-n-59-e-s-m-i-pubblicazione-d-m-n-58-del-31-marzo-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/category/docenti-graduatorie-provinciali-per-le-supplenze-gps/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/category/docenti-graduatorie-provinciali-per-le-supplenze-gps/page/3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/category/docenti-graduatorie-provinciali-per-le-supplenze-gps/page/4/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -417,36 +448,6 @@
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/2021/04/22/indizione-dei-concorsi-per-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-dellarea-a-e-b-del-personale-ata-indizione-dei-concorsi-nellanno-scol/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/2020/05/04/bandi-concorsi-per-titoli-per-laccesso-ai-profili-professionali-dellarea-a-as-b-personale-ata-graduatorie-permanenti-24-mesi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/08/04/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-educativo-esito-della-procedura-di-assegnazione-di-sede-gae/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/08/04/utilizzazioni-e-assegnazioni-provvisorie-personale-docente-a-s-2026-27-graduatorie-e-assegnazione-sedi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/04/17/ic-ponte-san-nicolo-pd-interpello-per-supplenza-su-classe-di-concorso-eeee-posto-comune-scuola-primaria-dal-20-04-2026-al-24-04-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/09/15/3a-restituzione-posti-per-esaurimento-aspiranti-in-gps-allesito-del-iii-turno-di-supplenze/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://padova.istruzioneveneto.gov.it/2026/09/11/2a-restituzione-posti-per-esaurimento-aspiranti-in-gps-allesito-del-ii-turno-di-supplenze/",
    "stato": 200,
    "tipo": "text/html"
   }
