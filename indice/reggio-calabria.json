@@ -1,6 +1,6 @@
 {
  "provincia": "Reggio Calabria",
- "aggiornato": "2026-12-19T13:53:38.057Z",
+ "aggiornato": "2026-12-19T15:50:08.969Z",
  "documenti": [
   {
    "url": "https://www.istruzioneatprc.it/wp-content/uploads/2026/06/AOODGPER.REGISTRO-UFFICIALE.2026.0016012.pdf",
@@ -27,7 +27,8 @@
    "pagina": "https://www.istruzioneatprc.it/aoogabmi27-20260216/",
    "titoloPagina": "Personale Docente ed Educativo &#8211; O.M. n. 27 del 16 febbraio 2026 &#8211; Procedure di aggiornamento e rinnovo GPS",
    "data": "2026-02-16",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzioneatprc.it/wp-content/uploads/2025/06/m_pi.AOODGPER.REGISTRO-UFFICIALEU.0141435.20-06-2025.pdf",
