@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T19:48:55.840Z",
+ "aggiornato": "2026-12-19T21:48:42.935Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -148,7 +148,7 @@
   },
   {
    "url": "https://www.usptaranto.it/tag/rettifiche/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -233,7 +233,7 @@
   },
   {
    "url": "https://www.usptaranto.it/search/bollettino+nomine+2026/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -418,7 +418,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {

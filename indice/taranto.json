@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-19T19:48:55.840Z",
+ "aggiornato": "2026-12-19T21:48:42.935Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-infanzia-e-I-ciclo-turno-XIII-supplenze-GPS.pdf",
@@ -281,6 +281,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-PER-LA-SCUOLA-SECONDARIA-DI-2%C2%B0.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE DEFINITIVE PER LA SCUOLA SECONDARIA DI 2° GRADO",
+   "pagina": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisoriescuolainfanzia.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE PROVVISORIE SCUOLA INFANZIA",
@@ -288,16 +297,6 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-PER-LA-SCUOLA-SECONDARIA-DI-2%C2%B0.zip",
-   "tipo": "altro-gps",
-   "titolo": "GRADUATORIE DEFINITIVE PER LA SCUOLA SECONDARIA DI 2° GRADO",
-   "pagina": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-X-turno-supplenze-GPS-infanzia-e-I-ciclo.pdf",
