@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T09:53:46.084Z",
+ "aggiornato": "2026-12-19T11:50:04.730Z",
  "pagine": [
   {
    "url": "https://lnx.csalaquila.it/wp/2026/08/28/bollettino-n-1-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
@@ -19,18 +19,15 @@
   },
   {
    "url": "https://lnx.csalaquila.it/wp/?s=bollettino+nomine+2026",
-   "stato": 502,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://lnx.csalaquila.it/?s=graduatorie+provinciali+2026",
-   "stato": 502,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://lnx.csalaquila.it/?s=bollettino+nomine+2026",
-   "stato": 502,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   }
  ]
 }
