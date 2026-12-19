@@ -1,6 +1,6 @@
 {
  "provincia": "Padova",
- "verificato": "2026-12-19T06:13:25.698Z",
+ "verificato": "2026-12-19T08:14:57.226Z",
  "bollettini": [
   {
    "numero": null,
@@ -432,36 +432,6 @@
    "vuoto": true
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-e-spezzoni-ord-restituiti-alle-scuole-per-esaurtimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-Orario-restituiti-alle-scuole-per-esaurtimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-2a-Restituzione-alle-scuole-di-posti-spezzoni-e-posti-orario-per-esaurimento-aspiranti-nominabili-da-GPS-Turno-II-signed.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Elenco-POSTI-restituiti-alle-scuole-capofila-allesito-del-II-Turno-GPS.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Elenco-POSTI-ORARIO-restituiti-alle-scuole-capofila-allesito-del-II-Turno-GPS.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 12,
    "caricatoIl": null,
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-25-Conferimento-incarichi-di-supplenza-personale-docente-a.s.-2025-26.pdf",
@@ -531,6 +501,36 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-2.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-e-spezzoni-ord-restituiti-alle-scuole-per-esaurtimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Posti-Orario-restituiti-alle-scuole-per-esaurtimento-aspiranti-GPS-allesito-del-III-Turno-di-nomina.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Decreto-2a-Restituzione-alle-scuole-di-posti-spezzoni-e-posti-orario-per-esaurimento-aspiranti-nominabili-da-GPS-Turno-II-signed.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Elenco-POSTI-restituiti-alle-scuole-capofila-allesito-del-II-Turno-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/09/Elenco-POSTI-ORARIO-restituiti-alle-scuole-capofila-allesito-del-II-Turno-GPS.pdf",
    "vuoto": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T05:52:54.761Z",
+ "aggiornato": "2026-12-19T07:58:34.943Z",
  "pagine": [
   {
    "url": "https://venezia.istruzioneveneto.gov.it/",
@@ -18,22 +18,19 @@
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/20250811_32254/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/interpelli-supplenze/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/20261216_34739/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/20261216_34736/",
-   "stato": 200,
+   "stato": 500,
    "tipo": "text/html"
   },
   {
@@ -63,21 +60,6 @@
   },
   {
    "url": "https://venezia.istruzioneveneto.gov.it/page/2/?s=graduatorie+provinciali+2026",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://venezia.istruzioneveneto.gov.it/tag/gps-graduatorie-provinciali-supplenze/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://venezia.istruzioneveneto.gov.it/20250811_32252/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://venezia.istruzioneveneto.gov.it/20250812_32258/",
    "stato": 200,
    "tipo": "text/html"
   },
