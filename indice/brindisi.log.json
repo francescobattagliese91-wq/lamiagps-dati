@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T19:51:58.867Z",
+ "aggiornato": "2026-12-20T22:00:25.191Z",
  "pagine": [
   {
    "url": "https://www.istruzionebrindisi.it/t-d-a-s-26-27-rettifiche-nomine-i-bollettino-docenti-di-ogni-ordine-e-grado/",
@@ -298,7 +298,8 @@
   },
   {
    "url": "https://www.istruzionebrindisi.it/xii-decreto-di-rettifica-dicembre-2026-2027/trackback/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.istruzionebrindisi.it/interpello-per-supplenza-su-classe-di-concorso-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-2026-27-18-ore/",

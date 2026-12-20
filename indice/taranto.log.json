@@ -1,9 +1,10 @@
 {
- "aggiornato": "2026-12-20T19:51:58.867Z",
+ "aggiornato": "2026-12-20T22:00:25.191Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2026/10/20/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-5/",
@@ -17,11 +18,13 @@
   },
   {
    "url": "https://www.usptaranto.it/?s=graduatorie+provinciali+2026",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/?s=bollettino+nomine+2026",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/graduatorie-per-supplenze-gps/",
@@ -35,7 +38,8 @@
   },
   {
    "url": "https://www.usptaranto.it/graduatorie-distituto/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/",
@@ -119,46 +123,191 @@
   },
   {
    "url": "https://www.usptaranto.it/tag/graduatoria/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/tag/graduatorie/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/tag/nomina/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/tag/nomine/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/tag/rettifica/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/tag/rettifiche/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/category/graduatorie-ad-esaurimento/",
-   "errore": "The operation was aborted due to timeout"
+   "url": "https://www.usptaranto.it/search/graduatorie+provinciali+2026/",
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2026/08/25/decreto-rettifiche-e-convalide-punteggi-gps-scuola-dellinfanzia-e-i-ciclo-di-istruzione/",
-   "errore": "The operation was aborted due to timeout"
+   "url": "https://www.usptaranto.it/2026/08/13/pubblicazione-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-sec-2/",
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2026/07/20/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate-2/",
-   "errore": "The operation was aborted due to timeout"
+   "url": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2026/07/17/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate/",
-   "errore": "The operation was aborted due to timeout"
+   "url": "https://www.usptaranto.it/2026/08/04/pubblicazione-delle-graduatorie-provvisorie-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-se-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/07/15/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/07/02/13787_personale-ata_concorso-per-titoli-24-mesi-a-s-2025_2026-per-le-graduatorie-2026_2027_avviso-di-pubblicazione-delle-graduatorie-provvisorie-permanenti-provinciali-e-decreto-di-esclusione-dei-can/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/08/29/decreto-pubblicazione-gps-tutti-gli-ordini-e-gradi-di-scuola/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/08/07/pubblicazione-delle-graduatorie-provvisorie-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-se-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2024/08/09/gps-gdi-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferiment/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/27/prot-n-49723-del-26082026-avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-convocazi-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/26/v-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/26/iv-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/21/iii-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/20/esclusioni-docenti-titolo-estero-dalle-graduatorie-provinciali-per-le-supplenze-mancato-inoltro-domanda-di-riconoscimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/search/bollettino+nomine+2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/09/02/riscontro-omnia-a-reclami-e-diffide-pervenuti-per-le-nomine-da-gps-1-bollettino-20252026/",
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2026/12/04/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-10-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/11/12/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-9-gps-signed/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/31/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-1-turno-gps-gae/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/09/18/gps-terzo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/01/07/gps-decreto-di-pubblicazione-turno-xiv-ultimo-turno-tutti-gli-ordini-e-gradi-di-scuola/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/category/graduatorie-ad-esaurimento/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/08/25/decreto-rettifiche-e-convalide-punteggi-gps-scuola-dellinfanzia-e-i-ciclo-di-istruzione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/07/20/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/07/17/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/category/graduatorie-distituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/01/08/decreto-ministeriale-n-247-del-10-dicembre-2025-aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-e/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2025/09/12/gps-comunicazione-di-esaurimento-della-gps-c-d-c-a033-autorizzazione-alla-nomina-da-graduatorie-di-istituto/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -209,16 +358,98 @@
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/2/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/3/",
-   "stato": 502,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/61/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/06/30/o-m-n-220-del-1242017-religione-cattolica-pubblicazione-graduatoria-provvisoria-201718/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/06/07/pubblicazione-graduatorie-dei-docenti-discipline-specifiche-dei-licei-musicali/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/23/pubblicazione-graduatorie-di-circolo-e-distituto-provvisorie-di-seconda-e-terza-fascia-ed-elenchi-correlati-relativi-a-pers-doc-sc-infanzia-primaria-sec-1-e-2-personale-educativ/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/11/graduatorie-provvisorie-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/07/31/nomine-in-ruolo-da-graduatorie-di-merito-del-concorso-2016/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/07/12/d-m-n-374-del-1-giugno-2017-aggiornamento-della-ii-e-iii-fascia-delle-graduatorie-di-circolo-e-d-istituto-del-personale-docente-ed-educativo-per-il-triennio-scolastico-20172020-costituzione-n/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/06/08/nomina-funzionario-per-lo-sviluppo-sw-e-della-rete-per-lanalisi-statistica/",
+   "stato": 200,
+   "tipo": "text/html"
   }
  ]
 }
