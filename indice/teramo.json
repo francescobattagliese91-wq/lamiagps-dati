@@ -1,6 +1,6 @@
 {
  "provincia": "Teramo",
- "aggiornato": "2026-12-19T21:48:42.935Z",
+ "aggiornato": "2026-12-20T05:52:14.421Z",
  "documenti": [
   {
    "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/12/Bollettino-DEFINITIVO-2.pdf",
@@ -586,26 +586,6 @@
    "tipo": "bollettino",
    "titolo": "Bollettino DEFINITIVO",
    "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/3",
-   "titoloPagina": "Archivio categoria: Nomine",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/BOLLETTINO-DEFINITIVO.pdf",
-   "numero": 8,
-   "tipo": "bollettino",
-   "titolo": "BOLLETTINO DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/4",
-   "titoloPagina": "Archivio categoria: Nomine",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/BOLLETTINO-DEFINITIVO.xlsx",
-   "numero": 8,
-   "tipo": "bollettino",
-   "titolo": "BOLLETTINO DEFINITIVO",
-   "pagina": "https://www.csateramo.it/wpusp/archive/category/nomine/page/4",
    "titoloPagina": "Archivio categoria: Nomine",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -1648,6 +1628,26 @@
    "pagina": "https://www.csateramo.it/wpusp/archive/category/graduatorie/page/3",
    "titoloPagina": "Archivio categoria: graduatorie",
    "data": "2026-09-01",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/BOLLETTINO-DEFINITIVO.pdf",
+   "numero": 8,
+   "tipo": "decreto-bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/dispositivo-pubblicazione-esiti-turno-ins-n-1-del-28082026",
+   "titoloPagina": "Dispositivo pubblicazione esiti turno INS n. 1 del 28/08/2026 &laquo; APT Teramo",
+   "data": "2026-08-28",
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.csateramo.it/wpusp/wp-content/uploads/2026/08/BOLLETTINO-DEFINITIVO.xlsx",
+   "numero": 8,
+   "tipo": "decreto-bollettino",
+   "titolo": "BOLLETTINO DEFINITIVO",
+   "pagina": "https://www.csateramo.it/wpusp/archive/dispositivo-pubblicazione-esiti-turno-ins-n-1-del-28082026",
+   "titoloPagina": "Dispositivo pubblicazione esiti turno INS n. 1 del 28/08/2026 &laquo; APT Teramo",
+   "data": "2026-08-28",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {

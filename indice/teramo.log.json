@@ -1,9 +1,10 @@
 {
- "aggiornato": "2026-12-19T21:48:42.935Z",
+ "aggiornato": "2026-12-20T05:52:14.421Z",
  "pagine": [
   {
    "url": "https://www.csateramo.it/wpusp/archive/dispositivo-pubblicazione-esiti-turno-ins-n-1-del-28082026",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.csateramo.it/wpusp/archive/pubblicazione-dispositivo-nomine-da-gps-a-s-20262027-turno-n-11-del-23112026",
