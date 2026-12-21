@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T10:17:07.811Z",
+ "aggiornato": "2026-12-21T11:59:58.078Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -32,6 +32,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xx-turno-di-nomina-gps-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-e-di-convalida-gps-c-n-s-cicognini/",
    "stato": 200,
    "tipo": "text/html"
@@ -43,11 +48,6 @@
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/line-errata-corrige-rettifica-parziale-del-decreto-prot-n-8802-del-26-11-2026-per-il-docente-gori-samuele/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -142,6 +142,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/line-errata-corrige-rettifica-parziale-del-decreto-prot-n-8802-del-26-11-2026-per-il-docente-gori-samuele/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/avviso-urgente-annullamento-xix-turno-di-nomina/",
    "stato": 200,
    "tipo": "text/html"
@@ -172,13 +177,13 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xviii-turno-di-nomina-gps/",
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/page/2/",
-   "stato": 200,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xx-turno-di-nomina-gps-a-s-2026-27/wp-admin",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -194,16 +199,6 @@
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/wp-admin",
    "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/line-errata-corrige-rettifica-parziale-del-decreto-prot-n-8802-del-26-11-2026-per-il-docente-gori-samuele/wp-admin",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/interpello-supplenze-brevi-fino-a-10-giorni-posto-comune-infanzia-e-primaria-i-c-marco-polo/",
-   "stato": 200,
    "tipo": "text/html"
   },
   {

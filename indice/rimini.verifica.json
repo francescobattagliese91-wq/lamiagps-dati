@@ -1,7 +1,37 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-21T10:35:40.598Z",
+ "verificato": "2026-12-21T12:17:39.468Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xix-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21978",
+   "dubbie": 0,
+   "data": "21/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "EEEE",
+     "F2",
+     1,
+     32,
+     47
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xix-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21979",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xix-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21980",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -362,18 +392,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2026/10/06/turno-v-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21214",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2026/11/30/turno-xiii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21848",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2026/11/30/turno-xiii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21849",
    "vuoto": true
   },
   {
@@ -794,6 +812,18 @@
      88
     ]
    ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/11/30/turno-xiii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21848",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/11/30/turno-xiii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21849",
+   "vuoto": true
   },
   {
    "numero": null,
@@ -1820,10 +1850,6 @@
   {
    "url": "https://rn.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva-2/?download=20653",
    "righe": 15943
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/08/18/personale-a-t-a-graduatoria-permanente-provinciale-definitiva-concorso-24-mesi-rettifica/?download=20551",
-   "righe": 0
   }
  ],
  "classiGraduatoria": 179

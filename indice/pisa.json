@@ -1,6 +1,6 @@
 {
  "provincia": "Pisa",
- "aggiornato": "2026-12-21T10:17:07.811Z",
+ "aggiornato": "2026-12-21T11:59:58.078Z",
  "documenti": [
   {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-30.pdf",
@@ -10,7 +10,8 @@
    "pagina": "https://www.usp-pi.it/incarichi-a-tempo-determinato-dodicesimo-turno-nomine-da-gps-a-s-2026-27/",
    "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
    "data": null,
-   "trovatoIl": "2026-12-15T15:00:23.049Z"
+   "trovatoIl": "2026-12-15T15:00:23.049Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/disponibilita-XII-TURNO-GPS.pdf",
@@ -19,7 +20,8 @@
    "pagina": "https://www.usp-pi.it/incarichi-a-tempo-determinato-dodicesimo-turno-nomine-da-gps-a-s-2026-27/",
    "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
    "data": null,
-   "trovatoIl": "2026-12-15T15:00:23.049Z"
+   "trovatoIl": "2026-12-15T15:00:23.049Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/07/Bollettino_TotaleNomine.pdf",

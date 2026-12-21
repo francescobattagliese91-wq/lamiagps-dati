@@ -1,7 +1,13 @@
 {
  "provincia": "Prato",
- "verificato": "2026-12-21T10:35:31.949Z",
+ "verificato": "2026-12-21T12:17:35.246Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-PER-IL-XX-TURNO-DI-NOMINA-DA-GPS.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,

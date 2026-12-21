@@ -1,7 +1,16 @@
 {
  "provincia": "Caltanissetta",
- "aggiornato": "2026-12-21T10:17:07.811Z",
+ "aggiornato": "2026-12-21T11:59:58.078Z",
  "documenti": [
+  {
+   "url": "https://cl-en.usr.sicilia.it/mancia-eliana-decreto-di-esclusione-gps-biennio-2026-2028-prima-fascia-per-la-graduatoria-admm-provincia-di-caltanissetta/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/mancia-eliana-decreto-di-esclusione-gps-biennio-2026-2028-prima-fascia-per-la-graduatoria-admm-provincia-di-caltanissetta/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-21T11:59:58.078Z"
+  },
   {
    "url": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-4/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",
