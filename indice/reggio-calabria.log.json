@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T11:59:58.078Z",
+ "aggiornato": "2026-12-21T14:18:15.810Z",
  "pagine": [
   {
    "url": "https://www.istruzioneatprc.it/aoousprc14671-20260829/",
@@ -13,8 +13,7 @@
   },
   {
    "url": "https://www.istruzioneatprc.it/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://www.istruzioneatprc.it/?s=graduatorie+provinciali+2026",
@@ -53,61 +52,6 @@
   },
   {
    "url": "https://www.istruzioneatprc.it/aoousprc17250-20261008/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc21575-20261211/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc21398-20261209/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc22045-20261217/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoodrcal38571-20261214/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc21496-20261210/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc21397-20261209/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc21067-20261202/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc20564-20261125/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc20283-20261120/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc20240-20261120/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzioneatprc.it/aoousprc20041-20261118/",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T11:59:58.078Z",
+ "aggiornato": "2026-12-21T14:18:15.810Z",
  "pagine": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -82,11 +82,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xiv-turno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/aspiranti-convocati-per-la-stipula-dei-contratti-di-lavoro-a-tempo-determinato-scuola-secondaria-e-personale-educativo/",
    "stato": 200,
    "tipo": "text/html"
@@ -143,6 +138,11 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/page/2/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xiv-turno/",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T11:59:58.078Z",
+ "aggiornato": "2026-12-21T14:18:15.810Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -53,6 +53,11 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-rettifica-mobilita-personale-docente-gallo-emanuela/",
    "stato": 200,
    "tipo": "text/html"
   },
