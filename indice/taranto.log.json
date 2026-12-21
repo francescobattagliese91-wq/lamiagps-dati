@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T17:57:33.079Z",
+ "aggiornato": "2026-12-21T19:57:25.133Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -23,8 +23,7 @@
   },
   {
    "url": "https://www.usptaranto.it/?s=bollettino+nomine+2026",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "terminated"
   },
   {
    "url": "https://www.usptaranto.it/graduatorie-per-supplenze-gps/",
@@ -203,7 +202,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/08/27/prot-n-49723-del-26082026-avviso-operazioni-di-assunzione-in-ruolo-per-la-s-20262027-assunzioni-a-tempo-indeterminato-da-graduatorie-di-merito-al-fine-della-scelta-della-provincia-convocazi-2/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -218,73 +217,19 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/08/21/iii-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://www.usptaranto.it/2026/08/20/esclusioni-docenti-titolo-estero-dalle-graduatorie-provinciali-per-le-supplenze-mancato-inoltro-domanda-di-riconoscimento/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/search/bollettino+nomine+2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2025/09/02/riscontro-omnia-a-reclami-e-diffide-pervenuti-per-le-nomine-da-gps-1-bollettino-20252026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/10/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-11-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/04/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-10-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/12/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-9-gps-signed/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/08/31/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-1-turno-gps-gae/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2025/09/18/gps-terzo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/01/07/gps-decreto-di-pubblicazione-turno-xiv-ultimo-turno-tutti-gli-ordini-e-gradi-di-scuola/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-ad-esaurimento/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://www.usptaranto.it/2026/08/25/decreto-rettifiche-e-convalide-punteggi-gps-scuola-dellinfanzia-e-i-ciclo-di-istruzione/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://www.usptaranto.it/2026/07/20/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate-2/",
@@ -308,6 +253,16 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/09/12/gps-comunicazione-di-esaurimento-della-gps-c-d-c-a033-autorizzazione-alla-nomina-da-graduatorie-di-istituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/10/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-11-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/04/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-10-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +398,50 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/06/08/nomina-funzionario-per-lo-sviluppo-sw-e-della-rete-per-lanalisi-statistica/",
+   "errore": "The operation was aborted due to timeout"
+  },
+  {
+   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
+   "url": "https://www.usptaranto.it/2017/08/04/integrazione-calendario-nomine-in-ruolo-per-il-giorno-07082017-per-la-scuola-secondaria-di-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/04/nomine-in-ruolo-da-fae-a-s-201718-scuola-secondaria-2-surroghe-nomine-in-ruolo-scuola-secondaria-1/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/03/convocazione-docenti-nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-2-grado-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/03/nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-di-1-e-2-grado-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/02/nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-di-1-e-2-grado/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/30/rettifica-decreto-vitelli-daniela/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/24/assunzioni-a-tempo-indeterminato-del-personale-ata-per-la-s-201718-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/19/decreto-di-rettifica-trasferimenti-per-esecuzione-ordinanza-docenti-di-scuola-primaria-posti-di-sostegno/",
    "stato": 200,
    "tipo": "text/html"
   }
