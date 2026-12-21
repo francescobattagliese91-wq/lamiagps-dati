@@ -1,7 +1,31 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-21T14:37:09.938Z",
+ "verificato": "2026-12-21T16:21:48.890Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21985",
+   "dubbie": 0,
+   "data": "21/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "EEEE",
+     "F2",
+     1,
+     41,
+     42.5
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21987",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -24,6 +48,12 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xix-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21979",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21984",
    "vuoto": true
   },
   {

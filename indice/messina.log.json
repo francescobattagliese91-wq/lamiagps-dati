@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T14:18:15.810Z",
+ "aggiornato": "2026-12-21T16:03:42.774Z",
  "pagine": [
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ii-turno-di-nomine/",
@@ -63,6 +63,11 @@
   },
   {
    "url": "https://me.usr.sicilia.it/diritto-allo-studio-permessi-retribuiti-per-il-diritto-allo-studio-personale-docente-della-scuola-dellinfanzia-primaria-secondaria-di-i-grado-secondaria-di-ii-grado-e-personale/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-convalida-punteggi-ferrara-susanna/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -239,6 +244,16 @@
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-gps-2026-28-cordici-maria-teresa/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-convalida-punteggi-ferrara-susanna/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-convalida-punteggi-ferrara-susanna/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   },
   {
@@ -433,21 +448,6 @@
   },
   {
    "url": "https://me.usr.sicilia.it/gps-secondo-decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/personale-ata-pubblicazione-bandi-ata-24-mesi-indizione-dei-concorsi-a-s-2025-2026-graduatorie-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   }

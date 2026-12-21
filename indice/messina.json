@@ -1,7 +1,16 @@
 {
  "provincia": "Messina",
- "aggiornato": "2026-12-21T14:18:15.810Z",
+ "aggiornato": "2026-12-21T16:03:42.774Z",
  "documenti": [
+  {
+   "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-convalida-punteggi-ferrara-susanna/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-convalida-punteggi-ferrara-susanna/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-21T16:03:42.774Z"
+  },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-convalida-e-rideterminazione-punteggi-castorina-valeria/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",
@@ -450,7 +459,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/854/11056/11058/gps-adaa-i-fascia.pdf",
@@ -460,7 +470,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/854/11056/11059/gps-adee-i-fascia.pdf",
@@ -470,7 +481,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/854/11056/11060/gps-admm-i-fascia.pdf",
@@ -480,7 +492,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/854/11056/11062/gps-adss-i-fascia.pdf",
@@ -490,7 +503,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/%7B%7Blinkdownload%7D%7D",
@@ -499,7 +513,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10839/graduatoria-provinciale-scuola-secondaria-di-secondo-grado-ii-fascia.pdf",
@@ -508,7 +523,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10837/graduatoria-provinciale-scuola-secondaria-di-secondo-grado-i-fascia.pdf",
@@ -517,7 +533,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10838/graduatoria-provinciale-scuola-secondaria-di-primo-grado-ii-fascia.pdf",
@@ -526,7 +543,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10834/graduatoria-provinciale-scuola-secondaria-di-primo-grado-i-fascia.pdf",
@@ -535,7 +553,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10832/graduatoria-provinciale-primaria-ii-fascia.pdf",
@@ -544,7 +563,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10833/graduatoria-provinciale-primaria-i-fascia.pdf",
@@ -553,7 +573,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10836/graduatoria-provinciale-personale-educativo-ii-fascia.pdf",
@@ -562,7 +583,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10835/graduatoria-provinciale-personale-educativo-i-fascia.pdf",
@@ -571,7 +593,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10830/graduatoria-provinciale-infanzia-ii-fascia.pdf",
@@ -580,7 +603,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10831/graduatoria-provinciale-infanzia-i-fascia.pdf",
@@ -589,7 +613,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10827/graduatoria-provinciale-educazione-motoria-ii-fascia.pdf",
@@ -598,7 +623,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/830/10825/10828/graduatoria-provinciale-educazione-motoria-i-fascia.pdf",
@@ -607,7 +633,8 @@
    "pagina": "https://me.usr.sicilia.it/decreto-di-pubblicazione-delle-graduatorie-provinciali-per-le-supplenze-valevoli-per-il-biennio-2024-2025-2025-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gps-riscontro-generalizzato-reclami-gps/%7B%7Blinkdownload%7D%7D",

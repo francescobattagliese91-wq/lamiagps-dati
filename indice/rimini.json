@@ -1,7 +1,25 @@
 {
  "provincia": "Rimini",
- "aggiornato": "2026-12-21T14:18:15.810Z",
+ "aggiornato": "2026-12-21T16:03:42.774Z",
  "documenti": [
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21985",
+   "tipo": "bollettino",
+   "titolo": "secondo bollettino nomine 21 dicembre-signed",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XX–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": null,
+   "trovatoIl": "2026-12-21T16:03:42.774Z"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21987",
+   "tipo": "altro-gps",
+   "titolo": "disponibilità al 21 dicembre-signed",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XX–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": null,
+   "trovatoIl": "2026-12-21T16:03:42.774Z"
+  },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xix-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21978",
    "tipo": "bollettino",
@@ -19,6 +37,15 @@
    "titoloPagina": "Turno XIX–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": null,
    "trovatoIl": "2026-12-21T11:59:58.078Z"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21984",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPRN.REGISTRO UFFICIALE(U).0008947.21-12-2026",
+   "pagina": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
+   "titoloPagina": "Turno XX–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
+   "data": "2026-12-21",
+   "trovatoIl": "2026-12-21T16:03:42.774Z"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xix-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21980",

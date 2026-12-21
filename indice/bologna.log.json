@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T14:18:15.810Z",
+ "aggiornato": "2026-12-21T16:03:42.774Z",
  "pagine": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -92,17 +92,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-26-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -237,11 +242,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/11/12/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-17-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://bo.istruzioneer.gov.it/2026/12/11/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-25-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -253,11 +253,6 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/03/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-23-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/01/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-22-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -317,6 +312,56 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
@@ -367,27 +412,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/?share=jetpack-whatsapp",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/14/restituzione-posti-adee-per-nomina-da-g-i-e-grad-prov-esaurite/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -423,31 +448,6 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/07/24/personale-ata-graduatorie-provinciali-provvisorie-valide-per-la-s-2026-27/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/07/24/personale-ata-graduatorie-provinciali-provvisorie-valide-per-la-s-2026-27/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/07/24/personale-ata-graduatorie-provinciali-provvisorie-valide-per-la-s-2026-27/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/07/24/personale-ata-graduatorie-provinciali-provvisorie-valide-per-la-s-2026-27/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/07/24/personale-ata-graduatorie-provinciali-provvisorie-valide-per-la-s-2026-27/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2025/09/05/personale-ata-avviso-pubblicazione-graduatorie-iii-fascia-dopo-verifica-ciad/",
    "stato": 200,
    "tipo": "text/html"
   }

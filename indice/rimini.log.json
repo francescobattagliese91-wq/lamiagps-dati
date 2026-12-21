@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T14:18:15.810Z",
+ "aggiornato": "2026-12-21T16:03:42.774Z",
  "pagine": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/09/10/turno-ii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
@@ -78,6 +78,11 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/tag/ctd-contratti-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -382,6 +387,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xix-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
@@ -433,21 +448,6 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprovinciali-e-o-utilizzazioni-2026-27/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprovinciali-e-o-utilizzazioni-2026-27/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   }

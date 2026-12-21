@@ -1,6 +1,6 @@
 {
  "provincia": "Frosinone",
- "aggiornato": "2026-12-21T14:18:15.810Z",
+ "aggiornato": "2026-12-21T16:03:42.774Z",
  "documenti": [
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/16%C2%B0-bollettino-Gps-del-16.12.26.pdf",
@@ -183,16 +183,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/11/14-bollettino-nomine-gps-25.11.26.pdf",
-   "numero": 14,
-   "tipo": "bollettino",
-   "titolo": "14 bollettino nomine gps 25.11.26",
-   "pagina": "https://www.uspistruzione.fr.it/wp2/nomine-personale-docente-14-bollettino-gps-25-11-26.html",
-   "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/10/10-bollettino-Gps-del-27.10.26.pdf",
    "numero": 10,
    "tipo": "altro-gps",
@@ -221,6 +211,17 @@
    "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/11/14-bollettino-nomine-gps-25.11.26.pdf",
+   "numero": 14,
+   "tipo": "bollettino",
+   "titolo": "14 bollettino nomine gps 25.11.26",
+   "pagina": "https://www.uspistruzione.fr.it/wp2/nomine-personale-docente-14-bollettino-gps-25-11-26.html",
+   "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/12/m_pi.AOOUSPFR.Registro-dei-decretiR.0000879.09-12-2026-decreto-di-esclusione-GPS-ADSS.pdf",
@@ -269,7 +270,8 @@
    "pagina": "https://www.uspistruzione.fr.it/wp2/nomine-personale-docente-14-bollettino-gps-25-11-26.html",
    "titoloPagina": "Ambito Territoriale Provincia di Frosinone",
    "data": "2026-11-25",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/wp-content/uploads/2026/11/m_pi.AOOUSPFR.Registro-dei-decretiR.0000776.09-11-2026-Reinserimento-ADAA-GPS.pdf",
