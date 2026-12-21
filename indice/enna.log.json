@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T06:16:14.131Z",
+ "aggiornato": "2026-12-21T08:33:26.377Z",
  "pagine": [
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-20262027-ii-turno/",
@@ -47,6 +47,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://cl-en.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-su-posto-di-assistente-tecnico-area-ar01-meccanica-conduzione-e-manutenzione-autoveicoli-cod-i32-con-mansione-di-autista-in-pos/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-4/",
    "stato": 200,
    "tipo": "text/html"
@@ -73,11 +78,6 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/vi-convocazione-personale-ata-calendario-operazioni-di-nomina-tempo-determinato-a-s-2026-2027-provincia-di-caltanissetta/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-x-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -177,6 +177,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://cl-en.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-su-posto-di-assistente-tecnico-area-ar01-meccanica-conduzione-e-manutenzione-autoveicoli-cod-i32-con-mansione-di-autista-in-pos/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-su-posto-di-assistente-tecnico-area-ar01-meccanica-conduzione-e-manutenzione-autoveicoli-cod-i32-con-mansione-di-autista-in-pos/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-4/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -238,26 +248,6 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/interpello-preventivo-nazionale-per-il-conferimento-di-supplenza-breve-art-2-comma-6-lett-c-e-dallart-11-dello-m-27-2026-e-a-tempo-determinato-su-posto-di-sostegno-scuola-primar/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-x-turno/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-x-turno/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/pubblicazione-graduatorie-provvisorie-permessi-diritto-allo-studio-anno-solare-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/interpello-per-supplenza-per-n-4-ore-settimanali-fino-al-08-06-2027-c-d-c-a041-scienze-e-tecnologie-informatiche/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -448,6 +438,11 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/graduatorie-ata-24-mesi-per-la-s-2026-27-pubblicazione-bandi-per-titoli-usr-per-la-sicilia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/page/1/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   }

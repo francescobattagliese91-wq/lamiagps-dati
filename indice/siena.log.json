@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T06:16:14.131Z",
+ "aggiornato": "2026-12-21T08:33:26.377Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -32,12 +32,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/18-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "url": "https://www.uspsi.it/21-12-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/18-12-26-ic-a-lorenzetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
+   "url": "https://www.uspsi.it/18-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -142,17 +142,12 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/18-12-26-ic-a-lorenzetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/16-12-26-ic-2-poggibonsi-interpello-nazionale-supplenza-su-cdc-adee-posto-sostegno-scuola-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/16-12-26-ic-tozzi-interpello-nazionale-supplenza-su-cdc-adaa-posto-comune-sostegno-scuola-infanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/16-12-26-ic-2-a-di-cambio-interpello-nazionale-supplenza-cdc-adee-sostegno-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -172,17 +167,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/25-08-26-assegnazioni-provvisorie-e-utilizzazioni-personale-ata-a-s-2026-27-pubblicazione-graduatorie-interprovinciali-definitive-con-sedi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspsi.it/page/2/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/page/3/?s=graduatorie+provinciali+2026",
+   "url": "https://www.uspsi.it/page/4/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -242,7 +232,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/16-12-26-ic-a-salvetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
+   "url": "https://www.uspsi.it/16-12-26-ic-tozzi-interpello-nazionale-supplenza-su-cdc-adaa-posto-comune-sostegno-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -253,6 +243,11 @@
   },
   {
    "url": "https://www.uspsi.it/search/graduatorie+provinciali+2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/25-08-26-assegnazioni-provvisorie-e-utilizzazioni-personale-ata-a-s-2026-27-pubblicazione-graduatorie-interprovinciali-definitive-con-sedi/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -292,42 +287,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/31-07-26-gps-provincia-di-siena-2026-28-ii-pubblicazione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/30-07-26-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-personale-ata-ripubblicazione-graduatorie-definitive/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/17-07-26-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-personale-ata-graduatorie-definitive/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/pubblicazione-gps-2026-28-di-ogni-ordine-e-grado-della-provincia-di-siena-di-cui-allo-m-n-27-del-14-febbraio-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/02-07-26-concorsi-per-soli-titoli-per-laccesso-ai-ruoli-provinciali-relativi-ai-profili-professionali-delle-ex-aree-a-e-b-personale-ata-graduatorie-provvisorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/22-06-26-scelta-delle-sedi-allegato-g-per-i-concorsi-dellanno-scolastico-2025-2026-in-relazione-alle-graduatorie-ata-24-mesi-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/19-01-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-88-2024/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/11-06-26-gps-avviso-apertura-funzioni-scioglimento-riserva/",
+   "url": "https://www.uspsi.it/page/3/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },

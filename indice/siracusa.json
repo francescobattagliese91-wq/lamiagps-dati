@@ -1,7 +1,16 @@
 {
  "provincia": "Siracusa",
- "aggiornato": "2026-12-21T06:16:14.131Z",
+ "aggiornato": "2026-12-21T08:33:26.377Z",
  "documenti": [
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-inserimento-con-riserva-e-rettifica-punteggio-gps/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-esclusione-inserimento-con-riserva-e-rettifica-punteggio-gps/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-21T08:33:26.377Z"
+  },
   {
    "url": "https://sr.usr.sicilia.it/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at/%7B%7Blinkdownload%7D%7D",
    "tipo": "graduatoria",

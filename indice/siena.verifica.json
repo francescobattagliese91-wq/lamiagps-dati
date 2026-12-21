@@ -1,6 +1,6 @@
 {
  "provincia": "Siena",
- "verificato": "2026-12-21T06:35:08.143Z",
+ "verificato": "2026-12-21T08:51:09.772Z",
  "bollettini": [
   {
    "numero": null,
@@ -23,10 +23,6 @@
  ],
  "graduatorie": [
   {
-   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GRADUATORIE-GPS-2026-28.zip",
-   "righe": 18535
-  },
-  {
    "url": "https://www.uspsi.it/wp-content/uploads/2025/04/m_pi.AOODRTO.Registro-regionale-dei-decreti-direttorialiR.0000166.17-04-2025_AA-1.pdf",
    "righe": 0
   },
@@ -43,5 +39,5 @@
    "righe": 0
   }
  ],
- "classiGraduatoria": 177
+ "classiGraduatoria": 0
 }

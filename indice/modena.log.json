@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T06:16:14.131Z",
+ "aggiornato": "2026-12-21T08:33:26.377Z",
  "pagine": [
   {
    "url": "https://mo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -43,11 +43,6 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/tag/bollettino-gps-5-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-17-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -228,6 +223,11 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/page/2/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-a-s-2026-27-17-turno/",
    "stato": 200,
    "tipo": "text/html"
   },

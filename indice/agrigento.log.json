@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T06:16:14.131Z",
+ "aggiornato": "2026-12-21T08:33:26.377Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -48,6 +48,11 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/6-avviso-di-convocazione-in-presenza-del-personale-a-t-a-di-1a-fascia-dei-collaboratori-scolastici-per-lattribuzione-degli-incarichi-a-tempo-determinato-anno-scolastico-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -242,6 +247,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://ag.usr.sicilia.it/6-avviso-di-convocazione-in-presenza-del-personale-a-t-a-di-1a-fascia-dei-collaboratori-scolastici-per-lattribuzione-degli-incarichi-a-tempo-determinato-anno-scolastico-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/6-avviso-di-convocazione-in-presenza-del-personale-a-t-a-di-1a-fascia-dei-collaboratori-scolastici-per-lattribuzione-degli-incarichi-a-tempo-determinato-anno-scolastico-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo-studio/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -433,21 +448,6 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2001-per-la-s-2025-2026-avviso-pubblicazione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-aggiornate-ed-integrate-ai-sensi-del-d-m-19-02-2025-n-26-valevoli-per-l/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/concorsi-per-titoli-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-laccesso-ai-ruoli-provinciali-dei-profili-professionali-dellarea-a-e-b-del-personale-at/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-graduatorie-provinciali-supplenze-gps-i-fascia-admm-sostegno-nella-scuola-secondaria-di-primo-grado-e-correlata-graduatoria-di-istituto-valida-per-il-biennio-2024-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

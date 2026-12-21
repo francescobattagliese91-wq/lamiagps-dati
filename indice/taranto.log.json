@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T06:16:14.131Z",
+ "aggiornato": "2026-12-21T08:33:26.377Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -303,12 +303,12 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/01/08/decreto-ministeriale-n-247-del-10-dicembre-2025-aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-e/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2025/09/12/gps-comunicazione-di-esaurimento-della-gps-c-d-c-a033-autorizzazione-alla-nomina-da-graduatorie-di-istituto/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -448,7 +448,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/06/08/nomina-funzionario-per-lo-sviluppo-sw-e-della-rete-per-lanalisi-statistica/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "provincia": "Siena",
- "aggiornato": "2026-12-21T06:16:14.131Z",
+ "aggiornato": "2026-12-21T08:33:26.377Z",
  "documenti": [
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007753.11-12-2026.pdf",
@@ -26,24 +26,6 @@
    "titolo": "GPS 2026-28 III PUBBLICAZIONE",
    "pagina": "https://www.uspsi.it/20-08-26-gps-provincia-di-siena-2026-28-iii-pubblicazione/",
    "titoloPagina": "20.08.26 GPS provincia di Siena 2026/28 – III pubblicazione",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GPS-2026-28-II-PUBBLICAZIONE.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS 2026-28 &#8211; II PUBBLICAZIONE",
-   "pagina": "https://www.uspsi.it/31-07-26-gps-provincia-di-siena-2026-28-ii-pubblicazione/",
-   "titoloPagina": "31.07.26 GPS provincia di Siena 2026/28 – II pubblicazione",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GRADUATORIE-GPS-2026-28.zip",
-   "tipo": "graduatoria",
-   "titolo": "GRADUATORIE GPS 2026 28",
-   "pagina": "https://www.uspsi.it/pubblicazione-gps-2026-28-di-ogni-ordine-e-grado-della-provincia-di-siena-di-cui-allo-m-n-27-del-14-febbraio-2026/",
-   "titoloPagina": "14.07.26 Pubblicazione GPS 2026/28 di ogni ordine e grado della provincia di Siena di cui all’O.M. n. 27 del 14 febbraio 2026",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
@@ -84,6 +66,26 @@
    "titoloPagina": "08.01.26 Nomine a tempo determinato da GPS a.s. 2025/26 – XXVIII turno",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GPS-2026-28-II-PUBBLICAZIONE.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2026-28 &#8211; II PUBBLICAZIONE",
+   "pagina": "https://www.uspsi.it/31-07-26-gps-provincia-di-siena-2026-28-ii-pubblicazione/",
+   "titoloPagina": "31.07.26 GPS provincia di Siena 2026/28 – II pubblicazione",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/07/GRADUATORIE-GPS-2026-28.zip",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIE GPS 2026 28",
+   "pagina": "https://www.uspsi.it/pubblicazione-gps-2026-28-di-ogni-ordine-e-grado-della-provincia-di-siena-di-cui-allo-m-n-27-del-14-febbraio-2026/",
+   "titoloPagina": "14.07.26 Pubblicazione GPS 2026/28 di ogni ordine e grado della provincia di Siena di cui all’O.M. n. 27 del 14 febbraio 2026",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/08/Bollettino-totale-nomine-28.08.26.xlsx",
@@ -430,7 +432,8 @@
    "pagina": "https://www.uspsi.it/31-07-26-gps-provincia-di-siena-2026-28-ii-pubblicazione/",
    "titoloPagina": "31.07.26 GPS provincia di Siena 2026/28 – II pubblicazione",
    "data": "2026-07-31",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/07/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0004780.27-07-2026.pdf",
@@ -448,7 +451,8 @@
    "pagina": "https://www.uspsi.it/pubblicazione-gps-2026-28-di-ogni-ordine-e-grado-della-provincia-di-siena-di-cui-allo-m-n-27-del-14-febbraio-2026/",
    "titoloPagina": "14.07.26 Pubblicazione GPS 2026/28 di ogni ordine e grado della provincia di Siena di cui all’O.M. n. 27 del 14 febbraio 2026",
    "data": "2026-07-14",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/06/Avviso-prot_15215.-del-11-06-2026_GPS.pdf",
@@ -457,7 +461,8 @@
    "pagina": "https://www.uspsi.it/11-06-26-gps-avviso-apertura-funzioni-scioglimento-riserva/",
    "titoloPagina": "11.06.26 GPS &#8211; Avviso apertura funzioni scioglimento riserva",
    "data": "2026-06-11",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/01/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0000260.19-01-2026.pdf",
@@ -466,7 +471,8 @@
    "pagina": "https://www.uspsi.it/19-01-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-88-2024/",
    "titoloPagina": "19.01.26 Esclusione da graduatorie provinciali di supplenza (GPS) O.M. 88/2024",
    "data": "2026-01-19",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/01/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0000132.12-01-2026.pdf",
