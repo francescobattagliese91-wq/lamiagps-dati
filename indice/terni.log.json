@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T08:33:26.377Z",
+ "aggiornato": "2026-12-21T10:17:07.811Z",
  "pagine": [
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-terni/nomine-a-t-d-personale-docente-a-s-2026-2027-provincia-di-terni-2/",
@@ -147,6 +147,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-23/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/decreto-nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia/",
    "stato": 200,
    "tipo": "text/html"
@@ -163,11 +168,6 @@
   },
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-21/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-21/",
    "stato": 200,
    "tipo": "text/html"
   },

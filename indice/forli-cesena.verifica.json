@@ -1,7 +1,32 @@
 {
  "provincia": "Forli'-Cesena",
- "verificato": "2026-12-21T08:50:54.018Z",
+ "verificato": "2026-12-21T10:35:24.651Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/12/Bollettino-totale-nomine-del-21-dicembre-signed.pdf",
+   "dubbie": 0,
+   "data": "21/12/2026",
+   "nomine": 3,
+   "gruppi": 3,
+   "gps": [
+    [
+     "AAAA",
+     "F2",
+     1,
+     32,
+     28
+    ],
+    [
+     "ADSS",
+     "F1",
+     1,
+     294,
+     52
+    ]
+   ]
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -194,84 +219,6 @@
      1,
      133,
      68
-    ]
-   ]
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/11/Bollettino-totale-nomine-del-9-novembre-signed.pdf",
-   "dubbie": 0,
-   "data": "09/11/2026",
-   "nomine": 4,
-   "gruppi": 4,
-   "gps": [
-    [
-     "AAAA",
-     "F1",
-     1,
-     155,
-     148
-    ],
-    [
-     "AM12",
-     "F1",
-     1,
-     109,
-     78.5
-    ],
-    [
-     "AS12",
-     "F1",
-     1,
-     127,
-     72
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fc.istruzioneer.gov.it/wp-content/uploads/sites/4/2026/11/Esito-bollettino-del-6-novembre-signed.pdf",
-   "dubbie": 0,
-   "data": "06/11/2026",
-   "nomine": 6,
-   "gruppi": 6,
-   "gps": [
-    [
-     "AAAA",
-     "F1",
-     1,
-     105,
-     197
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     276,
-     60
-    ],
-    [
-     "AM12",
-     "F1",
-     1,
-     78,
-     93
-    ],
-    [
-     "AS12",
-     "F1",
-     1,
-     115,
-     76
-    ],
-    [
-     "EEEE",
-     "F2",
-     1,
-     32,
-     32
     ]
    ]
   },

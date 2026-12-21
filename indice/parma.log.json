@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T08:33:26.377Z",
+ "aggiornato": "2026-12-21T10:17:07.811Z",
  "pagine": [
   {
    "url": "https://pr.istruzioneer.gov.it/",
@@ -33,11 +33,6 @@
   },
   {
    "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -98,6 +93,11 @@
   },
   {
    "url": "https://pr.istruzioneer.gov.it/2026/07/17/personale-ata-graduatorie-permanenti-provinciali-definitive-24-mesi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -287,31 +287,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/?share=x",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://pr.istruzioneer.gov.it/2026/09/08/personale-ata-rettifica-graduatorie-provinciali-permanenti-a-s-2026-27/?share=x",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +423,31 @@
   },
   {
    "url": "https://pr.istruzioneer.gov.it/2026/07/02/personale-ata-graduatorie-permanenti-provinciali-provvisorie-per-la-s-2026-27/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/2026/07/02/personale-ata-graduatorie-permanenti-provinciali-provvisorie-per-la-s-2026-27/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/2026/02/24/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?share=x",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/2026/02/24/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/2026/02/24/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/2026/02/24/graduatorie-provinciali-e-distituto-per-supplenze-biennio-2026-27-e-2027-28/?share=telegram",
    "stato": 200,
    "tipo": "text/html"
   }
