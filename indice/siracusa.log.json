@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T22:00:25.191Z",
+ "aggiornato": "2026-12-21T06:16:14.131Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -333,8 +333,7 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://sr.usr.sicilia.it/avviso-ordinanza-ministeriale-del-16-febbraio-2026-n-27-procedure-di-aggiornamento-e-rinnovo-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3/%7B%7Bviewerlink%7D%7D",
