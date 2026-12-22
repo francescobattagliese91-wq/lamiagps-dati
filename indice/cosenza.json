@@ -1,7 +1,16 @@
 {
  "provincia": "Cosenza",
- "aggiornato": "2026-12-22T08:21:53.075Z",
+ "aggiornato": "2026-12-22T10:05:35.857Z",
  "documenti": [
+  {
+   "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0019094.21-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPCS.REGISTRO UFFICIALE(U).0019094.21-12-2026",
+   "pagina": "https://www.istruzione.calabria.it/cosenza/aoouspcs19094-261222/",
+   "titoloPagina": "GPS 2026/2028 – PUBBLICAZIONE DECRETO ESCLUSIONE CDC B028",
+   "data": "2026-12-21",
+   "trovatoIl": "2026-12-22T10:05:35.857Z"
+  },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0018951.17-12-2026.pdf",
    "tipo": "altro-gps",
@@ -58,7 +67,8 @@
    "pagina": "https://www.istruzione.calabria.it/cosenza/aoouspcs17568-20261120/",
    "titoloPagina": "INCARICHI TD 2026/2027 &#8211; Pubblicazione esiti SETTIMO turno di nomina",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0018476.07-12-2026.pdf",

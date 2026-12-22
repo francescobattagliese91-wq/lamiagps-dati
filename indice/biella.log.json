@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T08:21:53.075Z",
+ "aggiornato": "2026-12-22T10:05:35.857Z",
  "pagine": [
   {
    "url": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-1-turno-gps/",
@@ -152,17 +152,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-13-turno-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-12-turno-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-11-turno-gps/",
+   "url": "https://www.istruzionepiemonte.it/biella/page/3/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionepiemonte.it/biella/page/3/?s=graduatorie+provinciali+2026",
+   "url": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-2-turno-gps/",
    "stato": 200,
    "tipo": "text/html"
   }

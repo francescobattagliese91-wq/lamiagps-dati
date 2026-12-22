@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T08:21:53.075Z",
+ "aggiornato": "2026-12-22T10:05:35.857Z",
  "pagine": [
   {
    "url": "https://www.istruzionebrindisi.it/t-d-a-s-26-27-rettifiche-nomine-i-bollettino-docenti-di-ogni-ordine-e-grado/",
@@ -27,6 +27,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionebrindisi.it/esclusione-gps-2026-28-cdc-adss-i-fascia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/category/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionebrindisi.it/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -38,11 +48,6 @@
   },
   {
    "url": "https://www.istruzionebrindisi.it/decreto-esclusione-gps-2026-28-cdc-adss-i-fascia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/category/gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -117,11 +122,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/pubblicazione-delle-disponibilita-residue-per-ogni-grado-e-ordine-di-scuola-per-il-conferimento-di-incarichi-a-tempo-determinato-a-s-2026-27-ix-turno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionebrindisi.it/personale-ata_concorso-per-titoli-24-mesi-a-s-2025_2026-per-le-graduatorie-2026_2027_decreto-di-pubblicazione-delle-graduatorie-provvisorie-permanenti-provinciali-e-decreto-di-esclusione-dei-candidat/",
    "stato": 200,
    "tipo": "text/html"
@@ -162,22 +162,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/interpello-per-supplenza-fino-al-30-06-2027-classe-di-concorso-a027-matematica-e-fisica/",
+   "url": "https://www.istruzionebrindisi.it/supplenza-breve-posto-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/trackback/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/pubblicazione-delle-disponibilita-residue-per-ogni-grado-e-ordine-di-scuola-per-il-conferimento-di-incarichi-a-tempo-determinato-a-s-2026-27-xiii-turno/trackback/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/decreto-esclusione-gps-2026-28-cdc-adss-i-fascia/trackback/",
+   "url": "https://www.istruzionebrindisi.it/esclusione-gps-2026-28-cdc-adss-i-fascia/trackback/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -287,7 +277,22 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionebrindisi.it/esclusioni-gps-2026-28-palmisano-vincenza-angiuli-emanuela-dalla-costa-paola-antonia-sandrine-randrianandrasana/",
+   "url": "https://www.istruzionebrindisi.it/interpello-per-supplenza-fino-al-30-06-2027-classe-di-concorso-a027-matematica-e-fisica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/trackback/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/pubblicazione-delle-disponibilita-residue-per-ogni-grado-e-ordine-di-scuola-per-il-conferimento-di-incarichi-a-tempo-determinato-a-s-2026-27-xiii-turno/trackback/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionebrindisi.it/decreto-esclusione-gps-2026-28-cdc-adss-i-fascia/trackback/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -313,11 +318,6 @@
   },
   {
    "url": "https://www.istruzionebrindisi.it/interpello-nazionale-conferimento-supplenza-temporanea-del-personae-docente-classe-di-concorso-b022-scuola-secondaria-di-ii/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/interpello-nazionale-per-supplenza-di-n-1-posto-fino-al-30-06-2027-e-n-1-posto-al-31-03-2027-profilo-operatore-addetto-ai-servizi-agrarie/",
    "stato": 200,
    "tipo": "text/html"
   },
