@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-22T20:01:56.525Z",
+ "aggiornato": "2026-12-22T21:55:40.339Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-infanzia-e-I-ciclo-turno-XIII-supplenze-GPS.pdf",
@@ -71,52 +71,8 @@
    "pagina": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T10:32:33.037Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/07/GPS-INFANZIA-E-I-CICLO-PED.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS INFANZIA E I CICLO &#8211; PED",
-   "pagina": "https://www.usptaranto.it/2026/07/15/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/07/GPS-II-GRADO.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS &#8211; II GRADO",
-   "pagina": "https://www.usptaranto.it/2026/07/15/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2024/09/GPS-DEFINITIVE-24-26-TUTTI-GLI-ORDINI-E-GRADI-1.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS DEFINITIVE 24-26 TUTTI GLI ORDINI E GRADI",
-   "pagina": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2024/08/GPS-24-26-PERSONALE-DOCENTE-ED-EDUCATIVO-TUTTI-GLI-ORDINI-E-GRADI.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS 24-26 PERSONALE DOCENTE ED EDUCATIVO TUTTI GLI ORDINI E GRADI",
-   "pagina": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2024/08/GPS-24-26-PERSONALE-DOCENTE-ED-EDUCATIVO-TUTTI-GLI-ORDINI-E-GRADI-DI-SCUOLA-1.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS 24-26 PERSONALE DOCENTE ED EDUCATIVO TUTTI GLI ORDINI E GRADI DI SCUOLA",
-   "pagina": "https://www.usptaranto.it/2024/08/09/gps-gdi-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferiment/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:32:33.037Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/11/Bollettino-TURNO-9-supplenze-GPS-a.s.-2026-27.pdf",
@@ -149,6 +105,16 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/TURNO-1-Bollettino-nomine-supplenze.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "TURNO 1 &#8211; Bollettino nomine supplenze",
+   "pagina": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/01/Bollettino_TotaleNomine.pdf",
    "numero": 1,
    "tipo": "bollettino",
@@ -159,11 +125,50 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/TURNO-1-Bollettino-nomine-supplenze.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "TURNO 1 &#8211; Bollettino nomine supplenze",
-   "pagina": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/07/GPS-INFANZIA-E-I-CICLO-PED.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS INFANZIA E I CICLO &#8211; PED",
+   "pagina": "https://www.usptaranto.it/2026/07/15/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/07/GPS-II-GRADO.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS &#8211; II GRADO",
+   "pagina": "https://www.usptaranto.it/2026/07/15/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2024/09/GPS-DEFINITIVE-24-26-TUTTI-GLI-ORDINI-E-GRADI-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS DEFINITIVE 24-26 TUTTI GLI ORDINI E GRADI",
+   "pagina": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2024/08/GPS-24-26-PERSONALE-DOCENTE-ED-EDUCATIVO-TUTTI-GLI-ORDINI-E-GRADI.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS 24-26 PERSONALE DOCENTE ED EDUCATIVO TUTTI GLI ORDINI E GRADI",
+   "pagina": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2024/08/GPS-24-26-PERSONALE-DOCENTE-ED-EDUCATIVO-TUTTI-GLI-ORDINI-E-GRADI-DI-SCUOLA-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS 24-26 PERSONALE DOCENTE ED EDUCATIVO TUTTI GLI ORDINI E GRADI DI SCUOLA",
+   "pagina": "https://www.usptaranto.it/2024/08/09/gps-gdi-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferiment/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z",
@@ -176,8 +181,7 @@
    "pagina": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T09:14:48.270Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T09:14:48.270Z"
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/09/bollettino-turno-2-supplenze-GPS-GAE.pdf",
@@ -200,29 +204,21 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/08/GPS-INFANZIA-E-I-CICLO-PED.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS-INF",
-   "pagina": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/08/GPS-II-GRADO.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS &#8211; II GRADO",
-   "pagina": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/Bollettino-TURNO-10-supplenze-GPS-a.s.-2026-27-2.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "bollettino",
    "titolo": "Bollettino TURNO 10 supplenze &#8211; GPS &#8211; a.s. 2026-27",
    "pagina": "https://www.usptaranto.it/2026/12/04/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-10-gps/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2018/11/Concorso-docenti-DDG85-2018-graduatoria-definitiva-signed.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Concorso docenti DDG85-2018 graduatoria definitiva-signed",
+   "pagina": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -264,6 +260,15 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-SCUOLA-INFANZIA-A.S.-201718.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE DEFINITIVE SCUOLA INFANZIA A.S. 201718",
+   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-PER-LA-SCUOLA-SECONDARIA-DI-2%C2%B0.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE DEFINITIVE PER LA SCUOLA SECONDARIA DI 2° GRADO",
@@ -273,30 +278,30 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisoriescuolainfanzia.zip",
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/08/GPS-INFANZIA-E-I-CICLO-PED.zip",
    "tipo": "altro-gps",
-   "titolo": "GRADUATORIE PROVVISORIE SCUOLA INFANZIA",
-   "pagina": "https://www.usptaranto.it/2017/08/11/graduatorie-provvisorie-scuola-infanzia/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2018/11/Concorso-docenti-DDG85-2018-graduatoria-definitiva-signed.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "Concorso docenti DDG85-2018 graduatoria definitiva-signed",
-   "pagina": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
+   "titolo": "GPS-INF",
+   "pagina": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z",
    "nonPiuVisto": true
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-SCUOLA-INFANZIA-A.S.-201718.zip",
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/08/GPS-II-GRADO.zip",
    "tipo": "altro-gps",
-   "titolo": "GRADUATORIE DEFINITIVE SCUOLA INFANZIA A.S. 201718",
-   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
+   "titolo": "GPS &#8211; II GRADO",
+   "pagina": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisoriescuolainfanzia.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE PROVVISORIE SCUOLA INFANZIA",
+   "pagina": "https://www.usptaranto.it/2017/08/11/graduatorie-provvisorie-scuola-infanzia/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z",
