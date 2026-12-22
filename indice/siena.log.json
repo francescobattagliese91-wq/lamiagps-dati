@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T14:16:27.913Z",
+ "aggiornato": "2026-12-22T16:05:11.590Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -28,6 +28,11 @@
   },
   {
    "url": "https://www.uspsi.it/31-08-26-immissioni-in-ruolo-area-dei-funzionari-e-dellelevata-qualificazione-ex-dsga-a-s-2026-2027-rettifica-assegnazione-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/22-12-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xxii-turno-di-nomina-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -162,11 +167,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/18-12-26-ic-a-lorenzetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspsi.it/03-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -202,11 +202,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/28-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xiv-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspsi.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -237,6 +232,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/28-10-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xiv-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/09-10-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "stato": 200,
    "tipo": "text/html"
@@ -247,7 +247,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/16-12-26-ic-2-poggibonsi-interpello-nazionale-supplenza-su-cdc-adee-posto-sostegno-scuola-primaria/",
+   "url": "https://www.uspsi.it/18-12-26-ic-a-lorenzetti-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },

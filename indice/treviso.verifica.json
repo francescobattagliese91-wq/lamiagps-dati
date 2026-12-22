@@ -1,6 +1,6 @@
 {
  "provincia": "Treviso",
- "verificato": "2026-12-22T14:37:48.947Z",
+ "verificato": "2026-12-22T16:20:23.667Z",
  "bollettini": [
   {
    "numero": 12,
@@ -1210,18 +1210,6 @@
    ]
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-integrazione-disp.-13%C2%B0-turno-gps.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-integrazione-disponibilita.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 11,
    "caricatoIl": null,
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Bollettino_TotaleNomine-Turno12.pdf",
@@ -2398,6 +2386,18 @@
      68
     ]
    ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/Primaria-integrazione-disp.-13%C2%B0-turno-gps.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/11/I-grado-integrazione-disponibilita.pdf",
+   "vuoto": true
   },
   {
    "numero": null,

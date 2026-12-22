@@ -1,7 +1,25 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-22T14:16:27.913Z",
+ "aggiornato": "2026-12-22T16:05:11.590Z",
  "documenti": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_9078-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/9078-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-22T16:05:11.590Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_9076-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/9076-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-22T16:05:11.590Z"
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-22-ic-massalombarda-primaria.pdf",
    "tipo": "altro-gps",

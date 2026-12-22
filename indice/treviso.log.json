@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T14:16:27.913Z",
+ "aggiornato": "2026-12-22T16:05:11.590Z",
  "pagine": [
   {
    "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -107,16 +107,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-13-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/integrazione-alle-disponibilita-per-il-turno-13-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://treviso.istruzioneveneto.gov.it/personale-ata-utilizzazioni-ed-assegnazioni-provvisorie-personale-ata-a-s-2026-27-pubblicazione-graduatorie-definitive-interprovinciali-e-sedi-assegnate/",
    "stato": 200,
    "tipo": "text/html"
@@ -217,6 +207,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-13-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-12-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -283,6 +278,11 @@
   },
   {
    "url": "https://treviso.istruzioneveneto.gov.it/esito-ventottesimo-turno-di-nomina-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/integrazione-alle-disponibilita-per-il-turno-13-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },

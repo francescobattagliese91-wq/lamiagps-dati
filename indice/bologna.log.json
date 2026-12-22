@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T14:16:27.913Z",
+ "aggiornato": "2026-12-22T16:05:11.590Z",
  "pagine": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -368,7 +368,8 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=facebook",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=linkedin",
