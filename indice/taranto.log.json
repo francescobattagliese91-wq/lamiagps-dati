@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T06:03:52.833Z",
+ "aggiornato": "2026-12-22T08:21:53.075Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -277,26 +277,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/category/graduatorie-ad-esaurimento/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/08/25/decreto-rettifiche-e-convalide-punteggi-gps-scuola-dellinfanzia-e-i-ciclo-di-istruzione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/07/20/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/07/17/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.usptaranto.it/category/graduatorie-distituto/",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +428,26 @@
   },
   {
    "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/04/integrazione-calendario-nomine-in-ruolo-per-il-giorno-07082017-per-la-scuola-secondaria-di-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/04/nomine-in-ruolo-da-fae-a-s-201718-scuola-secondaria-2-surroghe-nomine-in-ruolo-scuola-secondaria-1/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/03/convocazione-docenti-nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-2-grado-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/03/nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-di-1-e-2-grado-2/",
    "stato": 200,
    "tipo": "text/html"
   }
