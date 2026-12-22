@@ -1,7 +1,16 @@
 {
  "provincia": "Modena",
- "aggiornato": "2026-12-22T10:05:35.857Z",
+ "aggiornato": "2026-12-22T11:58:48.383Z",
  "documenti": [
+  {
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2026/12/m_pi.AOODRER.REGISTRO-UFFICIALEU.0048401.22-12-2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "Avviso prot. n. 48401 del 22.12.2026",
+   "pagina": "https://mo.istruzioneer.gov.it/2026/12/22/pubblicazione-stato-delle-nomine-dalle-graduatorie-dei-concorsi-rettifica/",
+   "titoloPagina": "PUBBLICAZIONE STATO DELLE NOMINE DALLE GRADUATORIE DEI CONCORSI &#8211; rettifica",
+   "data": "2026-12-22",
+   "trovatoIl": "2026-12-22T11:58:48.383Z"
+  },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/12/Bollettino_TotaleNomine-3.pdf",
    "numero": 12,
@@ -912,7 +921,8 @@
    "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
    "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/EE-1.zip",
@@ -921,7 +931,8 @@
    "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
    "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/MM-1.zip",
@@ -930,7 +941,8 @@
    "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
    "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/SS-1.zip",
@@ -939,7 +951,8 @@
    "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
    "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/PP-1.zip",
@@ -948,7 +961,8 @@
    "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
    "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_TotaleNomine-ADAA-ADEE-2.pdf",
@@ -1344,7 +1358,8 @@
    "pagina": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
    "titoloPagina": "Ripubblicazione GPS di ogni ordine e grado della provincia di Modena – 2024/2026",
    "data": "2024-08-21",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2024/08/m_pi.AOODRER.Registro-DecretiR.0000696.12-08-2024.pdf",

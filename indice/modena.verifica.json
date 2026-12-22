@@ -1,7 +1,13 @@
 {
  "provincia": "Modena",
- "verificato": "2026-12-22T10:25:40.818Z",
+ "verificato": "2026-12-22T12:17:23.694Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2026/12/m_pi.AOODRER.REGISTRO-UFFICIALEU.0048401.22-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T10:05:35.857Z",
+ "aggiornato": "2026-12-22T11:58:48.383Z",
  "pagine": [
   {
    "url": "https://mo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -43,6 +43,11 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/tag/bollettino-gps-5-turno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/2026/12/22/pubblicazione-stato-delle-nomine-dalle-graduatorie-dei-concorsi-rettifica/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/2024/09/05/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/2024/08/21/ripubblicazione-gps-di-ogni-ordine-e-grado-della-provincia-di-modena-2024-2026/",
    "stato": 200,
    "tipo": "text/html"
   }
