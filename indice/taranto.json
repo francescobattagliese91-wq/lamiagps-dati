@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-22T17:58:13.194Z",
+ "aggiornato": "2026-12-22T20:01:56.525Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-infanzia-e-I-ciclo-turno-XIII-supplenze-GPS.pdf",
@@ -149,16 +149,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/TURNO-1-Bollettino-nomine-supplenze.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "TURNO 1 &#8211; Bollettino nomine supplenze",
-   "pagina": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/01/Bollettino_TotaleNomine.pdf",
    "numero": 1,
    "tipo": "bollettino",
@@ -169,13 +159,25 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/TURNO-1-Bollettino-nomine-supplenze.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "TURNO 1 &#8211; Bollettino nomine supplenze",
+   "pagina": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisories_infanzia.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE PROVVISORIE INFANZIA",
    "pagina": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
    "titoloPagina": "",
    "data": null,
-   "trovatoIl": "2026-12-10T09:14:48.270Z"
+   "trovatoIl": "2026-12-10T09:14:48.270Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/09/bollettino-turno-2-supplenze-GPS-GAE.pdf",
@@ -226,16 +228,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2018/11/Concorso-docenti-DDG85-2018-graduatoria-definitiva-signed.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "Concorso docenti DDG85-2018 graduatoria definitiva-signed",
-   "pagina": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/grad.R.C.definitiva.signed.zip",
    "tipo": "altro-gps",
    "titolo": "Graduatoria R.C. definitiva",
@@ -272,15 +264,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-SCUOLA-INFANZIA-A.S.-201718.zip",
-   "tipo": "altro-gps",
-   "titolo": "GRADUATORIE DEFINITIVE SCUOLA INFANZIA A.S. 201718",
-   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-PER-LA-SCUOLA-SECONDARIA-DI-2%C2%B0.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE DEFINITIVE PER LA SCUOLA SECONDARIA DI 2° GRADO",
@@ -297,6 +280,27 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2018/11/Concorso-docenti-DDG85-2018-graduatoria-definitiva-signed.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Concorso docenti DDG85-2018 graduatoria definitiva-signed",
+   "pagina": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/GRADUATORIE-DEFINITIVE-SCUOLA-INFANZIA-A.S.-201718.zip",
+   "tipo": "altro-gps",
+   "titolo": "GRADUATORIE DEFINITIVE SCUOLA INFANZIA A.S. 201718",
+   "pagina": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-X-turno-supplenze-GPS-infanzia-e-I-ciclo.pdf",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T17:58:13.194Z",
+ "aggiornato": "2026-12-22T20:01:56.525Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/09/01/primo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -373,7 +373,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -408,7 +408,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
