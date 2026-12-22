@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -32,6 +32,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/22-12-26-ic-s-pertini-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/22-12-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xxi-turno-di-nomina-gps/",
    "stato": 200,
    "tipo": "text/html"
@@ -43,11 +48,6 @@
   },
   {
    "url": "https://www.uspsi.it/21-12-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/21-12-06-ic-insieme-interpello-nazionale-cdc-adee-posto-sostegno-scuole-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -153,6 +153,11 @@
   },
   {
    "url": "https://www.uspsi.it/immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-surroghe-nomine-su-provincia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/21-12-06-ic-insieme-interpello-nazionale-cdc-adee-posto-sostegno-scuole-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },

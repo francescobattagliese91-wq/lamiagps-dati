@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "pagine": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -58,6 +58,11 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/procedura-per-il-conferimento-degli-incarichi-di-elevata-qualificazione-di-direttore-dei-servizi-generali-e-amministrativi-d-s-g-a-su-posti-vacanti-ai-sensi-dellart-14-comma-1del-contratto-co/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/gps-2026-2028-invio-decreto-cumulativo-di-verifica-convalida/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -433,11 +438,6 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/integrazione-disponibilita-per-il-6-turno-di-nomine-a-tempo-determinato-personale-docente-ed-educativo-da-g-p-s/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-6-turno-di-nomine-a-tempo-determinato-personale-docente-ed-educativo-da-g-p-s/",
    "stato": 200,
    "tipo": "text/html"
   },

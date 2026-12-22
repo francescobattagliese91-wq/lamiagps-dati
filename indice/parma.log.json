@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "pagine": [
   {
    "url": "https://pr.istruzioneer.gov.it/",
@@ -32,7 +32,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/",
+   "url": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -97,6 +97,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-29-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -133,11 +138,6 @@
   },
   {
    "url": "https://pr.istruzioneer.gov.it/2026/11/17/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-22-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://pr.istruzioneer.gov.it/2026/11/16/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-21-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -262,27 +262,27 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/?share=x",
+   "url": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/?share=x",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/?share=facebook",
+   "url": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/?share=jetpack-whatsapp",
+   "url": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/?share=telegram",
+   "url": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/?share=telegram",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://pr.istruzioneer.gov.it/2026/12/14/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-30-turno-a-s-2026-27/?share=linkedin",
+   "url": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/?share=linkedin",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,7 +1,35 @@
 {
  "provincia": "Parma",
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "documenti": [
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0012401.22-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPPR.REGISTRO UFFICIALE(U).0012401.22-12-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 31° turno a.s. 2026/27",
+   "data": "2026-12-22",
+   "trovatoIl": "2026-12-22T14:16:27.913Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/ReportDettDispScuola-del-22-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "ReportDettDispScuola del 22-12-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 31° turno a.s. 2026/27",
+   "data": "2026-12-22",
+   "trovatoIl": "2026-12-22T14:16:27.913Z"
+  },
+  {
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/Bollettino-Totale-Nomine-del-22-12-2026.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino Totale Nomine del 22-12-2026",
+   "pagina": "https://pr.istruzioneer.gov.it/2026/12/22/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-31-turno-a-s-2026-27/",
+   "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 31° turno a.s. 2026/27",
+   "data": "2026-12-22",
+   "trovatoIl": "2026-12-22T14:16:27.913Z"
+  },
   {
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/Bollettino_Totale-Nomine-1.pdf",
    "numero": 12,
@@ -1128,7 +1156,8 @@
    "pagina": "https://pr.istruzioneer.gov.it/2026/11/16/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-21-turno-a-s-2026-27/",
    "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 21° turno a.s. 2026/27",
    "data": "2026-11-16",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponiblita-turno-del-16-11-2026.pdf",
@@ -1137,7 +1166,8 @@
    "pagina": "https://pr.istruzioneer.gov.it/2026/11/16/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-21-turno-a-s-2026-27/",
    "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 21° turno a.s. 2026/27",
    "data": "2026-11-16",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-16-11-2026.pdf",
@@ -1146,7 +1176,8 @@
    "pagina": "https://pr.istruzioneer.gov.it/2026/11/16/disponibilita-ed-esiti-per-le-nomine-docenti-a-t-d-da-gps-21-turno-a-s-2026-27/",
    "titoloPagina": "Disponibilità ed esiti per le nomine docenti a T.D. da GPS – 21° turno a.s. 2026/27",
    "data": "2026-11-16",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0010998.11-11-2026.pdf",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "pagine": [
   {
    "url": "https://re.istruzioneer.gov.it/",
@@ -28,11 +28,6 @@
   },
   {
    "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiquattresima-fase/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://re.istruzioneer.gov.it/2026/12/10/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventitreesima-fase/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -148,16 +143,6 @@
   },
   {
    "url": "https://re.istruzioneer.gov.it/2026/12/15/interpelli-per-nomine-aaaa-c-o-istituto-comprensivo-pertini/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://re.istruzioneer.gov.it/2026/12/10/interpello-per-nomine-admm-c-o-istituto-comprensivo-pertini/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://re.istruzioneer.gov.it/2026/12/11/interpello-per-nomine-eeee-c-o-istituto-comprensivo-m-e-lepido-4/",
    "stato": 200,
    "tipo": "text/html"
   },

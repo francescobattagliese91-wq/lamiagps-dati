@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "pagine": [
   {
    "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-11-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/",
@@ -47,17 +47,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/",
+   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -152,21 +147,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ct.usr.sicilia.it/disponibilita-di-ogni-ordine-e-grado-per-la-stipula-di-contratti-a-tempo-determinato-del-personale-docente-a-s-2026-2027-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://ct.usr.sicilia.it/graduatorie-a-esaurimento-avviso-apertura-funzioni-istanze-inserimento-aggiornamento-i-fascia-graduatorie-d-istituto/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -187,13 +167,18 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/%7B%7Bopenpdflink%7D%7D",
+   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
   {
-   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-provvisorie-permessi-per-il-diritto-allo-studio-anno-solare-2027-personale-docente-e-a-t-a/%7B%7Bviewerlink%7D%7D",
+   "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-12-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/disponibilita-di-ogni-ordine-e-grado-per-la-stipula-di-contratti-a-tempo-determinato-del-personale-docente-a-s-2026-2027-2/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -448,6 +433,21 @@
   },
   {
    "url": "https://ct.usr.sicilia.it/avviso-personale-ata-calendario-delle-convocazioni-per-eventuale-stipula-di-contratto-a-tempo-determinato-per-la-s-2025-2026-per-gli-aspiranti-inclusi-nelle-graduatorie-p/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/avviso-personale-ata-assunzioni-a-tempo-indeterminato-dalle-graduatorie-permanenti-provinciali-anno-scolastico-2025-2026-sedi-assegnate/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-a-s-2025-2026-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/personale-docente-scuola-ii-grado-graduatorie-definitive-utilizzazioni-assegnazioni-provvisorie-provinciali-e-interprovinciali-a-s-2025-2026-rettifiche/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-infanzia-e-I-ciclo-turno-XIII-supplenze-GPS.pdf",
@@ -129,16 +129,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/08/bollettino-turno-1-supplenze-GPS-GAE.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "bollettino turno 1 supplenze GPS-GAE",
-   "pagina": "https://www.usptaranto.it/2026/08/31/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-1-turno-gps-gae/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/bollettino-totale-nomine-TURNO-III.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "bollettino",
@@ -169,6 +159,17 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/08/bollettino-turno-1-supplenze-GPS-GAE.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "bollettino turno 1 supplenze GPS-GAE",
+   "pagina": "https://www.usptaranto.it/2026/08/31/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-1-turno-gps-gae/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisories_infanzia.zip",
    "tipo": "altro-gps",
    "titolo": "GRADUATORIE PROVVISORIE INFANZIA",
@@ -183,16 +184,6 @@
    "tipo": "bollettino",
    "titolo": "bollettino turno 2 supplenze GPS-GAE",
    "pagina": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/10/Bollettino-TURNO-6-supplenze-GPS-a.s.-2026-27.pdf",
-   "numero": 10,
-   "tipo": "bollettino",
-   "titolo": "Bollettino TURNO 6 supplenze &#8211; GPS &#8211; a.s. 2026-27",
-   "pagina": "https://www.usptaranto.it/2026/10/20/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-5/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -297,6 +288,17 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/10/Bollettino-TURNO-6-supplenze-GPS-a.s.-2026-27.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino TURNO 6 supplenze &#8211; GPS &#8211; a.s. 2026-27",
+   "pagina": "https://www.usptaranto.it/2026/10/20/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027-5/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-X-turno-supplenze-GPS-infanzia-e-I-ciclo.pdf",

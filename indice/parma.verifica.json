@@ -1,7 +1,37 @@
 {
  "provincia": "Parma",
- "verificato": "2026-12-22T12:17:29.151Z",
+ "verificato": "2026-12-22T14:37:29.649Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0012401.22-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/ReportDettDispScuola-del-22-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/Bollettino-Totale-Nomine-del-22-12-2026.pdf",
+   "dubbie": 0,
+   "data": "22/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "B012",
+     "F2",
+     1,
+     19,
+     40.5
+    ]
+   ]
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -269,36 +299,6 @@
      1,
      47,
      73.5
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.00011213.16-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponiblita-turno-del-16-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-16-11-2026.pdf",
-   "dubbie": 0,
-   "data": "16/11/2026",
-   "nomine": 1,
-   "gruppi": 1,
-   "gps": [
-    [
-     "A046",
-     "F1",
-     1,
-     29,
-     95
     ]
    ]
   }

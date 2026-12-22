@@ -1,6 +1,6 @@
 {
  "provincia": "Catania",
- "verificato": "2026-12-22T12:17:13.369Z",
+ "verificato": "2026-12-22T14:37:17.164Z",
  "bollettini": [],
  "graduatorie": [
   {
@@ -21,6 +21,10 @@
   },
   {
    "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-definitive-permessi-per-il-diritto-allo-studio-anno-solare-2026-personale-docente-ed-a-t-a/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ct.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-a-s-2025-2026-2/%7B%7Blinkdownload%7D%7D",
    "errore": "HTTP 404"
   }
  ],

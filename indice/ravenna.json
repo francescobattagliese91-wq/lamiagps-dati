@@ -1,7 +1,26 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-22T11:58:48.383Z",
+ "aggiornato": "2026-12-22T14:16:27.913Z",
  "documenti": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-22-ic-massalombarda-primaria.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Interpello",
+   "pagina": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
+   "titoloPagina": "Conferimento supplenze per esaurimento Graduatorie di Istituto",
+   "data": null,
+   "trovatoIl": "2026-12-22T14:16:27.913Z"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/12/2026-12-22-ic-massalombarda-sostegno-primaria.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "Interpello",
+   "pagina": "https://ra.istruzioneer.gov.it/conferimento-supplenze-per-esaurimento-graduatorie-di-istituto/",
+   "titoloPagina": "Conferimento supplenze per esaurimento Graduatorie di Istituto",
+   "data": null,
+   "trovatoIl": "2026-12-22T14:16:27.913Z"
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_9061-26_gps_rettifica.pdf",
    "tipo": "rettifica",

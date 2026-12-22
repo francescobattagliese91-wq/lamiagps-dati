@@ -1,16 +1,33 @@
 {
  "provincia": "Monza E Della Brianza",
- "verificato": "2026-12-22T12:17:25.692Z",
- "bollettini": [],
- "graduatorie": [
+ "verificato": "2026-12-22T14:37:26.007Z",
+ "bollettini": [
   {
-   "url": "https://www.mim.gov.it/documents/9081736/0/GRADUATORIA_PROVINCIALE_ADMM_TAB7__30112026.pdf/5bdbbc74-c767-69f3-8bef-975fb8a6d301?t=1796047601070",
-   "righe": 461
-  },
-  {
-   "url": "https://www.mim.gov.it/documents/9081736/0/GRADUATORIA_PROVINCIALE_ADSS_TAB7__30112026.pdf/afd8ea24-3afa-dc30-eb00-dae722749fed?t=1796047622680",
-   "righe": 712
+   "numero": 0,
+   "caricatoIl": "2026-12-22",
+   "url": "https://www.mim.gov.it/documents/9081736/0/Bollettino+Totale+nomine+-+17+scorrimento.pdf/a7b79122-a300-a022-920c-51429b8f6f10?t=1797946325214",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 36,
+   "gruppi": 3,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     2,
+     437,
+     46
+    ],
+    [
+     "ADSS",
+     "F1",
+     19,
+     528,
+     55.5
+    ]
+   ]
   }
  ],
- "classiGraduatoria": 2
+ "graduatorie": [],
+ "classiGraduatoria": 0
 }
