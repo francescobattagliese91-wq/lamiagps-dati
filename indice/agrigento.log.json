@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -257,6 +257,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://ag.usr.sicilia.it/interpello-nazionale-istituto-comprensivo-don-milani-leopardi-di-potenza-pz-insegnamento-scuola-primaria-classe-di-sostegno-adee-supplenza-per-n-24-ore-dal-07/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo-studio/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/scuola-dellinfanzia-e-scuola-primaria-pubblicazione-delle-graduatorie-provvisorie-per-le-utilizzazioni-e-assegnazioni-provvisorie-provinciali-nonche-gli-elenchi-degli-esclusi-dei-d/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/graduatorie-provinciali-ad-esaurimento-del-personale-ata-d-m-75-2001-per-la-s-2025-2026-avviso-pubblicazione/",
    "stato": 200,
    "tipo": "text/html"
   }

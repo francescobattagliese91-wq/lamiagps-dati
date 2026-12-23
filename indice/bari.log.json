@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "pagine": [
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-ii.html",
@@ -38,6 +38,11 @@
   },
   {
    "url": "https://www.uspbari.it/usp/interpello-per-supplenza-scuola-primaria-sostegno-adee-con-titolo-di-specializzazione-i-c-de-gasperi-pende-noicattaro.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspbari.it/usp/decreto-di-annullamento-in-autotutela-della-procedura-di-interpello-prot-n-9451-del-22122026-per-il-conferimento-di-supplenza-su-classe-di-concorso-admm-sostegno-scuola-secondaria-di-primo-grado.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -83,11 +88,6 @@
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20262027-turno-xx.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-lingua-straniera-francese-a-s-20262027-liceo-amaldi-bitetto.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -332,6 +332,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspbari.it/usp/avviso-interpello-nazionale-per-supplenza-su-classe-di-concorso-ba02-conversazione-lingua-straniera-francese-a-s-20262027-liceo-amaldi-bitetto.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspbari.it/usp/?s=graduatorie+provinciali+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xiii.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xii.html",
    "stato": 200,
    "tipo": "text/html"
   }

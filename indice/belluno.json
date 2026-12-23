@@ -1,6 +1,6 @@
 {
  "provincia": "Belluno",
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "documenti": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-3.pdf",
@@ -29,7 +29,8 @@
    "pagina": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xv-turno/",
    "titoloPagina": "BELLUNO &#8211; UFFICIO SCOLASTICO TERRITORIALE",
    "data": null,
-   "trovatoIl": "2026-12-14T15:08:48.519Z"
+   "trovatoIl": "2026-12-14T15:08:48.519Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XV-TURNO_Firmato.pdf",
@@ -38,7 +39,8 @@
    "pagina": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xv-turno/",
    "titoloPagina": "BELLUNO &#8211; UFFICIO SCOLASTICO TERRITORIALE",
    "data": null,
-   "trovatoIl": "2026-12-14T15:08:48.519Z"
+   "trovatoIl": "2026-12-14T15:08:48.519Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino_TotaleNomine-TURNO-1-3.pdf",

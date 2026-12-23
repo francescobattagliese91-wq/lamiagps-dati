@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "pagine": [
   {
    "url": "https://www.istruzionepotenza.it/",
@@ -18,6 +18,11 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/graduatorie/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/ripubblicazione-interpello-nazionale-i-c-don-milani-leopardi-di-potenza-pz-insegnamento-scuola-primaria-sostegno-adee-supplenza-per-n-24-ore-dal-07012027-al-20012027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/1-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/decreto-di-ripubblicazione-delle-gps-valevoli-per-il-biennio-2026-2028-per-la-provincia-di-potenza/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Bari",
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "documenti": [
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Bollettino-Nomine-Turno-XXIV.pdf",
@@ -350,7 +350,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xii.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XII",
    "data": null,
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/DISPONIBILITA-TUTTI-I-GRADI-DI-ISTRUZIONE-2.pdf",
@@ -1890,7 +1891,8 @@
    "pagina": "https://www.uspbari.it/usp/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-bari-per-la-s-20252026-turno-xii.html",
    "titoloPagina": "Individuazione destinatari della proposta di stipula del contratto a tempo determinato da GPS dell&#8217;A.T. di Bari per l&#8217;a. s. 2025/2026 &#8211; Turno XII",
    "data": "2025-11-17",
-   "trovatoIl": "2026-12-10T20:38:23.116Z"
+   "trovatoIl": "2026-12-10T20:38:23.116Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Nota-AOOUSPBA-n.-32585-del-12-11-2025.pdf",

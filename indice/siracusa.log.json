@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -62,6 +62,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggio-gps-10/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-e-rettifica-punteggio-gps/",
    "stato": 200,
    "tipo": "text/html"
@@ -78,11 +83,6 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/personale-ata-provvedimento-nomina-dsga-facente-funzione-rizza-insolera/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-2027-personale-docente-e-ata/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -167,11 +167,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-34/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://sr.usr.sicilia.it/category/personale-scuola/personale-docente/reclutamento-docenti/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -193,6 +188,16 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggio-gps-10/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggio-gps-10/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
@@ -233,16 +238,6 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/personale-ata-provvedimento-nomina-dsga-facente-funzione-rizza-insolera/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-2027-personale-docente-e-ata/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://sr.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-2027-personale-docente-e-ata/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },

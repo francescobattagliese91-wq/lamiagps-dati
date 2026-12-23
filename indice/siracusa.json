@@ -1,7 +1,16 @@
 {
  "provincia": "Siracusa",
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "documenti": [
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggio-gps-10/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggio-gps-10/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-23T10:06:49.594Z"
+  },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-e-rettifica-punteggio-gps/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",

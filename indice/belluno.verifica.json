@@ -1,6 +1,6 @@
 {
  "provincia": "Belluno",
- "verificato": "2026-12-23T08:42:37.182Z",
+ "verificato": "2026-12-23T10:24:40.627Z",
  "bollettini": [
   {
    "numero": 12,
@@ -31,37 +31,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XVI-TURNO_Firmato.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 12,
-   "caricatoIl": null,
-   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-2.pdf",
-   "dubbie": 0,
-   "data": "14/12/2026",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "ADMM",
-     "F2",
-     1,
-     276,
-     117
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     195,
-     39
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Pubblicazione-bollettino-supplenze-GPS-a.s.-26-27-XV-TURNO_Firmato.pdf",
    "vuoto": true
   },
   {

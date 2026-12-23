@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T08:23:41.682Z",
+ "aggiornato": "2026-12-23T10:06:49.594Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -48,6 +48,11 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/07/30/riscontro-massivo-ai-reclami-e-alle-diffide-graduatorie-provinciali-per-le-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/22/ripubblicazione-interpello-nazionale-i-c-don-milani-leopardi-di-potenza-pz-insegnamento-scuola-primaria-sostegno-adee-supplenza-per-n-24-ore-dal-07012027-al-20012027-il-presente/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -168,7 +173,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/07/02/13787_personale-ata_concorso-per-titoli-24-mesi-a-s-2025_2026-per-le-graduatorie-2026_2027_avviso-di-pubblicazione-delle-graduatorie-provvisorie-permanenti-provinciali-e-decreto-di-esclusione-dei-can/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -183,12 +188,12 @@
   },
   {
    "url": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -208,7 +213,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/08/26/iv-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -258,7 +263,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/09/18/gps-terzo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -268,7 +273,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/01/07/gps-decreto-di-pubblicazione-turno-xiv-ultimo-turno-tutti-gli-ordini-e-gradi-di-scuola/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -283,12 +288,12 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/07/20/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate-2/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2026/07/17/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -358,8 +363,13 @@
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/61/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/modulo-candidatura-supplenza-1.docx",
+   "stato": 200,
+   "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/modulo-candidatura-supplenza.docx",
@@ -393,7 +403,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -437,17 +447,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/04/integrazione-calendario-nomine-in-ruolo-per-il-giorno-07082017-per-la-scuola-secondaria-di-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/04/nomine-in-ruolo-da-fae-a-s-201718-scuola-secondaria-2-surroghe-nomine-in-ruolo-scuola-secondaria-1/",
+   "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
    "stato": 200,
    "tipo": "text/html"
   }
