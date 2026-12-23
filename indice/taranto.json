@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-23T10:06:49.594Z",
+ "aggiornato": "2026-12-23T11:57:47.979Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-infanzia-e-I-ciclo-turno-XIII-supplenze-GPS.pdf",
@@ -92,6 +92,24 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2024/09/GPS-DEFINITIVE-24-26-TUTTI-GLI-ORDINI-E-GRADI-1.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS DEFINITIVE 24-26 TUTTI GLI ORDINI E GRADI",
+   "pagina": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2024/08/GPS-24-26-PERSONALE-DOCENTE-ED-EDUCATIVO-TUTTI-GLI-ORDINI-E-GRADI.zip",
+   "tipo": "altro-gps",
+   "titolo": "GPS 24-26 PERSONALE DOCENTE ED EDUCATIVO TUTTI GLI ORDINI E GRADI",
+   "pagina": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.usptaranto.it/wp-content/uploads/2024/08/GPS-24-26-PERSONALE-DOCENTE-ED-EDUCATIVO-TUTTI-GLI-ORDINI-E-GRADI-DI-SCUOLA-1.zip",
    "tipo": "altro-gps",
    "titolo": "GPS 24-26 PERSONALE DOCENTE ED EDUCATIVO TUTTI GLI ORDINI E GRADI DI SCUOLA",
@@ -121,6 +139,16 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/bollettino-totale-nomine-TURNO-III.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "bollettino totale nomine TURNO III",
+   "pagina": "https://www.usptaranto.it/2025/09/18/gps-terzo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/TURNO-1-Bollettino-nomine-supplenze.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "bollettino",
@@ -139,37 +167,6 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2024/09/GPS-DEFINITIVE-24-26-TUTTI-GLI-ORDINI-E-GRADI-1.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS DEFINITIVE 24-26 TUTTI GLI ORDINI E GRADI",
-   "pagina": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2024/08/GPS-24-26-PERSONALE-DOCENTE-ED-EDUCATIVO-TUTTI-GLI-ORDINI-E-GRADI.zip",
-   "tipo": "altro-gps",
-   "titolo": "GPS 24-26 PERSONALE DOCENTE ED EDUCATIVO TUTTI GLI ORDINI E GRADI",
-   "pagina": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2025/09/bollettino-totale-nomine-TURNO-III.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "bollettino totale nomine TURNO III",
-   "pagina": "https://www.usptaranto.it/2025/09/18/gps-terzo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
   },
   {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/08/graduatorieprovvisories_infanzia.zip",
@@ -239,19 +236,10 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/grad.R.C.definitiva.signed.zip",
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
    "tipo": "altro-gps",
-   "titolo": "Graduatoria R.C. definitiva",
-   "pagina": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
-   "tipo": "altro-gps",
-   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
-   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
+   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
+   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -293,10 +281,20 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/grad.R.C.definitiva.signed.zip",
    "tipo": "altro-gps",
-   "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
-   "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
+   "titolo": "Graduatoria R.C. definitiva",
+   "pagina": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
+   "tipo": "altro-gps",
+   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
+   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z",

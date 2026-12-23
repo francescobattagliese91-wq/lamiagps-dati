@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T10:06:49.594Z",
+ "aggiornato": "2026-12-23T11:57:47.979Z",
  "pagine": [
   {
    "url": "https://re.istruzioneer.gov.it/",
@@ -13,6 +13,11 @@
   },
   {
    "url": "https://re.istruzioneer.gov.it/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/2026/12/23/personale-docente-e-ata-avviso_rettifica-permessi-studio-retribuiti-anno-solare-2027/",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T10:06:49.594Z",
+ "aggiornato": "2026-12-23T11:57:47.979Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/12/14/graduatoria-provvisoria-permessi-studio-2027/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -128,7 +128,7 @@
   },
   {
    "url": "https://www.usptaranto.it/tag/nomina/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -173,7 +173,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/07/02/13787_personale-ata_concorso-per-titoli-24-mesi-a-s-2025_2026-per-le-graduatorie-2026_2027_avviso-di-pubblicazione-delle-graduatorie-provvisorie-permanenti-provinciali-e-decreto-di-esclusione-dei-can/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -188,12 +188,12 @@
   },
   {
    "url": "https://www.usptaranto.it/2024/09/09/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela-2/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2024/08/20/gps-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rela/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -213,7 +213,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/08/26/iv-decreto-di-scorrimento-delle-graduatorie-definitive-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-di-ii-grado/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -233,7 +233,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/09/02/riscontro-omnia-a-reclami-e-diffide-pervenuti-per-le-nomine-da-gps-1-bollettino-20252026/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -263,7 +263,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/09/18/gps-terzo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -283,17 +283,17 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/08/25/decreto-rettifiche-e-convalide-punteggi-gps-scuola-dellinfanzia-e-i-ciclo-di-istruzione/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2026/07/20/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate-2/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2026/07/17/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -309,61 +309,6 @@
   {
    "url": "https://www.usptaranto.it/2025/09/12/gps-comunicazione-di-esaurimento-della-gps-c-d-c-a033-autorizzazione-alla-nomina-da-graduatorie-di-istituto/",
    "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/30/viii-decreto-rettifiche-e-convalide-punteggi-scuola-secondaria-di-ii-grado-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/25/decreto-rettifiche-e-convalide-gps_-i-grado_24novembre/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/23/vii-decreto-rettifiche-e-convalide-punteggi-scuola-secondaria-di-ii-grado-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/20/decreto-di-esclusione-da-gps-adss-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/19/decreto-rettifiche-e-convalide-gps_-17-novembre/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/12/vi-decreto-rettifiche-e-convalide-punteggi-scuola-secondaria-di-ii-grado-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/09/decreto-di-esclusione-da-gps-cdc-adss/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/11/09/2decreto-di-esclusione-da-gps-adss/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/page/61/",
-   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -388,7 +333,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -403,12 +348,12 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -447,8 +392,63 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
+   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/04/integrazione-calendario-nomine-in-ruolo-per-il-giorno-07082017-per-la-scuola-secondaria-di-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/04/nomine-in-ruolo-da-fae-a-s-201718-scuola-secondaria-2-surroghe-nomine-in-ruolo-scuola-secondaria-1/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/03/convocazione-docenti-nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-2-grado-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/03/nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-di-1-e-2-grado-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/02/nomine-in-ruolo-da-gae-a-s-201718-scuola-secondaria-di-1-e-2-grado/",
+   "stato": 503,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/30/rettifica-decreto-vitelli-daniela/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/24/assunzioni-a-tempo-indeterminato-del-personale-ata-per-la-s-201718-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/19/decreto-di-rettifica-trasferimenti-per-esecuzione-ordinanza-docenti-di-scuola-primaria-posti-di-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/19/decreto-rettifica-trasferimento-per-sentenza-ins-musillo-sandra/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/08/18/decreto-rettifica-trasferimenti-per-esecuzione-ordinanze-docenti-scuola-primaria-sostegno-e-comune/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2017/07/19/decreto-di-rettifica-al-ddg-16215-del-13072017-mutamento-dincarichi-dirigenziali-a-s-20172018/",
+   "stato": 503,
    "tipo": "text/html"
   }
  ]
