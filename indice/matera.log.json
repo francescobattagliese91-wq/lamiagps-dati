@@ -1,10 +1,9 @@
 {
- "aggiornato": "2026-12-23T11:57:47.979Z",
+ "aggiornato": "2026-12-23T14:17:23.109Z",
  "pagine": [
   {
    "url": "https://www.istruzionematera.it/1-bollettino-nomine-a-tempo-determinato-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://www.istruzionematera.it/decreto-4-bollettino-nomine-a-t-d-2026-27/",
@@ -23,16 +22,6 @@
   },
   {
    "url": "https://www.istruzionematera.it/?s=bollettino+nomine+2026",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/category/gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/tag/1-bollettino-nomine-a-t-d-a-s-26-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -98,6 +87,11 @@
   },
   {
    "url": "https://www.istruzionematera.it/tag/graduatorie-distituto/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/category/gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -252,91 +246,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-8/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/tag/gps-esclusione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-7/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-9/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-e-rettifica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-ed-esclusione-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/category/gi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-cancellazione-3/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/tag/bollettino-nomine-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-6/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-comunicazione-di-rettifica-per-errore-materiale/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-5/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-8/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/decreto-di-rettifica-del-bollettino-n-5-scuola-secondaria-di-secondo-grado-adss/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-7/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-4/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/tag/bollettino-nomine/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionematera.it/pubblicazione-gae-definitive-triennio-2022-2025/",
    "stato": 200,
    "tipo": "text/html"
@@ -373,6 +282,71 @@
   },
   {
    "url": "https://www.istruzionematera.it/avviso-ripubblicazione-files-gps-2024-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-8/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-7/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-9/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-e-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-ed-esclusione-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-cancellazione-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-6/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-comunicazione-di-rettifica-per-errore-materiale/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-8/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/decreto-di-rettifica-del-bollettino-n-5-scuola-secondaria-di-secondo-grado-adss/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-7/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-4/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -448,6 +422,31 @@
   },
   {
    "url": "https://www.istruzionematera.it/gps-decreto-di-consolidamento-in-i-fascia-adss-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-consolidamento-in-i-fascia-adss/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-4/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-ed-esclusione/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione/",
    "stato": 200,
    "tipo": "text/html"
   }

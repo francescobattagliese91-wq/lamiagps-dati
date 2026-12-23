@@ -1,6 +1,6 @@
 {
  "provincia": "Bari",
- "verificato": "2026-12-23T12:19:20.485Z",
+ "verificato": "2026-12-23T14:35:22.258Z",
  "bollettini": [
   {
    "numero": 12,
@@ -134,15 +134,15 @@
    "errore": "HTTP 404"
   },
   {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%EF%BF%BD-Turno-XX_Firmato.pdf",
-   "errore": "HTTP 404"
-  },
-  {
    "numero": 8,
    "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/08/Bollettino_TotaleNomine-continuit%EF%BF%BD.pdf",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2026/12/Disponibilit%EF%BF%BD-Turno-XX_Firmato.pdf",
    "errore": "HTTP 404"
   },
   {
@@ -263,6 +263,12 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Disponibilit%EF%BF%BD-tutti-i-gradi-di-istruzione-1.pdf",
+   "errore": "HTTP 404"
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Disponibilit%EF%BF%BD-tutti-i-gradi-di-istruzione.pdf",
    "errore": "HTTP 404"
   },
   {
@@ -4623,6 +4629,12 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Nota-AOOUSPBA-n.-33830-del-24-11-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.uspbari.it/usp/wp-content/uploads/2025/11/Nota-AOOUSPBA-n.-33054-del-17-11-2025.pdf",
    "vuoto": true
   }
  ],

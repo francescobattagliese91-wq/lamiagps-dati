@@ -1,6 +1,6 @@
 {
  "provincia": "Taranto",
- "aggiornato": "2026-12-23T11:57:47.979Z",
+ "aggiornato": "2026-12-23T14:17:23.109Z",
  "documenti": [
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-infanzia-e-I-ciclo-turno-XIII-supplenze-GPS.pdf",
@@ -236,10 +236,28 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/grad.R.C.definitiva.signed.zip",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria R.C. definitiva",
+   "pagina": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
    "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/05/graduatoriapassagginelliceomusicalearchitaa_s_201718.zip",
    "tipo": "altro-gps",
    "titolo": "Graduatoria passaggi nel liceo musicale Archita a.s. 2017/18",
    "pagina": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
+   "titoloPagina": "",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
+   "tipo": "altro-gps",
+   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
+   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -279,26 +297,6 @@
    "titoloPagina": "",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/07/grad.R.C.definitiva.signed.zip",
-   "tipo": "altro-gps",
-   "titolo": "Graduatoria R.C. definitiva",
-   "pagina": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "http://www.istruzionetaranto.gov.it/wp-content/uploads/2017/04/ipubblicazionegraduatoriaprovvisoriaespertoformatoret.zip",
-   "tipo": "altro-gps",
-   "titolo": "PUBBLICAZIONE GRADUATORIA PROVVISORIA ESPERTO FORMATORE TIPO D. AVVISO N. 11/2016 &#8211; &#8220;DIRITTI A SCUOLA” P.O. PUGLIA FESR- FSE 2014/2020",
-   "pagina": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
-   "titoloPagina": "",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
   },
   {
    "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/posti-disponibili-X-turno-supplenze-GPS-infanzia-e-I-ciclo.pdf",

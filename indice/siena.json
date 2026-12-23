@@ -1,7 +1,25 @@
 {
  "provincia": "Siena",
- "aggiornato": "2026-12-23T11:57:47.979Z",
+ "aggiornato": "2026-12-23T14:17:23.109Z",
  "documenti": [
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007974.21-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0007974.21-12-2026",
+   "pagina": "https://www.uspsi.it/23-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "23.12.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-12-21",
+   "trovatoIl": "2026-12-23T14:17:23.109Z"
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/12/Decreto-prot.-n.-7974-del-21.12.2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Decreto prot. n. 7974 del 21.12.2026",
+   "pagina": "https://www.uspsi.it/23-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
+   "titoloPagina": "23.12.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
+   "data": "2026-12-21",
+   "trovatoIl": "2026-12-23T14:17:23.109Z"
+  },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007753.11-12-2026.pdf",
    "tipo": "altro-gps",

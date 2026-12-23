@@ -1,7 +1,37 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-23T12:19:42.960Z",
+ "verificato": "2026-12-23T14:35:47.122Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino-TURNO-21-GPS.pdf",
+   "dubbie": 0,
+   "data": "23/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     1,
+     368,
+     53
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-TURNO-21-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp-nomine-GPS-TURNO-21_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0012237.23-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -251,44 +281,6 @@
    "vuoto": true
   },
   {
-   "numero": 10,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/bollettino-11-turno-di-nomina.pdf",
-   "dubbie": 0,
-   "data": "28/10/2026",
-   "nomine": 35,
-   "gruppi": 5,
-   "gps": [
-    [
-     "A020",
-     "F2",
-     1,
-     85,
-     14.5
-    ],
-    [
-     "ADMM",
-     "F2",
-     2,
-     25,
-     98
-    ],
-    [
-     "ADSS",
-     "F1",
-     19,
-     426,
-     37.5
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/disponibilita-11-turno.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 12,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino_TotaleNomine-TURNO-17-GPS_AS-2026-27.pdf",
@@ -378,12 +370,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disp.-XII-TURNO-GPS_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0010375.03-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/Disp.-Nomine-GPS-11-TURNO_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0010152.28-10-2026.pdf",
    "vuoto": true
   }
  ],

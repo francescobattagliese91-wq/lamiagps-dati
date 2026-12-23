@@ -1,6 +1,6 @@
 {
  "provincia": "Matera",
- "aggiornato": "2026-12-23T11:57:47.979Z",
+ "aggiornato": "2026-12-23T14:17:23.109Z",
  "documenti": [
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/12/13%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
@@ -30,15 +30,6 @@
    "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/09/1%C2%B0-Bollettino-nomine-a-t.d.-a.s.-26_27.pdf",
-   "tipo": "bollettino",
-   "titolo": "1°-Bollettino-nomine-a-t.d.-a.s.-26_27",
-   "pagina": "https://www.istruzionematera.it/1-bollettino-nomine-a-tempo-determinato-a-s-2026-27/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2012/03/GRAD.-AD-ESAURIMENTO-GRADUATORIA-DEFITIVA-NOMINE-A-TEMPO-DETERMINATO-SCUOLA-INFANZIA-PRIVACY.pdf",
@@ -264,6 +255,16 @@
    "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/09/1%C2%B0-Bollettino-nomine-a-t.d.-a.s.-26_27.pdf",
+   "tipo": "bollettino",
+   "titolo": "1°-Bollettino-nomine-a-t.d.-a.s.-26_27",
+   "pagina": "https://www.istruzionematera.it/1-bollettino-nomine-a-tempo-determinato-a-s-2026-27/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2025/12/XVI-Bollettino-nomine-a-t.d..pdf",
