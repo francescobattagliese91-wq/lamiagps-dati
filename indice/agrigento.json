@@ -1,6 +1,6 @@
 {
  "provincia": "Agrigento",
- "aggiornato": "2026-12-23T19:58:21.134Z",
+ "aggiornato": "2026-12-23T21:55:58.815Z",
  "documenti": [
   {
    "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo-studio/%7B%7Blinkdownload%7D%7D",
@@ -150,109 +150,6 @@
    "tipo": "bollettino",
    "titolo": "Download",
    "pagina": "https://ag.usr.sicilia.it/?s=bollettino+nomine+2026",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Blinkdownload%7D%7D",
-   "tipo": "graduatoria",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20305/gps-1-fascia-infanzia-comune_sostegno-biennio-2026_28-2.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "GPS 1 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20307/gps-1-fascia-personale-educativo-biennio-2026_28-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "GPS 1 Fascia Personale Educativo Biennio 2026_28",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20309/gps-1-fascia-primaria-comune_sostegno_motoria-biennio-2026_28.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "GPS 1 Fascia Primaria Comune_Sostegno_Motoria Biennio 2026_28",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20306/gps-2-fascia-infanzia-comune_sostegno-biennio-2026_28-2.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "GPS 2 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20308/gps-2-fascia-personale-educativo-biennio-2026_28-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "GPS 2 Fascia Personale Educativo Biennio 2026_28",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20310/gps-2-fascia-primaria-comune_sostegno_motoria_-biennio-2026_28.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "GPS 2 Fascia Primaria Comune_Sostegno_Motoria_ Biennio 2026_28",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20312/gps-graduatorie-incrociate-1-fascia-secondaria-di-i-grado-2026_2028.pdf",
-   "tipo": "graduatoria",
-   "titolo": "GPS Graduatorie Incrociate 1 Fascia Secondaria di I Grado 2026_2028",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20311/graduatorie-incrociate-1-fascia-secondaria-di-ii-grado-biennio-2026_28-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Graduatorie Incrociate 1 Fascia Secondaria di II Grado Biennio 2026_28",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20313/graduatorie-incrociate-2-fascia-secondaria-di-i-grado-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di I Grado",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/download/2185/20298/20314/graduatorie-incrociate-2-fascia-secondaria-di-ii-grado-2.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di II Grado",
-   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
@@ -607,6 +504,119 @@
    "tipo": "altro-gps",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
    "pagina": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-di-ii-fascia-e-dalle-correlate-graduatorie-di-istituto-per-il-biennio-2026-2028-classi-di-concorso-eeem-am48-e-as48/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "graduatoria",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20305/gps-1-fascia-infanzia-comune_sostegno-biennio-2026_28-2.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20307/gps-1-fascia-personale-educativo-biennio-2026_28-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Personale Educativo Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20309/gps-1-fascia-primaria-comune_sostegno_motoria-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 1 Fascia Primaria Comune_Sostegno_Motoria Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20306/gps-2-fascia-infanzia-comune_sostegno-biennio-2026_28-2.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Infanzia Comune_Sostegno Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20308/gps-2-fascia-personale-educativo-biennio-2026_28-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Personale Educativo Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20310/gps-2-fascia-primaria-comune_sostegno_motoria_-biennio-2026_28.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "GPS 2 Fascia Primaria Comune_Sostegno_Motoria_ Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20312/gps-graduatorie-incrociate-1-fascia-secondaria-di-i-grado-2026_2028.pdf",
+   "tipo": "graduatoria",
+   "titolo": "GPS Graduatorie Incrociate 1 Fascia Secondaria di I Grado 2026_2028",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20311/graduatorie-incrociate-1-fascia-secondaria-di-ii-grado-biennio-2026_28-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 1 Fascia Secondaria di II Grado Biennio 2026_28",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20313/graduatorie-incrociate-2-fascia-secondaria-di-i-grado-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di I Grado",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20314/graduatorie-incrociate-2-fascia-secondaria-di-ii-grado-2.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatorie Incrociate 2 Fascia Secondaria di II Grado",
+   "pagina": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z",
