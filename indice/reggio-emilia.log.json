@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T14:17:23.109Z",
+ "aggiornato": "2026-12-23T16:05:16.801Z",
  "pagine": [
   {
    "url": "https://re.istruzioneer.gov.it/",
@@ -13,6 +13,11 @@
   },
   {
    "url": "https://re.istruzioneer.gov.it/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/2026/12/23/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventisettesima-fase/",
    "stato": 200,
    "tipo": "text/html"
   },

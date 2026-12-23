@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T14:17:23.109Z",
+ "aggiornato": "2026-12-23T16:05:16.801Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -48,11 +48,6 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-19/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-a021-geografia-5/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -432,22 +427,27 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-a021-geografia-5/?share=facebook",
+   "url": "https://fe.istruzioneer.gov.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-a021-geografia-5/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-a021-geografia-5/?share=linkedin",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-a021-geografia-5/?share=twitter",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=linkedin",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-a021-geografia-5/?share=telegram",
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=telegram",
    "stato": 200,
    "tipo": "text/html"
   }

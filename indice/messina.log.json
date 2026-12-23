@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T14:17:23.109Z",
+ "aggiornato": "2026-12-23T16:05:16.801Z",
  "pagine": [
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-ii-turno-di-nomine/",
@@ -257,6 +257,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://me.usr.sicilia.it/ripubblicazione-interpello-nazionale-istituto-comprensivo-don-milani-leopardi-di-potenza-pz-insegnamento-scuola-primaria-classe-di-sostegno-adee-supplenza-per-n-24-ore-dal-07-01-2027-sin/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-convalida-e-rideterminazione-punteggi-castorina-valeria/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://me.usr.sicilia.it/riscontro-generalizzato-ai-reclami-relativi-allaggiornamento-delle-graduatorie-provinciali-per-le-supplenze-valide-per-il-biennio-2024-2026-ai-sensi-dello-m-n-88-del-16-05-2024/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://me.usr.sicilia.it/gps-secondo-decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

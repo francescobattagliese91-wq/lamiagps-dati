@@ -1,6 +1,6 @@
 {
  "provincia": "Messina",
- "aggiornato": "2026-12-23T14:17:23.109Z",
+ "aggiornato": "2026-12-23T16:05:16.801Z",
  "documenti": [
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-convalida-punteggi-ferrara-susanna/%7B%7Blinkdownload%7D%7D",
@@ -440,7 +440,8 @@
    "pagina": "https://me.usr.sicilia.it/gps-secondo-decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/907/11465/11467/elenco-esclusioni-gps.pdf",
@@ -449,7 +450,8 @@
    "pagina": "https://me.usr.sicilia.it/gps-secondo-decreto-di-esclusione-dalle-graduatorie-provinciali-per-le-supplenze-biennio-2024-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/decreto-di-ripubblicazione-delle-graduatorie-provinciali-per-le-supplenze-di-prima-fascia-posti-di-sostegno-valevoli-per-il-biennio-2024-2025-2025-2026/%7B%7Blinkdownload%7D%7D",
