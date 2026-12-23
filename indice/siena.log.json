@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T06:03:24.627Z",
+ "aggiornato": "2026-12-23T08:23:41.682Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -43,11 +43,6 @@
   },
   {
    "url": "https://www.uspsi.it/22-12-26-conferimento-incarichi-a-tempo-determinato-al-personale-docente-per-la-s-2026-27-assegnazione-sede-xxi-turno-di-nomina-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/21-12-26-ic-virgilio-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -158,6 +153,11 @@
   },
   {
    "url": "https://www.uspsi.it/immissioni-in-ruolo-personale-docente-da-gm-a-s-2026-2027-surroghe-nomine-su-provincia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/21-12-26-ic-virgilio-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
