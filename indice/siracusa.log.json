@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T16:03:58.357Z",
+ "aggiornato": "2026-12-24T17:56:48.970Z",
  "pagine": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-1-a-s-2026-27/",
@@ -263,7 +263,8 @@
   },
   {
    "url": "https://sr.usr.sicilia.it/personale-ata-assunzioni-a-tempo-indeterminato-dalle-graduatorie-permanenti-provinciali-per-i-profili-a-a-a-t-e-c-s-anno-scolastico-2026-2027-sedi-assegnate/%7B%7Bviewerlink%7D%7D",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 404,
+   "tipo": "text/html"
   },
   {
    "url": "https://sr.usr.sicilia.it/personale-ata-decreto-costituzione-e-pubblicazione-graduatorie-definitive-utilizzazioni-e-assegnazioni-provvisorie-provinciali-e-interprovinciali-a-s-2026-27/%7B%7Bopenpdflink%7D%7D",
