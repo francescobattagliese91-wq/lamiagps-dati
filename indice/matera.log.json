@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T08:26:01.257Z",
+ "aggiornato": "2026-12-24T10:06:44.550Z",
  "pagine": [
   {
    "url": "https://www.istruzionematera.it/1-bollettino-nomine-a-tempo-determinato-a-s-2026-27/",
@@ -53,6 +53,11 @@
   },
   {
    "url": "https://www.istruzionematera.it/graduatorie_dop/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-12/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -252,6 +257,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionematera.it/tag/decreto-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-8/",
    "stato": 200,
    "tipo": "text/html"
@@ -328,11 +338,6 @@
   },
   {
    "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-4/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/tag/bollettino-nomine/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-5/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-consolidamento-in-i-fascia-adss-2/",
    "stato": 200,
    "tipo": "text/html"
   }

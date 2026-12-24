@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T08:26:01.257Z",
+ "aggiornato": "2026-12-24T10:06:44.550Z",
  "pagine": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -102,11 +102,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://bo.istruzioneer.gov.it/2026/08/10/graduatorie-provinciali-definitive-personale-ata-valide-per-la-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -193,6 +188,11 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/tag/graduatoria-definitiva-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -362,31 +362,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-26-turno-a-s-2026-27/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://bo.istruzioneer.gov.it/2026/08/10/graduatorie-provinciali-definitive-personale-ata-valide-per-la-s-2026-27/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +423,31 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/tag/graduatorie-iii-fascia-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2025/07/30/personale-ata-graduatorie-provinciali-provvisorie-valide-per-la-s-2025-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/tag/graduatoria-ata-provvisoria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2024/08/19/graduatorie-provinciali-definitive-personale-ata-valide-per-la-s-2024-25/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/tag/graduatorie-definitive/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2024/06/21/graduatorie-personale-ata-compilazione-modello-scelta-delle-sedi/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T08:26:01.257Z",
+ "aggiornato": "2026-12-24T10:06:44.550Z",
  "pagine": [
   {
    "url": "https://www.istruzionechietipescara.it/2026/08/28/bollettino-n-1-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
@@ -82,11 +82,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/12/07/interpello-per-supplenza-scuola-primaria-sostegno-classe-di-concorso-adee-presso-li-c-umberto-i-di-lanciano-ch/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionechietipescara.it/2026/10/01/interpello-nazionale-per-supplenza-cdc-aahn-metodo-montessori-scuola-infanzia-istituto-comprensivo-pescara-1/",
    "stato": 200,
    "tipo": "text/html"
@@ -97,12 +92,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/12/02/interpello-per-supplenza-classe-di-concorso-a027-matematica-e-fisica-istituto-di-istruzione-superiore-f-palizzi-e-mattei-di-vasto-ch/",
+   "url": "https://www.istruzionechietipescara.it/2026/12/07/interpello-per-supplenza-scuola-primaria-sostegno-classe-di-concorso-adee-presso-li-c-umberto-i-di-lanciano-ch/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/12/02/interpello-nazionale-per-n-2-supplenze-scuola-primaria-sostegno-classe-di-concorso-adee-nuova-direzione-didattica-di-vasto-ch/",
+   "url": "https://www.istruzionechietipescara.it/2026/12/02/interpello-per-supplenza-classe-di-concorso-a027-matematica-e-fisica-istituto-di-istruzione-superiore-f-palizzi-e-mattei-di-vasto-ch/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -337,12 +332,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/11/30/interpello-nazionale-per-supplenza-scuola-primaria-sostegno-classe-di-concorso-adee-nuova-direzione-didattica-di-vasto-ch/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/12/01/interpello-per-supplenza-scuola-primaria-sostegno-classe-di-concorso-adee-istituto-comprensivo-villa-verrocchio-di-montesilvano-pe/",
+   "url": "https://www.istruzionechietipescara.it/2026/12/02/interpello-nazionale-per-n-2-supplenze-scuola-primaria-sostegno-classe-di-concorso-adee-nuova-direzione-didattica-di-vasto-ch/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -408,6 +398,11 @@
   },
   {
    "url": "https://www.istruzionechietipescara.it/2026/11/27/interpello-nazionale-per-n-2-supplenze-scuola-primaria-sostegno-classe-di-concorso-adee-istituto-comprensivo-don-l-milani-di-lanciano-ch/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/2026/11/30/interpello-nazionale-per-supplenza-scuola-primaria-sostegno-classe-di-concorso-adee-nuova-direzione-didattica-di-vasto-ch/",
    "stato": 200,
    "tipo": "text/html"
   },
