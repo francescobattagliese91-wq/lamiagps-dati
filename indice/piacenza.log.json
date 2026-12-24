@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T19:57:12.117Z",
+ "aggiornato": "2026-12-24T21:55:08.260Z",
  "pagine": [
   {
    "url": "https://pc.istruzioneer.gov.it/2026/08/31/nomine-a-tempo-determinato-a-s-2026-2027-esito-primo-turno/",
@@ -388,8 +388,7 @@
   },
   {
    "url": "https://pc.istruzioneer.gov.it/2026/08/31/graduatoria-provvisoria-copertura-delle-sedi-vacanti-e-disponibili-area-dei-funzionari-eq-ex-dsga/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://pc.istruzioneer.gov.it/2026/08/31/graduatoria-provvisoria-copertura-delle-sedi-vacanti-e-disponibili-area-dei-funzionari-eq-ex-dsga/?share=telegram",
