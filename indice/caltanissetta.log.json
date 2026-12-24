@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T11:59:12.298Z",
+ "aggiornato": "2026-12-24T14:13:55.220Z",
  "pagine": [
   {
    "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-20262027-ii-turno/",
@@ -68,16 +68,6 @@
   },
   {
    "url": "https://cl-en.usr.sicilia.it/pubblicazione-graduatorie-definitive-permessi-diritto-allo-studio-anno-solare-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-classe-di-concorso-am56-strumento-musicale-nella-scuola-secondaria-di-i-grado-violino-i-c-falcone-cascino-di-piazza/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/personale-ata-esito-operazioni-di-nomina-a-tempo-determinato-a-s-2026-2027-convocazione-del-14-12-2026-provincia-di-caltanissetta/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -227,23 +217,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://cl-en.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-classe-di-concorso-am56-strumento-musicale-nella-scuola-secondaria-di-i-grado-violino-i-c-falcone-cascino-di-piazza/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-classe-di-concorso-am56-strumento-musicale-nella-scuola-secondaria-di-i-grado-violino-i-c-falcone-cascino-di-piazza/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/personale-ata-esito-operazioni-di-nomina-a-tempo-determinato-a-s-2026-2027-convocazione-del-14-12-2026-provincia-di-caltanissetta/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://cl-en.usr.sicilia.it/personale-ata-esito-operazioni-di-nomina-a-tempo-determinato-a-s-2026-2027-convocazione-del-14-12-2026-provincia-di-caltanissetta/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
+   "url": "https://cl-en.usr.sicilia.it/interpello-per-il-conferimento-di-una-supplenza-classe-di-concorso-am56-strumento-musicale-nella-scuola-secondaria-di-i-grado-violino-i-c-falcone-cascino-di-piazza/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {

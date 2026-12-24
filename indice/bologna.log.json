@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T11:59:12.298Z",
+ "aggiornato": "2026-12-24T14:13:55.220Z",
  "pagine": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -93,11 +93,6 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -237,6 +232,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://bo.istruzioneer.gov.it/2026/12/16/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-26-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -337,31 +337,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-27-turno-a-s-2026-27/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://bo.istruzioneer.gov.it/2026/08/10/graduatorie-provinciali-definitive-personale-ata-valide-per-la-s-2026-27/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +423,31 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2024/06/21/graduatorie-personale-ata-compilazione-modello-scelta-delle-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2024/05/30/personale-ata-graduatorie-di-circolo-e-distituto-iii-fascia-d-m-89-24/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2023/08/04/graduatorie-provinciali-definitive-personale-ata-valide-per-la-s-2023-24/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/tag/graduatoria-permanente/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2021/07/20/graduatorie-distituto-di-iii-fascia-personale-ata/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2020/07/23/graduatorie-permanenti-provvisorie-personale-ata-a-s-2020-21/",
    "stato": 200,
    "tipo": "text/html"
   }

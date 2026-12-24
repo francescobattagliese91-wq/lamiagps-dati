@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T11:59:12.298Z",
+ "aggiornato": "2026-12-24T14:13:55.220Z",
  "pagine": [
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2082-pubblicazione-bollettino-turno-1-gps-a-s-2026-2027",
@@ -232,6 +232,11 @@
    "tipo": "application/rss+xml"
   },
   {
+   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2219-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-44",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2218-incarichi-a-tempo-determinato-personale-docente-e-educativo-sedidicesimo-turno-nomine-da-gps-a-s-2026-27",
    "stato": 200,
    "tipo": "text/html"
@@ -248,11 +253,6 @@
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2215-incarichi-a-tempo-determinato-personale-docente-e-educativo-quattordicesimo-turno-nomine-da-gps-a-s-2026-27",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2213-incarichi-a-tempo-determinato-personale-docente-e-educativo-tredicesimo-turno-nomine-da-gps-a-s-2026-27",
    "stato": 200,
    "tipo": "text/html"
   },

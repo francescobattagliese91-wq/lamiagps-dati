@@ -1,6 +1,6 @@
 {
  "provincia": "Arezzo",
- "verificato": "2026-12-24T12:12:18.933Z",
+ "verificato": "2026-12-24T14:26:05.872Z",
  "bollettini": [
   {
    "numero": 27,
@@ -42,12 +42,6 @@
    "numero": 2,
    "caricatoIl": null,
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Posti_orario/2_bollettino/Posti_Orario_SS.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": 27,
-   "caricatoIl": null,
-   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_13/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012501.04-12-2026.pdf",
    "vuoto": true
   },
   {

@@ -1,7 +1,34 @@
 {
  "provincia": "Arezzo",
- "aggiornato": "2026-12-24T11:59:12.298Z",
+ "aggiornato": "2026-12-24T14:13:55.220Z",
  "documenti": [
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/DECRETI_GPS_26-08/GLOBALE_10_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0013017.24-12-2026__.pdf",
+   "tipo": "altro-gps",
+   "titolo": "GLOBALE 10_m_pi.AOOUSPAR.REGISTRO UFFICIALE(U).0013017.24-12-2026",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2219-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-44",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": "2026-12-24",
+   "trovatoIl": "2026-12-24T14:13:55.220Z"
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/DECRETI_GPS_26-08/LUCONI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0013021.24-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "LUCONI_m_pi.AOOUSPAR.REGISTRO UFFICIALE(U).0013021.24-12-2026",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2219-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-44",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": "2026-12-24",
+   "trovatoIl": "2026-12-24T14:13:55.220Z"
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/DECRETI_GPS_26-08/TORZONI_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0013019.24-12-2026.pdf",
+   "tipo": "altro-gps",
+   "titolo": "TORZONI_m_pi.AOOUSPAR.REGISTRO UFFICIALE(U).0013019.24-12-2026",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2219-graduatorie-provinciali-supplenze-rettifica-convalida-esclusione-rigenerazione-graduatoria-biennio-2026-44",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": "2026-12-24",
+   "trovatoIl": "2026-12-24T14:13:55.220Z"
+  },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_16/Bollettino_16.xlsx",
    "numero": 27,
@@ -288,26 +315,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_13/Bollettino_13.xlsx",
-   "numero": 27,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_13",
-   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2213-incarichi-a-tempo-determinato-personale-docente-e-educativo-tredicesimo-turno-nomine-da-gps-a-s-2026-27",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_13/Disponibilit%C3%A0_bollettino_13.xlsx",
-   "numero": 27,
-   "tipo": "bollettino",
-   "titolo": "Disponibilità bollettino 13",
-   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2213-incarichi-a-tempo-determinato-personale-docente-e-educativo-tredicesimo-turno-nomine-da-gps-a-s-2026-27",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_9/Bollettino_9_Supplenze_GPS.xlsx",
    "numero": 27,
    "tipo": "bollettino",
@@ -326,6 +333,28 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_13/Bollettino_13.xlsx",
+   "numero": 27,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_13",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2213-incarichi-a-tempo-determinato-personale-docente-e-educativo-tredicesimo-turno-nomine-da-gps-a-s-2026-27",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/nomine/Nomine_TD/2026-27/Bollettino_13/Disponibilit%C3%A0_bollettino_13.xlsx",
+   "numero": 27,
+   "tipo": "bollettino",
+   "titolo": "Disponibilità bollettino 13",
+   "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2213-incarichi-a-tempo-determinato-personale-docente-e-educativo-tredicesimo-turno-nomine-da-gps-a-s-2026-27",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012421.03-12-20-Becattini.pdf",
@@ -365,7 +394,8 @@
    "pagina": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2213-incarichi-a-tempo-determinato-personale-docente-e-educativo-tredicesimo-turno-nomine-da-gps-a-s-2026-27",
    "titoloPagina": "Ufficio Scolastico Regionale per la Toscana - Ambito Territoriale della Provincia di Arezzo - Ufficio VI Sito ufficiale",
    "data": "2026-12-04",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/images/allegati/docenti/GPS/GPS_26-28/Decreti_2026-27/CORDELLA_m_pi.AOOUSPAR.REGISTRO_UFFICIALEU.0012404.03-12-2026.pdf",
