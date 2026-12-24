@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T10:06:44.550Z",
+ "aggiornato": "2026-12-24T11:59:12.298Z",
  "pagine": [
   {
    "url": "https://www.uspistruzione.fr.it/wp2/gps-2026-27-primo-bollettino-incarichi-docenti.html",
@@ -87,11 +87,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspistruzione.fr.it/wp2/disponibilita-16-bollettino-di-nomine-gps-del-16-12-2026.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-permanenti-provinciali-ata-24-mesi-pubblicazione-graduatorie-definitive-a-s-2026-27.html",
    "stato": 200,
    "tipo": "text/html"
@@ -143,6 +138,11 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/page/2?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/disponibilita-16-bollettino-di-nomine-gps-del-16-12-2026.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -213,11 +213,6 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-gps-adss.html",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-adss-gps.html",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -353,6 +348,11 @@
   },
   {
    "url": "https://www.uspistruzione.fr.it/wp2/graduatorie-aggiuntive-di-sostegno.html",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspistruzione.fr.it/wp2/decreto-di-esclusione-adss-gps.html",
    "stato": 200,
    "tipo": "text/html"
   },

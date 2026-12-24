@@ -1,6 +1,6 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-24T10:27:10.705Z",
+ "verificato": "2026-12-24T12:12:44.145Z",
  "bollettini": [
   {
    "numero": 12,
@@ -281,6 +281,31 @@
    "vuoto": true
   },
   {
+   "numero": 8,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Bollettino-privacy-ADEE-ADAA_Firmato.pdf",
+   "dubbie": 0,
+   "data": "03/08/2026",
+   "nomine": 13,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     2,
+     3,
+     154.5
+    ],
+    [
+     "ADEE",
+     "F1",
+     11,
+     21,
+     160
+    ]
+   ]
+  },
+  {
    "numero": 12,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino_TotaleNomine-TURNO-17-GPS_AS-2026-27.pdf",
@@ -371,6 +396,12 @@
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disp.-XII-TURNO-GPS_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0010375.03-11-2026.pdf",
    "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Disp.-TURNO-GPS-DL-44-2023-A.S.-2026-27_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0006887.03-08-2026.pdf",
+   "vuoto": true
   }
  ],
  "graduatorie": [
@@ -456,6 +487,14 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2025/08/HNKG04.FE_.HNKG10_privacy.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_AA_privacy-1.pdf",
+   "righe": 0
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_CS_privacy-1.pdf",
    "righe": 0
   },
   {

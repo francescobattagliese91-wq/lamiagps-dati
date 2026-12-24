@@ -1,6 +1,6 @@
 {
  "provincia": "Ferrara",
- "aggiornato": "2026-12-24T10:06:44.550Z",
+ "aggiornato": "2026-12-24T11:59:12.298Z",
  "documenti": [
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino-TURNO-21-GPS.pdf",
@@ -597,6 +597,54 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/DISPONIBILITA-SOSTEGNO-INFANZIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SOSTEGNO INFANZIA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/DISPONIBILITA-SOSTEGNO-PRIMARIA.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "altro-gps",
+   "titolo": "DISPONIBILITA&#039; SOSTEGNO PRIMARIA",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Bollettino-privacy-ADEE-ADAA_Firmato.pdf",
+   "numero": 8,
+   "tipo": "bollettino",
+   "titolo": "Bollettino privacy ADEE - ADAA_Firmato",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_AA_privacy-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale_definitiva_AA_privacy",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
+   "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_CS_privacy-1.pdf",
+   "tipo": "graduatoria",
+   "titolo": "Graduatoria Provinciale_definitiva_CS_privacy",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
+   "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/bollettino-11-turno-di-nomina.pdf",
    "numero": 10,
    "tipo": "bollettino",
@@ -694,59 +742,6 @@
    "titolo": "DISPONIBILITA&#039; IX TURNO DI NOMINA",
    "pagina": "https://fe.istruzioneer.gov.it/2026/10/20/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-9/",
    "titoloPagina": "NOMINE A T.D. DA GPS – PERSONALE DOCENTE DI OGNI ORDINE E GRADO – TURNO 9",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/DISPONIBILITA-SOSTEGNO-INFANZIA.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "DISPONIBILITA&#039; SOSTEGNO INFANZIA",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
-   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/DISPONIBILITA-SOSTEGNO-PRIMARIA.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "altro-gps",
-   "titolo": "DISPONIBILITA&#039; SOSTEGNO PRIMARIA",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
-   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Bollettino-privacy-ADEE-ADAA_Firmato.pdf",
-   "numero": 8,
-   "tipo": "bollettino",
-   "titolo": "Bollettino privacy ADEE - ADAA_Firmato",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
-   "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_AA_privacy-1.pdf",
-   "tipo": "graduatoria",
-   "titolo": "Graduatoria Provinciale_definitiva_AA_privacy",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
-   "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Graduatoria-Provinciale_definitiva_CS_privacy-1.pdf",
-   "tipo": "graduatoria",
-   "titolo": "Graduatoria Provinciale_definitiva_CS_privacy",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
-   "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z",
    "nonPiuVisto": true
@@ -1059,8 +1054,7 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/08/11/personale-a-t-a-ripubblicazione-graduatorie-permanenti-prov-li-definitive-profili-aa-e-cs-valide-per-la-s-2026-27/",
    "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
    "data": "2026-08-11",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Disp.GPS-DEFINITIVE-AS-2026-27_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0006877.03-08-2026.pdf",
@@ -1078,8 +1072,7 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/08/03/nomine-a-t-d-finalizzate-al-ruolo-docenti-ai-sensi-dellart-5-co-5-12-del-d-l-n-44-2023-da-1-fascia-gps-a-s-2026-27/",
    "titoloPagina": "Nomine a T.D. finalizzate al ruolo docenti ai sensi dell&#8217;art. 5, co. 5-12, del D.L. n. 44/2023 da 1^ fascia GPS a.s. 2026/27",
    "data": "2026-08-03",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/DISP_PUB_GPS_FE_AS2026-27_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0006214.17-07-2026.pdf",
@@ -1097,8 +1090,7 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/07/09/o-m-n-27-2026-apertura-istanze-procedure-attribuzione-contratti-t-d/",
    "titoloPagina": "O.M. n. 27/2026: Apertura istanze procedure attribuzione contratti t.d. da GPS",
    "data": "2026-07-08",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/Avviso_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0017710.08-07-2026.pdf",
@@ -1107,8 +1099,7 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/07/09/o-m-n-27-2026-apertura-istanze-procedure-attribuzione-contratti-t-d/",
    "titoloPagina": "O.M. n. 27/2026: Apertura istanze procedure attribuzione contratti t.d. da GPS",
    "data": "2026-07-08",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/02/OM-GPS_27_2026_Avviso-Errata-Corrige_I.0004318.23-02-2026.pdf",

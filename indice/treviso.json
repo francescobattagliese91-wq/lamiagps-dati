@@ -1,6 +1,6 @@
 {
  "provincia": "Treviso",
- "aggiornato": "2026-12-24T10:06:44.550Z",
+ "aggiornato": "2026-12-24T11:59:12.298Z",
  "documenti": [
   {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-Totale-Nomine-Turno16.pdf",
@@ -434,43 +434,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Primaria-disp.-PostiOrario-15%C2%B0-turno-gps.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Primaria &#8211; posti orario",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-15-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 15 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/I-grado-disp.-15%C2%B0-turno-gps.pdf",
-   "tipo": "altro-gps",
-   "titolo": "I grado &#8211; disponibilità",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-15-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 15 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/II-grado-disponibilita-1.pdf",
-   "tipo": "altro-gps",
-   "titolo": "II grado &#8211; disponibilità",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-15-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
-   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 15 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-turno14.pdf",
-   "numero": 12,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine turno14",
-   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-14-a-s-2026-27/",
-   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 14 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/08/GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026.pdf",
    "tipo": "graduatoria",
    "titolo": "GRADUATORIA_PROVINCIALE_AAAA_TAB2__21082026",
@@ -485,6 +448,16 @@
    "titolo": "GRADUATORIA_PROVINCIALE_EEEE_TAB2__21082026",
    "pagina": "https://treviso.istruzioneveneto.gov.it/graduatorie-provinciali-per-le-supplenze-a-s-2026-2028/",
    "titoloPagina": "GRADUATORIE PROVINCIALI PER LE SUPPLENZE A.S. 2026-2028 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-turno14.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine turno14",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-14-a-s-2026-27/",
+   "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 14 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -605,6 +578,33 @@
    "titolo": "Bollettino_TotaleNomine turno 2",
    "pagina": "https://treviso.istruzioneveneto.gov.it/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-2-a-s-2026-27/",
    "titoloPagina": "Nomine a tempo determinato dei docenti di ogni ordine e grado e del personale educativo da GPS – Turno 2 a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Primaria-disp.-PostiOrario-15%C2%B0-turno-gps.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Primaria &#8211; posti orario",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-15-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 15 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/I-grado-disp.-15%C2%B0-turno-gps.pdf",
+   "tipo": "altro-gps",
+   "titolo": "I grado &#8211; disponibilità",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-15-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 15 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://treviso.istruzioneveneto.gov.it/wp-content/uploads/2026/12/II-grado-disponibilita-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "II grado &#8211; disponibilità",
+   "pagina": "https://treviso.istruzioneveneto.gov.it/pubblicazione-delle-disponibilita-per-il-turno-15-di-nomina-a-tempo-determinato-da-gps-a-s-2026-27/",
+   "titoloPagina": "Pubblicazione delle disponibilità per il Turno 15 di nomina a tempo determinato da GPS a.s. 2026/27 &#8211; Ambito Territoriale di Treviso",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
