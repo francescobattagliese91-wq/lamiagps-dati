@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T21:55:58.815Z",
+ "aggiornato": "2026-12-24T06:05:44.199Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -83,7 +83,8 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-decreto-di-pubblicazione-graduatorie-definitive-con-assegnazioni-sedi-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-interprovinciali-inclus/",
@@ -291,6 +292,21 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/personale-ata-dispositivo-nomine-in-ruolo-a-s-2026-2027-assegnazione-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://ag.usr.sicilia.it/scuole-secondarie-di-1-e-2-grado-decreto-di-pubblicazione-graduatorie-definitive-con-assegnazioni-sedi-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-interprovinciali-inclus/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -432,21 +448,6 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/concorso-per-titoli-di-cui-allart-554-del-decreto-legislativo-n-297-1994-e-dello-m-23-02-2009-n-21-per-laggiornamento-e-lintegrazione-delle-graduatorie-per-l/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-esclusione-dalle-graduatorie-provinciali-supplenze-gps-i-fascia-adss-admm-adaa-adee-e-correlate-graduatorie-di-istituto-valide-per-il-biennio-2024-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-esclusione-dalle-graduatorie-provinciali-supplenze-gps-e-correlate-graduatorie-di-istituto-valide-per-il-biennio-2024-2026-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-di-esclusione-dalle-gps-di-ii-fascia-e-dalle-correlate-graduatorie-di-istituto-per-il-biennio-2026-2028-classi-di-concorso-eeem-am48-e-as48/",
    "stato": 200,
    "tipo": "text/html"
   }

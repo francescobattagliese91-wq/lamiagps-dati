@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T21:55:58.815Z",
+ "aggiornato": "2026-12-24T06:05:44.199Z",
  "pagine": [
   {
    "url": "https://ct.usr.sicilia.it/avviso-turno-di-nomina-n-11-individuazione-aspiranti-alla-stipula-di-contratti-a-t-d-del-personale-docente-a-s-2026-27-sedi-assegnate/",
@@ -428,8 +428,7 @@
   },
   {
    "url": "https://ct.usr.sicilia.it/avviso-personale-ata-assunzioni-a-tempo-indeterminato-dalle-graduatorie-permanenti-provinciali-anno-scolastico-2025-2026-sedi-assegnate-per-scorrimento/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "The operation was aborted due to timeout"
   },
   {
    "url": "https://ct.usr.sicilia.it/avviso-personale-ata-calendario-delle-convocazioni-per-eventuale-stipula-di-contratto-a-tempo-determinato-per-la-s-2025-2026-per-gli-aspiranti-inclusi-nelle-graduatorie-p/",

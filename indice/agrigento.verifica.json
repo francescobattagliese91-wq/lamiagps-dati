@@ -1,6 +1,6 @@
 {
  "provincia": "Agrigento",
- "verificato": "2026-12-23T22:15:36.764Z",
+ "verificato": "2026-12-24T06:23:08.423Z",
  "bollettini": [
   {
    "numero": 44,
@@ -777,6 +777,14 @@
   }
  ],
  "graduatorie": [
+  {
+   "url": "https://ag.usr.sicilia.it/ripubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-valevoli-per-lanno-scolastico-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/download/2185/20298/20312/gps-graduatorie-incrociate-1-fascia-secondaria-di-i-grado-2026_2028.pdf",
+   "righe": 577
+  },
   {
    "url": "https://ag.usr.sicilia.it/pubblicazione-delle-graduatorie-provinciali-di-supplenza-g-p-s-di-ogni-ordine-e-grado-della-provincia-di-agrigento-ai-sensi-dell-o-m-27-2026-valevoli-per-gli-anni-scolastici-2026-2027-e-2027/%7B%7Blinkdownload%7D%7D",
    "errore": "HTTP 404"
