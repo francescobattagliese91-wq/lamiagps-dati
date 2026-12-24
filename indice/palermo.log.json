@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T06:05:44.199Z",
+ "aggiornato": "2026-12-24T08:26:01.257Z",
  "pagine": [
   {
    "url": "https://pa.usr.sicilia.it/supplenze-docenti-da-gae-e-gps-a-s-2026-2027-individuazione-e-assegnazione-delle-sedi/",
@@ -243,7 +243,8 @@
   },
   {
    "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-personale-docente-e-educativo-valevoli-per-il-biennio-2024-2025-2025-2026-ulteriore-ripubblicazione/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-personale-docente-e-educativo-valevoli-per-il-biennio-2024-2025-2025-2026-ripubblicazione/",

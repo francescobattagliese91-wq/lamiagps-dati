@@ -1,6 +1,6 @@
 {
  "provincia": "Palermo",
- "verificato": "2026-12-24T06:24:10.303Z",
+ "verificato": "2026-12-24T08:40:24.053Z",
  "bollettini": [],
  "graduatorie": [
   {
@@ -49,6 +49,10 @@
   },
   {
    "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-personale-docente-e-educativo-valide-per-la-s-2025-2026-ripubblicazione/%7B%7Blinkdownload%7D%7D",
+   "errore": "HTTP 404"
+  },
+  {
+   "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-personale-docente-e-educativo-valevoli-per-il-biennio-2024-2025-2025-2026-ulteriore-ripubblicazione/%7B%7Blinkdownload%7D%7D",
    "errore": "HTTP 404"
   },
   {

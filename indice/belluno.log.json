@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T06:05:44.199Z",
+ "aggiornato": "2026-12-24T08:26:01.257Z",
  "pagine": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -63,11 +63,6 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/gps-2026-2028-invio-decreto-cumulativo-di-verifica-convalida/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xvi-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -388,6 +383,11 @@
   },
   {
    "url": "https://belluno.istruzioneveneto.gov.it/category/news/area-amministrativa/nomine/personale-ata/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xvi-turno/",
    "stato": 200,
    "tipo": "text/html"
   },
