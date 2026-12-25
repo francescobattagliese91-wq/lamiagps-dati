@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T15:58:27.841Z",
+ "aggiornato": "2026-12-25T17:52:11.104Z",
  "pagine": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/09/10/turno-ii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
@@ -103,11 +103,6 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -437,17 +432,22 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://rn.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprovinciali-e-o-utilizzazioni-2026-27/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprovinciali-e-o-utilizzazioni-2026-27/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/18/personale-a-t-a-graduatoria-permanente-provinciale-definitiva-concorso-24-mesi-rettifica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2025/08/20/graduatorie-definitive-assegnazioni-prov-ed-interprov-utilizzazioni-2025-26/",
    "stato": 200,
    "tipo": "text/html"
   }

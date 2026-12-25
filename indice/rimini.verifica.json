@@ -1,6 +1,6 @@
 {
  "provincia": "Rimini",
- "verificato": "2026-12-25T16:10:48.262Z",
+ "verificato": "2026-12-25T18:06:07.750Z",
  "bollettini": [
   {
    "numero": null,
@@ -138,18 +138,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21918",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21908",
-   "errore": "Invalid PDF structure."
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21907",
    "vuoto": true
   },
   {
@@ -1880,6 +1868,10 @@
   {
    "url": "https://rn.istruzioneer.gov.it/2026/08/26/graduatorie-provinciali-supplenza-2026-28-pubblicazione-defintiva-2/?download=20653",
    "righe": 15943
+  },
+  {
+   "url": "https://rn.istruzioneer.gov.it/2026/08/18/personale-a-t-a-graduatoria-permanente-provinciale-definitiva-concorso-24-mesi-rettifica/?download=20551",
+   "righe": 0
   }
  ],
  "classiGraduatoria": 179

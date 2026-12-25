@@ -1,6 +1,6 @@
 {
  "provincia": "Rimini",
- "aggiornato": "2026-12-25T15:58:27.841Z",
+ "aggiornato": "2026-12-25T17:52:11.104Z",
  "documenti": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21985",
@@ -144,7 +144,8 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "titoloPagina": "Turno XV–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": null,
-   "trovatoIl": "2026-12-16T14:07:23.534Z"
+   "trovatoIl": "2026-12-16T14:07:23.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21907",
@@ -153,7 +154,8 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/12/16/turno-xv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "titoloPagina": "Turno XV–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": "2026-12-15",
-   "trovatoIl": "2026-12-16T14:07:23.534Z"
+   "trovatoIl": "2026-12-16T14:07:23.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "http://rn.istruzioneer.gov.it/wp-content/uploads/sites/5/2026/08/Dispositivo-di-pubblicazione-GPS-2026-signed.pdf",
@@ -270,8 +272,7 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/08/18/personale-a-t-a-graduatoria-permanente-provinciale-definitiva-concorso-24-mesi-rettifica/",
    "titoloPagina": "PERSONALE A.T.A. &#8211; GRADUATORIA PERMANENTE PROVINCIALE DEFINITIVA (CONCORSO 24 MESI) &#8211; RETTIFICA",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/?download=12458",
