@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T21:52:17.758Z",
+ "aggiornato": "2026-12-26T05:56:51.491Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -43,101 +43,6 @@
   },
   {
    "url": "https://www.usptaranto.it/category/graduatorie-per-supplenze-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/07/30/riscontro-massivo-ai-reclami-e-alle-diffide-graduatorie-provinciali-per-le-supplenze/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/24/at_ta_permessi-studio-2027-graduatoria-ammessi-aggiornato_24_12_2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/22/ripubblicazione-interpello-nazionale-i-c-don-milani-leopardi-di-potenza-pz-insegnamento-scuola-primaria-sostegno-adee-supplenza-per-n-24-ore-dal-07012027-al-20012027-il-presente/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/22/interpello-nazionale-i-c-don-milani-leopardi-di-potenza-insegnamento-scuola-primaria-sostegno-adee-supplenza-per-n-24-ore-dal-07012027-sino-al-20012027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/21/interpello-scuola-dellinfanzia-supplenza-breve-posto-comune/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/16/interpello-per-supplenza-su-classe-di-concorso-aaaa-scuola-infanzia-posto-comune/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/15/interpello-nazionale-per-supplenza-fino-al-30-giugno-2027-cls-a040-scienze-e-tecnologie-elettriche-ed-elettroniche-a-s-202627/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/21/scuola-secondaria-di-i-grado-gps-decreto-rettifiche-e-convalide/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/16/scuole-di-ogni-ordine-e-grado-gps-turno-13-decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/16/scuola-secondaria-di-ii-grado-gps-ix-decreto-rettifiche-e-convalide-punteggi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/15/rettifica-elenco-aspirantial-beneficio-permessi-studio/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/14/graduatoria-provvisoria-permessi-studio-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/12/14/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-12-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/tag/graduatoria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/tag/graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/tag/nomina/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/tag/nomine/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/tag/rettifica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/tag/rettifiche/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -193,7 +98,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2024/08/09/gps-gdi-o-m-n-882024-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferiment/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -228,6 +133,16 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/09/02/riscontro-omnia-a-reclami-e-diffide-pervenuti-per-le-nomine-da-gps-1-bollettino-20252026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/16/scuole-di-ogni-ordine-e-grado-gps-turno-13-decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/14/decreto-nomine-a-t-d-su-posti-comuni-e-di-sostegno-di-ogni-ordine-e-grado-turno-12-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -272,6 +187,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usptaranto.it/2026/12/21/scuola-secondaria-di-i-grado-gps-decreto-rettifiche-e-convalide/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usptaranto.it/2026/12/16/scuola-secondaria-di-ii-grado-gps-ix-decreto-rettifiche-e-convalide-punteggi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usptaranto.it/2026/12/10/decreto-rettifiche-e-convalide_10-dicembre/",
    "stato": 200,
    "tipo": "text/html"
@@ -293,21 +218,6 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/07/17/assunzioni-a-tempo-indeterminato-di-personale-docente-da-graduatorie-di-merito-a-s-20262027-pubblicazione-chiusura-fase-2-da-gae-e-pubblicazione-sedi-assegnate/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/category/graduatorie-distituto/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2026/01/08/decreto-ministeriale-n-247-del-10-dicembre-2025-aggiornamento-delle-graduatorie-ad-esaurimento-del-personale-docente-ed-educativo-e-delle-graduatorie-di-istituto-di-i-fascia-del-personale-docente-e/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2025/09/12/gps-comunicazione-di-esaurimento-della-gps-c-d-c-a033-autorizzazione-alla-nomina-da-graduatorie-di-istituto/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -367,88 +277,8 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/modulo-candidatura-supplenza-1.docx",
-   "stato": 200,
-   "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-  },
-  {
-   "url": "https://www.usptaranto.it/wp-content/uploads/2026/12/modulo-candidatura-supplenza.docx",
-   "stato": 200,
-   "tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-  },
-  {
-   "url": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/21/graduatorie-provvisorie-infanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/07/21/scuola-infanzia-e-primaria-graduatoria-definitiva-regionale-articolata-per-ambiti-territoriali-diocesani-dei-docenti-di-religione-cattolica-a-s-201718/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/06/30/o-m-n-220-del-1242017-religione-cattolica-pubblicazione-graduatoria-provvisoria-201718/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/06/07/pubblicazione-graduatorie-dei-docenti-discipline-specifiche-dei-licei-musicali/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/05/22/graduatoria-passaggi-nel-liceo-musicale-archita-a-s-201718/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/04/27/pubblicazione-graduatoria-provvisoria-esperto-formatore-tipo-d-avviso-n-112016-diritti-a-scuola-p-o-puglia-fesr-fse-20142020/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/25/graduatorie-provvisorie-scuola-secondaria-di-1-grado/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/25/graduatorie-definitive-scuola-infanzia-a-s-201718/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/23/pubblicazione-graduatorie-di-circolo-e-distituto-provvisorie-di-seconda-e-terza-fascia-ed-elenchi-correlati-relativi-a-pers-doc-sc-infanzia-primaria-sec-1-e-2-personale-educativ/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/08/11/graduatorie-provvisorie-scuola-infanzia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/07/31/nomine-in-ruolo-da-graduatorie-di-merito-del-concorso-2016/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/07/12/d-m-n-374-del-1-giugno-2017-aggiornamento-della-ii-e-iii-fascia-delle-graduatorie-di-circolo-e-d-istituto-del-personale-docente-ed-educativo-per-il-triennio-scolastico-20172020-costituzione-n/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
-   "stato": 200,
+   "url": "https://www.usptaranto.it/category/graduatorie-distituto/",
+   "stato": 503,
    "tipo": "text/html"
   }
  ]
