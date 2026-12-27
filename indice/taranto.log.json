@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T00:55:57.475Z",
+ "aggiornato": "2026-12-27T11:53:50.378Z",
  "pagine": [
   {
    "url": "https://www.usptaranto.it/2026/09/15/individuazione-destinatari-della-proposta-di-stipula-del-contratto-a-tempo-determinato-da-gps-della-t-di-taranto-per-la-s-20262027/",
@@ -143,7 +143,7 @@
   },
   {
    "url": "https://www.usptaranto.it/search/graduatorie+provinciali+2026/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -153,7 +153,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2026/08/07/o-m-n-272026-procedure-di-aggiornamento-delle-graduatorie-provinciali-e-di-istituto-di-cui-allarticolo-4-commi-6-bis-e-6-ter-della-legge-3-maggio-1999-n-124-e-di-conferimento-delle-rel-2/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -178,7 +178,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/08/07/pubblicazione-delle-graduatorie-provvisorie-delle-utilizzazioni-e-delle-assegnazioni-provvisorie-provinciali-e-interprovinciali-per-la-scuola-dellinfanzia-per-la-scuola-primaria-e-per-la-scuola-se-2/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -223,7 +223,7 @@
   },
   {
    "url": "https://www.usptaranto.it/search/bollettino+nomine+2026/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2025/12/15/tredicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-tutti-gli-ordini-e-gradi-di-scuola-della-provincia-di-taranto-a-s-20252026/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
@@ -378,7 +378,7 @@
   },
   {
    "url": "https://www.usptaranto.it/2018/11/29/dm852018_graduatoria-generale-definitiva-di-merito-del-concorso-per-la-classe-di-concorso-admm-sostegno-scuola-secondaria-di-i-grado/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -423,17 +423,17 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/08/24/graduatorie-definitive-per-la-scuola-secondaria-di-2-grado/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2017/08/23/pubblicazione-graduatorie-di-circolo-e-distituto-provvisorie-di-seconda-e-terza-fascia-ed-elenchi-correlati-relativi-a-pers-doc-sc-infanzia-primaria-sec-1-e-2-personale-educativ/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usptaranto.it/2017/08/11/graduatorie-provvisorie-scuola-infanzia/",
-   "stato": 200,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
@@ -443,11 +443,11 @@
   },
   {
    "url": "https://www.usptaranto.it/2017/07/12/d-m-n-374-del-1-giugno-2017-aggiornamento-della-ii-e-iii-fascia-delle-graduatorie-di-circolo-e-d-istituto-del-personale-docente-ed-educativo-per-il-triennio-scolastico-20172020-costituzione-n/",
-   "stato": 503,
+   "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usptaranto.it/2017/06/08/nomina-docente-progetti-nazionali-ambito-3-ust-taranto/",
+   "url": "https://www.usptaranto.it/2021/10/18/assegnazioni-per-ulteriori-nomine-da-gps-a-t-d-_del-18-ott-21/",
    "stato": 200,
    "tipo": "text/html"
   }
