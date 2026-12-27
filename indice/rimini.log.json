@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T18:30:28.023Z",
+ "aggiornato": "2026-12-27T22:57:01.806Z",
  "pagine": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/09/10/turno-ii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
@@ -173,13 +173,11 @@
   },
   {
    "url": "https://rn.istruzioneer.gov.it/tag/ultimi-nominati-da-gps/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/page/2/?s=graduatorie+provinciali+2026",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/tag/supplenze/",

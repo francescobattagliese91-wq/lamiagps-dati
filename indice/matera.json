@@ -1,6 +1,6 @@
 {
  "provincia": "Matera",
- "aggiornato": "2026-12-27T18:30:28.023Z",
+ "aggiornato": "2026-12-27T22:57:01.806Z",
  "documenti": [
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/12/13%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
@@ -109,16 +109,6 @@
    "tipo": "altro-gps",
    "titolo": "GRAD. AD ESAURIMENTO &#8211; GRADUATORIA DEF. NOMINE A TEMPO DETERMINATO SCUOLA SEC. II GRADO &#8211; PRIVACY",
    "pagina": "https://www.istruzionematera.it/prot2882_19/",
-   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.istruzionematera.it/wp-content/uploads/2020/09/GRADUATORIE-GPS_Matera_PRIVACY-20200831-1.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "graduatoria",
-   "titolo": "GRADUATORIE -GPS_Matera_PRIVACY 20200831 (1)",
-   "pagina": "https://www.istruzionematera.it/graduatorie-provinciali-per-le-supplenze-gps-definitive-della-provincia-di-matera-posto-comune-e-sostegno-scuola-primaria-scuola-dellinfanzia-scuola-secondaria-di-i-e-ii-grado-e-personale-e/",
    "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
@@ -264,6 +254,17 @@
    "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2020/09/GRADUATORIE-GPS_Matera_PRIVACY-20200831-1.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "graduatoria",
+   "titolo": "GRADUATORIE -GPS_Matera_PRIVACY 20200831 (1)",
+   "pagina": "https://www.istruzionematera.it/graduatorie-provinciali-per-le-supplenze-gps-definitive-della-provincia-di-matera-posto-comune-e-sostegno-scuola-primaria-scuola-dellinfanzia-scuola-secondaria-di-i-e-ii-grado-e-personale-e/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2025/12/XVI-Bollettino-nomine-a-t.d..pdf",

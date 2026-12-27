@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T18:30:28.023Z",
+ "aggiornato": "2026-12-27T22:57:01.806Z",
  "pagine": [
   {
    "url": "https://ra.istruzioneer.gov.it/2026/09/15/gps-a-s-2026-27-esiti-del-terzo-turno-di-nomina/",
@@ -163,13 +163,11 @@
   },
   {
    "url": "https://ra.istruzioneer.gov.it/2025/08/08/graduatorie-definitive-24-mesi-ata-2025-26/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://ra.istruzioneer.gov.it/2024/06/11/gps-2024-2026-avviso-proroga-termine-di-presentazione-delle-istanze/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://ra.istruzioneer.gov.it/tag/gps/",

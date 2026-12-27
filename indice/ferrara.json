@@ -1,6 +1,6 @@
 {
  "provincia": "Ferrara",
- "aggiornato": "2026-12-27T18:30:28.023Z",
+ "aggiornato": "2026-12-27T22:57:01.806Z",
  "documenti": [
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino-TURNO-21-GPS.pdf",
@@ -306,175 +306,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-1__17072026.xls",
-   "grado": "AA",
-   "fascia": 1,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_AA-1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-2__17072026.xls",
-   "grado": "AA",
-   "fascia": 2,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_AA-2__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-1__17072026.xls",
-   "grado": "EE",
-   "fascia": 1,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_EE-1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-2__17072026.xls",
-   "grado": "EE",
-   "fascia": 2,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_EE-2__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-1__17072026.xls",
-   "grado": "MM",
-   "fascia": 1,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_MM-1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-2__17072026.xls",
-   "grado": "MM",
-   "fascia": 2,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_MM-2__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-1__17072026.xls",
-   "grado": "SS",
-   "fascia": 1,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_SS-1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-2__17072026.xls",
-   "grado": "SS",
-   "fascia": 2,
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_SS-2__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB9__17072026.xls",
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_PPPP_TAB9__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB10__17072026.xls",
-   "tipo": "graduatoria",
-   "titolo": "FE_GRADUATORIA_PROVINCIALE_PPPP_TAB10__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADMM_FSC1__17072026.xls",
-   "tipo": "altro-gps",
-   "titolo": "FE_GRADUATORIA_INCROCIATA_ADMM_FSC1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADMM_FSC2__17072026.xls",
-   "tipo": "altro-gps",
-   "titolo": "FE_GRADUATORIA_INCROCIATA_ADMM_FSC2__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADSS_FSC1__17072026.xls",
-   "tipo": "altro-gps",
-   "titolo": "FE_GRADUATORIA_INCROCIATA_ADSS_FSC1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADSS_FSC2__17072026.xls",
-   "tipo": "altro-gps",
-   "titolo": "FE_GRADUATORIA_INCROCIATA_ADSS_FSC2__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__17072026.xls",
-   "tipo": "graduatoria",
-   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__17072026.xls",
-   "tipo": "graduatoria",
-   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__17072026.xls",
-   "tipo": "graduatoria",
-   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__17072026",
-   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2025/08/HNKG04.FE_.HNKG08_elenco-alfabetico.pdf",
    "tipo": "graduatoria",
    "titolo": "HNKG04.FE.HNKG08_elenco alfabetico",
@@ -643,6 +474,192 @@
    "titoloPagina": "Personale A.T.A.–Ripubblicazione graduatorie permanenti prov.li DEFINITIVE – profili AA e CS, valide per l’A.S. 2026/27",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-1__17072026.xls",
+   "grado": "AA",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_AA-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-2__17072026.xls",
+   "grado": "AA",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_AA-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-1__17072026.xls",
+   "grado": "EE",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_EE-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-2__17072026.xls",
+   "grado": "EE",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_EE-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-1__17072026.xls",
+   "grado": "MM",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_MM-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-2__17072026.xls",
+   "grado": "MM",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_MM-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-1__17072026.xls",
+   "grado": "SS",
+   "fascia": 1,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_SS-1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-2__17072026.xls",
+   "grado": "SS",
+   "fascia": 2,
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_SS-2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB9__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_PPPP_TAB9__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB10__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_GRADUATORIA_PROVINCIALE_PPPP_TAB10__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADMM_FSC1__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADMM_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADMM_FSC2__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADMM_FSC2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADSS_FSC1__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADSS_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_INCROCIATA_ADSS_FSC2__17072026.xls",
+   "tipo": "altro-gps",
+   "titolo": "FE_GRADUATORIA_INCROCIATA_ADSS_FSC2__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAHN_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_AAIN_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__17072026.xls",
+   "tipo": "graduatoria",
+   "titolo": "FE_ELENCO_METODI_DIFFERENZIATI_PROVINCIALE_EEHN_FSC1__17072026",
+   "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
+   "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/10/bollettino-11-turno-di-nomina.pdf",
@@ -1081,7 +1098,8 @@
    "pagina": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
    "titoloPagina": "Graduatorie Provinciali per le Supplenze (GPS) – Tutti gli ordini e gradi di istruzione a.s. 2026/27",
    "data": "2026-07-17",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2026/07/Avviso_m_pi.AOODGPER.REGISTRO-UFFICIALEI.0017710.08-07-2026.pdf",

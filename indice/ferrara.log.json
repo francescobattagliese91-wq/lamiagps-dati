@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T18:30:28.023Z",
+ "aggiornato": "2026-12-27T22:57:01.806Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -73,13 +73,11 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/tag/gps2026-2028/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/07/03/ata-graduatorie-permanenti-provinciali-provvisorie-valide-per-la-s-2026-2027/",

@@ -1,6 +1,6 @@
 {
  "provincia": "Bologna",
- "verificato": "2026-12-27T18:45:37.552Z",
+ "verificato": "2026-12-27T23:13:42.995Z",
  "bollettini": [
   {
    "numero": null,
@@ -77,12 +77,6 @@
   {
    "numero": null,
    "caricatoIl": null,
-   "url": "https://bo.istruzioneer.gov.it/2026/12/03/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-23-turno-a-s-2026-27/?download=38869",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/12/09/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-24-turno-a-s-2026-27/?download=38941",
    "vuoto": true
   },
@@ -96,12 +90,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/12/03/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-23-turno-a-s-2026-27/?download=38878",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://bo.istruzioneer.gov.it/2026/12/03/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-23-turno-a-s-2026-27/?download=38868",
    "vuoto": true
   },
   {

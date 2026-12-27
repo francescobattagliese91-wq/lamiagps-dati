@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T18:30:28.023Z",
+ "aggiornato": "2026-12-27T22:57:01.806Z",
  "pagine": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -253,13 +253,11 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/03/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-23-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/rettifica-nomine-continuita-didattica-e-disponibilita-prima-delle-nomine-t-d/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
+   "errore": "fetch failed"
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/rettifica-nomine-continuita-didattica-e-disponibilita-prima-delle-nomine-t-d/?share=facebook",
