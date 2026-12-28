@@ -1,6 +1,6 @@
 {
  "provincia": "Siena",
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "documenti": [
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007974.21-12-2026.pdf",
@@ -140,7 +140,8 @@
    "pagina": "https://www.uspsi.it/07-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "07.12.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-12-02",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/Decreto-prot.-7611-del-02.12.2026.pdf",
@@ -149,7 +150,8 @@
    "pagina": "https://www.uspsi.it/07-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "07.12.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-12-02",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/12/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007493.26-11-2026.pdf",
@@ -176,7 +178,8 @@
    "pagina": "https://www.uspsi.it/25-11-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "25.11.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-11-23",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/11/Decreto-prot.-7369-del-23.11.2026.pdf",
@@ -185,7 +188,8 @@
    "pagina": "https://www.uspsi.it/25-11-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "25.11.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-11-23",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/11/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007307.19-11-2026.pdf",
@@ -194,7 +198,8 @@
    "pagina": "https://www.uspsi.it/20-11-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "20.11.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-11-19",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.uspsi.it/wp-content/uploads/2026/11/Decreto-prot.-7307-del-19.11.2026.pdf",
@@ -203,6 +208,16 @@
    "pagina": "https://www.uspsi.it/20-11-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "20.11.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
    "data": "2026-11-19",
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
+   "url": "https://www.uspsi.it/wp-content/uploads/2026/11/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007090.12-11-2026-1.pdf",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0007090.12-11-2026",
+   "pagina": "https://www.uspsi.it/12-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
+   "titoloPagina": "12.11.26 Esclusione da graduatorie provinciali di supplenza (GPS) O.M. 27/2026",
+   "data": "2026-11-12",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
@@ -220,15 +235,6 @@
    "titolo": "Decreto prot. 7094 del 12.11.2026",
    "pagina": "https://www.uspsi.it/17-11-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
    "titoloPagina": "17.11.26 Convalida punteggi GPS biennio 2026/28 – O.M. 27/26",
-   "data": "2026-11-12",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.uspsi.it/wp-content/uploads/2026/11/m_pi.AOOUSPSI.REGISTRO-UFFICIALEU.0007090.12-11-2026-1.pdf",
-   "tipo": "altro-gps",
-   "titolo": "m_pi.AOOUSPSI.REGISTRO UFFICIALE(U).0007090.12-11-2026",
-   "pagina": "https://www.uspsi.it/12-11-26-esclusione-da-graduatorie-provinciali-di-supplenza-gps-o-m-27-2026/",
-   "titoloPagina": "12.11.26 Esclusione da graduatorie provinciali di supplenza (GPS) O.M. 27/2026",
    "data": "2026-11-12",
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },

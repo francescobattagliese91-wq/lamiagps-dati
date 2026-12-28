@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "pagine": [
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia/",
@@ -37,6 +37,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://istruzione.umbria.it/tag/incarichi-dirigenziali/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-23/",
    "stato": 200,
    "tipo": "text/html"
@@ -48,11 +53,6 @@
   },
   {
    "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/decreto-nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-22/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -162,6 +162,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://istruzione.umbria.it/ambito-territoriale-perugia/aggiornamento-posti-disponibili-per-supplenze-personale-docente-ed-educativo-a-s-2026-2027-22/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://istruzione.umbria.it/tag/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -172,12 +177,22 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://istruzione.umbria.it/tag/incarichi-dirigenziali/",
+   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/rettifica-posti-disponibili-per-supplenze-personale-docente-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://istruzione.umbria.it/ambito-territoriale-terni/rettifica-posti-disponibili-per-supplenze-personale-docente-a-s-2026-2027/",
+   "url": "https://istruzione.umbria.it/usr-umbria/integrazione-attribuzione-incarichi-dirigenti-scolastici-conferme-e-mutamenti-con-decorrenza-01-09-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/tag/incarichi-dirigenziali/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://istruzione.umbria.it/tag/incarichi-dirigenziali/page/9/",
    "stato": 200,
    "tipo": "text/html"
   },

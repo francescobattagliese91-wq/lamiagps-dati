@@ -1,7 +1,25 @@
 {
  "provincia": "Bologna",
- "verificato": "2026-12-27T23:13:42.995Z",
+ "verificato": "2026-12-28T14:48:17.902Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?download=39089",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/?download=39091",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?download=39088",
+   "vuoto": true
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -114,12 +132,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://bo.istruzioneer.gov.it/2026/11/19/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-19-turno-a-s-2026-27/?download=38718",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://bo.istruzioneer.gov.it/2026/11/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-18-turno-a-s-2026-27/?download=38682",
    "vuoto": true
   },
   {

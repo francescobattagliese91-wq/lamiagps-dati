@@ -1,7 +1,27 @@
 {
  "provincia": "Biella",
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/12/Bollettino_TotaleNomine-1.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine [15 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-14-turno-gps/",
+   "titoloPagina": "UFFICIO X &#8211; Ambito Territoriale di Biella",
+   "data": null,
+   "trovatoIl": "2026-12-28T14:31:21.546Z"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/09/Bollettino_TotaleNomine_pubbl.pdf",
+   "numero": 9,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine_pubbl [42 KB]",
+   "pagina": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-3-turno-gps/",
+   "titoloPagina": "UFFICIO X &#8211; Ambito Territoriale di Biella",
+   "data": null,
+   "trovatoIl": "2026-12-28T14:31:21.546Z"
+  },
   {
    "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/12/Bollettino_TotaleNomine.pdf",
    "numero": 12,
@@ -40,7 +60,8 @@
    "pagina": "https://www.istruzionepiemonte.it/biella/personale-docente-procedura-informatizzata-supplenze-esito-conferimento-incarichi-a-tempo-determinato-12-turno-gps/",
    "titoloPagina": "UFFICIO X &#8211; Ambito Territoriale di Biella",
    "data": null,
-   "trovatoIl": "2026-12-10T15:02:09.065Z"
+   "trovatoIl": "2026-12-10T15:02:09.065Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionepiemonte.it/biella/wp-content/uploads/sites/14/2026/08/Pubblicazione-GPS-2026_28_26agosto2026.zip",

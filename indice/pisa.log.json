@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "pagine": [
   {
    "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-primo-turno-nomine-da-gps-a-s-2026-27/",
@@ -47,17 +47,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usp-pi.it/i-c-tabarrini-di-pomarance-interpello-per-il-reclutamento-di-personale-docente-per-conferimento-di-supplenza-nella-scuola-primaria-posto-sostegno-per-12-ore-settimanali-dal-7-01-27-al-30-06-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usp-pi.it/personale-ata-decreto-di-pubblicazione-graduatoria-definitiva-per-la-copertura-del-posto-di-dsga-presso-li-c-di-castelfranco-di-sotto-dal-23-12-2026-al-23-05-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usp-pi.it/personale-ata-decreto-di-pubblicazione-della-graduatoria-provvisoria-per-la-copertura-del-posto-nel-profilo-di-d-s-g-a-dal-23-12-2026-al-23-05-2027-presso-listituto-comprensivo-leonardo-da-vinci/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-pi.it/invio-link-interpello-supplenza-scuola-dellinfanzia-miro-25-h-posto-comune-dal-17-12-2026-al-18-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -197,7 +197,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usp-pi.it/interpello-per-supplenza-breve-di-18-ore-classe-di-concorso-b011-sezione-graziani-della-casa-di-reclusione-itcgniccolini/",
+   "url": "https://www.usp-pi.it/invio-link-interpello-supplenza-scuola-dellinfanzia-miro-25-h-posto-comune-dal-17-12-2026-al-18-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },

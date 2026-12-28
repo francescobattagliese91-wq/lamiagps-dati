@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "pagine": [
   {
    "url": "https://www.istruzionematera.it/1-bollettino-nomine-a-tempo-determinato-a-s-2026-27/",
@@ -363,7 +363,8 @@
   },
   {
    "url": "https://www.istruzionematera.it/graduatorie-provinciali-per-le-supplenze-gps-definitive-della-provincia-di-matera-posto-comune-e-sostegno-scuola-primaria-scuola-dellinfanzia-scuola-secondaria-di-i-e-ii-grado-e-personale-e/",
-   "errore": "The operation was aborted due to timeout"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://www.istruzionematera.it/ripubblicazione-delle-gps-definitive-della-provincia-di-matera-posto-comune-e-sostegno-del-personale-docente-della-scuola-primaria-della-scuola-dellinfanzia-della-scuola-secondaria-di-i-e-ii-g/",

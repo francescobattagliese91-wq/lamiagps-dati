@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -42,11 +42,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -73,11 +68,13 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/tag/gps2026-2028/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/07/03/ata-graduatorie-permanenti-provinciali-provvisorie-valide-per-la-s-2026-2027/",
@@ -375,27 +372,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/?share=jetpack-whatsapp",
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -446,6 +423,31 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/category/graduatorie/page/2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/category/graduatorie/page/42/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/?share=telegram",
    "stato": 200,
    "tipo": "text/html"
   }

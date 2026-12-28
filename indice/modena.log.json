@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "pagine": [
   {
    "url": "https://mo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -188,11 +188,13 @@
   },
   {
    "url": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://mo.istruzioneer.gov.it/tag/esiti-incarichi-a-tempo-determinato/",

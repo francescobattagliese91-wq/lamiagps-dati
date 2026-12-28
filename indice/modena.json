@@ -1,6 +1,6 @@
 {
  "provincia": "Modena",
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "documenti": [
   {
    "url": "https://www.istruzioneer.gov.it/wp-content/uploads/2026/12/m_pi.AOODRER.REGISTRO-UFFICIALEU.0048401.22-12-2026.pdf",
@@ -434,6 +434,44 @@
    "titolo": "Bollettino_Totale_Nomine_IX",
    "pagina": "https://mo.istruzioneer.gov.it/2025/10/29/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-ix-bollettino/",
    "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- IX BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-EEEM-MM-SS-8.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità-GPS-EEEM-MM-SS-8",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VIII.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_VIII",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VII.pdf",
+   "numero": 10,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_Totale_Nomine_VII",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
+   "data": null,
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-MM-7.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità-GPS-MM-7",
+   "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
+   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
    "data": null,
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
@@ -923,48 +961,6 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-EEEM-MM-SS-8.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Disponibilità-GPS-EEEM-MM-SS-8",
-   "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
-   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VIII.pdf",
-   "numero": 10,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_Totale_Nomine_VIII",
-   "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
-   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VII.pdf",
-   "numero": 10,
-   "tipo": "bollettino",
-   "titolo": "Bollettino_Totale_Nomine_VII",
-   "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
-   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
-   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-MM-7.pdf",
-   "tipo": "altro-gps",
-   "titolo": "Disponibilità-GPS-MM-7",
-   "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
-   "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
-   "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
-  },
-  {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2026/08/Bollettino_TotaleNomine-ADAA-ADEE-2.pdf",
    "numero": 8,
    "tipo": "bollettino",
@@ -1286,8 +1282,7 @@
    "pagina": "https://mo.istruzioneer.gov.it/2025/10/22/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-viii-bollettino/",
    "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO-PERSONALE DOCENTE A.S. 2025/26- VIII BOLLETTINO",
    "data": "2025-10-22",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001441.14-10-2025.pdf",
@@ -1296,8 +1291,7 @@
    "pagina": "https://mo.istruzioneer.gov.it/2025/10/14/esiti-nomine-a-tempo-determinato-personale-docente-a-s-2025-26-vii-bollettino/",
    "titoloPagina": "ESITI NOMINE A TEMPO DETERMINATO–PERSONALE DOCENTE –A.S. 2025/26– VII BOLLETTINO",
    "data": "2025-10-14",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/08/m_pi.AOODRER.Registro-DecretiR.0001119.26-08-2025-1.pdf",

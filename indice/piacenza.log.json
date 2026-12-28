@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "pagine": [
   {
    "url": "https://pc.istruzioneer.gov.it/2026/08/31/nomine-a-tempo-determinato-a-s-2026-2027-esito-primo-turno/",
@@ -188,11 +188,13 @@
   },
   {
    "url": "https://pc.istruzioneer.gov.it/2026/08/28/continuita-didattica-posto-sostegno-ogni-ordine-e-grado-nomine-a-td-a-s-26-27/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://pc.istruzioneer.gov.it/2026/08/04/procedura-reclutamento-ex-d-l-44-2023-nomine-da-prima-fascia-sostegno-gps-sostegno/",
-   "errore": "fetch failed"
+   "stato": 200,
+   "tipo": "text/html"
   },
   {
    "url": "https://pc.istruzioneer.gov.it/2025/12/15/disponibilita-ed-esiti-nomine-docenti-a-t-d-da-gps-23-turno-del-15-12-2025/",

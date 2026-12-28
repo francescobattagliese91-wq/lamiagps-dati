@@ -1,7 +1,37 @@
 {
  "provincia": "Parma",
- "verificato": "2026-12-27T23:14:00.798Z",
+ "verificato": "2026-12-28T14:48:43.038Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/disponibilita-turno-del-28-12-26.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0012547.28-12-2026.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/12/ESITO-nomine-turno-GPS-del-28-12-2026.pdf",
+   "dubbie": 0,
+   "data": "28/12/2026",
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "EEEE",
+     "F1",
+     1,
+     30,
+     180
+    ]
+   ]
+  },
   {
    "numero": null,
    "caricatoIl": null,
@@ -269,36 +299,6 @@
      1,
      64,
      53
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/m_pi.AOOUSPPR.REGISTRO-UFFICIALEU.0011255.17-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Disponibilita-turno-del-17-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://pr.istruzioneer.gov.it/wp-content/uploads/sites/8/2026/11/Esito-turno-del-17-11-2026.pdf",
-   "dubbie": 0,
-   "data": "17/11/2026",
-   "nomine": 1,
-   "gruppi": 1,
-   "gps": [
-    [
-     "A046",
-     "F1",
-     1,
-     47,
-     73.5
     ]
    ]
   }

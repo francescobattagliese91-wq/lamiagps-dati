@@ -1,6 +1,6 @@
 {
  "provincia": "Modena",
- "verificato": "2026-12-27T23:13:57.548Z",
+ "verificato": "2026-12-28T14:48:39.490Z",
  "bollettini": [
   {
    "numero": 12,
@@ -262,6 +262,30 @@
      30.5
     ]
    ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-EEEM-MM-SS-8.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VIII.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 10,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Bollettino_Totale_Nomine_VII.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/Disponibilita-GPS-MM-7.pdf",
+   "vuoto": true
   },
   {
    "numero": 12,
@@ -1340,6 +1364,18 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001515.29-10-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001469.22-10-2025.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://mo.istruzioneer.gov.it/wp-content/uploads/sites/6/2025/10/m_pi.AOODRER.Registro-DecretiR.0001441.14-10-2025.pdf",
    "vuoto": true
   },
   {

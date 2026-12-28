@@ -1,6 +1,6 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-27T23:13:52.727Z",
+ "verificato": "2026-12-28T14:48:36.247Z",
  "bollettini": [
   {
    "numero": 12,
@@ -446,6 +446,46 @@
    "righe": 4501
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-1__17072026.xls",
+   "righe": 799
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_AA-2__17072026.xls",
+   "righe": 105
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-1__17072026.xls",
+   "righe": 874
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_EE-2__17072026.xls",
+   "righe": 398
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-1__17072026.xls",
+   "righe": 960
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_MM-2__17072026.xls",
+   "righe": 2298
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-1__17072026.xls",
+   "righe": 1701
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_SS-2__17072026.xls",
+   "righe": 7598
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB9__17072026.xls",
+   "righe": 7
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/07/FE_GRADUATORIA_PROVINCIALE_PPPP_TAB10__17072026.xls",
+   "righe": 207
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2025/08/HNKG04.FE_.HNKG10_privacy.pdf",
    "righe": 0
   },
@@ -506,5 +546,5 @@
    "righe": 0
   }
  ],
- "classiGraduatoria": 174
+ "classiGraduatoria": 180
 }

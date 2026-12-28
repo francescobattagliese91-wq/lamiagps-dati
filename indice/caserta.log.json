@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T22:57:01.806Z",
+ "aggiornato": "2026-12-28T14:31:21.546Z",
  "pagine": [
   {
    "url": "https://www.uat-caserta.it/2026/10/12/terzo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
@@ -67,6 +67,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uat-caserta.it/2026/12/28/decimo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uat-caserta.it/2026/12/23/decreto-esclusione-docente-carmela-vanore-dalla-i-fascia-gps-e-correlata-ii-fascia-g-i-classe-di-concorso-adss/",
    "stato": 200,
    "tipo": "text/html"
@@ -83,11 +88,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/12/17/nono-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/12/17/rettifica-limitatamente-allanno-scolastico-2026-27-delle-dotazioni-organiche-di-sostegno-in-deroga-e-dellincarico-a-tempo-determinato-per-adee/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -218,6 +218,11 @@
   },
   {
    "url": "https://www.uat-caserta.it/personale-docente-ed-educativo/nomine-personale-docente-ed-educativo/?query-0-page=6",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/12/17/rettifica-limitatamente-allanno-scolastico-2026-27-delle-dotazioni-organiche-di-sostegno-in-deroga-e-dellincarico-a-tempo-determinato-per-adee/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -393,11 +398,6 @@
   },
   {
    "url": "https://www.uat-caserta.it/2026/08/17/avviso-immissioni-in-ruolo-docenti-dalle-graduatorie-a-esaurimento-a-s-2026-27-surroghe-a-seguito-di-rinunce-decadenze-scelta-della-sede-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uat-caserta.it/2026/08/07/immissioni-in-ruolo-docenti-dalle-graduatorie-ad-esaurimento-a-s-2026-27-assegnazione-sede/",
    "stato": 200,
    "tipo": "text/html"
   },
