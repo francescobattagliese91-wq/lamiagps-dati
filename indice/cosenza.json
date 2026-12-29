@@ -1,6 +1,6 @@
 {
  "provincia": "Cosenza",
- "aggiornato": "2026-12-29T13:40:57.325Z",
+ "aggiornato": "2026-12-29T21:51:45.319Z",
  "documenti": [
   {
    "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/12/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0019094.21-12-2026.pdf",
@@ -122,7 +122,8 @@
    "pagina": "https://www.istruzione.calabria.it/cosenza/aoouspcs17594-20261123/",
    "titoloPagina": "GPS 2026/28 &#8211; Pubblicazione decreto esecuzione provvedimento giurisdizionale &#8211; reinserimento CdC AAAA &#8211; EEEE",
    "data": "2026-11-23",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzione.calabria.it/cosenza/wp-content/uploads/2026/08/m_pi.AOOUSPCS.REGISTRO-UFFICIALEU.0012142.18-08-2026-1.pdf",

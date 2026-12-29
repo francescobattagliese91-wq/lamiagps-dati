@@ -1,7 +1,44 @@
 {
  "provincia": "Padova",
- "aggiornato": "2026-12-29T13:40:57.325Z",
+ "aggiornato": "2026-12-29T21:51:45.319Z",
  "documenti": [
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-di-approvazione-e-pubblicazione-Bollettino-XXV-Turno-supplenze.pdf",
+   "tipo": "decreto-bollettino",
+   "titolo": "Decreto di approvazione e pubblicazione Bollettino XXV Turno supplenze",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/29/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xxv-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXV turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-29T21:51:45.319Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Bollettino-XXV-turno-GPS-2.pdf",
+   "numero": 12,
+   "tipo": "altro-gps",
+   "titolo": "Bollettino XXV turno GPS",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/29/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xxv-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXV turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-29T21:51:45.319Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Posti-restituiti-allesito-del-XXV-turno-GPS.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Posti restituiti all&#8217;esito del XXV turno GPS",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/29/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xxv-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXV turno di nomina.",
+   "data": null,
+   "trovatoIl": "2026-12-29T21:51:45.319Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Quadro-generale-delle-disponibilita-al-29-12-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "Quadro generale delle disponibilità al 29-12-2026",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/12/29/conferimento-supplenze-al-personale-docente-ed-educativo-per-l-a-s-2026-27-bollettino-xxv-turno-di-nomina/",
+   "titoloPagina": "Conferimento supplenze al personale docente ed educativo per l’ a.s. 2026/27. Bollettino XXV turno di nomina.",
+   "data": "2026-12-29",
+   "trovatoIl": "2026-12-29T21:51:45.319Z"
+  },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/12/Decreto-approvazione-e-pubblicazione-Bollettino-XXIV-Turno-supplenze-18.12.2026.pdf",
    "tipo": "decreto-bollettino",
@@ -3898,16 +3935,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-2%C2%B0-turno-per-scorrimento-su-rinuncia-Supplenze-finalizzate-al-ruolo-ADEE.pdf",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "Bollettino 2° turno per scorrimento su rinuncia &#8211; Supplenze finalizzate al ruolo -ADEE",
-   "pagina": "https://padova.istruzioneveneto.gov.it/2026/08/07/2-turno-per-scorrimento-su-posto-rinunciato-relativo-alle-operazioni-di-conferimento-di-supplenza-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l/",
-   "titoloPagina": "2° Turno per scorrimento su posto rinunciato relativo alle operazioni di conferimento di supplenza su posti di sostegno finalizzati al ruolo, ai sensi dell&#8217;art. 5, commi da 5 a 12, del D.L. 44/2023 e art. 4 , comma 1-quinquies, del D.L. 127/2025. A.S. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-Supplenze-finalizzate-al-ruolo-posti-di-sostegno-as-2026-27-1.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "bollettino",
@@ -3968,6 +3995,16 @@
    "titolo": "Elenco POSTI ORARIO restituiti alle scuole capofila all&#8217;esito del II Turno GPS",
    "pagina": "https://padova.istruzioneveneto.gov.it/2026/09/11/2a-restituzione-posti-per-esaurimento-aspiranti-in-gps-allesito-del-ii-turno-di-supplenze/",
    "titoloPagina": "2a Restituzione posti per esaurimento aspiranti in GPS all&#8217;esito del II Turno di supplenze.",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2026/08/Bollettino-2%C2%B0-turno-per-scorrimento-su-rinuncia-Supplenze-finalizzate-al-ruolo-ADEE.pdf",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino 2° turno per scorrimento su rinuncia &#8211; Supplenze finalizzate al ruolo -ADEE",
+   "pagina": "https://padova.istruzioneveneto.gov.it/2026/08/07/2-turno-per-scorrimento-su-posto-rinunciato-relativo-alle-operazioni-di-conferimento-di-supplenza-su-posti-di-sostegno-finalizzati-al-ruolo-ai-sensi-dellart-5-commi-da-5-a-12-del-d-l/",
+   "titoloPagina": "2° Turno per scorrimento su posto rinunciato relativo alle operazioni di conferimento di supplenza su posti di sostegno finalizzati al ruolo, ai sensi dell&#8217;art. 5, commi da 5 a 12, del D.L. 44/2023 e art. 4 , comma 1-quinquies, del D.L. 127/2025. A.S. 2026/27",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
@@ -4085,7 +4122,8 @@
    "pagina": "https://padova.istruzioneveneto.gov.it/2025/12/10/xxiii-turno-conferimento-incarichi-a-tempo-determinato-supplenze-al-personale-educativo-a-s-2025-26-bollettino-n-23/",
    "titoloPagina": "XXIII turno conferimento incarichi a tempo determinato (supplenze) al personale educativo – a.s. 2025/26. Bollettino n. 23",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Quadro-generale-delle-disponibilita-2.pdf",
@@ -4094,7 +4132,8 @@
    "pagina": "https://padova.istruzioneveneto.gov.it/2025/12/10/xxiii-turno-conferimento-incarichi-a-tempo-determinato-supplenze-al-personale-educativo-a-s-2025-26-bollettino-n-23/",
    "titoloPagina": "XXIII turno conferimento incarichi a tempo determinato (supplenze) al personale educativo – a.s. 2025/26. Bollettino n. 23",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://padova.istruzioneveneto.gov.it/wp-content/uploads/2025/12/Bollettino-n.-22-Conferimento-incarichi-di-supplenza-personale-docente-a.s.-2025-26.pdf",
