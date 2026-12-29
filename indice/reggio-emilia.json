@@ -1,6 +1,6 @@
 {
  "provincia": "Reggio Emilia",
- "aggiornato": "2026-12-28T14:31:21.546Z",
+ "aggiornato": "2026-12-29T00:14:00.273Z",
  "documenti": [
   {
    "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/12/Bollettino_TotaleNomine-5.pdf",
@@ -40,7 +40,8 @@
    "pagina": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiquattresima-fase/",
    "titoloPagina": "Nomine a tempo determinato personale docente ed educativo a.s. 2026/2027 – VENTIQUATTRESIMA FASE",
    "data": null,
-   "trovatoIl": "2026-12-16T14:07:23.534Z"
+   "trovatoIl": "2026-12-16T14:07:23.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/12/Bollettino_TotaleNomine-2.pdf",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T14:31:21.546Z",
+ "aggiornato": "2026-12-29T00:14:00.273Z",
  "pagine": [
   {
    "url": "https://fc.istruzioneer.gov.it/",
@@ -33,11 +33,6 @@
   },
   {
    "url": "https://fc.istruzioneer.gov.it/2026/12/14/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-14-12-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2026/12/10/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-10-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -168,16 +163,6 @@
   },
   {
    "url": "https://fc.istruzioneer.gov.it/2026/12/14/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-14-12-2026/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2026/12/10/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-10-12-2026/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fc.istruzioneer.gov.it/2026/12/10/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-10-12-2026/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -448,6 +433,21 @@
   },
   {
    "url": "https://fc.istruzioneer.gov.it/2026/11/12/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-12-11-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/11/09/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-09-11-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/11/06/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-06-11-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fc.istruzioneer.gov.it/2026/11/03/supplenze-personale-docente-ed-educativo-a-s-2026-2027-turno-03-11-2026/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T14:31:21.546Z",
+ "aggiornato": "2026-12-29T00:14:00.273Z",
  "pagine": [
   {
    "url": "https://lnx.csalaquila.it/wp/2026/08/28/bollettino-n-1-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
@@ -187,6 +187,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://lnx.csalaquila.it/wp/2026/12/28/bollettino-n-12-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://lnx.csalaquila.it/wp/2026/12/01/bollettino-n-11-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -242,17 +247,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://lnx.csalaquila.it/wp/2026/09/25/rettifica-punteggio-gps-della-candidata-daniela-cirella-relativamente-alla-c-d-c-eeee/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://lnx.csalaquila.it/wp/category/graduatorie-e-concorsi/page/2/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://lnx.csalaquila.it/wp/2026/09/25/rettifica-punteggio-gps-della-candidata-noro-martina-relativamente-alle-c-d-c-as12-e-am12/",
+   "url": "https://lnx.csalaquila.it/wp/2026/09/25/rettifica-punteggio-gps-della-candidata-daniela-cirella-relativamente-alla-c-d-c-eeee/",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,6 +1,6 @@
 {
  "provincia": "L'Aquila",
- "aggiornato": "2026-12-28T14:31:21.546Z",
+ "aggiornato": "2026-12-29T00:14:00.273Z",
  "documenti": [
   {
    "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/08/GPS-2026_2028_pubblicazione-graduatorie-definitive-agosto-2026.pdf",
@@ -230,15 +230,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/09/GPS-2026_2028_rettifica-punteggio-Noro-Martina_n.-14527_25_09_2026.pdf",
-   "tipo": "rettifica",
-   "titolo": "GPS 2026_2028_rettifica punteggio Noro Martina_n. 14527_25_09_2026 [253 KB]",
-   "pagina": "https://lnx.csalaquila.it/wp/2026/09/25/rettifica-punteggio-gps-della-candidata-noro-martina-relativamente-alle-c-d-c-as12-e-am12/",
-   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di L&#039;Aquila",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2024/08/I_-Graduatoria-ed-elenco-non-graduato-Concorso-scienze-motorie-nella-scuola-primaria.zip",
    "tipo": "altro-gps",
    "titolo": "I_ Graduatoria ed elenco non graduato Concorso scienze motorie nella scuola primaria [81 KB]",
@@ -327,6 +318,16 @@
    "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di L&#039;Aquila",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2026/09/GPS-2026_2028_rettifica-punteggio-Noro-Martina_n.-14527_25_09_2026.pdf",
+   "tipo": "rettifica",
+   "titolo": "GPS 2026_2028_rettifica punteggio Noro Martina_n. 14527_25_09_2026 [253 KB]",
+   "pagina": "https://lnx.csalaquila.it/wp/2026/09/25/rettifica-punteggio-gps-della-candidata-noro-martina-relativamente-alle-c-d-c-as12-e-am12/",
+   "titoloPagina": "Ufficio III &#8211; Ambito Territoriale di L&#039;Aquila",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://lnx.csalaquila.it/wp/wp-content/uploads/2023/06/Graduatoria-Infanzia-1.pdf",

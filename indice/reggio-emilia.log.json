@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T14:31:21.546Z",
+ "aggiornato": "2026-12-29T00:14:00.273Z",
  "pagine": [
   {
    "url": "https://re.istruzioneer.gov.it/",
@@ -17,6 +17,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://re.istruzioneer.gov.it/2026/12/28/interpello-per-nomine-a027-c-o-liceo-classico-scientifico-a-spallanzani/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://re.istruzioneer.gov.it/2026/12/23/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventisettesima-fase/",
    "stato": 200,
    "tipo": "text/html"
@@ -28,11 +33,6 @@
   },
   {
    "url": "https://re.istruzioneer.gov.it/2026/12/21/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiseiesima-fase/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-venticinquesima-fase/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -147,7 +147,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-ventiquattresima-fase/",
+   "url": "https://re.istruzioneer.gov.it/2026/12/28/interpello-per-nomine-adee-c-o-istituto-comprensivo-g-b-toschi-di-baiso-viano/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/2026/12/16/nomine-a-tempo-determinato-personale-docente-ed-educativo-a-s-2026-2027-venticinquesima-fase/",
    "stato": 200,
    "tipo": "text/html"
   },
