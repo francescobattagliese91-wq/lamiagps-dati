@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
@@ -53,11 +53,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -152,6 +147,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/decreto-rettifica-o-f-sostegno-e-variazione-assegnazione-docente/",
    "stato": 200,
    "tipo": "text/html"
@@ -233,16 +233,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
@@ -449,6 +439,16 @@
   {
    "url": "https://tp.usr.sicilia.it/avviso-disponibilita-posti-per-la-stipula-dei-contratti-a-tempo-determinato-personale-docente-bollettino-5-a-s-2026-2027/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]

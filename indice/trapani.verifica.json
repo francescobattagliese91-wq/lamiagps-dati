@@ -1,6 +1,6 @@
 {
  "provincia": "Trapani",
- "verificato": "2026-12-29T00:31:01.424Z",
+ "verificato": "2026-12-29T13:56:55.504Z",
  "bollettini": [
   {
    "numero": 1,
@@ -95,13 +95,13 @@
   {
    "numero": null,
    "caricatoIl": null,
-   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/%7B%7Blinkdownload%7D%7D",
    "errore": "HTTP 404"
   },
   {
    "numero": null,
    "caricatoIl": null,
-   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/%7B%7Blinkdownload%7D%7D",
+   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
    "errore": "HTTP 404"
   },
   {

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "pagine": [
   {
    "url": "https://www.uat-caserta.it/2026/10/12/terzo-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
@@ -87,11 +87,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uat-caserta.it/2026/12/17/nono-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uat-caserta.it/category/personale-ata/graduatorie-ata/",
    "stato": 200,
    "tipo": "text/html"
@@ -168,6 +163,11 @@
   },
   {
    "url": "https://www.uat-caserta.it/page/2/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uat-caserta.it/2026/12/17/nono-bollettino-totale-delle-nomine-generato-dal-sistema-informativo-del-ministero-contenente-i-nominativi-dei-destinatari-di-una-proposta-di-contratto-a-tempo-determinato-per-la-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },

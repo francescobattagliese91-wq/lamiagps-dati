@@ -1,6 +1,6 @@
 {
  "provincia": "Trapani",
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "documenti": [
   {
    "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/%7B%7Blinkdownload%7D%7D",
@@ -68,19 +68,19 @@
    "trovatoIl": "2026-12-15T15:00:23.049Z"
   },
   {
-   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/%7B%7Blinkdownload%7D%7D",
    "tipo": "bollettino",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/",
+   "pagina": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-12-15",
    "trovatoIl": "2026-12-15T15:00:23.049Z"
   },
   {
-   "url": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/%7B%7Blinkdownload%7D%7D",
+   "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
    "tipo": "bollettino",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://tp.usr.sicilia.it/avviso-di-rettifica-delle-disponibilita-per-le-nomine-a-tempo-determinato-docenti-del-bollettino-n-8-del-15-12-2026/",
+   "pagina": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-12-15",
    "trovatoIl": "2026-12-15T15:00:23.049Z"

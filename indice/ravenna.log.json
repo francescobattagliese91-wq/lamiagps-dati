@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "pagine": [
   {
    "url": "https://ra.istruzioneer.gov.it/2026/09/15/gps-a-s-2026-27-esiti-del-terzo-turno-di-nomina/",
@@ -103,6 +103,11 @@
   },
   {
    "url": "https://ra.istruzioneer.gov.it/2026/03/24/gps-titolo-di-studio-conseguito-allestero-scioglimento-di-riserva/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ra.istruzioneer.gov.it/2026/12/29/graduatoria-per-la-copertura-di-posti-vacanti-e-o-disponibili-ex-dsga-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -432,22 +437,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/?share=twitter",
+   "url": "https://ra.istruzioneer.gov.it/2026/12/29/graduatoria-per-la-copertura-di-posti-vacanti-e-o-disponibili-ex-dsga-2026-27/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/?share=facebook",
+   "url": "https://ra.istruzioneer.gov.it/2026/12/29/graduatoria-per-la-copertura-di-posti-vacanti-e-o-disponibili-ex-dsga-2026-27/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ra.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-di-supplenza-2026-2028-nuova-pubblicazione-graduatorie/?share=telegram",
+   "url": "https://ra.istruzioneer.gov.it/2026/12/29/graduatoria-per-la-copertura-di-posti-vacanti-e-o-disponibili-ex-dsga-2026-27/?share=linkedin",
    "stato": 200,
    "tipo": "text/html"
   }

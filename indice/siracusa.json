@@ -1,7 +1,25 @@
 {
  "provincia": "Siracusa",
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "documenti": [
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-reinserimento-gps-7/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-reinserimento-gps-7/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-29T13:40:57.325Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-3/%7B%7Blinkdownload%7D%7D",
+   "tipo": "rettifica",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-3/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-29T13:40:57.325Z"
+  },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggio-gps-10/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",
@@ -203,7 +221,8 @@
    "pagina": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-35/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/%7B%7Blinkdownload%7D%7D",
@@ -212,7 +231,8 @@
    "pagina": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-esclusione-gps-33/%7B%7Blinkdownload%7D%7D",

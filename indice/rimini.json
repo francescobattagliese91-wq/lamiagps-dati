@@ -1,6 +1,6 @@
 {
  "provincia": "Rimini",
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "documenti": [
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/21/turno-xx-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21985",
@@ -81,7 +81,8 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xvii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "titoloPagina": "Turno XVII–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": null,
-   "trovatoIl": "2026-12-18T10:03:22.999Z"
+   "trovatoIl": "2026-12-18T10:03:22.999Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xvii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21929",
@@ -90,7 +91,8 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xvii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "titoloPagina": "Turno XVII–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": null,
-   "trovatoIl": "2026-12-18T10:03:22.999Z"
+   "trovatoIl": "2026-12-18T10:03:22.999Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xviii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21966",
@@ -108,7 +110,8 @@
    "pagina": "https://rn.istruzioneer.gov.it/2026/12/18/turno-xvii-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/",
    "titoloPagina": "Turno XVII–Nomine a tempo determinato da GAE/GPS–A.S. 2026/27–Personale docente",
    "data": "2026-12-18",
-   "trovatoIl": "2026-12-18T10:03:22.999Z"
+   "trovatoIl": "2026-12-18T10:03:22.999Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/17/turno-xvi-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21919",
@@ -281,8 +284,7 @@
    "pagina": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/",
    "titoloPagina": "Personale A.T.A. &#8211; Pubblicazione Graduatoria Definitiva Concorso 24 mesi.",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/?download=12459",
@@ -291,8 +293,7 @@
    "pagina": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/",
    "titoloPagina": "Personale A.T.A. &#8211; Pubblicazione Graduatoria Definitiva Concorso 24 mesi.",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/?download=12460",
@@ -301,8 +302,7 @@
    "pagina": "https://rn.istruzioneer.gov.it/2024/08/14/personale-a-t-a-pubblicazione-graduatoria-definitiva-concorso-24-mesi/",
    "titoloPagina": "Personale A.T.A. &#8211; Pubblicazione Graduatoria Definitiva Concorso 24 mesi.",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
    "url": "https://rn.istruzioneer.gov.it/2026/12/10/turno-xiv-nomine-a-tempo-determinato-da-gae-gps-a-s-2026-27-personale-docente/?download=21889",

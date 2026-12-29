@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -33,11 +33,6 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -183,6 +178,11 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/tag/supplenze-docenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -347,36 +347,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-20/?share=jetpack-whatsapp",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/18/interpello-per-una-supplenza-su-classe-di-concorso-aaaa-posto-comune-infanzia-9/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://fe.istruzioneer.gov.it/2026/08/03/pubblicazione-graduatorie-permanenti-provinciali-definitive-personale-ata-anno-scolastico-2026-2027/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
@@ -448,6 +418,36 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/08/03/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2026-27-definitive/?share=jetpack-whatsapp",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/07/17/graduatorie-provinciali-per-le-supplenze-gps-tutti-gli-ordini-e-gradi-di-istruzione-a-s-2025-26-2/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T00:14:00.273Z",
+ "aggiornato": "2026-12-29T13:40:57.325Z",
  "pagine": [
   {
    "url": "https://www.istruzionechietipescara.it/2026/08/28/bollettino-n-1-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
@@ -72,6 +72,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionechietipescara.it/2026/12/29/bollettino-n-13-nomine-a-tempo-determinato-da-gps-a-s-2026-2027-province-di-chieti-e-pescara/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionechietipescara.it/2026/12/28/graduatoria-definitiva-e-individuazione-del-destinatario-dellincarico-per-la-copertura-di-posto-profilo-funzionario-e-q-dsga-fino-al-07-04-2027-presso-il-convitto-nazionale-g-b-vic/",
    "stato": 200,
    "tipo": "text/html"
@@ -93,11 +98,6 @@
   },
   {
    "url": "https://www.istruzionechietipescara.it/2026/12/16/bollettino-n-12-nomine-a-tempo-determinato-da-gps-a-s-2026-2027-province-di-chieti-e-pescara/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/12/07/interpello-per-supplenza-scuola-primaria-sostegno-classe-di-concorso-adee-presso-li-c-umberto-i-di-lanciano-ch/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -167,12 +167,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/11/04/bollettino-n-7-nomine-a-tempo-determinato-da-gps-a-s-2026-2027/",
+   "url": "https://www.istruzionechietipescara.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/page/2/?s=bollettino+nomine+2026",
+   "url": "https://www.istruzionechietipescara.it/page/3/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -302,6 +302,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionechietipescara.it/2026/11/04/bollettino-n-7-nomine-a-tempo-determinato-da-gps-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionechietipescara.it/2026/10/27/bollettino-n-6-nomine-a-tempo-determinato-da-gps-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -328,11 +333,6 @@
   },
   {
    "url": "https://www.istruzionechietipescara.it/2026/10/05/interpello-per-supplenza-cdc-bd02-conversazione-in-lingua-straniera-tedesco-i-i-s-pantini-pudente-di-vasto-ch/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/12/02/interpello-per-supplenza-classe-di-concorso-a027-matematica-e-fisica-istituto-di-istruzione-superiore-f-palizzi-e-mattei-di-vasto-ch/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -423,11 +423,6 @@
   },
   {
    "url": "https://www.istruzionechietipescara.it/2026/11/11/interpello-nazionale-per-supplenza-scuola-primaria-sostegno-classe-di-concorso-adaa-istituto-comprensivo-umberto-i-di-lanciano-ch/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/11/04/interpello-nazionale-per-supplenza-classe-di-concorso-a042-scienze-e-tecnologie-meccaniche-istituto-omnicomprensivo-popoli-pe/",
    "stato": 200,
    "tipo": "text/html"
   },
