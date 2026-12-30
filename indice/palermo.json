@@ -1,6 +1,6 @@
 {
  "provincia": "Palermo",
- "aggiornato": "2026-12-30T12:56:41.097Z",
+ "aggiornato": "2026-12-30T20:18:41.580Z",
  "documenti": [
   {
    "url": "https://pa.usr.sicilia.it/graduatorie-provinciali-per-le-supplenze-gps-del-personale-docente-di-ogni-ordine-e-grado-e-del-personale-educativo-valevoli-per-il-biennio-2026-2028-della-provincia-di-palermo/%7B%7Blinkdownload%7D%7D",
@@ -658,7 +658,8 @@
    "pagina": "https://pa.usr.sicilia.it/pubblicazione-graduatoria-provvisoria-permessi-studio-anno-solare-2027/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://pa.usr.sicilia.it/download/924/8535/8542/om-gps_27_2026_avviso-errata-corrige_i-0004318-23-02-2026.pdf",

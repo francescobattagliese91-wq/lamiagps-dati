@@ -1,7 +1,74 @@
 {
  "provincia": "Pisa",
- "verificato": "2026-12-30T13:12:25.870Z",
+ "verificato": "2026-12-30T20:35:20.162Z",
  "bollettini": [
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-1.pdf",
+   "dubbie": 0,
+   "data": "30/12/2026",
+   "nomine": 41,
+   "gruppi": 8,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     3,
+     897,
+     13
+    ],
+    [
+     "ADAA",
+     "F2",
+     5,
+     1017,
+     12
+    ],
+    [
+     "ADEE",
+     "F1",
+     1,
+     452,
+     43
+    ],
+    [
+     "ADEE",
+     "F2",
+     16,
+     721,
+     10
+    ],
+    [
+     "ADMM",
+     "F1",
+     8,
+     513,
+     52
+    ],
+    [
+     "ADSS",
+     "F1",
+     3,
+     609,
+     9
+    ],
+    [
+     "ADSS",
+     "F2",
+     4,
+     21,
+     131.5
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     572,
+     85
+    ]
+   ]
+  },
   {
    "numero": 1,
    "caricatoIl": null,

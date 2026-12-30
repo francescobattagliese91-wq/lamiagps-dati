@@ -1,6 +1,6 @@
 {
  "provincia": "Latina",
- "verificato": "2026-12-30T13:12:18.557Z",
+ "verificato": "2026-12-30T20:35:12.261Z",
  "bollettini": [
   {
    "numero": 10,
@@ -98,73 +98,6 @@
      1,
      1185,
      70
-    ]
-   ]
-  },
-  {
-   "numero": 8,
-   "caricatoIl": null,
-   "url": "https://www.usplatina.it/wp/wp-content/uploads/2026/11/GPS_TURNO-8_bollettino-nomine.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 29,
-   "gruppi": 8,
-   "gps": [
-    [
-     "AAAA",
-     "F1",
-     1,
-     819,
-     78
-    ],
-    [
-     "ADAA",
-     "F1",
-     2,
-     661,
-     74
-    ],
-    [
-     "ADEE",
-     "F1",
-     16,
-     1070,
-     11
-    ],
-    [
-     "ADMM",
-     "F1",
-     1,
-     563,
-     84
-    ],
-    [
-     "ADMM",
-     "F2",
-     2,
-     11,
-     131
-    ],
-    [
-     "ADSS",
-     "F1",
-     4,
-     803,
-     110
-    ],
-    [
-     "AJ56",
-     "F1",
-     1,
-     2,
-     183
-    ],
-    [
-     "EEEE",
-     "F1",
-     2,
-     1588,
-     35
     ]
    ]
   },

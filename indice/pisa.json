@@ -1,7 +1,17 @@
 {
  "provincia": "Pisa",
- "aggiornato": "2026-12-30T12:56:41.097Z",
+ "aggiornato": "2026-12-30T20:18:41.580Z",
  "documenti": [
+  {
+   "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/Bollettino-totale-nomine-1.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine (1) [113 KB]",
+   "pagina": "https://www.usp-pi.it/incarichi-a-tempo-determinato-tredicesimo-turno-nomine-da-gps-a-s-2026-27/",
+   "titoloPagina": "Ufficio X &#8211; Ambito Territoriale di Pisa",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
   {
    "url": "https://www.usp-pi.it/wp-content/uploads/2026/12/Bollettino_TotaleNomine-30.pdf",
    "numero": 12,

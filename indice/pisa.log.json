@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T12:56:41.097Z",
+ "aggiornato": "2026-12-30T20:18:41.580Z",
  "pagine": [
   {
    "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-primo-turno-nomine-da-gps-a-s-2026-27/",
@@ -47,17 +47,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usp-pi.it/incarichi-a-tempo-determinato-tredicesimo-turno-nomine-da-gps-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usp-pi.it/i-c-tabarrini-di-pomarance-interpello-per-il-reclutamento-di-personale-docente-per-conferimento-di-supplenza-nella-scuola-primaria-posto-sostegno-per-12-ore-settimanali-dal-7-01-27-al-30-06-27/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usp-pi.it/personale-ata-decreto-di-pubblicazione-graduatoria-definitiva-per-la-copertura-del-posto-di-dsga-presso-li-c-di-castelfranco-di-sotto-dal-23-12-2026-al-23-05-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-pi.it/personale-ata-decreto-di-pubblicazione-della-graduatoria-provvisoria-per-la-copertura-del-posto-nel-profilo-di-d-s-g-a-dal-23-12-2026-al-23-05-2027-presso-listituto-comprensivo-leonardo-da-vinci/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -193,11 +193,6 @@
   },
   {
    "url": "https://www.usp-pi.it/decreto-nomine-a-tempo-determinato-continuita-sul-sostegno-a-s-2026-2027-ai-sensi-dello-m-27-2026-nonche-della-nota-ministeriale-n-7766-del-26-marzo-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-pi.it/invio-link-interpello-supplenza-scuola-dellinfanzia-miro-25-h-posto-comune-dal-17-12-2026-al-18-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },

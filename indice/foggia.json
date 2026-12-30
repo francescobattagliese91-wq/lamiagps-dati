@@ -1,7 +1,151 @@
 {
  "provincia": "Foggia",
- "aggiornato": "2026-12-30T12:56:41.097Z",
+ "aggiornato": "2026-12-30T20:18:41.580Z",
  "documenti": [
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-SSSS-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva SSSS con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-PPPP-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva PPPP nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-PPPP-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva PPPP con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-EEIL-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva EEIL nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-EEIL-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva EEIL con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-EEEE-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva EEEE nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-EEEE-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva EEEE con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-ADSS-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva ADSS nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-ADSS-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva ADSS con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-ADEE-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva ADEE nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-ADEE-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva ADEE con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-ADAA-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva ADAA nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-ADAA-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva ADAA con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-AAAA-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva AAAA nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-AAAA-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva AAAA con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
+  {
+   "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/Graduatoria-definitiva-SSSS-nomine-a-t.d.-con-privacy.pdf",
+   "tipo": "altro-gps",
+   "titolo": "Graduatoria definitiva SSSS nomine a t.d. con privacy",
+   "pagina": "https://www.ustfoggia.it/2026/07/07/pubblicazione-delle-graduatorie-ad-esaurimento-definitive-per-il-biennio-2026-2028/",
+   "titoloPagina": "UST FOGGIA",
+   "data": null,
+   "trovatoIl": "2026-12-30T20:18:41.580Z"
+  },
   {
    "url": "https://www.ustfoggia.it/wp-content/uploads/2026/07/GRADUATORIE.zip",
    "tipo": "altro-gps",

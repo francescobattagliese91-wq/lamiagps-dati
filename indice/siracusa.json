@@ -1,6 +1,6 @@
 {
  "provincia": "Siracusa",
- "aggiornato": "2026-12-30T12:56:41.097Z",
+ "aggiornato": "2026-12-30T20:18:41.580Z",
  "documenti": [
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-reinserimento-gps-7/%7B%7Blinkdownload%7D%7D",
@@ -193,7 +193,8 @@
    "pagina": "https://sr.usr.sicilia.it/decreto-di-rettifica-punteggi-gps-2/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-6-a-s-2026-27/%7B%7Blinkdownload%7D%7D",
