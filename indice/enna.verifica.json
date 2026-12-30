@@ -1,7 +1,13 @@
 {
  "provincia": "Enna",
- "verificato": "2026-12-29T22:10:36.383Z",
+ "verificato": "2026-12-30T13:12:14.861Z",
  "bollettini": [
+  {
+   "numero": 14,
+   "caricatoIl": null,
+   "url": "https://cl-en.usr.sicilia.it/download/2553/16911/16914/bollettino-totale-nomine-enna-9.zip",
+   "errore": "Invalid PDF structure."
+  },
   {
    "numero": 82,
    "caricatoIl": null,

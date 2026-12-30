@@ -1,7 +1,16 @@
 {
  "provincia": "Ravenna",
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "documenti": [
+  {
+   "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_9132-26_gps_rettifica.pdf",
+   "tipo": "rettifica",
+   "titolo": "NS/9132-26",
+   "pagina": "https://ra.istruzioneer.gov.it/2026/05/19/dispositivi-di-rettifica-gps-2026-28/",
+   "titoloPagina": "Dispositivi di rettifica GPS 2026/28",
+   "data": null,
+   "trovatoIl": "2026-12-30T12:56:41.097Z"
+  },
   {
    "url": "https://ra.istruzioneer.gov.it/wp-content/uploads/sites/7/2026/05/disp_9078-26_gps_rettifica.pdf",
    "tipo": "rettifica",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "pagine": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-secondo-turno-di-nomina/",
@@ -32,17 +32,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-esclusione-gps-condello/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xx-turno-di-nomina-gps-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xx-turno-di-nomina-gps-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-e-di-convalida-gps-c-n-s-cicognini/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xix-turno-di-nomina-gps-a-s-2026-27-2/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -137,6 +137,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-e-di-convalida-gps-c-n-s-cicognini/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xix-turno-di-nomina-gps-a-s-2026-27-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xix-turno-di-nomina-gps-a-s-2026-27-2/",
    "stato": 200,
    "tipo": "text/html"
@@ -172,27 +182,22 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xviii-turno-di-nomina-gps-a-s-2026-27-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/Mese/gps/page/2/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-esclusione-gps-condello/wp-admin",
+   "stato": 502,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xx-turno-di-nomina-gps-a-s-2026-27/wp-admin",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xx-turno-di-nomina-gps-a-s-2026-27/wp-admin",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/decreto-di-rettifica-e-di-convalida-gps-c-n-s-cicognini/wp-admin",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/conferimento-supplenze-al-personale-docente-per-lanno-scolastico-2026-27-da-gps-provincia-di-prato-assegnazione-sede-xix-turno-di-nomina-gps-a-s-2026-27-2/wp-admin",
    "stato": 404,
    "tipo": "text/html"
   },

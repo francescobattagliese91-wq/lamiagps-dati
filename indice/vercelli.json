@@ -1,6 +1,6 @@
 {
  "provincia": "Vercelli",
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "documenti": [
   {
    "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2024/08/GRADUATORIA_EDU_MOT_EEEM_FSC1__08082024.xls",
@@ -354,7 +354,8 @@
    "pagina": "https://www.istruzionepiemonte.it/vercelli/ins_turno-15_bollettino-supplenze/",
    "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2026/11/Bollettino_TotaleNomine-2.pdf",
@@ -364,7 +365,8 @@
    "pagina": "https://www.istruzionepiemonte.it/vercelli/ins_turno-14_bollettino-supplenze/",
    "titoloPagina": "Ufficio VIII &#8211; Ambito Territoriale di Vercelli",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   }
  ]
 }

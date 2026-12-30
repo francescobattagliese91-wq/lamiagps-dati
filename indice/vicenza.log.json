@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "pagine": [
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/09/15/anno-scolastico-2026-2027-nomine-a-tempo-determinato-per-supplenze-di-ogni-ordine-e-grado-turno-n-2-del-15-09-2026/",
@@ -67,17 +67,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/30/convalida-del-punteggio-gps-assegnato-al-personale-docente-della-scuola-dellinfanzia-e-scuola-primaria-per-gli-anni-scolastici-2026-2027-e-2027-2028-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/category/gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/29/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-n-19-del-29-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/29/avviso-xix-turno-supplenze-personale-docente-quadro-generale-delle-disponibilita-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/18/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-n-18-del-18-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -98,11 +103,6 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/category/graduatorie/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://vicenza.istruzioneveneto.gov.it/category/gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -282,11 +282,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://vicenza.istruzioneveneto.gov.it/2026/11/26/gps-2026-2028-decreto-di-esclusione-da-gps-candidato-negro-luigi-cdc-b016/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://vicenza.istruzioneveneto.gov.it/2022/04/26/decreto-depennamento-docenti-dalle-graduatorie-ad-esaurimento-iii-fascia-scuola-primaria-e-scuola-infanzia-della-provincia-di-vicenza-a-seguito-sentenza-tar-6/",
    "stato": 200,
    "tipo": "text/html"
@@ -338,6 +333,11 @@
   },
   {
    "url": "https://vicenza.istruzioneveneto.gov.it/category/docenti-posti-disponibili-per-nomine/page/5/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://vicenza.istruzioneveneto.gov.it/2026/12/18/docenti-individuati-quali-destinatari-per-lanno-scolastico-2026-2027-di-una-proposta-di-stipula-di-contratto-a-tempo-determinato-per-supplenza-turno-n-18-del-18-12-2026/",
    "stato": 200,
    "tipo": "text/html"
   },

@@ -1,6 +1,6 @@
 {
  "provincia": "Prato",
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "documenti": [
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-TOTALI-PER-XX-TURNO-DI-NOMINA-GPS.pdf",
@@ -905,7 +905,8 @@
    "pagina": "https://www.ufficioscolasticoprovinciale.prato.it/disponibilita-per-il-xviii-turno-di-nomina-gps-a-s-2026-27-2/",
    "titoloPagina": "Ufficio XI &#8211; Ambito Territoriale di Prato",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-XVIII-TURNO-DI-NOMINA-GPS.pdf",

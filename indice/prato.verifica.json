@@ -1,6 +1,6 @@
 {
  "provincia": "Prato",
- "verificato": "2026-12-29T22:10:50.301Z",
+ "verificato": "2026-12-30T13:12:25.872Z",
  "bollettini": [
   {
    "numero": null,
@@ -856,12 +856,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-TOTALI-XIX-TURNO-DI-NOMINA-A-TEMPO-DETERMINATO-GPS.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://www.ufficioscolasticoprovinciale.prato.it/wp-content/uploads/2026/12/DISPONIBILITA-18-TURNO-DI-NOMINA-GPS.pdf",
    "vuoto": true
   }
  ],

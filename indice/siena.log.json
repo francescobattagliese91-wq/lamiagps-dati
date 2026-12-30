@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "pagine": [
   {
    "url": "https://www.uspsi.it/28-08-26-nomine-a-tempo-determinato-del-personale-docente-a-s-2026-2027-gps-turno-1/",
@@ -32,22 +32,27 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.uspsi.it/30-12-26-ic-poggibonsi-n-1-interpello-nazionale-supplenza-su-cdc-aaaa-posto-comune-nella-scuola-dinfanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/30-12-26-ic-insieme-interpello-nazionale-supplenza-su-cdc-aaaa-posto-comune-nella-scuola-dinfanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/30-12-26-ic-poggibonsi-n-1-interpello-nazionale-supplenza-su-cdc-eeee-posto-comune-nella-scuola-primaria/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.uspsi.it/28-12-26-ic-n-1-poggibonsi-interpello-nazionale-supplenza-cdc-adee-posto-sostegno-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/28-12-26-iis-ricasoli-interpello-nazionale-supplenza-cdc-as2b-lingue-e-culture-straniere/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.uspsi.it/23-12-26-convalida-punteggi-gps-biennio-2026-28-o-m-27-26/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.uspsi.it/23-12-06-ic-insieme-interpello-nazionale-supplenza-cdc-adaa-posto-sostegno-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -117,12 +122,17 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/23-12-26-ic-g-da-chiusi-interpello-nazionale-supplenza-per-numero-due-posti-cdc-adaa-posto-sostegno-scuola-infanzia/",
+   "url": "https://www.uspsi.it/28-12-26-iis-ricasoli-interpello-nazionale-supplenza-cdc-as2b-lingue-e-culture-straniere/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/22-12-26-ic-s-pertini-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
+   "url": "https://www.uspsi.it/23-12-06-ic-insieme-interpello-nazionale-supplenza-cdc-adaa-posto-sostegno-scuola-infanzia/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.uspsi.it/23-12-26-ic-g-da-chiusi-interpello-nazionale-supplenza-per-numero-due-posti-cdc-adaa-posto-sostegno-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -232,7 +242,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.uspsi.it/21-12-26-ic-virgilio-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
+   "url": "https://www.uspsi.it/22-12-26-ic-s-pertini-interpello-nazionale-supplenza-cdc-eeee-posto-comune-scuola-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },

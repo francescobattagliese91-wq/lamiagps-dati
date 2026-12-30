@@ -1,7 +1,26 @@
 {
  "provincia": "Enna",
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "documenti": [
+  {
+   "url": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-xii-turno/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-xii-turno/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-30T12:56:41.097Z"
+  },
+  {
+   "url": "https://cl-en.usr.sicilia.it/download/2553/16911/16914/bollettino-totale-nomine-enna-9.zip",
+   "numero": 14,
+   "tipo": "bollettino",
+   "titolo": "Bollettino totale nomine Enna",
+   "pagina": "https://cl-en.usr.sicilia.it/gae-e-gps-conferimento-incarichi-a-tempo-determinato-a-s-2026-2027-xii-turno/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-30T12:56:41.097Z"
+  },
   {
    "url": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-5/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",
@@ -18,7 +37,8 @@
    "pagina": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-4/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-17T14:00:47.675Z"
+   "trovatoIl": "2026-12-17T14:00:47.675Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://cl-en.usr.sicilia.it/download/2542/16850/16852/allegato-elenco-rettifiche-punteggio-gps-2026-2028-provincia-di-caltanissettaed-enna-4.pdf",
@@ -27,7 +47,8 @@
    "pagina": "https://cl-en.usr.sicilia.it/decreto-cumulativo-di-rettifica-gps-biennio-2026-2028-provincia-di-caltanissetta-ed-enna-4/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-17T14:00:47.675Z"
+   "trovatoIl": "2026-12-17T14:00:47.675Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://cl-en.usr.sicilia.it/download/2547/16875/16877/allegato-elenco-rettifiche-punteggio-gps-2026-2028-provincia-di-caltanissettaed-enna-del-17-12-2026.pdf",

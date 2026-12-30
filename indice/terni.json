@@ -1,7 +1,17 @@
 {
  "provincia": "Terni",
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "documenti": [
+  {
+   "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/29-Bollettino_TotaleNomine-30.12.2026-pubblicazione.xlsx",
+   "numero": 29,
+   "tipo": "bollettino",
+   "titolo": "29_Bollettino_TotaleNomine 30.12.2026 (XLSX, 37 KB)",
+   "pagina": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-24/",
+   "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
+   "data": "2026-12-30",
+   "trovatoIl": "2026-12-30T12:56:41.097Z"
+  },
   {
    "url": "https://istruzione.umbria.it/wp-content/uploads/2026/12/28-Bollettino_TotaleNomine-21.12.2026-pubblicazione.xlsx",
    "numero": 28,
@@ -295,7 +305,8 @@
    "pagina": "https://istruzione.umbria.it/ambito-territoriale-perugia/nomine-a-t-d-personale-docente-ed-educativo-a-s-2026-2027-provincia-di-perugia-22/",
    "titoloPagina": "U.S.R. Umbria Ufficio Scolastico Regionale per l&#039;Umbria",
    "data": "2026-12-02",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://istruzione.umbria.it/wp-content/uploads/2026/11/25-Bollettino_TotaleNomine-30.11.2026-pubblicazione.xlsx",

@@ -1,6 +1,6 @@
 {
  "provincia": "Vercelli",
- "verificato": "2026-12-29T22:11:06.182Z",
+ "verificato": "2026-12-30T13:12:44.412Z",
  "bollettini": [
   {
    "numero": 10,
@@ -902,56 +902,6 @@
      1,
      1,
      80
-    ]
-   ]
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2026/11/Bollettino_TotaleNomine-3.pdf",
-   "dubbie": 0,
-   "data": "13/11/2026",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "ADSS",
-     "F2",
-     1,
-     400,
-     104
-    ],
-    [
-     "AJ55",
-     "F1",
-     1,
-     4,
-     44
-    ]
-   ]
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://www.istruzionepiemonte.it/vercelli/wp-content/uploads/sites/7/2026/11/Bollettino_TotaleNomine-2.pdf",
-   "dubbie": 0,
-   "data": "10/11/2026",
-   "nomine": 2,
-   "gruppi": 2,
-   "gps": [
-    [
-     "ADSS",
-     "F2",
-     1,
-     357,
-     130.5
-    ],
-    [
-     "AJ55",
-     "F1",
-     1,
-     2,
-     147
     ]
    ]
   }

@@ -1,6 +1,6 @@
 {
  "provincia": "Messina",
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "documenti": [
   {
    "url": "https://me.usr.sicilia.it/personale-docente-gps-decreto-di-esclusione-e-convalida-punteggi-ferrara-susanna/%7B%7Blinkdownload%7D%7D",
@@ -662,7 +662,8 @@
    "pagina": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-x-turno-di-nomine/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/download/2793/28434/28438/bollettino-nomine-x-turno.pdf",
@@ -672,7 +673,8 @@
    "pagina": "https://me.usr.sicilia.it/personale-docente-gae-gps-decreto-di-conferimento-incarichi-a-tempo-determinato-del-personale-docente-a-s-2026-27-x-turno-di-nomine/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-convalida-punteggio-gps-2026-28-musso-maria/%7B%7Blinkdownload%7D%7D",
@@ -681,7 +683,8 @@
    "pagina": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-convalida-punteggio-gps-2026-28-musso-maria/",
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://me.usr.sicilia.it/personale-docente-decreto-di-esclusione-e-rideterminazione-punteggio-gps-2026-28-saja-concetta/%7B%7Blinkdownload%7D%7D",

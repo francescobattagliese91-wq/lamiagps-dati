@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "pagine": [
   {
    "url": "https://www.istruzionepiemonte.it/vercelli/ins_turno-3_bollettino-supplenze/",
@@ -72,6 +72,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepiemonte.it/vercelli/ins_turno-22_bollettino-supplenze/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepiemonte.it/vercelli/ins-turno-22-disponibilita-e-posti-orario-per-ogni-ordine-di-scuola-ai-fini-delle-operazioni-di-conferimento-degli-incarichi-a-tempo-determinato/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepiemonte.it/vercelli/ins_turno-21_bollettino-supplenze/",
    "stato": 200,
    "tipo": "text/html"
@@ -103,16 +113,6 @@
   },
   {
    "url": "https://www.istruzionepiemonte.it/vercelli/ins_turno-16_bollettino-supplenze/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepiemonte.it/vercelli/ins_turno-15_bollettino-supplenze/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepiemonte.it/vercelli/ins_turno-14_bollettino-supplenze/",
    "stato": 200,
    "tipo": "text/html"
   },

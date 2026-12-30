@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "pagine": [
   {
    "url": "https://www.usp-rieti.it/2026/08/28/personale-docente-ed-educativo-pubblicazione-bollettino-1-ins-conferimento-incarichi-a-tempo-determinato-a-s-2026-27/",
@@ -33,6 +33,11 @@
   },
   {
    "url": "https://www.usp-rieti.it/2026/08/31/decreto-nomina-in-ruolo-per-surroga-profilo-assistente-amministrativo/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/12/30/disponibilita-ins-nomine-t-d-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -193,6 +198,16 @@
   },
   {
    "url": "https://www.usp-rieti.it/2026/09/01/avviso-conferimento-incarichi-a-tempo-determinato-personale-a-t-a-a-s-2026-2027-scelta-delle-sedi/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/12/30/i-i-s-aldo-moro-supplenza-breve-9-ore-a026-matematica/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/12/30/i-c-a-malfatti-supplenza-a030-musica-i-grado/",
    "stato": 200,
    "tipo": "text/html"
   },

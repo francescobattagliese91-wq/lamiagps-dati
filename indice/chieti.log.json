@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "pagine": [
   {
    "url": "https://www.istruzionechietipescara.it/2026/08/28/bollettino-n-1-nomine-a-tempo-determinato-gps-a-s-2026-2027/",
@@ -72,17 +72,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionechietipescara.it/2026/12/30/interpello-nazionale-per-supplenza-scuola-infanzia-sostegno-classe-di-concorso-adaa-istituto-comprensivo-l-don-milani-di-lanciano-ch-3/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionechietipescara.it/2026/12/29/bollettino-n-13-nomine-a-tempo-determinato-da-gps-a-s-2026-2027-province-di-chieti-e-pescara/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.istruzionechietipescara.it/2026/12/28/graduatoria-definitiva-e-individuazione-del-destinatario-dellincarico-per-la-copertura-di-posto-profilo-funzionario-e-q-dsga-fino-al-07-04-2027-presso-il-convitto-nazionale-g-b-vic/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionechietipescara.it/2026/12/23/pubblicazione-della-graduatoria-provvisoria-per-il-conferimento-incarico-di-profilo-funzionario-e-q-dsga-fino-al-07-04-2027-presso-convitto-nazionale-g-b-vico-di-chieti/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -97,7 +97,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionechietipescara.it/2026/12/16/bollettino-n-12-nomine-a-tempo-determinato-da-gps-a-s-2026-2027-province-di-chieti-e-pescara/",
+   "url": "https://www.istruzionechietipescara.it/2026/12/23/pubblicazione-della-graduatoria-provvisoria-per-il-conferimento-incarico-di-profilo-funzionario-e-q-dsga-fino-al-07-04-2027-presso-convitto-nazionale-g-b-vico-di-chieti/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -143,6 +143,11 @@
   },
   {
    "url": "https://www.istruzionechietipescara.it/page/4/?s=graduatorie+provinciali+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionechietipescara.it/2026/12/16/bollettino-n-12-nomine-a-tempo-determinato-da-gps-a-s-2026-2027-province-di-chieti-e-pescara/",
    "stato": 200,
    "tipo": "text/html"
   },

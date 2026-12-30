@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T21:51:45.319Z",
+ "aggiornato": "2026-12-30T12:56:41.097Z",
  "pagine": [
   {
    "url": "https://www.mim.gov.it/web/monza-brianza/albo-atti-correnti",
@@ -8,6 +8,11 @@
   },
   {
    "url": "https://www.mim.gov.it/web/monza-brianza/albo-atti-correnti?p_p_id=1_WAR_miurmulticategoriesnavigator100SNAPSHOT&p_p_lifecycle=1&p_p_state=normal&p_p_mode=view&p_r_p_categoryIds=9563662",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.mim.gov.it/web/monza-brianza/-/permessi-diritto-allo-studio-personale-scuola-anno-solare-2027-rettifica",
    "stato": 200,
    "tipo": "text/html"
   },

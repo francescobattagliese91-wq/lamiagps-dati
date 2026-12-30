@@ -1,14 +1,7 @@
 {
  "provincia": "Messina",
- "verificato": "2026-12-29T22:10:39.197Z",
- "bollettini": [
-  {
-   "numero": 38,
-   "caricatoIl": null,
-   "url": "https://me.usr.sicilia.it/download/2793/28434/28438/bollettino-nomine-x-turno.pdf",
-   "vuoto": true
-  }
- ],
+ "verificato": "2026-12-30T13:12:18.572Z",
+ "bollettini": [],
  "graduatorie": [
   {
    "url": "https://me.usr.sicilia.it/download/2394/24093/24109/graduatoria_provinciale_aa-1__24072026.xls",
