@@ -1,6 +1,6 @@
 {
  "provincia": "Trapani",
- "aggiornato": "2026-12-31T13:15:17.048Z",
+ "aggiornato": "2026-12-31T20:37:02.131Z",
  "documenti": [
   {
    "url": "https://tp.usr.sicilia.it/download/3250/18165/18168/01-bollettino-nomine-t-d-docenti-n-10-del-31-12-2026.pdf",
@@ -11,6 +11,15 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": "2026-12-31",
    "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-bollettino-n-10-del-31-12-2026-nomine-a-tempo-determinato-docenti-a-s-2026-2027/%7B%7Blinkdownload%7D%7D",
+   "tipo": "bollettino",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/pubblicazione-bollettino-n-10-del-31-12-2026-nomine-a-tempo-determinato-docenti-a-s-2026-2027/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-12-31",
+   "trovatoIl": "2026-12-31T20:37:02.131Z"
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/%7B%7Blinkdownload%7D%7D",
@@ -710,15 +719,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/%7B%7Blinkdownload%7D%7D",
-   "tipo": "altro-gps",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://tp.usr.sicilia.it/decreto-di-rettifica-bollettino-1-a-s-2026-27-secondaria-di-i-grado/%7B%7Blinkdownload%7D%7D",
    "tipo": "decreto-bollettino",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -735,6 +735,16 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/%7B%7Blinkdownload%7D%7D",

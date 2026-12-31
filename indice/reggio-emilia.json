@@ -1,7 +1,17 @@
 {
  "provincia": "Reggio Emilia",
- "aggiornato": "2026-12-31T13:15:17.048Z",
+ "aggiornato": "2026-12-31T20:37:02.131Z",
  "documenti": [
+  {
+   "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/12/Bollettino_TotaleNomine-7.pdf",
+   "numero": 12,
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine",
+   "pagina": "https://re.istruzioneer.gov.it/2026/12/31/nomine-a-td-personale-docente-ed-educativo-a-s-2026-2027-ventottesima-fase/",
+   "titoloPagina": "Nomine a TD personale docente ed educativo a.s. 2026/2027 – VENTOTTESIMA FASE",
+   "data": null,
+   "trovatoIl": "2026-12-31T20:37:02.131Z"
+  },
   {
    "url": "https://re.istruzioneer.gov.it/wp-content/uploads/sites/10/2026/12/Bollettino_TotaleNomine-5.pdf",
    "numero": 12,

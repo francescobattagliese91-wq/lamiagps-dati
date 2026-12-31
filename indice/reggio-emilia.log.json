@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T13:15:17.048Z",
+ "aggiornato": "2026-12-31T20:37:02.131Z",
  "pagine": [
   {
    "url": "https://re.istruzioneer.gov.it/",
@@ -13,6 +13,11 @@
   },
   {
    "url": "https://re.istruzioneer.gov.it/?s=bollettino+nomine+2026",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/2026/12/31/nomine-a-td-personale-docente-ed-educativo-a-s-2026-2027-ventottesima-fase/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -138,6 +143,11 @@
   },
   {
    "url": "https://re.istruzioneer.gov.it/2025/08/01/procedura-straordinaria-ex-art-5-d-l-44-2023-pubblicazione-esiti-nomine-a-s-2025-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://re.istruzioneer.gov.it/2026/12/31/interpello-per-nomine-aaaa-eeee-adaa-adee-c-o-istituto-comprensivo-di-gualtieri/",
    "stato": 200,
    "tipo": "text/html"
   },
