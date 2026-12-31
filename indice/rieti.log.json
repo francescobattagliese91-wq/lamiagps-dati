@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "pagine": [
   {
    "url": "https://www.usp-rieti.it/2026/08/28/personale-docente-ed-educativo-pubblicazione-bollettino-1-ins-conferimento-incarichi-a-tempo-determinato-a-s-2026-27/",
@@ -37,27 +37,22 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.usp-rieti.it/2026/12/31/personale-docente-conferimento-incarichi-a-tempo-determinato-a-s-26-27-2/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/2026/12/31/graduatorie-definitive-diritto-allo-studio-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.usp-rieti.it/2026/12/30/disponibilita-ins-nomine-t-d-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://www.usp-rieti.it/2026/12/11/graduatorie-provvisorie-diritto-allo-studio-personale-docente-educativo-ed-ata-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/2026/11/20/personale-docente-conferimento-incarichi-a-tempo-determinato-a-s-26-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/2026/11/20/disponibilita-ins-nomine-t-d-a-s-26-27-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/2026/11/10/personale-docente-conferimento-incarichi-t-d-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -117,16 +112,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usp-rieti.it/2026/10/09/disponibilita-ins-nomine-td-a-s-2026-27-integrazione/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/tag/incarichi/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.usp-rieti.it/tag/nomine-tempo-determinato/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -153,6 +138,11 @@
   },
   {
    "url": "https://www.usp-rieti.it/tag/graduatorie-permanenti/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.usp-rieti.it/tag/incarichi/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -217,26 +207,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.usp-rieti.it/2026/11/20/i-i-s-savoia-supplenza-breve-a026-matematica/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/2026/11/24/i-c-alda-merini-supplenza-breve-infanzia-posto-comune-4/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/2026/11/20/i-c-angelo-maria-ricci-supplenza-am56-violino/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/2026/11/10/i-c-forum-novum-supplenza-breve-primaria-posto-comune-2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.usp-rieti.it/2026/08/27/personale-docente-nomine-a-tempo-determinato-posti-orario-e-disponibilita-sedi-ins-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -258,11 +228,6 @@
   },
   {
    "url": "https://www.usp-rieti.it/2026/05/05/graduatorie-ad-esaurimento-definitive-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.usp-rieti.it/2026/04/15/graduatorie-ad-esaurimento-avviso-apertura-funzioni-istanze-inserimento-i-fascia-gdi/",
    "stato": 200,
    "tipo": "text/html"
   },

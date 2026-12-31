@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "pagine": [
   {
    "url": "https://www.istruzionematera.it/1-bollettino-nomine-a-tempo-determinato-a-s-2026-27/",
@@ -57,6 +57,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionematera.it/decreto-xiv-bollettino-nomine-a-t-d/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-12/",
    "stato": 200,
    "tipo": "text/html"
@@ -88,11 +93,6 @@
   },
   {
    "url": "https://www.istruzionematera.it/cancellazione-dalle-graduatorie-provinciali-per-le-supplenze-della-provincia-di-matera-valevoli-per-il-biennio-2026-2028/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-10/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -257,6 +257,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionematera.it/tag/bollettino-nomine/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionematera.it/tag/decreto-rettifica/",
    "stato": 200,
    "tipo": "text/html"
@@ -337,11 +342,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-4/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://www.istruzionematera.it/pubblicazione-gae-definitive-triennio-2022-2025/",
    "stato": 200,
    "tipo": "text/html"
@@ -378,6 +378,11 @@
   },
   {
    "url": "https://www.istruzionematera.it/avviso-ripubblicazione-files-gps-2024-26/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionematera.it/gps-decreto-di-esclusione-4/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://www.istruzionematera.it/informativa-avvio-a-s-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionematera.it/gps-decreto-di-rettifica-5/",
    "stato": 200,
    "tipo": "text/html"
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "pagine": [
   {
    "url": "https://tp.usr.sicilia.it/",
@@ -37,6 +37,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-bollettino-n-10-contratti-a-tempo-determinato-docenti-a-s-2026-2027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/",
    "stato": 200,
    "tipo": "text/html"
@@ -48,11 +53,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -112,6 +112,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/wpfd_file/01-bollettino-nomine-t-d-docenti-n-10-del-31-12-2026/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/wpfd_file/01-bollettino-nomine-n-8-del-15-12-2026/",
    "stato": 200,
    "tipo": "text/html"
@@ -147,6 +152,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/bollettino-8-del-15-12-2026-di-nomina-docenti-a-tempo-determinato-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
@@ -158,11 +168,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-cdc-am2a-as2a/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -197,6 +202,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-bollettino-n-10-contratti-a-tempo-determinato-docenti-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/pubblicazione-disponibilita-per-bollettino-n-10-contratti-a-tempo-determinato-docenti-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -223,16 +238,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/disponibilita-per-bollettino-di-nomina-docenti-a-t-d-n-9-del-17-12-2026/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   },
@@ -443,11 +448,6 @@
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://tp.usr.sicilia.it/decreto-pubblicazione-bollettino-n-3-delle-nomine-a-tempo-determinato-dei-docenti-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
   }

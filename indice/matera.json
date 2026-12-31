@@ -1,7 +1,16 @@
 {
  "provincia": "Matera",
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "documenti": [
+  {
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/12/14%C2%B0-bollettino-nomine-a-tempo-determinato.pdf",
+   "tipo": "bollettino",
+   "titolo": "14°-bollettino-nomine-a-tempo-determinato",
+   "pagina": "https://www.istruzionematera.it/decreto-xiv-bollettino-nomine-a-t-d/",
+   "titoloPagina": "Ufficio IV &#8211; Ambito territoriale per la provincia di Matera",
+   "data": null,
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
   {
    "url": "https://www.istruzionematera.it/wp-content/uploads/2026/12/13%C2%B0-Bollettino-nomine-a-tempo-determinato.pdf",
    "tipo": "bollettino",

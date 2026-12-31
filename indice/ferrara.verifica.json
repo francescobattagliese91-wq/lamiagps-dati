@@ -1,7 +1,44 @@
 {
  "provincia": "Ferrara",
- "verificato": "2026-12-31T02:01:02.406Z",
+ "verificato": "2026-12-31T13:30:16.777Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disponibilita-TURNO-22-GPS.pdf",
+   "vuoto": true
+  },
+  {
+   "numero": 12,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Bollettino-nomine-TURNO-22-GPS.pdf",
+   "dubbie": 0,
+   "data": "31/12/2026",
+   "nomine": 2,
+   "gruppi": 2,
+   "gps": [
+    [
+     "ADMM",
+     "F1",
+     1,
+     396,
+     48
+    ],
+    [
+     "AM48",
+     "F1",
+     1,
+     64,
+     49
+    ]
+   ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/12/Disp.-nomine-GPS-TURNO-22_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0012417.31-12-2026.pdf",
+   "vuoto": true
+  },
   {
    "numero": 12,
    "caricatoIl": null,
@@ -229,58 +266,6 @@
    "vuoto": true
   },
   {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/BOLLETTINO-NOMINE-XII-TURNO-GPS.pdf",
-   "dubbie": 0,
-   "data": "03/11/2026",
-   "nomine": 18,
-   "gruppi": 5,
-   "gps": [
-    [
-     "A027",
-     "F1",
-     1,
-     12,
-     78
-    ],
-    [
-     "A041",
-     "F2",
-     1,
-     51,
-     26
-    ],
-    [
-     "ADAA",
-     "F1",
-     1,
-     215,
-     82
-    ],
-    [
-     "ADMM",
-     "F1",
-     9,
-     442,
-     42
-    ],
-    [
-     "ADSS",
-     "F1",
-     6,
-     337,
-     48
-    ]
-   ]
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/DISPONIBILITA-XII-TURNO-GPS.pdf",
-   "vuoto": true
-  },
-  {
    "numero": 8,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/08/Bollettino-privacy-ADEE-ADAA_Firmato.pdf",
@@ -389,12 +374,6 @@
    "numero": null,
    "caricatoIl": null,
    "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disp.-nomine-GPS-TURNO-15_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0011243.25-11-2026.pdf",
-   "vuoto": true
-  },
-  {
-   "numero": null,
-   "caricatoIl": null,
-   "url": "https://fe.istruzioneer.gov.it/wp-content/uploads/sites/11/2026/11/Disp.-XII-TURNO-GPS_m_pi.AOOUSPFE.REGISTRO-UFFICIALEU.0010375.03-11-2026.pdf",
    "vuoto": true
   },
   {

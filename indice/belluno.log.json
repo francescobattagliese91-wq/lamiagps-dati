@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "pagine": [
   {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/nomine/nomine-a-tempo-determinato-dei-docenti-di-ogni-ordine-e-grado-e-del-personale-educativo-da-gps-turno-1-a-s-2026-27/",
@@ -62,7 +62,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/gps-2026-2028-invio-decreto-cumulativo-di-verifica-convalida/",
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xvii-turno/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/disponibilita-per-il-17-turno-di-nomine-a-tempo-determinato-personale-docente-da-g-p-s/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -387,6 +392,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/gps-2026-2028-invio-decreto-cumulativo-di-verifica-convalida/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-xvi-turno/",
    "stato": 200,
    "tipo": "text/html"
@@ -422,16 +432,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/pubblicazione-bollettino-supplenze-gps-a-s-2026-2027-vi-turno/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/integrazione-disponibilita-per-il-6-turno-di-nomine-a-tempo-determinato-personale-docente-ed-educativo-da-g-p-s/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://belluno.istruzioneveneto.gov.it/category/news/area-amministrativa/graduatorie/page/2/",
    "stato": 200,
    "tipo": "text/html"
@@ -442,13 +442,13 @@
    "tipo": "text/html"
   },
   {
-   "url": "http://belluno.istruzioneveneto.gov.it/graduatorie%20New/",
-   "stato": 404,
+   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/rettifica-supplenze-gps-rettifica-a012-a-s-23-24/",
+   "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://belluno.istruzioneveneto.gov.it/news/area-amministrativa/avviso-nomine-a-s-2026-27-assunzioni-in-ruolo-del-personale-docente-della-scuola-dellinfanzia-e-primaria-e-della-scuola-secondaria-di-i-e-ii-grado-esito-della-procedura-2/",
-   "stato": 200,
+   "url": "http://belluno.istruzioneveneto.gov.it/graduatorie%20New/",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]

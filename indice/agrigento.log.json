@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "pagine": [
   {
    "url": "https://ag.usr.sicilia.it/conferimento-delle-supplenze-annuali-e-o-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/",
@@ -47,12 +47,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://ag.usr.sicilia.it/decreto-rettifica-punteggio-della-sig-ra-sorce-giovanna-ag-817-nella-graduatoria-provinciale-permanente-definitiva-profilo-di-collaboratore-scolastico-a-s-2026-2027/",
+   "url": "https://ag.usr.sicilia.it/prospetto-delle-disponibilita-utili-per-lavvio-del-dodicesimo-turno-di-nomine-gps-a-s-2026_27/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://ag.usr.sicilia.it/6-avviso-di-convocazione-in-presenza-del-personale-a-t-a-di-1a-fascia-dei-collaboratori-scolastici-per-lattribuzione-degli-incarichi-a-tempo-determinato-anno-scolastico-2026-2027/",
+   "url": "https://ag.usr.sicilia.it/decreto-rettifica-punteggio-della-sig-ra-sorce-giovanna-ag-817-nella-graduatoria-provinciale-permanente-definitiva-profilo-di-collaboratore-scolastico-a-s-2026-2027/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -212,6 +212,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://ag.usr.sicilia.it/prospetto-delle-disponibilita-utili-per-lavvio-del-dodicesimo-turno-di-nomine-gps-a-s-2026_27/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/prospetto-delle-disponibilita-utili-per-lavvio-del-dodicesimo-turno-di-nomine-gps-a-s-2026_27/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://ag.usr.sicilia.it/decreto-rettifica-punteggio-della-sig-ra-sorce-giovanna-ag-817-nella-graduatoria-provinciale-permanente-definitiva-profilo-di-collaboratore-scolastico-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
    "stato": 404,
    "tipo": "text/html"
@@ -223,26 +233,6 @@
   },
   {
    "url": "https://ag.usr.sicilia.it/7-avviso-di-convocazione-in-presenza-del-personale-a-t-a-di-1a-fascia-dei-collaboratori-scolastici-per-lattribuzione-di-incarico-a-tempo-determinato-anno-scolastico-2026-2027/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/6-avviso-di-convocazione-in-presenza-del-personale-a-t-a-di-1a-fascia-dei-collaboratori-scolastici-per-lattribuzione-degli-incarichi-a-tempo-determinato-anno-scolastico-2026-2027/%7B%7Bopenpdflink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/6-avviso-di-convocazione-in-presenza-del-personale-a-t-a-di-1a-fascia-dei-collaboratori-scolastici-per-lattribuzione-degli-incarichi-a-tempo-determinato-anno-scolastico-2026-2027/%7B%7Bviewerlink%7D%7D",
-   "stato": 404,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/decreto-pubblicazione-graduatorie-definitive-permessi-retribuiti-per-il-diritto-allo-studio/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://ag.usr.sicilia.it/interpello-nazionale-istituto-comprensivo-don-milani-leopardi-di-potenza-pz-insegnamento-scuola-primaria-classe-di-sostegno-adee-supplenza-per-n-24-ore-dal-07/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -449,6 +439,16 @@
   {
    "url": "https://ag.usr.sicilia.it/pubblicazione-dellordinanza-ministeriale-n-88-del-16-maggio-2024-apertura-funzioni-presentazione-istanza-gps/",
    "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bopenpdflink%7D%7D",
+   "stato": 404,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://ag.usr.sicilia.it/decimo-turno-di-nomine-gps-supplenze-fino-al-termine-delle-attivita-didattiche-del-personale-docente-di-ogni-ordine-e-grado-a-s-2026-2027/%7B%7Bviewerlink%7D%7D",
+   "stato": 404,
    "tipo": "text/html"
   }
  ]

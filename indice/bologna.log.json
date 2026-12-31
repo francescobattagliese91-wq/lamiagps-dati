@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "pagine": [
   {
    "url": "https://bo.istruzioneer.gov.it/2026/08/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-1-turno-a-s-2026-27/",
@@ -92,12 +92,12 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -192,6 +192,11 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://bo.istruzioneer.gov.it/2026/12/21/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-27-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
@@ -232,7 +237,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/11/19/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-19-turno-a-s-2026-27/",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -248,11 +253,6 @@
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/11/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-25-turno-a-s-2026-27/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/09/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-24-turno-a-s-2026-27/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -312,52 +312,52 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/?share=twitter",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/?share=facebook",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/?share=linkedin",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/?share=linkedin",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/?share=telegram",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/?share=telegram",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-28-turno-a-s-2026-27/?share=jetpack-whatsapp",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?share=twitter",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/?share=twitter",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?share=facebook",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/?share=facebook",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?share=linkedin",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/?share=linkedin",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?share=telegram",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/?share=telegram",
    "stato": 200,
    "tipo": "text/html"
   },
   {
-   "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?share=jetpack-whatsapp",
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   },

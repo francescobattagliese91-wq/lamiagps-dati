@@ -1,7 +1,60 @@
 {
  "provincia": "Trapani",
- "verificato": "2026-12-31T02:01:25.008Z",
+ "verificato": "2026-12-31T13:30:40.802Z",
  "bollettini": [
+  {
+   "numero": 1,
+   "caricatoIl": null,
+   "url": "https://tp.usr.sicilia.it/download/3250/18165/18168/01-bollettino-nomine-t-d-docenti-n-10-del-31-12-2026.pdf",
+   "dubbie": 0,
+   "data": "31/12/2026",
+   "nomine": 207,
+   "gruppi": 9,
+   "gps": [
+    [
+     "ADAA",
+     "F1",
+     58,
+     285,
+     86
+    ],
+    [
+     "ADEE",
+     "F1",
+     83,
+     764,
+     48.5
+    ],
+    [
+     "ADMM",
+     "F1",
+     37,
+     778,
+     39
+    ],
+    [
+     "ADSS",
+     "F1",
+     18,
+     521,
+     114
+    ],
+    [
+     "AM12",
+     "F1",
+     1,
+     145,
+     117
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     331,
+     128
+    ]
+   ]
+  },
   {
    "numero": 1,
    "caricatoIl": null,

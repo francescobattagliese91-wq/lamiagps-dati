@@ -1,7 +1,17 @@
 {
  "provincia": "Trapani",
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "documenti": [
+  {
+   "url": "https://tp.usr.sicilia.it/download/3250/18165/18168/01-bollettino-nomine-t-d-docenti-n-10-del-31-12-2026.pdf",
+   "numero": 1,
+   "tipo": "bollettino",
+   "titolo": "Download",
+   "pagina": "https://tp.usr.sicilia.it/?s=bollettino+nomine+2026",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": "2026-12-31",
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
   {
    "url": "https://tp.usr.sicilia.it/decreto-esecuzione-ordinanza-graduatoria-provinciale-per-le-supplenze-gps-rettifica/%7B%7Blinkdownload%7D%7D",
    "tipo": "rettifica",
@@ -709,15 +719,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/%7B%7Blinkdownload%7D%7D",
-   "tipo": "altro-gps",
-   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
-   "pagina": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/",
-   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
    "url": "https://tp.usr.sicilia.it/decreto-di-rettifica-bollettino-1-a-s-2026-27-secondaria-di-i-grado/%7B%7Blinkdownload%7D%7D",
    "tipo": "decreto-bollettino",
    "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
@@ -734,6 +735,16 @@
    "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
    "data": null,
    "trovatoIl": "2026-12-10T08:33:24.534Z"
+  },
+  {
+   "url": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://tp.usr.sicilia.it/decreto-depennamento-gps-aaaa-scuola-infanzia/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://tp.usr.sicilia.it/decreto-rettifica-punteggio-gps/%7B%7Blinkdownload%7D%7D",

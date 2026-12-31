@@ -1,7 +1,46 @@
 {
  "provincia": "Matera",
- "verificato": "2026-12-31T02:01:02.480Z",
+ "verificato": "2026-12-31T13:30:20.023Z",
  "bollettini": [
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.istruzionematera.it/wp-content/uploads/2026/12/14%C2%B0-bollettino-nomine-a-tempo-determinato.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 6,
+   "gruppi": 4,
+   "gps": [
+    [
+     "AAAA",
+     "F1",
+     1,
+     107,
+     110
+    ],
+    [
+     "ADAA",
+     "F1",
+     1,
+     268,
+     38
+    ],
+    [
+     "ADEE",
+     "F1",
+     3,
+     296,
+     13
+    ],
+    [
+     "EEEE",
+     "F1",
+     1,
+     415,
+     14
+    ]
+   ]
+  },
   {
    "numero": null,
    "caricatoIl": null,

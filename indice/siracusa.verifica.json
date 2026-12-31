@@ -1,7 +1,13 @@
 {
  "provincia": "Siracusa",
- "verificato": "2026-12-31T02:01:18.582Z",
+ "verificato": "2026-12-31T13:30:36.070Z",
  "bollettini": [
+  {
+   "numero": 52,
+   "caricatoIl": null,
+   "url": "https://sr.usr.sicilia.it/download/2195/15549/15552/bollettino-7-totalenomine.xlsx",
+   "errore": "Invalid PDF structure."
+  },
   {
    "numero": 60,
    "caricatoIl": null,

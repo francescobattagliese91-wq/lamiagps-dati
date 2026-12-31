@@ -1,7 +1,35 @@
 {
  "provincia": "Siracusa",
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "documenti": [
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-7-a-s-2026-27/%7B%7Blinkdownload%7D%7D",
+   "tipo": "decreto-bollettino",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-7-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/download/2195/15549/15552/bollettino-7-totalenomine.xlsx",
+   "numero": 52,
+   "tipo": "bollettino",
+   "titolo": "Bollettino 7 - TotaleNomine",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-conferimento-incarichi-a-tempo-determinato-personale-docente-di-ogni-ordine-e-grado-bollettino-7-a-s-2026-27/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
+  {
+   "url": "https://sr.usr.sicilia.it/decreto-di-reinserimento-gps-8/%7B%7Blinkdownload%7D%7D",
+   "tipo": "altro-gps",
+   "titolo": "{{#if file_custom_icon}} {{else}} {{/if}} {{{crop_title}}} {{{new_marker_icon}}}",
+   "pagina": "https://sr.usr.sicilia.it/decreto-di-reinserimento-gps-8/",
+   "titoloPagina": "Ufficio Scolastico Regionale per la Sicilia",
+   "data": null,
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
   {
    "url": "https://sr.usr.sicilia.it/decreto-di-reinserimento-gps-7/%7B%7Blinkdownload%7D%7D",
    "tipo": "altro-gps",

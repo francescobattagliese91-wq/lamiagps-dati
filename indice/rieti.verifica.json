@@ -1,70 +1,37 @@
 {
  "provincia": "Rieti",
- "verificato": "2026-12-31T02:01:15.315Z",
+ "verificato": "2026-12-31T13:30:32.905Z",
  "bollettini": [
   {
-   "numero": 11,
+   "numero": 12,
    "caricatoIl": null,
-   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/11/Bollettino-nomine-TD-privacy-2.pdf",
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/12/Bollettino_nomine_TD_privacy.pdf",
    "dubbie": 0,
    "data": null,
-   "nomine": 2,
+   "nomine": 4,
    "gruppi": 2,
    "gps": [
     [
      "ADMM",
      "F1",
-     1,
-     217,
-     36
-    ],
-    [
-     "B016",
-     "F2",
-     1,
-     24,
-     46.5
-    ]
-   ]
-  },
-  {
-   "numero": 11,
-   "caricatoIl": null,
-   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/11/Bollettino-nomine-TD-privacy-1.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 9,
-   "gruppi": 6,
-   "gps": [
-    [
-     "A034",
-     "F2",
-     1,
-     54,
-     12
-    ],
-    [
-     "ADMM",
-     "F1",
-     1,
-     123,
-     38
+     3,
+     218,
+     34
     ],
     [
      "ADSS",
      "F1",
-     4,
-     238,
-     72
-    ],
-    [
-     "B016",
-     "F2",
      1,
-     22,
-     48.5
+     239,
+     71
     ]
    ]
+  },
+  {
+   "numero": null,
+   "caricatoIl": null,
+   "url": "https://www.usp-rieti.it/wp-content/uploads/2026/12/decreto-protocollato-bollettino.REGISTRO-DECRETIR.0000205.31-12-2026.pdf",
+   "vuoto": true
   },
   {
    "numero": 11,

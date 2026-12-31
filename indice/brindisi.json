@@ -1,6 +1,6 @@
 {
  "provincia": "Brindisi",
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "documenti": [
   {
    "url": "https://www.istruzionebrindisi.it/esclusione-gps-2026-28-cdc-adss-i-fascia/?download=54824",
@@ -92,16 +92,6 @@
    "sottotipo": "conferme-sostegno",
    "tipo": "bollettino",
    "titolo": "Bollettino_TotaleNomine X Turno",
-   "pagina": "https://www.istruzionebrindisi.it/",
-   "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
-  },
-  {
-   "url": "https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/?download=54530",
-   "sottotipo": "conferme-sostegno",
-   "tipo": "bollettino",
-   "titolo": "Bollettino_TotaleNomine IX turno",
    "pagina": "https://www.istruzionebrindisi.it/",
    "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
    "data": null,
@@ -293,6 +283,17 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
+   "url": "https://www.istruzionebrindisi.it/nono-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/?download=54530",
+   "sottotipo": "conferme-sostegno",
+   "tipo": "bollettino",
+   "titolo": "Bollettino_TotaleNomine IX turno",
+   "pagina": "https://www.istruzionebrindisi.it/",
+   "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
+  },
+  {
    "url": "https://www.istruzionebrindisi.it/dodicesimo-turno-supplenze-da-gps-posti-comuni-e-di-sostegno-scuola-dellinfanzia-primaria-e-secondaria-di-i-e-ii-grado-della-provincia-di-brindisi-a-s-2026-2027/?download=54737",
    "sottotipo": "conferme-sostegno",
    "tipo": "altro-gps",
@@ -348,7 +349,8 @@
    "pagina": "https://www.istruzionebrindisi.it/",
    "titoloPagina": "USP Brindisi &#8211; Ufficio IV",
    "data": "2026-11-10",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://www.istruzionebrindisi.it/esclusione-gps-2026-28-cdc-a023-e-a026/?download=54511",

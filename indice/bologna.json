@@ -1,7 +1,34 @@
 {
  "provincia": "Bologna",
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "documenti": [
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/?download=39116",
+   "tipo": "altro-gps",
+   "titolo": "Disponibilità prima del 29° turno a t.d. 2026-27",
+   "pagina": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/",
+   "titoloPagina": "Nomine GPS a T.D. ogni ordine e grado. Disponibilità 29° turno a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/?download=39119",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPBO.REGISTRO UFFICIALE(U).0024887.31-12-2026",
+   "pagina": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-29-turno-a-s-2026-27/",
+   "titoloPagina": "Nomine a T.D. docenti ogni ordine e grado da GPS 29° turno a.s. 2026/27",
+   "data": "2026-12-31",
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
+  {
+   "url": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/?download=39117",
+   "tipo": "altro-gps",
+   "titolo": "m_pi.AOOUSPBO.REGISTRO UFFICIALE(U).0024887.31-12-2026",
+   "pagina": "https://bo.istruzioneer.gov.it/2026/12/31/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-29-turno-a-s-2026-27/",
+   "titoloPagina": "Nomine GPS a T.D. ogni ordine e grado. Disponibilità 29° turno a.s. 2026/27",
+   "data": "2026-12-31",
+   "trovatoIl": "2026-12-31T13:15:17.048Z"
+  },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/28/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-28-turno-a-s-2026-27/?download=39089",
    "tipo": "altro-gps",
@@ -173,7 +200,8 @@
    "pagina": "https://bo.istruzioneer.gov.it/2026/12/09/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-24-turno-a-s-2026-27/",
    "titoloPagina": "Nomine GPS a T.D. ogni ordine e grado. Disponibilità 24° turno a.s. 2026/27",
    "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/03/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-23-turno-a-s-2026-27/?download=38869",
@@ -251,7 +279,8 @@
    "pagina": "https://bo.istruzioneer.gov.it/2026/12/09/nomine-gps-a-t-d-ogni-ordine-e-grado-disponibilita-24-turno-a-s-2026-27/",
    "titoloPagina": "Nomine GPS a T.D. ogni ordine e grado. Disponibilità 24° turno a.s. 2026/27",
    "data": "2026-12-09",
-   "trovatoIl": "2026-12-10T08:33:24.534Z"
+   "trovatoIl": "2026-12-10T08:33:24.534Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/12/03/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-23-turno-a-s-2026-27/?download=38878",
@@ -336,7 +365,8 @@
    "pagina": "https://bo.istruzioneer.gov.it/2026/11/19/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-19-turno-a-s-2026-27/",
    "titoloPagina": "Nomine a t.d. docenti ogni ordine e grado da GPS 19° turno a.s. 2026/27",
    "data": "2026-11-19",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
+   "trovatoIl": "2026-12-10T10:06:18.348Z",
+   "nonPiuVisto": true
   },
   {
    "url": "https://bo.istruzioneer.gov.it/2026/11/16/nomine-a-t-d-docenti-ogni-ordine-e-grado-da-gps-18-turno-a-s-2026-27/?download=38682",

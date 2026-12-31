@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T01:45:32.382Z",
+ "aggiornato": "2026-12-31T13:15:17.048Z",
  "pagine": [
   {
    "url": "https://fe.istruzioneer.gov.it/",
@@ -22,17 +22,17 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-22/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://fe.istruzioneer.gov.it/2026/12/23/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-21/",
    "stato": 200,
    "tipo": "text/html"
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-una-supplenza-su-classe-di-concorso-eeee-posto-comune-primaria-32/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -222,11 +222,6 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/11/03/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-12/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
    "url": "https://fe.istruzioneer.gov.it/page/2/?s=bollettino+nomine+2026",
    "stato": 200,
    "tipo": "text/html"
@@ -268,6 +263,31 @@
   },
   {
    "url": "https://fe.istruzioneer.gov.it/2026/02/23/interpello-per-supplenza-su-classe-di-concorso-as2b-lingue-e-culture-straniere-negli-istituti-di-istruzione-di-ii-grado-inglese/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-22/?share=facebook",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-22/?share=linkedin",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-22/?share=twitter",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-22/?share=telegram",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://fe.istruzioneer.gov.it/2026/12/31/nomine-a-t-d-da-gps-personale-docente-di-ogni-ordine-e-grado-turno-22/?share=jetpack-whatsapp",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -322,27 +342,7 @@
    "tipo": "text/html"
   },
   {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/?share=facebook",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/?share=linkedin",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/?share=twitter",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/?share=telegram",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/?share=jetpack-whatsapp",
+   "url": "https://fe.istruzioneer.gov.it/2026/12/21/interpello-per-n-2-supplenze-su-classe-di-concorso-eeee-posto-comune-primaria/",
    "stato": 200,
    "tipo": "text/html"
   },

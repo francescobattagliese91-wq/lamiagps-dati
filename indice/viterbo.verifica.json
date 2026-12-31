@@ -1,7 +1,25 @@
 {
  "provincia": "Viterbo",
- "verificato": "2026-12-31T02:01:31.600Z",
+ "verificato": "2026-12-31T13:30:47.281Z",
  "bollettini": [
+  {
+   "numero": 26,
+   "caricatoIl": null,
+   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_20_privacy.pdf",
+   "dubbie": 0,
+   "data": null,
+   "nomine": 1,
+   "gruppi": 1,
+   "gps": [
+    [
+     "AS2B",
+     "F1",
+     1,
+     78,
+     89
+    ]
+   ]
+  },
   {
    "numero": 26,
    "caricatoIl": null,
@@ -74,98 +92,6 @@
      1,
      1,
      158
-    ]
-   ]
-  },
-  {
-   "numero": 26,
-   "caricatoIl": null,
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_16_privacy.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 5,
-   "gruppi": 5,
-   "gps": [
-    [
-     "ADMM",
-     "F1",
-     1,
-     411,
-     52
-    ],
-    [
-     "AM01",
-     "F1",
-     1,
-     66,
-     52
-    ],
-    [
-     "AM30",
-     "F1",
-     1,
-     31,
-     63
-    ],
-    [
-     "AS12",
-     "F1",
-     1,
-     81,
-     107
-    ]
-   ]
-  },
-  {
-   "numero": 26,
-   "caricatoIl": null,
-   "url": "https://www.provveditoratostudiviterbo.it/DOCENTI/2026/Bollettino_TotaleNomine_15_privacy.pdf",
-   "dubbie": 0,
-   "data": null,
-   "nomine": 14,
-   "gruppi": 6,
-   "gps": [
-    [
-     "ADAA",
-     "F1",
-     7,
-     600,
-     27
-    ],
-    [
-     "ADEE",
-     "F2",
-     3,
-     549,
-     12
-    ],
-    [
-     "ADMM",
-     "F1",
-     1,
-     407,
-     54.5
-    ],
-    [
-     "ADSS",
-     "F1",
-     1,
-     585,
-     79.5
-    ],
-    [
-     "AS12",
-     "F1",
-     1,
-     65,
-     109
-    ],
-    [
-     "AS48",
-     "F1",
-     1,
-     67,
-     61
     ]
    ]
   },
