@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T20:37:02.131Z",
+ "aggiornato": "2027-01-01T01:56:25.020Z",
  "pagine": [
   {
    "url": "https://www.istruzionepotenza.it/",
@@ -132,6 +132,16 @@
    "tipo": "text/html"
   },
   {
+   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-6/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
+   "url": "https://www.istruzionepotenza.it/3-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
+   "stato": 200,
+   "tipo": "text/html"
+  },
+  {
    "url": "https://www.istruzionepotenza.it/graduatorie/?q=tutti",
    "stato": 200,
    "tipo": "text/html"
@@ -143,11 +153,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-7/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/pubblicazione-delle-disponibilita-per-il-conferimento-incarichi-a-tempo-determinato-a-s-202627-turno-6/",
    "stato": 200,
    "tipo": "text/html"
   },
@@ -423,11 +428,6 @@
   },
   {
    "url": "https://www.istruzionepotenza.it/tag/graduatorie-2/page/2/",
-   "stato": 200,
-   "tipo": "text/html"
-  },
-  {
-   "url": "https://www.istruzionepotenza.it/3-decreto-di-rettifica-esclusione-gps-a-s-20262027/",
    "stato": 200,
    "tipo": "text/html"
   },
