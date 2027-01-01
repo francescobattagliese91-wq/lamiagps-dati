@@ -1,24 +1,24 @@
 {
- "aggiornato": "2027-01-01T01:56:25.020Z",
+ "aggiornato": "2027-01-01T13:46:58.040Z",
  "pagine": [
   {
    "url": "https://www.arezzoistruzione.it/usparezzo/index.php/docenti/graduatorie/g-p-s/2082-pubblicazione-bollettino-turno-1-gps-a-s-2026-2027",
-   "stato": 403,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.arezzoistruzione.it/",
-   "stato": 403,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.arezzoistruzione.it/?s=graduatorie+provinciali+2026",
-   "stato": 403,
+   "stato": 503,
    "tipo": "text/html"
   },
   {
    "url": "https://www.arezzoistruzione.it/?s=bollettino+nomine+2026",
-   "stato": 403,
+   "stato": 503,
    "tipo": "text/html"
   }
  ]
