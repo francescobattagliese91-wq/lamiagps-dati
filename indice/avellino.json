@@ -1,6 +1,6 @@
 {
  "provincia": "Avellino",
- "aggiornato": "2027-01-01T21:43:37.400Z",
+ "aggiornato": "2027-01-02T12:23:21.088Z",
  "documenti": [
   {
    "url": "https://atavellino.it/wp-content/uploads/2026/11/DISPONIBILITA-ISTITUZIONI-SCOLASTICHE-DI-OGNI-ORDINE-E-GRADO.pdf",
@@ -76,8 +76,16 @@
    "pagina": "https://atavellino.it/graduatorie-provinciali-di-supplenza-continuita-didattica-su-posto-di-sostegno-adaa_adee_admm_adss-a-s-2026-2027/",
    "titoloPagina": "Graduatorie Provinciali di Supplenza – Continuità didattica su posto di sostegno – ADAA_ADEE_ADMM_ADSS – a.s. 2026/2027",
    "data": null,
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
+   "url": "https://atavellino.it/wp-content/uploads/2026/09/ELENCO-RETTIFICHE-15-SETTEMBRE-signed.pdf",
+   "tipo": "bollettino",
+   "titolo": "▪ ELENCO RETTIFICHE 15 SETTEMBRE-signed",
+   "pagina": "https://atavellino.it/rettifica-primo-bollettino-ambito-territoriale-di-avellino-procedure-di-nomina-del-personale-docente-a-tempo-determinato-da-gae-e-gps-a-s-2026-27/",
+   "titoloPagina": "Rettifica primo bollettino &#8211; Ambito territoriale di Avellino &#8211; Procedure di nomina del personale docente a tempo determinato da GAE e GPS a.s. 2026/27",
+   "data": null,
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://atavellino.it/wp-content/uploads/2026/11/Disponibilita-sesto-Turno-di-Nomina.pdf",
@@ -116,16 +124,6 @@
    "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
-   "url": "https://atavellino.it/wp-content/uploads/2026/09/ELENCO-RETTIFICHE-15-SETTEMBRE-signed.pdf",
-   "tipo": "bollettino",
-   "titolo": "▪ ELENCO RETTIFICHE 15 SETTEMBRE-signed",
-   "pagina": "https://atavellino.it/rettifica-primo-bollettino-ambito-territoriale-di-avellino-procedure-di-nomina-del-personale-docente-a-tempo-determinato-da-gae-e-gps-a-s-2026-27/",
-   "titoloPagina": "Rettifica primo bollettino &#8211; Ambito territoriale di Avellino &#8211; Procedure di nomina del personale docente a tempo determinato da GAE e GPS a.s. 2026/27",
-   "data": null,
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
-  },
-  {
    "url": "https://atavellino.it/wp-content/uploads/2026/11/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0014282.27-11-2026.pdf",
    "tipo": "bollettino",
    "titolo": "▪ m_pi.AOOUSPAV.REGISTRO UFFICIALE(U).0014282.27-11-2026",
@@ -162,6 +160,15 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
+   "url": "https://atavellino.it/wp-content/uploads/2026/09/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0011428.21-09-2026.pdf",
+   "tipo": "bollettino",
+   "titolo": "▪ m_pi.AOOUSPAV.REGISTRO UFFICIALE(U).0011428.21-09-2026",
+   "pagina": "https://atavellino.it/graduatorie-provinciali-di-supplenza-secondo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
+   "titoloPagina": "GRADUATORIE PROVINCIALI DI SUPPLENZA – SECONDO BOLLETTINO NOMINE A TEMPO DETERMINATO – 2026/2027 – OGNI ORDINE E GRADO – AVELLINO E PROVINCIA",
+   "data": "2026-09-21",
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
+  },
+  {
    "url": "https://atavellino.it/wp-content/uploads/2026/10/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0011409.21-09-2026.pdf",
    "sottotipo": "conferme-sostegno",
    "tipo": "bollettino",
@@ -172,23 +179,13 @@
    "trovatoIl": "2026-12-10T10:06:18.348Z"
   },
   {
-   "url": "https://atavellino.it/wp-content/uploads/2026/09/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0011428.21-09-2026.pdf",
-   "tipo": "bollettino",
-   "titolo": "▪ m_pi.AOOUSPAV.REGISTRO UFFICIALE(U).0011428.21-09-2026",
-   "pagina": "https://atavellino.it/graduatorie-provinciali-di-supplenza-secondo-bollettino-nomine-a-tempo-determinato-2026-2027-ogni-ordine-e-grado-avellino-e-provincia/",
-   "titoloPagina": "GRADUATORIE PROVINCIALI DI SUPPLENZA – SECONDO BOLLETTINO NOMINE A TEMPO DETERMINATO – 2026/2027 – OGNI ORDINE E GRADO – AVELLINO E PROVINCIA",
-   "data": "2026-09-21",
-   "trovatoIl": "2026-12-10T10:06:18.348Z"
-  },
-  {
    "url": "https://atavellino.it/wp-content/uploads/2026/09/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0011249.16-09-2026.pdf",
    "tipo": "bollettino",
    "titolo": "▪ m_pi.AOOUSPAV.REGISTRO UFFICIALE(U).0011249.16-09-2026",
    "pagina": "https://atavellino.it/rettifica-primo-bollettino-ambito-territoriale-di-avellino-procedure-di-nomina-del-personale-docente-a-tempo-determinato-da-gae-e-gps-a-s-2026-27/",
    "titoloPagina": "Rettifica primo bollettino &#8211; Ambito territoriale di Avellino &#8211; Procedure di nomina del personale docente a tempo determinato da GAE e GPS a.s. 2026/27",
    "data": "2026-09-16",
-   "trovatoIl": "2026-12-10T08:33:24.534Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T08:33:24.534Z"
   },
   {
    "url": "https://atavellino.it/wp-content/uploads/2026/08/m_pi.AOOUSPAV.REGISTRO-UFFICIALEU.0010359.31-08-2026.pdf",
@@ -207,8 +204,7 @@
    "pagina": "https://atavellino.it/graduatorie-provinciali-di-supplenza-continuita-didattica-su-posto-di-sostegno-adaa_adee_admm_adss-a-s-2026-2027/",
    "titoloPagina": "Graduatorie Provinciali di Supplenza – Continuità didattica su posto di sostegno – ADAA_ADEE_ADMM_ADSS – a.s. 2026/2027",
    "data": "2026-08-31",
-   "trovatoIl": "2026-12-10T10:06:18.348Z",
-   "nonPiuVisto": true
+   "trovatoIl": "2026-12-10T10:06:18.348Z"
   }
  ]
 }
